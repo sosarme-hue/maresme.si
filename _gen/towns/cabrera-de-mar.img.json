@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Burriac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burriac.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Araceli Merino"
+ },
+ "burriac": {
+  "file": "Castell de Burriac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Burriac.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Wilnel José Verdú Guerrero"
+ },
+ "modolell": {
+  "file": "Jaciment de Can Modolell vista.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaciment_de_Can_Modolell_vista.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ },
+ "bartomeu": {
+  "file": "Can Bartomeu façana gòtica.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Bartomeu_fa%C3%A7ana_g%C3%B2tica.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ },
+ "encantades": {
+  "file": "Cova de les Encantades.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cova_de_les_Encantades.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Quico Iglesias"
+ }
+}

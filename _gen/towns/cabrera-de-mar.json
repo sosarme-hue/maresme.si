@@ -1,0 +1,30 @@
+{"slug":"cabrera-de-mar","name":"Cabrera de Mar",
+"hero":"Burriac.jpg",
+"intro":{"es":"Entre los cerros de Burriac y Montcabrer: castillo medieval, capital ibérica y masías góticas, a un paso del mar.","ca":"Entre els turons de Burriac i Montcabrer: castell medieval, capital ibera i masies gòtiques, a tocar del mar.","en":"Between the hills of Burriac and Montcabrer: a medieval castle, an Iberian capital and Gothic farmhouses, close to the sea."},
+"hist":{"es":"Aquí estuvo la capital de los layetanos, el pueblo ibero que dominaba la costa entre el Garraf y la Tordera. El poblado de Burriac, ocupado desde el siglo VI a. C., llegó a tener entre 7 y 10 hectáreas, uno de los mayores del país. Tras la llegada de Roma, la vida bajó al llano, donde se han hallado restos como los de Can Modolell. En la Edad Media se levantó en la cima el castillo de Sant Vicenç, hoy llamado de Burriac. El núcleo antiguo está en un valle a 2,5 km del mar.","ca":"Aquí hi va haver la capital dels laietans, el poble iber que dominava la costa entre el Garraf i la Tordera. El poblat de Burriac, ocupat des del segle VI aC, va arribar a tenir entre 7 i 10 hectàrees, un dels més grans del país. Amb l'arribada de Roma, la vida va baixar al pla, on s'han trobat restes com les de Can Modolell. A l'edat mitjana es va aixecar al cim el castell de Sant Vicenç, avui dit de Burriac. El nucli antic és en una vall a 2,5 km del mar.","en":"This was the capital of the Laietani, the Iberian people who ruled the coast from the Garraf to the Tordera. The hill town of Burriac, settled from the 6th century BC, covered 7 to 10 hectares, one of the largest in the country. After Rome arrived, life moved down to the plain, where remains such as those at Can Modolell have been found. In the Middle Ages the castle of Sant Vicenç, now called Burriac, rose on the summit. The old village sits in a valley 2.5 km from the sea."},
+"sights":[
+{"key":"burriac","img":"Castell de Burriac.jpg","name":{"es":"Castillo de Burriac","ca":"Castell de Burriac","en":"Burriac Castle"},"d":{"es":"Castillo medieval en la cima, con vistas a todo el Maresme; se sube a pie por el bosque.","ca":"Castell medieval al cim, amb vistes a tot el Maresme; s'hi puja a peu pel bosc.","en":"Medieval hilltop castle with views over the whole Maresme, reached on foot through the woods."}},
+{"key":"modolell","img":"Jaciment de Can Modolell vista.jpg","name":{"es":"Yacimiento de Can Modolell","ca":"Jaciment de Can Modolell","en":"Can Modolell archaeological site"},"d":{"es":"Restos de época romana en el llano, testimonio del paso de la ciudad ibera al mundo romano.","ca":"Restes d'època romana al pla, testimoni del pas de la ciutat ibera al món romà.","en":"Roman-era remains on the plain, marking the shift from the Iberian town to the Roman world."}},
+{"key":"bartomeu","img":"Can Bartomeu façana gòtica.jpg","name":{"es":"Can Bartomeu","ca":"Can Bartomeu","en":"Can Bartomeu"},"d":{"es":"Masía catalogada con una fachada gótica muy bien conservada.","ca":"Masia catalogada amb una façana gòtica molt ben conservada.","en":"Listed farmhouse with a well-preserved Gothic façade."}},
+{"key":"encantades","img":"Cova de les Encantades.jpg","name":{"es":"Cueva de les Encantades","ca":"Cova de les Encantades","en":"Cova de les Encantades"},"d":{"es":"Abrigo rocoso de leyenda en la sierra, en los caminos del parque de la Serralada Litoral.","ca":"Balma de llegenda a la serra, als camins del parc de la Serralada Litoral.","en":"Legendary rock shelter on the ridge, along the trails of the Serralada Litoral park."}}
+],
+"rest":[
+"Restaurant Santa Marta|Mediterranean restaurant|Carrer Josep Domènech, 35, Cabrera de Mar|+34937542693|http://www.rsantamarta.com/|4.5|1994",
+"El Txoko de Aupa|Restaurant|Carretera d'Argentona, km 1, Cabrera de Mar|+34678875887|https://eltxoko.square.site/|4.5|803",
+"Cal Tito|Seafood restaurant|Ronda de Catalunya, 42, Cabrera de Mar|+34937591913|https://www.caltito.es/|4.3|1100",
+"Restaurant Font Picant|Bar & grill|Camí de la Font Picant, s/n, Cabrera de Mar|||4.3|978",
+"Restaurant Nou Polígon|Bar & grill|Camí del Mig, 118, Cabrera de Mar|+34937566218||4.4|389",
+"Restaurant La Ribes|Mediterranean restaurant|Camí del Mig, 37, Cabrera de Mar|+34937598963|https://www.restaurantlaribes.cat/ca/|4.3|381",
+"El Nou Clàssic|Restaurant|Carretera de Mar a Argentona, km 3,5, Cabrera de Mar|+34937502464||4.3|343"
+],
+"hotel":[
+"Alberg Cabrera de Mar Xanascat|Hostel|Camí de Santa Elena, 34, Cabrera de Mar|+34937594448|https://xanascat.gencat.cat/ca/albergs/albergs/cabrera-de-mar-xanascat|4.3|411"
+],
+"biz":[
+"Moniberic|Gourmet grocery store|Camí del Mig, 122-124, Cabrera de Mar|+34935768151|https://www.moniberic.com/|4.3|541",
+"The Bike Village|Bicycle store|Camí les Corts, 5, Cabrera de Mar|+34936387251|http://www.thebikevillage.com/|4.6|485",
+"Weber Store Barcelona|Shop|Carrer les Corts, 7, Cabrera de Mar|+34937566125|http://www.barbacoasbarcelona.com/|4.9|422",
+"Direct Bike|Bicycle store|Camí del Mig, 106, Cabrera de Mar|+34937566022|http://www.directbike.shop/|4.8|277",
+"La Mer|Wedding venue|Camí de Santa Elena, 30, Cabrera de Mar|+34937499002||4.5|302",
+"Up Pàdel Club|Sports club|Carretera de Vilassar de Mar, km 3, Cabrera de Mar|+34633466468|http://www.uppadelclub.com/|4.3|312"
+]}
