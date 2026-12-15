@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Catalonia-Cabrils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia-Cabrils.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "friviere"
+ },
+ "santacreu": {
+  "file": "Catalonia Cabrils EsglèsiaDeLaSantaCreu.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Cabrils_Esgl%C3%A8siaDeLaSantaCreu.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
+ },
+ "canvives": {
+  "file": "Can Vives - Cabrils - P1130890 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Vives_-_Cabrils_-_P1130890_(cropped).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "museu": {
+  "file": "Catalonia Cabrils MuseuDeCaLArra B.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Cabrils_MuseuDeCaLArra_B.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "montcabrer": {
+  "file": "104 El Montcabrer, vist des de Vilassar de Mar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:104_El_Montcabrer,_vist_des_de_Vilassar_de_Mar.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ }
+}

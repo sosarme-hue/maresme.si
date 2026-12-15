@@ -1,0 +1,95 @@
+{
+ "slug": "cabrils",
+ "name": "Cabrils",
+ "hero": "Catalonia-Cabrils.jpg",
+ "intro": {
+  "es": "Pueblo tranquilo entre pinares y encinares, a los pies de Montcabrer y con buena cocina catalana.",
+  "ca": "Poble tranquil entre pinedes i alzinars, als peus de Montcabrer i amb bona cuina catalana.",
+  "en": "Quiet village among pine and holm-oak woods at the foot of Montcabrer, known for good Catalan cooking."
+ },
+ "hist": {
+  "es": "Cabrils aparece citado en 1037 como parte del término del castillo de Vilassar, del que dependió durante casi ocho siglos. Su iglesia de la Santa Creu se convirtió en parroquia en 1779, y en 1821 el pueblo logró por fin ser municipio independiente de Vilassar de Dalt. Sobre el pueblo, la sierra de Montcabrer está coronada por una gran cruz documentada desde el siglo XVII, que aparece también en el escudo. Hoy es un municipio sobre todo residencial, rodeado de bosque.",
+  "ca": "Cabrils apareix citat el 1037 com a part del terme del castell de Vilassar, del qual va dependre gairebé vuit segles. La seva església de la Santa Creu va esdevenir parròquia el 1779, i el 1821 el poble va aconseguir per fi ser municipi independent de Vilassar de Dalt. Damunt el poble, la serra de Montcabrer està coronada per una gran creu documentada des del segle XVII, que també surt a l'escut. Avui és un municipi sobretot residencial, envoltat de bosc.",
+  "en": "Cabrils is recorded in 1037 as part of the lands of Vilassar Castle, on which it depended for almost eight centuries. Its church of Santa Creu became a parish in 1779, and in 1821 the village finally became a municipality independent of Vilassar de Dalt. Above it, the Montcabrer ridge is crowned by a large cross recorded since the 17th century, which also appears on the town's coat of arms. Today it is mainly residential and surrounded by woodland."
+ },
+ "sights": [
+  {
+   "key": "santacreu",
+   "img": "Catalonia Cabrils EsglèsiaDeLaSantaCreu.JPG",
+   "name": {
+    "es": "Iglesia de la Santa Creu",
+    "ca": "Església de la Santa Creu",
+    "en": "Santa Creu Church"
+   },
+   "d": {
+    "es": "Parroquia del pueblo desde 1779, en el corazón del núcleo antiguo.",
+    "ca": "Parròquia del poble des del 1779, al cor del nucli antic.",
+    "en": "The village parish since 1779, in the heart of the old centre."
+   }
+  },
+  {
+   "key": "canvives",
+   "img": "Can Vives - Cabrils - P1130890 (cropped).jpg",
+   "name": {
+    "es": "Can Vives",
+    "ca": "Can Vives",
+    "en": "Can Vives"
+   },
+   "d": {
+    "es": "Masía catalogada como bien de interés local, entre los campos del pueblo.",
+    "ca": "Masia catalogada com a bé d'interès local, entre els camps del poble.",
+    "en": "Farmhouse listed as a site of local interest, among the village fields."
+   }
+  },
+  {
+   "key": "museu",
+   "img": "Catalonia Cabrils MuseuDeCaLArra B.JPG",
+   "name": {
+    "es": "Museo-Archivo de Ca l'Arra",
+    "ca": "Museu-Arxiu de Ca l'Arra",
+    "en": "Ca l'Arra Museum and Archive"
+   },
+   "d": {
+    "es": "Casa antigua que guarda la memoria histórica y los documentos del municipio.",
+    "ca": "Casa antiga que guarda la memòria històrica i els documents del municipi.",
+    "en": "Old house that keeps the town's history and archives."
+   }
+  },
+  {
+   "key": "montcabrer",
+   "img": "104 El Montcabrer, vist des de Vilassar de Mar.jpg",
+   "name": {
+    "es": "Montcabrer",
+    "ca": "Montcabrer",
+    "en": "Montcabrer"
+   },
+   "d": {
+    "es": "Cerro coronado por una cruz, con rutas a pie y vistas sobre el mar.",
+    "ca": "Turó coronat per una creu, amb rutes a peu i vistes sobre el mar.",
+    "en": "Hill crowned by a cross, with walking routes and sea views."
+   }
+  }
+ ],
+ "rest": [
+  "Restaurant Can Rin|Catalonian restaurant|Carrer Torrent Roig, 2, Cabrils|+34937509001|http://www.canrin.net/|4.5|2585",
+  "Hostal de la Plaça|Catalonian restaurant|Carrer Castell, 1, Cabrils|+34933485314|https://restaurant.hostaldecabrils.com/|4.5|1599",
+  "Ca l'Estrany|Catalonian restaurant|Camí de Coll de Port, 19, Cabrils|+34937507066|https://calestrany.com/|4.3|2278",
+  "Restaurant Xeflis|Catalonian restaurant|Ctra. de Vilassar de Dalt, 15, Cabrils|+34937508195|http://www.xeflis.cat/|4.3|1391",
+  "Sal i Pebre|Mediterranean restaurant|Passatge Horts de Santa Creu, 8, Cabrils|+34937538090|https://www.salipebre.es/|4.4|699",
+  "Tempo de l'Hort|Catalonian restaurant|Passeig de Cabrils, 8, Cabrils|+34937508671|https://www.hort.cat/es/tempo-de-lhort-cabrils|4.4|600",
+  "Nou Gras|Catalonian restaurant|Carrer Cal Gras, 4, Cabrils|+34937531953|https://www.nougras.es/|4.2|715",
+  "Restaurant Xaret|Mediterranean restaurant|Passatge Can Xurroia, 3, Cabrils|+34937507549|http://www.restaurantxaret.com/|4.3|176",
+  "Una Pizza Foodtruck|Pizza restaurant|Carrer de Can Tosca, Cabrils|+34644690102|https://www.unapizzafoodtruck.es/es/|4.8|184",
+  "Il Forno di Papa|Italian restaurant|Carrer Pollancres, 15, Cabrils|+34937530504||4.4|110"
+ ],
+ "hotel": [
+  "Hostal de la Plaça|Hotel|Carrer Castell, 1, Cabrils|+34933485314|https://restaurant.hostaldecabrils.com/|4.5|1599"
+ ],
+ "biz": [
+  "L'Hort Banquets|Wedding venue|Passeig de Cabrils, 6, Cabrils|+34937533350|https://www.hort.cat/es/lhort-banquets-cabrils|4.4|474",
+  "Club Tennis & Pàdel La Llobera|Sports club|Carrer Pollancres, 15, Cabrils|+34937530504|http://www.tenislallobera.com/|4.2|295",
+  "Forn Vias Ca la Rosi|Bakery|Carrer Anselm Clavé, 2, Cabrils|+34937533154||4.3|166",
+  "El Molí de Cabrils|Bakery|Carrer Emília Carles, 21, Cabrils|+34936256163||4.2|96",
+  "Planes de Montcabrer|Hiking area|Camí de la Font de Cabrera, Cabrils|||4.5|132"
+ ]
+}
