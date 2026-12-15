@@ -65,7 +65,7 @@ def page(T_):
 <title>{E(T_["name"])} · Maresme Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
 <link rel="icon" href="/{s}/logo.svg"><link rel="alternate" hreflang="es" href="https://maresme.si/{s}/?lang=es"><link rel="alternate" hreflang="ca" href="https://maresme.si/{s}/?lang=ca"><link rel="alternate" hreflang="en" href="https://maresme.si/{s}/?lang=en">
 <style>{CSS}</style>
-<header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
+<header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=maresme.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main><div class="hero" style="background-image:linear-gradient(90deg,#08222fcc,#08222f55 55%,#0000),url(/img/{s}/hero.jpg)"><div class="wrap">
 <img class="logo" src="/{s}/logo.svg" alt="{E(T_["name"])} Sí" width="300" height="52">
 <div class="tag"><a href="/" data-t="Maresme|Maresme|Maresme"></a> / <span data-t="{tr("Costa","Costa","Coast") if coast else tr("Interior","Interior","Inland")}"></span></div>
