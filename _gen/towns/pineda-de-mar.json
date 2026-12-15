@@ -1,0 +1,91 @@
+{
+ "slug": "pineda-de-mar",
+ "name": "Pineda de Mar",
+ "hero": "Pineda de Mar - View WSW towards Calella.jpg",
+ "intro": {
+  "es": "Playa larga y familiar del Alt Maresme, con un acueducto romano, el castillo de Montpalau y la iglesia fortificada contra los piratas.",
+  "ca": "Platja llarga i familiar de l'Alt Maresme, amb un aqüeducte romà, el castell de Montpalau i l'església fortificada contra els pirates.",
+  "en": "A long, family-friendly beach in the Alt Maresme, with a Roman aqueduct, Montpalau castle and a church fortified against pirates."
+ },
+ "hist": {
+  "es": "Hay restos íberos del siglo IV a.C. en el turó de Montpalau. Con la romanización surgieron villas como la de Can Roig, a la que llegaba el acueducto de Can Cua, del que aún se ven cuatro arcos. Desde el siglo XI el castillo de Montpalau se repartía con el de Palafolls la jurisdicción del Alt Maresme, y la iglesia de Santa Maria se consagró en 1079, cuando la parroquia incluía las actuales Calella y Santa Susanna. En el siglo XVI los ataques de corsarios turcos y berberiscos obligaron a levantar torres de vigía como la de Sant Jaume y a fortificar la iglesia. En el siglo XVIII la población creció con la pesca y el comercio, y desde los años 1960 el turismo la convirtió en una de las grandes villas de la costa.",
+  "ca": "Hi ha restes ibèriques del segle IV aC al turó de Montpalau. Amb la romanització van sorgir vil·les com la de Can Roig, on arribava l'aqüeducte de Can Cua, del qual encara es veuen quatre arcades. Des del segle XI el castell de Montpalau es repartia amb el de Palafolls la jurisdicció de l'Alt Maresme, i l'església de Santa Maria es va consagrar el 1079, quan la parròquia incloïa les actuals Calella i Santa Susanna. Al segle XVI els atacs de corsaris turcs i barbarescs van obligar a aixecar torres de guaita com la de Sant Jaume i a fortificar l'església. Al segle XVIII la població va créixer amb la pesca i el comerç, i des dels anys 1960 el turisme la va convertir en una de les grans viles de la costa.",
+  "en": "Iberian remains from the 4th century BC have been found on Montpalau hill. Romanisation brought villas such as Can Roig, served by the Can Cua aqueduct, four of whose arches still stand. From the 11th century Montpalau castle shared rule over the Alt Maresme with Palafolls, and the church of Santa Maria was consecrated in 1079, when the parish included today's Calella and Santa Susanna. In the 16th century raids by Turkish and Barbary corsairs led to watchtowers such as Sant Jaume and to the fortification of the church. The town grew in the 18th century with fishing and trade, and from the 1960s tourism made it one of the coast's largest towns."
+ },
+ "sights": [
+  {
+   "key": "canoves",
+   "img": "Masia de Can Cànoves (Pineda de Mar).jpg",
+   "name": {
+    "es": "Masía de Can Cànoves",
+    "ca": "Masia de Can Cànoves",
+    "en": "Can Cànoves farmhouse"
+   },
+   "d": {
+    "es": "Masía catalogada con torre de defensa, ejemplo de las casas fortificadas de la costa.",
+    "ca": "Masia catalogada amb torre de defensa, exemple de les cases fortificades de la costa.",
+    "en": "A listed farmhouse with a defence tower, typical of the coast's fortified houses."
+   }
+  },
+  {
+   "key": "aqueducte",
+   "img": "Aqüeducte de Pineda 2.JPG",
+   "name": {
+    "es": "Acueducto romano de Can Cua",
+    "ca": "Aqüeducte romà de Can Cua",
+    "en": "Can Cua Roman aqueduct"
+   },
+   "d": {
+    "es": "Cuatro arcos de un acueducto que llevaba agua a la villa romana de Can Roig.",
+    "ca": "Quatre arcades d'un aqüeducte que portava aigua a la vil·la romana de Can Roig.",
+    "en": "Four arches of an aqueduct that brought water to the Roman villa of Can Roig."
+   }
+  },
+  {
+   "key": "montpalau",
+   "img": "Château de Montpalau, vue d'ensemble..jpg",
+   "name": {
+    "es": "Castillo de Montpalau",
+    "ca": "Castell de Montpalau",
+    "en": "Montpalau castle"
+   },
+   "d": {
+    "es": "Ruinas del castillo medieval que dominaba el Alt Maresme, en lo alto del turó.",
+    "ca": "Ruïnes del castell medieval que dominava l'Alt Maresme, dalt del turó.",
+    "en": "The ruins of the medieval castle that ruled the Alt Maresme, on top of the hill."
+   }
+  },
+  {
+   "key": "pontdiable",
+   "img": "Pont de les Bruixes o del Diable (Pineda de Mar).jpg",
+   "name": {
+    "es": "Puente del Diablo",
+    "ca": "Pont del Diable",
+    "en": "Devil's Bridge"
+   },
+   "d": {
+    "es": "Antiguo puente de piedra, también llamado de las Brujas, rodeado de leyendas.",
+    "ca": "Antic pont de pedra, també dit de les Bruixes, envoltat de llegendes.",
+    "en": "An old stone bridge, also called the Witches' Bridge, wrapped in legend."
+   }
+  }
+ ],
+ "rest": [
+  "Restaurant Diagonal 1968|Mediterranean restaurant|Av. Ntra. Sra. de Montserrat, 19, Pineda de Mar|+34937671502|http://www.restaurantdiagonal.com/|4.7|3509",
+  "El Raconet de Sant Pere|Tapas bar|Av. Ntra. Sra. de Montserrat, 2, Pineda de Mar|+34616046909||4.9|1287",
+  "Fonda Miquel|Spanish restaurant|Carrer Illes Canàries, 105, Pineda de Mar|+34937629607|http://www.fondamiquel.com/|4.5|1500",
+  "Chicken and Fish Grill|Restaurant|Carrer Doctor Bertomeu, 45, Pineda de Mar|+34935950092|http://www.chickenandfishgrill.com/|4.5|1665",
+  "Mala Pekora|Pizza restaurant|Passeig Marítim, 7, Pineda de Mar|+34936699599||4.7|1264",
+  "Pura Brasa|Bar & grill|N-II, km 671, Pineda de Mar|+34937671568|http://www.purabrasa.com/pineda-de-mar|4.4|7899"
+ ],
+ "hotel": [
+  "Sumus Hotel Stella & Spa|Hotel|Carrer de les Puntaires, 1, Pineda de Mar|+34937671452|https://www.sumushotels.com/stella/|4.5|2285",
+  "AQUA Hotel Promenade & Spa|Hotel|Passeig Marítim, 7, Pineda de Mar|+34937670003|https://www.aquahotel.com/|4.5|2059",
+  "Golden Taurus Aquapark Resort|Resort hotel|Passeig Marítim, 33, Pineda de Mar|+34937671044|https://www.goldenhotels.com/es/hotel-taurus-aquapark-resort/|4.4|4062",
+  "Fergus Club Pineda Splash|Hotel|Carrer de les Puntaires, 20, Pineda de Mar|+34937670002|https://www.fergushotels.com/|4.3|3469"
+ ],
+ "biz": [
+  "Montaditos Pepet II|Tapas bar|Av. Ntra. Sra. de la Mercè, 19, Pineda de Mar|+34930253906|http://www.pepet-2.com/|4.4|3681",
+  "El Arbolito|Restaurant|Passeig Marítim, 16, Pineda de Mar|+34937671029||4.4|1223"
+ ]
+}
