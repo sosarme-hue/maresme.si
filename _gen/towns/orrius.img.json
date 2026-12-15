@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Turò de Céllecs-Órrius (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B2_de_C%C3%A9llecs-%C3%93rrius_(1).jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "santandreu": {
+  "file": "Iglesia de Sant Andreu-Orrius (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Sant_Andreu-Orrius_(3).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "iber": {
+  "file": "Turó de Céllecs - 20240714 191302.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_de_C%C3%A9llecs_-_20240714_191302.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "santbartomeu": {
+  "file": "Iglesia de Sant Bartomeu-Orrius (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Sant_Bartomeu-Orrius_(1).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "cantriador": {
+  "file": "Can Triador-Orrius.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Triador-Orrius.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ }
+}
