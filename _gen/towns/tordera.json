@@ -1,0 +1,22 @@
+{
+"slug":"tordera","name":"Tordera","hero":"2008-01-06-tordera-023.jpg",
+"intro":{"es":"El municipio más extenso del Maresme, junto al río Tordera, entre el Montnegre y la frontera con la Selva.","ca":"El municipi més extens del Maresme, vora el riu Tordera, entre el Montnegre i el límit amb la Selva.","en":"The largest municipality in the Maresme, beside the Tordera river, between the Montnegre hills and the border with La Selva."},
+"hist":{"es":"Según la tradición, el nombre viene del latín «turdaria», lugar de tordos, y aparece en el siglo X como Tordaria. Durante casi mil años perteneció al condado y después a la veguería de Girona, dentro del vizcondado de Cabrera, y no pasó a la provincia de Barcelona hasta el siglo XIX. En 1929 incorporó Hortsavinyà, que ya incluía Vallmanya y Sant Pere de Riu, y así se convirtió en el municipio más grande de la comarca. Hoy es conocido por su gran mercado de los domingos.","ca":"Segons la tradició, el nom ve del llatí «turdaria», lloc de tords, i apareix al segle X com a Tordaria. Durant gairebé mil anys va pertànyer al comtat i després a la vegueria de Girona, dins el vescomtat de Cabrera, i no va passar a la província de Barcelona fins al segle XIX. El 1929 va incorporar Hortsavinyà, que ja incloïa Vallmanya i Sant Pere de Riu, i així va esdevenir el municipi més gran de la comarca. Avui és conegut pel seu gran mercat dels diumenges.","en":"By tradition the name comes from the Latin \"turdaria\", place of thrushes, and it appears in the 10th century as Tordaria. For almost a thousand years it belonged to the county and later the district of Girona, within the viscounty of Cabrera, and only joined the province of Barcelona in the 19th century. In 1929 it absorbed Hortsavinyà, which already included Vallmanya and Sant Pere de Riu, becoming the largest municipality in the area. Today it is known for its big Sunday market."},
+"sights":[
+{"key":"santesteve","img":"IPA-9226 Tordera Església parroquial de Sant Esteve Autor CLOSCER Sept - 2013 (5).JPG","name":{"es":"Iglesia de Sant Esteve","ca":"Església de Sant Esteve","en":"Sant Esteve Church"},"d":{"es":"Parroquia del pueblo, en el centro histórico junto al río.","ca":"Parròquia del poble, al centre històric vora el riu.","en":"The town parish, in the historic centre by the river."}},
+{"key":"montbarbat","img":"Montbarbat.jpg","name":{"es":"Poblado ibérico de Montbarbat","ca":"Poblat ibèric de Montbarbat","en":"Montbarbat Iberian settlement"},"d":{"es":"Restos de un poblado ibérico en lo alto del cerro, con vistas al valle.","ca":"Restes d'un poblat ibèric dalt del turó, amb vistes a la vall.","en":"Remains of an Iberian settlement on the hilltop, overlooking the valley."}},
+{"key":"santponc","img":"Sant Ponç Tordera.jpg","name":{"es":"Capilla de Sant Ponç","ca":"Capella de Sant Ponç","en":"Sant Ponç Chapel"},"d":{"es":"Pequeña capilla rural entre campos, lugar de romería.","ca":"Petita capella rural entre camps, lloc d'aplec.","en":"Small country chapel among fields, a place of local pilgrimage."}},
+{"key":"santpere","img":"Santperederiu2.JPG","name":{"es":"Sant Pere de Riu","ca":"Sant Pere de Riu","en":"Sant Pere de Riu"},"d":{"es":"Iglesia románica en el valle del Montnegre.","ca":"Església romànica a la vall del Montnegre.","en":"Romanesque church in a Montnegre valley."}},
+{"key":"vallmanya","img":"SantMiqueDeVallmanya.JPG","name":{"es":"Sant Miquel de Vallmanya","ca":"Sant Miquel de Vallmanya","en":"Sant Miquel de Vallmanya"},"d":{"es":"Iglesia de montaña en el antiguo término de Vallmanya.","ca":"Església de muntanya a l'antic terme de Vallmanya.","en":"Mountain church in the old parish of Vallmanya."}}
+],
+"rest":[
+"Danus|Restaurant|Carrer Ausiàs March, 3, Tordera|+34937643803|http://linktr.ee/abrigaca|4.5|2281",
+"Bar Carrión|Restaurant|Carrer Camí Ral, 191, Tordera|+34937079137||4.3|1246",
+"La Tapa Ibérica|Tapas bar|Carrer Camí Ral, 6, Tordera|+34937643371||4.3|1140",
+"La Torrada|Bar|Carrer Miguel de Unamuno, 68, Tordera|+34626839599|https://la-torrada.shop/|4.4|1062",
+"La Tasca by Carlos|Tapas bar|Carrer Puigvert, 81, Tordera|+34640555312|https://www.facebook.com/latascaJC|4.6|395",
+"Restaurant Camí Ral|Restaurant|Carrer Camí Ral, 146, Tordera|+34643944289|http://restaurantcamiral.com/|4.7|175"
+],
+"hotel":[],
+"biz":[]
+}

@@ -1,0 +1,25 @@
+{
+"slug":"vilassar-de-mar","name":"Vilassar de Mar","hero":"Catalonia VilassarDeMarVista.JPG",
+"intro":{"es":"Villa marinera y de flores, con playas, torres de defensa y el Museo de la Marina.","ca":"Vila marinera i de flors, amb platges, torres de defensa i el Museu de la Marina.","en":"A seafaring and flower-growing town, with beaches, defence towers and the Maritime Museum."},
+"hist":{"es":"A finales del siglo XIV, Vilassar de Mar era solo un grupo de barracas de pescadores bajo el señorío del castillo de Vilassar. En el siglo XV, por miedo a los piratas, tres familias fortificaron sus masías con torres, que hoy aparecen en el escudo. En la década de 1720 se empezó la iglesia de Sant Joan, y en 1784 el rey Carlos III autorizó su separación de Vilassar de Dalt. En el siglo XIX tuvo astilleros muy activos, que recuerda el nombre de la playa de l'Astillero, y hoy es conocida por el cultivo de flores.","ca":"A finals del segle XIV, Vilassar de Mar era només un grup de barraques de pescadors sota el senyoriu del castell de Vilassar. Al segle XV, per por dels pirates, tres famílies van fortificar les seves masies amb torres, que avui surten a l'escut. A la dècada de 1720 es va començar l'església de Sant Joan, i el 1784 el rei Carles III en va autoritzar la separació de Vilassar de Dalt. Al segle XIX va tenir drassanes molt actives, que recorda el nom de la platja de l'Astillero, i avui és coneguda pel conreu de flors.","en":"In the late 14th century Vilassar de Mar was just a cluster of fishermen's huts under the lords of Vilassar Castle. In the 15th century, for fear of pirates, three families fortified their farmhouses with towers, which now appear on the coat of arms. Work on the church of Sant Joan began in the 1720s, and in 1784 King Charles III allowed it to split from Vilassar de Dalt. In the 19th century it had busy shipyards, remembered in the name of l'Astillero beach, and today it is known for growing flowers."},
+"sights":[
+{"key":"museu","img":"Catalonia VilassarDeMar MuseuDeLaMarina.JPG","name":{"es":"Museo de la Marina","ca":"Museu de la Marina","en":"Maritime Museum"},"d":{"es":"Museo dedicado a la tradición marinera y a los capitanes de la villa.","ca":"Museu dedicat a la tradició marinera i als capitans de la vila.","en":"Museum devoted to the town's seafaring tradition and its captains."}},
+{"key":"astillero","img":"Platja de l'Astillero 04.JPG","name":{"es":"Playa de l'Astillero","ca":"Platja de l'Astillero","en":"L'Astillero beach"},"d":{"es":"Playa con nombre de los antiguos astilleros del siglo XIX.","ca":"Platja amb el nom de les antigues drassanes del segle XIX.","en":"Beach named after the old 19th-century shipyards."}},
+{"key":"torrenadal","img":"Vilassar de Mar - Torre d'en Nadal.jpg","name":{"es":"Torre de Can Nadal","ca":"Torre de Can Nadal","en":"Can Nadal tower"},"d":{"es":"Una de las torres de defensa contra los piratas.","ca":"Una de les torres de defensa contra els pirates.","en":"One of the defence towers built against pirates."}},
+{"key":"canlari","img":"Can Lari 1 VdM.JPG","name":{"es":"Can Lari","ca":"Can Lari","en":"Can Lari"},"d":{"es":"Casa histórica catalogada del patrimonio local.","ca":"Casa històrica catalogada del patrimoni local.","en":"Historic house listed as local heritage."}}
+],
+"rest":[
+"Casanita|Restaurant|Carrer de Ca l'Aduana, 69, Vilassar de Mar|+34699566291|http://www.casanitavilassar.com/|4.8|2065",
+"La niña Santa|Mexican restaurant|Carrer Camí Ral, 10, Vilassar de Mar|+34931586021|http://www.laninavilassar.com/|4.3|1049",
+"Restaurant Kaliu|Restaurant|Carrer de Narcís Monturiol, 24, Vilassar de Mar|+34682788039|https://www.kaliuvilassar.com/|4.3|639",
+"Botavara Vilassar|Mediterranean restaurant|Carrer de Cristòfor Colom, 76, Vilassar de Mar|+34677746322||4.3|628",
+"Salvana restaurant|Restaurant|Carrer de Sant Pau, 19, Vilassar de Mar|+34613007228||4.7|557",
+"Deunidó Restaurant|Catalonian restaurant|Carrer Sant Artur, 63, Vilassar de Mar|+34937548539||4.6|427"
+],
+"hotel":[],
+"biz":[
+"La JijoVdm|Ice cream shop|Avinguda Montevideo, 68, Vilassar de Mar|+34937500054||4.4|528",
+"Ignasi Pastisser|Bakery|Via Octaviana, 46, Vilassar de Mar|+34937541567||4.4|413",
+"juliette|Bakery|Carrer de Sant Ignasi, 73 bis, Vilassar de Mar|+34937591553|https://elrebostdelajuliette.com/|4.6|349"
+]
+}

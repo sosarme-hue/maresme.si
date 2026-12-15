@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "2008-01-06-tordera-023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2008-01-06-tordera-023.jpg",
+  "lic": "Public domain",
+  "artist": "Drdoom"
+ },
+ "santesteve": {
+  "file": "IPA-9226 Tordera Església parroquial de Sant Esteve Autor CLOSCER Sept - 2013 (5).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:IPA-9226_Tordera_Esgl%C3%A9sia_parroquial_de_Sant_Esteve_Autor_CLOSCER_Sept_-_2013_(5).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Closcer"
+ },
+ "montbarbat": {
+  "file": "Montbarbat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Montbarbat.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Tràmec"
+ },
+ "santponc": {
+  "file": "Sant Ponç Tordera.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Pon%C3%A7_Tordera.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Bestiasonica (talk)"
+ },
+ "santpere": {
+  "file": "Santperederiu2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Santperederiu2.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "vallmanya": {
+  "file": "SantMiqueDeVallmanya.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:SantMiqueDeVallmanya.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Carlos Pino Andújar"
+ }
+}

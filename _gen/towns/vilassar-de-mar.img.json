@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Catalonia VilassarDeMarVista.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_VilassarDeMarVista.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "museu": {
+  "file": "Catalonia VilassarDeMar MuseuDeLaMarina.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_VilassarDeMar_MuseuDeLaMarina.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "astillero": {
+  "file": "Platja de l'Astillero 04.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Platja_de_l%27Astillero_04.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Isidro Jabato"
+ },
+ "torrenadal": {
+  "file": "Vilassar de Mar - Torre d'en Nadal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vilassar_de_Mar_-_Torre_d%27en_Nadal.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Herodotptlomeu"
+ },
+ "canlari": {
+  "file": "Can Lari 1 VdM.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Lari_1_VdM.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "MiraAlCel"
+ }
+}

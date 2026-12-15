@@ -1,0 +1,25 @@
+{
+"slug":"vilassar-de-dalt","name":"Vilassar de Dalt","hero":"Castell de Vilassar.jpg",
+"intro":{"es":"Villa con castillo medieval, monumentos megalíticos y un casco antiguo de calles estrechas al pie de la sierra.","ca":"Vila amb castell medieval, monuments megalítics i un nucli antic de carrers estrets al peu de la serra.","en":"A town with a medieval castle, megalithic monuments and an old centre of narrow streets at the foot of the hills."},
+"hist":{"es":"El nombre viene de la «Villa Azari» romana, y el primer documento que cita el lugar es del año 978. Su castillo, con la torre circular y ampliaciones hasta el siglo XVI, dominaba un término que incluía Cabrils y la costa, donde nació Vilassar de Mar, que se separó en 1784. El 20 de agosto de 1713, en la Guerra de Sucesión, las tropas borbónicas saquearon e incendiaron la villa: más de ochenta casas quedaron afectadas por el fuego. En sus montañas se conservan dólmenes, menhires y hornos romanos.","ca":"El nom ve de la «Villa Azari» romana, i el primer document que cita el lloc és de l'any 978. El seu castell, amb la torre circular i ampliacions fins al segle XVI, dominava un terme que incloïa Cabrils i la costa, on va néixer Vilassar de Mar, que es va separar el 1784. El 20 d'agost de 1713, a la Guerra de Successió, les tropes borbòniques van saquejar i incendiar la vila: més de vuitanta cases van quedar afectades pel foc. A les seves muntanyes es conserven dòlmens, menhirs i forns romans.","en":"The name comes from the Roman \"Villa Azari\", and the first document naming the place dates from 978. Its castle, with a round tower and additions up to the 16th century, ruled lands that included Cabrils and the coast, where Vilassar de Mar grew up before splitting off in 1784. On 20 August 1713, during the War of the Spanish Succession, Bourbon troops sacked and burned the town, damaging more than eighty houses. Its hills hold dolmens, menhirs and Roman kilns."},
+"sights":[
+{"key":"castell","img":"Castell de Vilassar - P1130902.jpg","name":{"es":"Castillo de Vilassar","ca":"Castell de Vilassar","en":"Vilassar Castle"},"d":{"es":"Castillo medieval con torre circular, monumento histórico-artístico.","ca":"Castell medieval amb torre circular, monument historicoartístic.","en":"Medieval castle with a round tower, a listed historic monument."}},
+{"key":"santsebastia","img":"Catalonia-VilassarDeDalt-SantSebastia-Church.jpg","name":{"es":"Capilla de Sant Sebastià","ca":"Capella de Sant Sebastià","en":"Sant Sebastià Chapel"},"d":{"es":"Capilla del pueblo, en el núcleo antiguo.","ca":"Capella del poble, al nucli antic.","en":"Village chapel in the old centre."}},
+{"key":"caudelcargol","img":"Catalonia VilassarDeDalt CaudelCargol Exterior.JPG","name":{"es":"Cau del Cargol","ca":"Cau del Cargol","en":"Cau del Cargol"},"d":{"es":"Museo de conchas y malacología, uno de los más curiosos de la comarca.","ca":"Museu de petxines i malacologia, un dels més curiosos de la comarca.","en":"Shell museum, one of the most unusual in the area."}},
+{"key":"fornaca","img":"Catalonia VilassarDeDalt FornsRomansFornaca Forns1I2 B.JPG","name":{"es":"Hornos romanos de la Fornaca","ca":"Forns romans de la Fornaca","en":"Fornaca Roman kilns"},"d":{"es":"Hornos donde se cocían ánforas para el vino de la Layetania.","ca":"Forns on es coïen àmfores per al vi de la Laietània.","en":"Kilns where amphorae were fired for the wine of Roman Laietania."}},
+{"key":"canbanus","img":"Catalonia VilassarDeDalt CanBanús Portal.JPG","name":{"es":"Museo-Archivo de Can Banús","ca":"Museu-Arxiu de Can Banús","en":"Can Banús Museum and Archive"},"d":{"es":"Casa señorial que guarda el museo y el archivo municipal.","ca":"Casa senyorial que guarda el museu i l'arxiu municipal.","en":"Manor house holding the town museum and archive."}}
+],
+"rest":[
+"1890 Pizza Cafè|Argentinian restaurant|Carrer Mestra Viladrosa, 56, Vilassar de Dalt|+34697539384||4.7|1232",
+"Dry Law Wine & Cocktail Bar|Bar|Carrer Vidal i Barraquer, 24, Vilassar de Dalt|+34692976752|https://www.instagram.com/drylawvilassar/|4.7|520",
+"La Caseta Vilassar|Restaurant|Carrer Pere Calders, 30, Vilassar de Dalt|+34937533870|https://www.instagram.com/casetavilassar|4.3|283",
+"Pizzeria Da Bruno|Pizza restaurant|Carrer Rafel Riera i Prats, Vilassar de Dalt|+34937538399||4.5|263",
+"Caralmar Restaurant|Restaurant|Riera de Targa, 49, Vilassar de Dalt|+34937533902||4.8|128"
+],
+"hotel":[],
+"biz":[
+"Forn Cal Mosso|Bakery|Carrer Nou, 16, Vilassar de Dalt|+34937531039|https://forncalmosso.cat/|4.6|394",
+"Can Cros, Forn de Pa i Pastisseria|Pastry shop|Carrer Murillo, 1, Vilassar de Dalt|+34937507955|http://www.cancros.cat/|4.6|237",
+"L'Exquisit|Bakery|Carrer Font de la Teula, 1, Vilassar de Dalt|+34686454632||4.8|166"
+]
+}

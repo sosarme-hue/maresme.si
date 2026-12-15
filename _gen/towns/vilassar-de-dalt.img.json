@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Castell de Vilassar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Vilassar.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Feliuvilassar"
+ },
+ "castell": {
+  "file": "Castell de Vilassar - P1130902.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Vilassar_-_P1130902.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "santsebastia": {
+  "file": "Catalonia-VilassarDeDalt-SantSebastia-Church.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia-VilassarDeDalt-SantSebastia-Church.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "caudelcargol": {
+  "file": "Catalonia VilassarDeDalt CaudelCargol Exterior.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_VilassarDeDalt_CaudelCargol_Exterior.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "fornaca": {
+  "file": "Catalonia VilassarDeDalt FornsRomansFornaca Forns1I2 B.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_VilassarDeDalt_FornsRomansFornaca_Forns1I2_B.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "canbanus": {
+  "file": "Catalonia VilassarDeDalt CanBanús Portal.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_VilassarDeDalt_CanBan%C3%BAs_Portal.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ }
+}
