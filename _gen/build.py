@@ -5,7 +5,7 @@ GEN=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(GEN)
 E=html.escape
 TOWNS={t['name']:t for t in json.load(open(f'{GEN}/data/towns.json'))}
 AG=json.load(open(f'{GEN}/data/agenda.json')) if os.path.exists(f'{GEN}/data/agenda.json') else {}
-CAT={'Restaurant':('Restaurante','Restaurant','Restaurant'),'Mediterranean restaurant':('Cocina mediterránea','Cuina mediterrània','Mediterranean'),
+CAT={'Mexican restaurant':('Mexicano','Mexicà','Mexican'),'Barbecue restaurant':('Brasa','Brasa','Grill'),'Spanish restaurant':('Cocina española','Cuina espanyola','Spanish'),'Resort hotel':('Hotel resort','Hotel resort','Resort hotel'),'Espresso bar':('Cafetería','Cafeteria','Café'),'Historical landmark':('Monumento','Monument','Landmark'),'Restaurant':('Restaurante','Restaurant','Restaurant'),'Mediterranean restaurant':('Cocina mediterránea','Cuina mediterrània','Mediterranean'),
 'Catalonian restaurant':('Cocina catalana','Cuina catalana','Catalan cuisine'),'Seafood restaurant':('Marisquería','Marisqueria','Seafood'),
 'Tapas bar':('Tapas','Tapes','Tapas'),'Wine bar':('Vinoteca','Vinoteca','Wine bar'),'Bar & grill':('Brasa','Brasa','Grill'),
 'Pizza restaurant':('Pizzería','Pizzeria','Pizza'),'Italian restaurant':('Italiano','Italià','Italian'),'Japanese restaurant':('Japonés','Japonès','Japanese'),

@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Playa de Calella-2014.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Calella-2014.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "far": {
+  "file": "119 Far de Calella, al Capaspre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:119_Far_de_Calella,_al_Capaspre.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "torretes": {
+  "file": "124 Les Torretes, al Capaspre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:124_Les_Torretes,_al_Capaspre.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "esglesia": {
+  "file": "10 Santa Maria de Calella, façana oest i campanar.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:10_Santa_Maria_de_Calella,_fa%C3%A7ana_oest_i_campanar.JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enfo"
+ },
+ "canliro": {
+  "file": "084 Can Liro, Museu Arxiu Municipal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:084_Can_Liro,_Museu_Arxiu_Municipal.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "passeig": {
+  "file": "034 Passeig de Manuel Puigvert.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:034_Passeig_de_Manuel_Puigvert.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ }
+}
