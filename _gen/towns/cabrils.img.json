@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:104_El_Montcabrer,_vist_des_de_Vilassar_de_Mar.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Enric"
+ },
+ "concordia": {
+  "file": "Catalonia Cabrils LaConcordia.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Cabrils_LaConcordia.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
+ },
+ "jaumar": {
+  "file": "Catalonia Cabrils CastellDeCanJaumar1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Cabrils_CastellDeCanJaumar1.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
+ },
+ "llobatera": {
+  "file": "RocaLlobateraCabrils.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RocaLlobateraCabrils.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
+ },
+ "tolra": {
+  "file": "Catalonia Cabrils EscolesTolra.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Cabrils_EscolesTolra.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
  }
 }

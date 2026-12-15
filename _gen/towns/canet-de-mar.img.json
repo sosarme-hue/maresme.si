@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:20230129_Pedracastell_(Canet_de_Mar).jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Masquer11"
+ },
+ "platja": {
+  "file": "Playa de Canet de Mar-Cataluña.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Canet_de_Mar-Catalu%C3%B1a.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "roura": {
+  "file": "Canet Domènech i Muntaner.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Canet_Dom%C3%A8nech_i_Muntaner.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": ""
+ },
+ "carbonell": {
+  "file": "279 Can Carbonell, pg. Misericòrdia 14 (Canet de Mar).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:279_Can_Carbonell,_pg._Miseric%C3%B2rdia_14_(Canet_de_Mar).JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enfo"
  }
 }

@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:034_Passeig_de_Manuel_Puigvert.jpg",
   "lic": "CC BY-SA 3.0",
   "artist": "Enfo"
+ },
+ "santelm": {
+  "file": "Capella de Sant Elm (Calella).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Capella_de_Sant_Elm_(Calella).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "mercat": {
+  "file": "022 Mercat municipal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:022_Mercat_municipal.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "popa": {
+  "file": "Puig de la Popa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puig_de_la_Popa.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Quico Iglesias"
  }
 }

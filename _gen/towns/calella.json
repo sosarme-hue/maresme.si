@@ -1,33 +1,149 @@
 {
-"slug":"calella","name":"Calella",
-"hero":"Playa de Calella-2014.JPG",
-"intro":{"es":"La capital turística del Alt Maresme: playa urbana de dos kilómetros, el faro sobre el Capaspre y un centro comercial peatonal muy animado.","ca":"La capital turística de l'Alt Maresme: platja urbana de dos quilòmetres, el far sobre el Capaspre i un centre comercial de vianants molt animat.","en":"The tourist capital of the Alt Maresme: a two-kilometre town beach, the lighthouse above Capaspre and a lively pedestrian shopping centre."},
-"hist":{"es":"Bajo el actual barrio del Roser se han hallado los restos de una villa romana de los siglos I a.C.–I d.C. En la Edad Media el lugar era el veïnat de Capaspre, que dependía de la parroquia de Pineda y del castillo de Montpalau; el nombre de Calella aparece a comienzos del siglo XII, cuando ya había casas de pescadores junto a la desembocadura de la riera. En 1327 el vizconde Bernat II de Cabrera le concedió mercado semanal y carta de población, y en el siglo XV la villa creció con una torre de defensa y la capilla de Sant Elm. Desde el siglo XIX la industria textil del punto, y desde los años 1950 el turismo, la convirtieron en una de las grandes poblaciones de la costa.","ca":"Sota l'actual barri del Roser s'han trobat les restes d'una vil·la romana dels segles I aC–I dC. A l'edat mitjana el lloc era el veïnat de Capaspre, que depenia de la parròquia de Pineda i del castell de Montpalau; el nom de Calella apareix a començament del segle XII, quan ja hi havia cases de pescadors a la desembocadura de la riera. El 1327 el vescomte Bernat II de Cabrera li va concedir mercat setmanal i carta de poblament, i al segle XV la vila va créixer amb una torre de defensa i la capella de Sant Elm. Des del segle XIX la indústria tèxtil del gènere de punt, i des dels anys 1950 el turisme, la van convertir en una de les grans poblacions de la costa.","en":"The remains of a Roman villa from the 1st century BC to the 1st century AD lie beneath today's Roser district. In the Middle Ages the area was the hamlet of Capaspre, under the parish of Pineda and the castle of Montpalau; the name Calella appears in the early 12th century, when fishermen's houses already stood at the mouth of the stream. In 1327 Viscount Bernat II de Cabrera granted it a weekly market and a settlement charter, and in the 15th century the town grew with a defence tower and the chapel of Sant Elm. From the 19th century knitwear manufacturing, and from the 1950s tourism, made it one of the largest towns on the coast."},
-"sights":[
-{"key":"far","img":"119 Far de Calella, al Capaspre.jpg","name":{"es":"Faro de Calella","ca":"Far de Calella","en":"Calella Lighthouse"},"d":{"es":"Faro de 1859 sobre el promontorio del Capaspre, con centro de interpretación y vistas a toda la costa.","ca":"Far del 1859 sobre el promontori del Capaspre, amb centre d'interpretació i vistes a tota la costa.","en":"An 1859 lighthouse on the Capaspre headland, with an interpretation centre and views along the coast."}},
-{"key":"torretes","img":"124 Les Torretes, al Capaspre.jpg","name":{"es":"Les Torretes","ca":"Les Torretes","en":"Les Torretes"},"d":{"es":"Dos torres de telegrafía óptica del siglo XIX en lo alto del Capaspre, uno de los miradores del pueblo.","ca":"Dues torres de telegrafia òptica del segle XIX dalt del Capaspre, un dels miradors del poble.","en":"Two 19th-century optical telegraph towers on top of Capaspre, one of the town's viewpoints."}},
-{"key":"esglesia","img":"10 Santa Maria de Calella, façana oest i campanar.JPG","name":{"es":"Iglesia de Santa Maria i Sant Nicolau","ca":"Església de Santa Maria i Sant Nicolau","en":"Church of Santa Maria i Sant Nicolau"},"d":{"es":"Parroquia del centro, reconstruida en el siglo XVIII junto a su campanario gótico del XVI.","ca":"Parròquia del centre, reconstruïda al segle XVIII al costat del seu campanar gòtic del XVI.","en":"The town-centre parish church, rebuilt in the 18th century beside its 16th-century Gothic bell tower."}},
-{"key":"canliro","img":"084 Can Liro, Museu Arxiu Municipal.jpg","name":{"es":"Museo Archivo Can Liro","ca":"Museu Arxiu Can Liro","en":"Can Liro Museum and Archive"},"d":{"es":"Museo municipal con una farmacia antigua, arqueología y la historia del género de punto calellense.","ca":"Museu municipal amb una farmàcia antiga, arqueologia i la història del gènere de punt calellenc.","en":"The town museum, with an old pharmacy, archaeology and the history of Calella's knitwear industry."}},
-{"key":"passeig","img":"034 Passeig de Manuel Puigvert.jpg","name":{"es":"Paseo Manuel Puigvert","ca":"Passeig Manuel Puigvert","en":"Manuel Puigvert promenade"},"d":{"es":"Paseo marítimo bajo los plátanos, junto a la playa Gran, ideal para pasear al atardecer.","ca":"Passeig marítim sota els plàtans, al costat de la platja Gran, ideal per passejar al capvespre.","en":"A seafront promenade under plane trees beside the main beach, ideal for an evening stroll."}}
-],
-"rest":[
-"Restaurant Maritim|Mediterranean restaurant|Carrer Gaudí, 1, Calella|+34937697030|http://www.restaurantelmaritim.cat/|4.6|1794",
-"El Hogar Gallego|Seafood restaurant|Carrer de les Ànimes, 73, Calella|+34937662027|https://elhogargallego.cat/|4.6|1098",
-"El Cielo Calella|Spanish restaurant|Carrer de l'Església, 135, Calella|+34931444077|https://www.xn--losextremeos-jhb.com/elcielo/|4.5|2706",
-"La Roda|Restaurant|Carrer de les Creus, 8, Calella|+34937694139|http://www.larodacalella.com/|4.5|1803",
-"Pizzeria Don Carlo|Pizza restaurant|Carrer de Sant Josep, 36, Calella|+34937661547|http://www.pizzeriadoncarlo.com/|4.5|2236",
-"NUI Beach Calella|Mediterranean restaurant|Platja Gran, Calella|+34646905567|https://nuibeachcalella.com/|4.4|3774"
-],
-"hotel":[
-"Neptuno Hotel & Spa|Hotel|Carrer de Sant Josep, 84, Calella|+34937690311|https://www.hotelneptuno.com/|4.6|1452",
-"Hotel President|Hotel|Carrer de Valldebanador, 31, Calella|+34937691991|http://www.hotelpresident.cat/|4.4|2066",
-"Kaktus Playa|Hotel|Carrer Gaudí, 8, Calella|+34937660728|https://www.kaktushotels.com/hotel-kaktus-playa/|4.4|1733",
-"Hotel Bernat II|Hotel|Carrer del Turisme, 42, Calella|+34937665960|https://www.hotelbernatcalella.com/|4.3|3327"
-],
-"biz":[
-"Far de Calella|Historical landmark|N-II, km 666, Calella|+34937695102||4.4|3516",
-"Platja Gran de Calella|Beach|Passeig Manuel Puigvert, Calella|||4.5|1766",
-"La Tetera|Bar|Carrer de Francesc Matas i Rodés, 8, Calella|||4.5|1225",
-"Cafeteria Blau Blauet|Espresso bar|Carrer del Turisme, 37, Calella|||4.9|500"
-]
+ "slug": "calella",
+ "name": "Calella",
+ "hero": "Playa de Calella-2014.JPG",
+ "intro": {
+  "es": "La capital turística del Alt Maresme: playa urbana de dos kilómetros, el faro sobre el Capaspre y un centro comercial peatonal muy animado.",
+  "ca": "La capital turística de l'Alt Maresme: platja urbana de dos quilòmetres, el far sobre el Capaspre i un centre comercial de vianants molt animat.",
+  "en": "The tourist capital of the Alt Maresme: a two-kilometre town beach, the lighthouse above Capaspre and a lively pedestrian shopping centre."
+ },
+ "hist": {
+  "es": "Bajo el actual barrio del Roser se han hallado los restos de una villa romana de los siglos I a.C.–I d.C. En la Edad Media el lugar era el veïnat de Capaspre, que dependía de la parroquia de Pineda y del castillo de Montpalau; el nombre de Calella aparece a comienzos del siglo XII, cuando ya había casas de pescadores junto a la desembocadura de la riera. En 1327 el vizconde Bernat II de Cabrera le concedió mercado semanal y carta de población, y en el siglo XV la villa creció con una torre de defensa y la capilla de Sant Elm. Desde el siglo XIX la industria textil del punto, y desde los años 1950 el turismo, la convirtieron en una de las grandes poblaciones de la costa.",
+  "ca": "Sota l'actual barri del Roser s'han trobat les restes d'una vil·la romana dels segles I aC–I dC. A l'edat mitjana el lloc era el veïnat de Capaspre, que depenia de la parròquia de Pineda i del castell de Montpalau; el nom de Calella apareix a començament del segle XII, quan ja hi havia cases de pescadors a la desembocadura de la riera. El 1327 el vescomte Bernat II de Cabrera li va concedir mercat setmanal i carta de poblament, i al segle XV la vila va créixer amb una torre de defensa i la capella de Sant Elm. Des del segle XIX la indústria tèxtil del gènere de punt, i des dels anys 1950 el turisme, la van convertir en una de les grans poblacions de la costa.",
+  "en": "The remains of a Roman villa from the 1st century BC to the 1st century AD lie beneath today's Roser district. In the Middle Ages the area was the hamlet of Capaspre, under the parish of Pineda and the castle of Montpalau; the name Calella appears in the early 12th century, when fishermen's houses already stood at the mouth of the stream. In 1327 Viscount Bernat II de Cabrera granted it a weekly market and a settlement charter, and in the 15th century the town grew with a defence tower and the chapel of Sant Elm. From the 19th century knitwear manufacturing, and from the 1950s tourism, made it one of the largest towns on the coast."
+ },
+ "sights": [
+  {
+   "key": "far",
+   "img": "119 Far de Calella, al Capaspre.jpg",
+   "name": {
+    "es": "Faro de Calella",
+    "ca": "Far de Calella",
+    "en": "Calella Lighthouse"
+   },
+   "d": {
+    "es": "Faro de 1859 sobre el promontorio del Capaspre, con centro de interpretación y vistas a toda la costa.",
+    "ca": "Far del 1859 sobre el promontori del Capaspre, amb centre d'interpretació i vistes a tota la costa.",
+    "en": "An 1859 lighthouse on the Capaspre headland, with an interpretation centre and views along the coast."
+   }
+  },
+  {
+   "key": "torretes",
+   "img": "124 Les Torretes, al Capaspre.jpg",
+   "name": {
+    "es": "Les Torretes",
+    "ca": "Les Torretes",
+    "en": "Les Torretes"
+   },
+   "d": {
+    "es": "Dos torres de telegrafía óptica del siglo XIX en lo alto del Capaspre, uno de los miradores del pueblo.",
+    "ca": "Dues torres de telegrafia òptica del segle XIX dalt del Capaspre, un dels miradors del poble.",
+    "en": "Two 19th-century optical telegraph towers on top of Capaspre, one of the town's viewpoints."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "10 Santa Maria de Calella, façana oest i campanar.JPG",
+   "name": {
+    "es": "Iglesia de Santa Maria i Sant Nicolau",
+    "ca": "Església de Santa Maria i Sant Nicolau",
+    "en": "Church of Santa Maria i Sant Nicolau"
+   },
+   "d": {
+    "es": "Parroquia del centro, reconstruida en el siglo XVIII junto a su campanario gótico del XVI.",
+    "ca": "Parròquia del centre, reconstruïda al segle XVIII al costat del seu campanar gòtic del XVI.",
+    "en": "The town-centre parish church, rebuilt in the 18th century beside its 16th-century Gothic bell tower."
+   }
+  },
+  {
+   "key": "canliro",
+   "img": "084 Can Liro, Museu Arxiu Municipal.jpg",
+   "name": {
+    "es": "Museo Archivo Can Liro",
+    "ca": "Museu Arxiu Can Liro",
+    "en": "Can Liro Museum and Archive"
+   },
+   "d": {
+    "es": "Museo municipal con una farmacia antigua, arqueología y la historia del género de punto calellense.",
+    "ca": "Museu municipal amb una farmàcia antiga, arqueologia i la història del gènere de punt calellenc.",
+    "en": "The town museum, with an old pharmacy, archaeology and the history of Calella's knitwear industry."
+   }
+  },
+  {
+   "key": "passeig",
+   "img": "034 Passeig de Manuel Puigvert.jpg",
+   "name": {
+    "es": "Paseo Manuel Puigvert",
+    "ca": "Passeig Manuel Puigvert",
+    "en": "Manuel Puigvert promenade"
+   },
+   "d": {
+    "es": "Paseo marítimo bajo los plátanos, junto a la playa Gran, ideal para pasear al atardecer.",
+    "ca": "Passeig marítim sota els plàtans, al costat de la platja Gran, ideal per passejar al capvespre.",
+    "en": "A seafront promenade under plane trees beside the main beach, ideal for an evening stroll."
+   }
+  },
+  {
+   "key": "santelm",
+   "img": "Capella de Sant Elm (Calella).jpg",
+   "name": {
+    "es": "Capilla de Sant Elm",
+    "ca": "Capella de Sant Elm",
+    "en": "Sant Elm chapel"
+   },
+   "d": {
+    "es": "Pequeña capilla dedicada al patrón de los marineros.",
+    "ca": "Petita capella dedicada al patró dels mariners.",
+    "en": "Small chapel dedicated to the patron saint of sailors."
+   }
+  },
+  {
+   "key": "mercat",
+   "img": "022 Mercat municipal.jpg",
+   "name": {
+    "es": "Mercado municipal",
+    "ca": "Mercat municipal",
+    "en": "Town market"
+   },
+   "d": {
+    "es": "Mercado de abastos en el centro, buen sitio para comprar producto local.",
+    "ca": "Mercat d’abastos al centre, bon lloc per comprar producte local.",
+    "en": "Food market in the centre, a good place for local produce."
+   }
+  },
+  {
+   "key": "popa",
+   "img": "Puig de la Popa.jpg",
+   "name": {
+    "es": "Puig de la Popa",
+    "ca": "Puig de la Popa",
+    "en": "Puig de la Popa"
+   },
+   "d": {
+    "es": "Cima sobre Calella con vistas a la costa del Maresme.",
+    "ca": "Cim sobre Calella amb vistes a la costa del Maresme.",
+    "en": "Summit above Calella with views of the Maresme coast."
+   }
+  }
+ ],
+ "rest": [
+  "Restaurant Maritim|Mediterranean restaurant|Carrer Gaudí, 1, Calella|+34937697030|http://www.restaurantelmaritim.cat/|4.6|1794",
+  "El Hogar Gallego|Seafood restaurant|Carrer de les Ànimes, 73, Calella|+34937662027|https://elhogargallego.cat/|4.6|1098",
+  "El Cielo Calella|Spanish restaurant|Carrer de l'Església, 135, Calella|+34931444077|https://www.xn--losextremeos-jhb.com/elcielo/|4.5|2706",
+  "La Roda|Restaurant|Carrer de les Creus, 8, Calella|+34937694139|http://www.larodacalella.com/|4.5|1803",
+  "Pizzeria Don Carlo|Pizza restaurant|Carrer de Sant Josep, 36, Calella|+34937661547|http://www.pizzeriadoncarlo.com/|4.5|2236",
+  "NUI Beach Calella|Mediterranean restaurant|Platja Gran, Calella|+34646905567|https://nuibeachcalella.com/|4.4|3774"
+ ],
+ "hotel": [
+  "Neptuno Hotel & Spa|Hotel|Carrer de Sant Josep, 84, Calella|+34937690311|https://www.hotelneptuno.com/|4.6|1452",
+  "Hotel President|Hotel|Carrer de Valldebanador, 31, Calella|+34937691991|http://www.hotelpresident.cat/|4.4|2066",
+  "Kaktus Playa|Hotel|Carrer Gaudí, 8, Calella|+34937660728|https://www.kaktushotels.com/hotel-kaktus-playa/|4.4|1733",
+  "Hotel Bernat II|Hotel|Carrer del Turisme, 42, Calella|+34937665960|https://www.hotelbernatcalella.com/|4.3|3327"
+ ],
+ "biz": [
+  "Far de Calella|Historical landmark|N-II, km 666, Calella|+34937695102||4.4|3516",
+  "Platja Gran de Calella|Beach|Passeig Manuel Puigvert, Calella|||4.5|1766",
+  "La Tetera|Bar|Carrer de Francesc Matas i Rodés, 8, Calella|||4.5|1225",
+  "Cafeteria Blau Blauet|Espresso bar|Carrer del Turisme, 37, Calella|||4.9|500"
+ ]
 }

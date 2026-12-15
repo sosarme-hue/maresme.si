@@ -68,6 +68,62 @@
     "ca": "Turó coronat per una creu, amb rutes a peu i vistes sobre el mar.",
     "en": "Hill crowned by a cross, with walking routes and sea views."
    }
+  },
+  {
+   "key": "concordia",
+   "img": "Catalonia Cabrils LaConcordia.JPG",
+   "name": {
+    "es": "Cooperativa La Concòrdia",
+    "ca": "Cooperativa La Concòrdia",
+    "en": "La Concòrdia cooperative"
+   },
+   "d": {
+    "es": "Edificio histórico de la antigua cooperativa del pueblo.",
+    "ca": "Edifici històric de l’antiga cooperativa del poble.",
+    "en": "Historic building of the village’s former cooperative."
+   }
+  },
+  {
+   "key": "jaumar",
+   "img": "Catalonia Cabrils CastellDeCanJaumar1.JPG",
+   "name": {
+    "es": "Castillo de Can Jaumar",
+    "ca": "Castell de Can Jaumar",
+    "en": "Can Jaumar castle"
+   },
+   "d": {
+    "es": "Casa fortificada histórica, uno de los edificios más singulares del municipio.",
+    "ca": "Casa fortificada històrica, un dels edificis més singulars del municipi.",
+    "en": "Historic fortified house, one of the town’s most distinctive buildings."
+   }
+  },
+  {
+   "key": "llobatera",
+   "img": "RocaLlobateraCabrils.jpg",
+   "name": {
+    "es": "Roca Llobatera",
+    "ca": "Roca Llobatera",
+    "en": "Roca Llobatera"
+   },
+   "d": {
+    "es": "Gran roca granítica en la montaña, destino de una excursión corta con vistas.",
+    "ca": "Gran roca granítica a la muntanya, destí d’una excursió curta amb vistes.",
+    "en": "Large granite boulder in the hills, a short walk with views."
+   }
+  },
+  {
+   "key": "tolra",
+   "img": "Catalonia Cabrils EscolesTolra.JPG",
+   "name": {
+    "es": "Escuelas Tolrà",
+    "ca": "Escoles Tolrà",
+    "en": "Tolrà schools"
+   },
+   "d": {
+    "es": "Edificio escolar histórico promovido por la familia Tolrà, vinculada al pueblo.",
+    "ca": "Edifici escolar històric promogut per la família Tolrà, vinculada al poble.",
+    "en": "Historic school building funded by the Tolrà family, long tied to the village."
+   }
   }
  ],
  "rest": [

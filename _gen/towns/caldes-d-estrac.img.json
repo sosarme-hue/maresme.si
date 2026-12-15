@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:142_Torre_Verda_(Caldes_d%27Estrac).JPG",
   "lic": "CC BY-SA 3.0",
   "artist": "Enfo"
+ },
+ "tresmicos": {
+  "file": "Platja dels Tres Micos (25874).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Platja_dels_Tres_Micos_(25874).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ },
+ "ajuntament": {
+  "file": "084 Ajuntament de Caldes d'Estrac, des del parc de Can Muntanyà.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:084_Ajuntament_de_Caldes_d%27Estrac,_des_del_parc_de_Can_Muntany%C3%A0.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "busquets": {
+  "file": "184 Torre Busquets, c. Major (Caldes d'Estrac).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:184_Torre_Busquets,_c._Major_(Caldes_d%27Estrac).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "nadal": {
+  "file": "034 Casa Nadal i Farré, façana del Camí Ral (Caldes d'Estrac).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:034_Casa_Nadal_i_Farr%C3%A9,_fa%C3%A7ana_del_Cam%C3%AD_Ral_(Caldes_d%27Estrac).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
  }
 }

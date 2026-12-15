@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Iscle_i_Santa_Vict%C3%B2ria_de_Dosrius_fa%C3%A7ana.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Friviere"
+ },
+ "canyamars": {
+  "file": "Catalonia Canyamars SantEsteve.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Canyamars_SantEsteve.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "montalt": {
+  "file": "Montalt - P1110065.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Montalt_-_P1110065.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "torreaigues": {
+  "file": "Dosrius Torre de les Aigües.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Dosrius_Torre_de_les_Aig%C3%BCes.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": ""
  }
 }
