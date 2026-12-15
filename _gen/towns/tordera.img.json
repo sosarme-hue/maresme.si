@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:SantMiqueDeVallmanya.JPG",
   "lic": "CC BY-SA 3.0",
   "artist": "Carlos Pino Andújar"
+ },
+ "donamorta": {
+  "file": "Turó de la Dona Morta-8.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_de_la_Dona_Morta-8.JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Xufanc"
+ },
+ "erola": {
+  "file": "Mare de Déu de l'Erola P1320274.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mare_de_D%C3%A9u_de_l%27Erola_P1320274.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Pere López"
+ },
+ "massantjaume": {
+  "file": "IPA-9229 Tordera Mas Sant Jaume, o Ca la Pilar Autor CLOSCER Sept - 2013 (21).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:IPA-9229_Tordera_Mas_Sant_Jaume,_o_Ca_la_Pilar_Autor_CLOSCER_Sept_-_2013_(21).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Closcer"
  }
 }

@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Can_Lari_1_VdM.JPG",
   "lic": "CC BY-SA 3.0",
   "artist": "MiraAlCel"
+ },
+ "canvivo": {
+  "file": "Can Vivó (Vilassar de Mar).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Viv%C3%B3_(Vilassar_de_Mar).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "colom": {
+  "file": "Grup de cases del carrer Colom (Vilassar de Mar).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grup_de_cases_del_carrer_Colom_(Vilassar_de_Mar).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "viladomiu": {
+  "file": "Can Viladomiu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Viladomiu.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Feliuvilassar"
+ },
+ "vicento": {
+  "file": "Can Vicentó Vilassar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Vicent%C3%B3_Vilassar.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Feliuvilassar"
  }
 }

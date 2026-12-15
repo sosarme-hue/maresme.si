@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:La_rectoria_de_Sant_Cebri%C3%A0.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Friviere"
+ },
+ "galceran": {
+  "file": "Turó d'en Galzeran.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_d%27en_Galzeran.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
+ },
+ "cancomes": {
+  "file": "Can Comes (Tiana) 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Comes_(Tiana)_03.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "FrancescCosta"
+ },
+ "ginestells": {
+  "file": "Els Ginestells.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Els_Ginestells.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Solde"
  }
 }

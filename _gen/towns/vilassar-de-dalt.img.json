@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Catalonia_VilassarDeDalt_CanBan%C3%BAs_Portal.JPG",
   "lic": "CC BY 3.0",
   "artist": "Friviere"
+ },
+ "covajoan": {
+  "file": "CovaDenJoan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CovaDenJoan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
+ },
+ "canboquet": {
+  "file": "Can Boquet - Vilassar de Dalt - P1140082.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Boquet_-_Vilassar_de_Dalt_-_P1140082.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "canmaians": {
+  "file": "Can Maians.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Maians.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jeplluis"
  }
 }

@@ -84,31 +84,31 @@
    }
   },
   {
-   "key": "dolmen",
-   "img": "Dolmen la roca d'en toni.jpg",
+   "key": "covajoan",
+   "img": "CovaDenJoan.jpg",
    "name": {
-    "es": "Dolmen de la Roca d’en Toni",
-    "ca": "Dolmen de la Roca d’en Toni",
-    "en": "Roca d’en Toni dolmen"
+    "es": "Cova d’en Joan",
+    "ca": "Cova d’en Joan",
+    "en": "Cova d’en Joan"
    },
    "d": {
-    "es": "Sepulcro megalítico de más de 4.000 años en la sierra.",
-    "ca": "Sepulcre megalític de més de 4.000 anys a la serra.",
-    "en": "Megalithic tomb over 4,000 years old in the hills."
+    "es": "Pequeña cueva prehistórica en la ruta megalítica de la sierra.",
+    "ca": "Petita cova prehistòrica a la ruta megalítica de la serra.",
+    "en": "Small prehistoric cave on the hills’ megalithic trail."
    }
   },
   {
-   "key": "menhir",
-   "img": "MenhirPedraDiable.jpg",
+   "key": "canboquet",
+   "img": "Can Boquet - Vilassar de Dalt - P1140082.jpg",
    "name": {
-    "es": "Menhir de la Pedra del Diable",
-    "ca": "Menhir de la Pedra del Diable",
-    "en": "Pedra del Diable menhir"
+    "es": "Can Boquet",
+    "ca": "Can Boquet",
+    "en": "Can Boquet"
    },
    "d": {
-    "es": "Menhir prehistórico en la ruta megalítica de Vilassar.",
-    "ca": "Menhir prehistòric a la ruta megalítica de Vilassar.",
-    "en": "Prehistoric standing stone on Vilassar’s megalithic trail."
+    "es": "Casa señorial del casco antiguo, parte del patrimonio arquitectónico del pueblo.",
+    "ca": "Casa senyorial del nucli antic, part del patrimoni arquitectònic del poble.",
+    "en": "Stately house in the old town, part of the village's architectural heritage."
    }
   },
   {

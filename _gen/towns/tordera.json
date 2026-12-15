@@ -84,17 +84,17 @@
    }
   },
   {
-   "key": "hortsavinya",
-   "img": "Hortsavinya1.jpg",
+   "key": "donamorta",
+   "img": "Turó de la Dona Morta-8.JPG",
    "name": {
-    "es": "Hortsavinyà",
-    "ca": "Hortsavinyà",
-    "en": "Hortsavinyà"
+    "es": "Turó de la Dona Morta",
+    "ca": "Turó de la Dona Morta",
+    "en": "Turó de la Dona Morta"
    },
    "d": {
-    "es": "Pequeño núcleo de montaña en el Montnegre, con su iglesia de Santa Eulàlia.",
-    "ca": "Petit nucli de muntanya al Montnegre, amb l’església de Santa Eulàlia.",
-    "en": "Small mountain hamlet in the Montnegre, with its church of Santa Eulàlia."
+    "es": "Cima del Montnegre con vistas al delta de la Tordera y al mar.",
+    "ca": "Cim del Montnegre amb vistes al delta de la Tordera i al mar.",
+    "en": "Montnegre summit overlooking the Tordera delta and the sea."
    }
   },
   {
@@ -112,17 +112,17 @@
    }
   },
   {
-   "key": "rocarossa",
-   "img": "Rocarossa.jpg",
+   "key": "massantjaume",
+   "img": "IPA-9229 Tordera Mas Sant Jaume, o Ca la Pilar Autor CLOSCER Sept - 2013 (21).JPG",
    "name": {
-    "es": "Santa Maria de Roca-rossa",
-    "ca": "Santa Maria de Roca-rossa",
-    "en": "Santa Maria de Roca-rossa"
+    "es": "Mas Sant Jaume (Ca la Pilar)",
+    "ca": "Mas Sant Jaume (Ca la Pilar)",
+    "en": "Mas Sant Jaume (Ca la Pilar)"
    },
    "d": {
-    "es": "Antigua canónica románica entre bosques del Montnegre.",
-    "ca": "Antiga canònica romànica entre boscos del Montnegre.",
-    "en": "Old Romanesque canonry among the Montnegre woods."
+    "es": "Masía histórica protegida, ejemplo de la arquitectura rural del valle de la Tordera.",
+    "ca": "Masia històrica protegida, exemple de l'arquitectura rural de la vall de la Tordera.",
+    "en": "Protected historic farmhouse, typical of the rural architecture of the Tordera valley."
    }
   }
  ],
