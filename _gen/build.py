@@ -1,6 +1,7 @@
 # Genera /<municipio>/index.html y /<municipio>/logo.svg a partir de _gen/towns/<slug>.json
 # Uso: python3 _gen/build.py [slug ...]   (sin argumentos: todos los que tengan ficha)
 import os,sys,json,html,glob,datetime,urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from footer import FO, FC
 GEN=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(GEN)
 E=html.escape
 TOWNS={t['name']:t for t in json.load(open(f'{GEN}/data/towns.json'))}
@@ -79,7 +80,7 @@ def page(T_):
 <section class="wrap" id="agenda"><div class="tag" data-t="{tr("Se actualiza cada semana","S’actualitza cada setmana","Updated weekly")}"></div><h2 data-t="{tr("Agenda en "+T_["name"],"Agenda a "+T_["name"],"What’s on in "+T_["name"])}"></h2><div class="agenda">{agenda(s)}</div>
 <p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{" · "+upd if upd else ""}</p></section>
 <section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 30 municipios|← Els 30 municipis|← All 30 towns"></a></section></main>
-<footer class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small></footer>
+{FO}<small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small>{FC}
 <script>
 let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))
 const t=s=>s.split('|')[l]

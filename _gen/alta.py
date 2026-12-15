@@ -5,6 +5,7 @@ GEN = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(GEN)
 CSS = open(f'{GEN}/town.css').read() + open(f'{GEN}/dir.css').read()
 import sys; sys.path.insert(0, GEN)
 from dirpages import SCRIPT, tr
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from footer import FO, FC
 towns = sorted(json.load(open(f'{GEN}/data/towns.json')), key=lambda x: x['name'])
 G = '<a class="gai" href="https://guias.ai/?origen=maresme.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a>'
 opts = ''.join(f'<option>{E(t["name"])}</option>' for t in towns)
@@ -45,7 +46,7 @@ page = f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="view
 <style>{CSS}{css}</style>
 <header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="/#towns" data-t="Municipios|Municipis|Towns"></a>{G}</nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main>{body}</main>
-<footer class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><small>Maresme Sí × Guias.ai</small></footer>
+{FO}<small>Maresme Sí × Guias.ai</small>{FC}
 {SCRIPT}{js}<script src="/lang.js"></script></html>'''
 os.makedirs(f'{ROOT}/anade-tu-negocio', exist_ok=True)
 open(f'{ROOT}/anade-tu-negocio/index.html', 'w').write(page)

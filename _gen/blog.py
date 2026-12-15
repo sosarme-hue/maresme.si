@@ -4,6 +4,7 @@
 import os, json, glob, html, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dirpages import SCRIPT, tr
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from footer import FO, FC
 E = html.escape
 GEN = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(GEN)
 CSS = open(f'{GEN}/town.css').read() + open(f'{GEN}/dir.css').read()
@@ -47,7 +48,7 @@ def shell(title, desc, canon, body, img=''):
 <style>{CSS}{BCSS}</style>
 <header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="/#towns" data-t="Municipios|Municipis|Towns"></a><a href="/blog/" data-t="Blog|Blog|Blog"></a>{G}</nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main>{body}</main>
-<footer class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><small data-t="{tr('Fotos de Wikimedia Commons con su licencia indicada en cada post.','Fotos de Wikimedia Commons amb la llicència indicada a cada post.','Photos from Wikimedia Commons, licence shown in each post.')}"></small></footer>
+{FO}<small data-t="{tr('Fotos de Wikimedia Commons con su licencia indicada en cada post.','Fotos de Wikimedia Commons amb la llicència indicada a cada post.','Photos from Wikimedia Commons, licence shown in each post.')}"></small>{FC}
 {SCRIPT}<script src="/lang.js"></script></html>'''
 
 def para(s):
