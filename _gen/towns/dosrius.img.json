@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Cultivos de Canyamars.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cultivos_de_Canyamars.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "castell": {
+  "file": "Castell de Dosrius 2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Dosrius_2.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Boschimanus"
+ },
+ "corredor": {
+  "file": "Santuari del Corredor.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Santuari_del_Corredor.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Àlex"
+ },
+ "dolmen": {
+  "file": "Dolmen de Ca l'Arenes.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Ca_l%27Arenes.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Àlex"
+ },
+ "pou": {
+  "file": "Canyamars - Pou de glaç.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Canyamars_-_Pou_de_gla%C3%A7.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "enguany from Barcelona, Catalonia"
+ },
+ "esglesia": {
+  "file": "Església de Sant Iscle i Santa Victòria de Dosrius façana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Iscle_i_Santa_Vict%C3%B2ria_de_Dosrius_fa%C3%A7ana.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ }
+}
