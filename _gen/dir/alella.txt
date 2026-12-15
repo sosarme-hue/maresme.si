@@ -1,0 +1,75 @@
+Companyia d'Alella, Celler i Taverna|Wine bar|Carrer de la Riera Fosca, 28-30|+34935400341|http://www.ciadalella.com/|4.5|2866|41.493141|2.2933631|10529286086365936774
+Can Duran|Mediterranean restaurant|Rambla Àngel Guimerà, 18|+34935551045|http://canduranalella.com/|4.2|1277|41.4934358|2.295386|6341046922534146805
+Hotel Arrey Alella|Hotel|Carrer de Charles Rivel, 6|+34937379787|https://www.hotelarreyalella.com/|4.2|1129|41.488251|2.296607|6103537693012553483
+Restaurant Els Garrofers|Restaurant|Passeig d'Antoni Borrell, 13|||4.3|1038|41.4978584|2.292015|3203652045365184992
+Garden Arenas|Garden center|Carrer de la Riera Fosca, 11|+34935551243|https://www.gardenarenas.cat/|4.5|1021|41.4928314|2.2936049|17345678981268099749
+Can Cabús|Wedding venue|Av. Sant Josep de Calassanç, 10|+34935407773|https://www.cancabus.es/|4.3|1020|41.4980545|2.2965771|4412628811448991437
+Art Laietà d'Alta Alella|Winery|Camí Baix de Tiana, s/n|+34628624182|https://artlaieta.wine/ca/visites/|4.8|851|41.4869959|2.2874842|6669975139090467637
+Restaurant El Renaixement|Restaurant|Carrer de la Riera Fosca, 41|+34619741440||4.5|802|41.4934203|2.2918404|511906387832547052
+Frankfurt Parera|Hamburger restaurant|Plaça Antoni Pujadas, Passatge Nirell, local 5|+34937686421|http://frankfurtparera.com/|4.4|621|41.4902664|2.295573|5030730424056934290
+1789 Restaurante|Mediterranean restaurant|Rambla Àngel Guimerà, 1|+34935553455|http://www.restaurante1789.com/|4.6|595|41.4927829|2.2949303|12193866212798750873
+Companyia d'Alella, Vinateria i Taverna|Wine bar|Carrer de la Riera Principal, 20|+34934046946|http://www.ciadalella.com/|4.5|568|41.490375|2.295965|10238510503200130779
+Masia Mas Coll|Wedding venue|Carrer Mas Coll, 3|+34935553516|http://www.masiamascoll.com/|4.5|568|41.5014905|2.2861436|4266860880469204871
+Vermuteria Xavi Estrany|Tapas bar|Carrer del Mig, 30|||4.5|505|41.494804|2.29456|10914541916879266790
+Restaurant Can Miranda|Bar & grill|Carrer Àfrica, 22 (Urb. la Solaia)|+34935403205|https://canmiranda.netlify.app/es/|4.4|484|41.4800851|2.3026902|1716432431919076758
+Leandre Gastro - Bar|Restaurant|Rambla Àngel Guimerà, 20|+34935405826|https://leandregastrobar.com/ca/|4.8|481|41.4935|2.29542|18392919265438142694
+Celler Jordana|Gourmet grocery store|Rambla Àngel Guimerà, 60|+34931806678|https://www.cellerjordana.com/|4.5|466|41.494605|2.295722|5237043597484580418
+Bouquet d'Alella|Winery|Av. Sant Josep de Calassanç, 8|+34935556997|http://www.bouquetdalella.com/|4.8|450|41.4976655|2.2974798|3916110009563062684
+Pàdel Can Teixidó Club|Sports club|Carrer Ponent, 8|+34682463787|https://www.canteixidopadelclub.es/|4.6|409|41.4795715|2.2965037|8194155918882255901
+Bitxos Veterinaris|Veterinarian|Ctra. d'Alella, 12|+34935406362|https://bitxos.info/|4.7|336|41.482427|2.3038685|13594237100597472422
+La Finka 4.1|Wedding venue|Carretera del Masnou a Granollers, km 4,1|+34931311155|https://lafinka4punto1.com/|4.7|317|41.5064283|2.2947424|10017417843136747030
+La Gravella Club Sistres|Restaurant|Carrer Berlín, 8|+34931431278|https://lagravella.com/es/|4.6|299|41.4871599|2.2912165|12495504364897777399
+Aluminis Tècnics Alella|Home services|Plaça Antoni Pujadas, local 8|+34935408400|https://www.aluministecnicsbarcelona.com/es/|5.0|286|41.4902568|2.2954305|15219386662961435964
+Bar Restaurant Viñallonga|Bar|Rambla Àngel Guimerà, 28|+34935551337||4.2|280|41.4938151|2.2955104|6001128680186911636
+La Magrana|Bar & grill|Carrer Santa Madrona, 6|+34935556970||4.5|279|41.4942216|2.29465|5683799347740313007
+Centre Cultural de Can Lleonart|Cultural center|Plaça Germans Lleonart, 1|+34935404024|http://www.alella.cat/canlleonart|4.3|272|41.4927433|2.2949138|17034844951462020459
+Ca La Nena|Restaurant|Plaça de l'Església, 6|+34937823110||4.6|264|41.4933974|2.2938776|8729239807487815946
+Alella Organic Spa|Spa|Carrer de la Riera Fosca, 41D|+34640974995||4.9|252|41.4934251|2.2918021|782013845225509913
+Club Alella Sistres|Sports club|Carrer Berlín, 8|+34935402624|https://clubalellasistres.cat/|4.2|230|41.487619|2.2911255|17409410164802882788
+Pim Pam Pizza Alella|Pizza restaurant|Rambla Àngel Guimerà, 16|+34937066999|https://www.pimpampizzas.com/|4.3|220|41.4933126|2.2954973|15074618788345286362
+Hat Trick Maresme|Travel agency|Carrer Calderó, 24|+34930279184|http://hattrickmaresme.com/|5.0|206|41.4912607|2.2930536|11663864336113007680
+Frizzant Alella|Cafe|Rambla Àngel Guimerà, 23|+34667678925|https://frizzant.com/frizzant-alella/|4.5|201|41.4945661|2.2954896|11276497052022441259
+Elefante Azul Alella|Car wash|Carrer de la Riera Principal, 48|+34930347338|https://elefanteazul.com/|4.3|181|41.4882552|2.2977604|7657347771286127279
+Restaurant La Noria|Restaurant|Carrer de la Riera Principal, 62|+34936338882||4.3|180|41.4867711|2.2992337|16309671579804959288
+david david Alella|Hair salon|Plaça de l'Ajuntament, 6|+34931714609|https://www.daviddavidbcn.com/|4.8|119|41.4938971|2.2949662|5600071621903291191
+Vera Veterinaris Alella|Veterinarian|Plaça Antoni Pujadas i Nirell, 3|+34937372109||4.9|106|41.4903115|2.2956318|3724080468759216959
+Restaurant Miralella|Catalonian restaurant|Passeig d'Antoni Borrell, 13|+34935401794|http://www.miralellarestaurant.com/|4.6|105|41.4978669|2.2920435|6201618741347668307
+Tala Spa Relax|Spa|Av. Sant Josep de Calassanç, 39|+34613257856|https://www.talaspa.com/|5.0|102|41.4969486|2.295416|5840650525825609766
+Lucas Fox Maresme|Real estate agency|Plaça de l'Ajuntament, 7|+34935952490|https://www.lucasfox.com/|4.9|100|41.4938825|2.2947909|10661582347629669160
+Tala Spa Beauty|Beauty salon|Rambla Àngel Guimerà, 24|+34623421047|https://www.talaspa.com/|4.8|96|41.4936825|2.2955274|13430397633212874332
+Immobiliària Espígul Maresme|Real estate agency|Rambla Àngel Guimerà, 44|+34934299077|https://www.espigul.com/|4.9|96|41.4942106|2.2956731|13675991343055813010
+Centre Veterinari Alella|Veterinarian|Torrent de Vallbona, 10|+34935403376|https://www.unavets.com/alella/ca/|4.5|92|41.494467|2.294832|9318800907127851635
+Ferreteria Alella - Cadena88|Hardware store|Torrent de Vallbona, 5|+34935554136|https://www.cadena88.com/ferrejordi|4.4|81|41.494369|2.2947239|8464559502481349889
+Flors Joan|Florist|Carrer Duran i Xaus, 10|+34615860822|https://www.florsjoan.com/|4.9|75|41.4905514|2.2934336|14731630600719751309
+Alella Motors|Motorcycle repair shop|Av. Sant Josep de Calassanç, 12|+34935551493|http://www.alellamotors.cat/|4.8|73|41.4980912|2.2957091|6205334890691085792
+Casa Librada|Butcher shop|Carrer Empedrat del Marxant, 5|+34935552342|http://www.casalibrada.com/|4.8|72|41.4939972|2.2951203|12702902594205927146
+Tot Dolç|Candy store|Carrer Santa Madrona, 4|+34935402546||4.5|72|41.4942462|2.2947317|1500490113070221993
+Taller 3Automoció|Auto repair shop|Carrer Josep Maria Folch i Torres, 9|+34935559319|http://3automocio.com/|4.9|70|41.4879872|2.2976989|12974275951842093092
+Forn de la Plaça|Bakery|Carrer Empedrat del Marxant, 11|+34935555604||4.9|69|41.4938492|2.2945254|2270756851795494620
+Cut Me|Hair salon|Carrer Santa Eulàlia, 4|+34633903267||4.8|68|41.4947206|2.2939458|499842589913923561
+Perruqueria Jordi|Hair salon|Carrer Comas, 4|+34935556203|http://perruqueriajordi.es/|4.9|63|41.4935634|2.2937155|18400882222054294693
+Immobiliària Arrel Alella|Real estate agency|Rambla Àngel Guimerà, 56|+34935401465|http://www.arrel.com/|4.5|62|41.4944987|2.2956781|7721765755656046224
+Armonic Fisioteràpia|Physical therapist|Carrer de la Riera Principal, 40|+34935405030|http://salutarmonic.com/|5.0|59|41.488826|2.2972681|3873720203527805656
+MYO Salut Fisioteràpia|Physical therapist|Carrer Anselm Clavé, 5|+34635756774|https://myosalut.com/|5.0|52|41.4951779|2.2954492|3531851007375408695
+Dolça Alella|Ice cream shop|Plaça de l'Ajuntament, s/n|+34660063621||4.6|52|41.4933628|2.2950143|7161500681408798304
+Llibreria QuatreCincU|Bookstore|Carrer del Mig, 36|+34605734702|http://quatrecincu.cat/|4.8|51|41.4948277|2.2944099|13116721050281737155
+Peluqueria Alicia Sáez|Hair salon|Plaça Antoni Pujadas, local 9-A|+34935556409||4.5|51|41.49025|2.2954338|7653687259008131336
+Dog Show Alella|Pet groomer|Carrer Balmes, 6|+34935555212||4.5|51|41.4940604|2.2936837|9638658510256681266
+Albert Ruiz Fisioteràpia|Physical therapist|Plaça Antoni Pujadas i Nirell, local 13A|+34640163676||5.0|50|41.4905976|2.2953166|12519928229293986930
+San Siro Trattoria|Italian restaurant|Carrer Santa Madrona, 6|+34650289015|https://www.sansirotrattoria.com/|4.5|50|41.4942086|2.2946113|4809996999949997626
+La Petita Mallorquina|Pastry shop|Rambla Àngel Guimerà, 40|+34935556867|http://lapetitamallorquina.cat/|4.7|49|41.4941564|2.2956007|10627566131323082299
+Élite Centro de Belleza|Beauty salon|Rambla Àngel Guimerà, 26|+34935558533|http://www.elitecentrodebelleza.com/|4.8|49|41.4937362|2.2955924|13692836498773898249
+Foto Baena|Photographer|Torrent de Vallbona, 15|+34935556553||4.7|49|41.4950119|2.2941765|17973005247115378211
+Ceci Home Cooking|Caterer|Carrer Sant Isidre, 6|+34669219700|https://cecihomecooking.com/|5.0|48|41.49441|2.29377|11843512470941803178
+La Porxada d'Alella|Restaurant|Plaça de l'Ajuntament, s/n (Porxada del mercat)|+34660063621||4.8|47|41.4934001|2.2949859|12482853316303179725
+Perruqueria Gemma|Hair salon|Carrer Anselm Clavé, 13|+34686457734||4.5|47|41.4951629|2.2951751|4936252998868817915
+Sicdorac|Korean restaurant|Rambla Àngel Guimerà, 23|+34935349409||4.9|47|41.4945661|2.2954896|9817668509917334502
+Farmàcia Martínez Solé|Pharmacy|Carrer de la Farigola, 12|+34617470576|https://farmaciamartinezsole.com/|4.3|46|41.4898643|2.2927901|2480637571855589430
+Perruqueria Liotric|Hair salon|Carrer Santa Madrona, 8|+34935402774||4.6|44|41.4941814|2.2945138|10101486526599303090
+Can Manyé, espai d'art i creació|Art center|Carrer de la Riera Fosca, 42|+34935408723|http://www.alella.cat/canmanye|4.6|44|41.493472|2.2920923|11787779676989006665
+Oficina de Turisme d'Alella|Tourist information center|Carrer de la Riera Fosca, 2|+34935554650|http://www.alella.cat/oficinadeturisme|4.5|44|41.4927228|2.2947963|18021942824724011363
+Glaç Moda|Clothing store|Torrent de Vallbona, 5|+34935558609||4.6|43|41.4943173|2.2948528|1349486666732028480
+Club d'Atletisme Serra Marina Alella|Sports club|Camí del Mig, 31|+34616876303|https://serramarinaalella.cat/|4.4|43|41.4848234|2.2937226|6553797832351251290
+Premium Houses Alella|Real estate agency|Plaça Antoni Pujadas i Nirell, 3|||4.5|41|41.4903365|2.2957637|14036886774687755761
+iCOMaCASA|Real estate agency|Carrer Santa Madrona, 8, local 4|+34649981001|http://www.icomacasa.es/|4.8|41|41.4941862|2.2945001|3291939629297396025
+AGuguGaga|Baby store|Carrer del Dr. Faus, 18|+34935558370|http://www.agugugaga.com/|5.0|41|41.4901112|2.2933247|4447734005675735986

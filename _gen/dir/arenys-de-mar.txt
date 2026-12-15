@@ -1,0 +1,72 @@
+La Nona|Pizza restaurant|Passeig Xifré, 22|+34931747736|http://www.lanonarestaurant.com/|4.4|2027|41.5796108|2.5534014|14071258495323171994
+Blau de Mar|Mediterranean restaurant|Passeig Xifré, 2|+34931586065|https://blaudemar.cat/|4.6|1653|41.5790034|2.5520663|4902433166051002238
+La Marina|Mediterranean restaurant|Riera del Bisbe Pol, 2|+34931433401|http://www.restaurantlamarina.cat/|4.6|1592|41.5791542|2.5516574|3262335052679812037
+Restaurant MOT|Mediterranean restaurant|Riera del Bisbe Pol, 89|+34937958886|https://www.hotelvilaarenys.com/|4.4|1103|41.5816567|2.5490853|16190699748947026351
+Café Vintage Burger & Brasa|Hamburger restaurant|Riera del Pare Fita, 115|+34699335759|http://cafevintageburgerbrasa.com/|4.3|1089|41.5882966|2.5438692|3981632243046491265
+Mas Taxonera|Argentinian restaurant|Carrer de les Doedes, 1|+34937925220|https://mastaxonera.com/|4.3|1054|41.5853143|2.5444665|9658583468871386151
+Frankfurt Arenys|Hamburger restaurant|Carrer de Josep Anselm Clavé, 12|+34937921784||4.7|933|41.5794254|2.5520182|3502546035820975283
+Casa Poncio|Seafood restaurant|Platja de J.B. Cassà, 24|+34937921132||4.4|874|41.578186|2.549937|11900869937273382449
+Urban Village Maresme|Mediterranean restaurant|Carrer Joan Draper i Fossas, 30|+34695222158|https://urbanvillage.es/|4.3|830|41.5784143|2.5395612|6880481197143154482
+Vila Arenys Hotel|Hotel|Riera del Bisbe Pol, 89|+34937958886|https://www.hotelvilaarenys.com/|4.5|806|41.5816647|2.5490734|14221020538390395620
+La Tasqueta d'Arenys|Bar & grill|Passeig Xifré, 15|+34937959880||4.3|796|41.5793211|2.5529361|14870959504738900436
+Pebre Negre|Bar & grill|Riera del Pare Fita, 65 bis|+34622823548||4.6|733|41.5844945|2.5463631|11339289624662171083
+Can Farigola Escape Room|Escape room center|Riera del Bisbe Pol, 85|+34693729998|http://www.virusroomescape.com/|4.9|708|41.58155|2.54917|2120815019128963180
+La Mar de Tapes d'Arenys|Tapas bar|Riera del Bisbe Pol, 88|+34656692220||4.6|671|41.5813516|2.5499957|10321421789960973663
+Restaurant La Raclette|Mediterranean restaurant|Riera del Bisbe Pol, 104|+34937925856|https://laraclettearenys.com/|4.6|550|41.5817041|2.5497044|12296808857020610445
+Club Nàutic Arenys de Mar|Marina|Av. Rial de les Canalies, 8 (zona portuària)|+34937921600|http://www.cnarenys.com/|4.4|521|41.5794294|2.5582565|578596503760071084
+Rústic|Cafe|Riera del Pare Fita|+34937923830||4.3|519|41.5843673|2.5465871|7753430372469981776
+Jijonenca Gelateria Orxateria|Ice cream shop|Riera del Bisbe Pol, 33||http://jijonenca.es/|4.3|519|41.5802263|2.5503432|8393993427495228123
+Restaurant El Turó|Restaurant|Baixada del Turó, 1|+34937958081|http://www.elturorestaurant.com/|4.5|473|41.5801652|2.551736|3306563806612704330
+La Bufalina|Pizza restaurant|Riera del Pare Fita, 92|+34931419901||4.5|448|41.5849102|2.5469762|8182482889385522909
+El Coro|Mediterranean restaurant|Carrer de Frederic Marès, 2|+34937920327||4.6|430|41.5816153|2.5480246|5387446658906660277
+Les 13 Taules|Restaurant|Rial de Pau Costa, 5|+34633259046||4.6|418|41.5802189|2.5537588|9701483486420978847
+Hotel & Spa Sa Voga|Hotel|Rial de sa Clavella, 12|+34937959293|http://www.savoga.cat/|4.8|404|41.5801478|2.5499934|11014917164215948823
+Casa del Mar|Restaurant|Ctra. del Port, 38|+34937923546||4.4|386|41.5789338|2.5549453|3123629869420197260
+Tasca Gat|Bar|Passeig Xifré, 5|+34937939937||4.4|386|41.5790857|2.5522683|6071456651365376092
+Clínica Dentalmar|Dentist|Riera del Pare Fita, 20-22|+34937959700|http://www.dentalmar.es/|4.8|353|41.5829682|2.5483762|6026552382356212991
+Cal Xavi|Restaurant|Rial de Pau Costa, 16|+34937923850||4.3|346|41.5811887|2.5537236|94034851995025115
+Vermutast|Tapas bar|Carrer d'en Riera, 20|+34931383893|http://www.vermutast.cat/|4.6|327|41.57857|2.549818|3890872210327954305
+La Sirena|Frozen food store|Camí Ral del Camp de sa Mar, 1|+34937925911|https://www.lasirena.es/|4.3|306|41.5754218|2.5421813|8883489396833737476
+Gelats 792 Artesans|Ice cream shop|Riera del Bisbe Pol, 96|+34615881306|http://gelats792.com/|4.8|304|41.5815034|2.5497877|6599420402400126194
+L'Hostalet d'Arenys de Mar|Hotel|Centre històric|+34930043280|http://lhostaletarenys.com/|4.4|297|41.5800749|2.5488525|8328073212743732580
+Chiky|Restaurant|Riera del Pare Fita, 117|+34937920536||4.3|289|41.5884734|2.5438072|14517558786187701210
+Club del Cep|Wine store|Carrer Joan Draper i Fossas, 24|+34937957199|http://www.clubdelcep.com/|4.6|287|41.5780705|2.5399181|2194216038757223092
+Sardineta Bistrot|Restaurant|Carrer d'Avall, 41|+34937920560||4.7|283|41.5783762|2.5492983|1584707119725855547
+Recanvis Auto Moto Arenys|Auto parts store|Carrer Joan Draper i Fossas, 22|+34937920893|https://www.recanvisarenys.es/|4.7|279|41.5780374|2.5401055|10158674952283287443
+Òptica Andorrana Arenys de Mar|Optician|Riera del Pare Fita, 27|+34937925027|https://www.optica-andorrana.com/|4.9|273|41.5825009|2.548209|800603155499719073
+Delirio Gastrobar|Restaurant|Rial de Pau Costa, 9|+34640634380|http://www.deliriogastrobar.com/|4.7|271|41.5803267|2.5537575|11095937888440986937
+Pa Tonet|Bakery|Carrer de Josep Anselm Clavé, 6|+34935111832||4.6|256|41.5793013|2.5518252|11916914388045031020
+Port Vintage|Restaurant|Ctra. del Port, s/n|+34689943905|https://www.portvintage.es/|4.4|254|41.5795874|2.5554357|696532223566798844
+Finques La Riera|Real estate agency|Riera del Bisbe Pol, 79|+34937923702|http://www.finqueslariera.com/|4.7|247|41.5814449|2.5492772|4184641334946018098
+Perruqueria d'Avall|Hair salon|Carrer d'Avall, 7|+34665796809||4.9|235|41.5788743|2.5507972|17940968461730933397
+Port Blanc|Bar|Passeig Xifré, 12|+34615637481|https://portblancproject.com/|4.7|233|41.5793065|2.552722|14085597690894246940
+Yogayo|Yoga studio|Rial de sa Clavella, 59|+34687566358|http://yogayo.cat/|5.0|223|41.5808927|2.5475049|1949579964805726779
+Blau Veterinaris Arenys de Mar|Veterinarian|Riera del Pare Fita, 95|+34937922176|http://www.blauveterinaris.com/|4.5|214|41.5867332|2.5448084|17856309910124288439
+Punt Dental Arenys|Dentist|Riera del Bisbe Pol, 3|+34937923691|http://www.clinicapuntdental.com/|4.8|165|41.57876|2.5513253|6827645560702965959
+7 de Mar|Seafood restaurant|Ctra. del Port, s/n|+34930234522|https://www.restaurant7demar.cat/|4.7|144|41.5796086|2.5559781|16201686310779456577
+Manau Fotògrafs|Photographer|Carrer d'Avall, 14|+34666424945|http://manaufotografs.com/|4.9|141|41.5788267|2.5502185|4831685481385364000
+D'clasico Barber|Barber shop|Carrer Horta Matanzas, 6|+34643101898||4.8|141|41.5859847|2.546509|7703589038519210819
+Outlet Cóndor|Children's clothing store|Riera del Bisbe Pol, 28|+34936386006|https://www.condor.es/tienda/es|4.4|135|41.5798971|2.5511026|16240123190787286913
+Òptica Sinera|Optician|Riera del Bisbe Pol, 52|+34936793906|http://opticasinera.com/|5.0|130|41.5804501|2.550607|14558248164698878829
+LaMoto|Motorcycle repair shop|Carrer Jaume Borrell, 8|+34937957151|http://www.lamoto.cat/|4.7|130|41.5781017|2.5489787|4503951317010515996
+Audiohifi|Electronics store|Carrer Joan Draper i Fossas, 16|+34698977078|https://www.audiohifi.es/|5.0|129|41.577759|2.5401117|12370871683006875611
+Farmàcia Abril|Pharmacy|Riera del Bisbe Pol, 72|+34937923301||4.5|129|41.5809281|2.5502891|2068506617413702585
+Vera Esencia|Hair salon|Carrer de Pompeu Fabra, 34|+34622213482|http://veraesencia.com/|4.9|124|41.5862653|2.5465114|17160340032879358338
+Urbenia Arenys de Mar|Real estate agency|Riera del Bisbe Pol, 78|+34931151411|http://www.urbenia.es/|4.7|122|41.5810552|2.5502176|1909967490568026295
+Celler Synera|Restaurant|Ctra. del Port, s/n|+34930107151||4.6|121|41.5795987|2.5559426|1033475105809964369
+Base Nàutica Arenys de Mar|Water sports|Platja de la Picòrdia, s/n|+34620259032|https://www.cnarenys.com/bnam|4.8|121|41.5777945|2.555707|14590506615638277552
+L'Arrel Bio-Botiga|Health food store|Riera del Pare Fita, 57|+34937925724||4.6|118|41.583474|2.5472643|3232642661809409250
+Ateneu Arenyenc|Cultural center|Carrer de Josep Anselm Clavé, 22|+34937958336|https://ateneuarenyenc.com/|4.4|117|41.5795196|2.552421|10292962500682144049
+Xassís Arenys|Auto repair shop|Camí Ral del Camp de sa Mar, 9-11|+34937958562|http://xassis.cat/|4.5|116|41.5753998|2.5434234|1454876179990212293
+El Celler del Rial|Wine bar|Rial de sa Clavella, 15|+34931978198||4.4|116|41.5800109|2.5498148|165727218929326760
+Bakery Sauleda|Cafe|Riera del Bisbe Pol, 83|+34930230947||4.6|109|41.5815077|2.5490728|3800687060339295836
+Perruqueria Urban36|Hair salon|Carrer de Sant Francesc, 13|+34699049319|https://urban36hairsalon.com/|4.9|107|41.5820155|2.550006|6018510369779191960
+Cadelos Perruqueria Canina|Pet groomer|Carrer de Malgrat, 2|+34935165361|https://www.cadelos.com/|4.9|105|41.5865161|2.5457698|12329567262842098664
+Joguines L'Osset Blau|Toy store|Riera del Pare Fita, 19|+34937924247||4.4|102|41.5823669|2.5483367|2418498543360809981
+Pub Bovery|Bar|Rial de Pau Costa, 10|||4.9|96|41.580249|2.5540578|9077703074199210455
+Firhabit|Real estate agency|Riera del Bisbe Pol, 68|+34937923661|http://www.firhabit.com/|4.7|94|41.5808157|2.5503064|3247265626894084041
+Ferreteria Fita|Hardware store|Riera del Bisbe Pol, 74|+34937920443||4.4|92|41.580976|2.550204|16343743263893595454
+La Troca Merceria Creativa|Shop|Riera del Bisbe Pol, 116|+34937925433||4.5|89|41.5819341|2.5494414|12249953696404801561
+LM Infants|Children's clothing store|Riera del Pare Fita, 21|+34626043760||4.9|88|41.5824121|2.548297|3371045094143297001
+BlueCoast Fitness|Gym|Passeig Xifré, 4|+34937959003||4.9|87|41.5790752|2.5521912|16791343341423755331
+Janes Sport Gym|Gym|Carrer d'Avall, 14|+34931757092|http://janessport.cat/|4.8|86|41.5788564|2.5501049|13337832485915910857

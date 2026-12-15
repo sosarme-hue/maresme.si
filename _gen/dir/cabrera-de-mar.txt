@@ -1,0 +1,42 @@
+Restaurant Santa Marta|Mediterranean restaurant|Carrer Josep Domènech, 35|+34937542693|http://www.rsantamarta.com/|4.5|1994|41.5232275|2.3900228|8570551465198439325
+Cal Tito|Seafood restaurant|Ronda de Catalunya, 42|+34937591913|https://www.caltito.es/|4.3|1100|41.5111218|2.4000459|9363238357303295932
+El Txoko de Aupa|Restaurant|Ctra. d'Argentona, km 1|+34678875887|https://eltxoko.square.site/|4.5|803|41.5161484|2.3958973|12498408323314611961
+Moniberic Cabrera de Mar|Gourmet grocery store|Camí del Mig, 122-124|+34935768151|https://www.moniberic.com/|4.3|541|41.5216302|2.4031763|14864223119422819181
+The Bike Village|Bicycle store|Camí les Corts, 5|+34936387251|http://www.thebikevillage.com/|4.6|485|41.5212955|2.4024495|11687172106407734093
+Weber Store Barcelona|Garden center|Carrer les Corts, 7|+34937566125|http://www.barbacoasbarcelona.com/|4.9|422|41.5215432|2.4024218|12189680112424621102
+Restaurant Nou Polígon|Bar & grill|Camí del Mig, 118|+34937566218||4.4|389|41.5217932|2.403442|8105765075323139957
+Up Pàdel Club Cabrera de Mar|Sports club|Ctra. de Vilassar de Mar, km 3|+34633466468|http://www.uppadelclub.com/|4.3|312|41.5162611|2.3954137|1093519560190067031
+Ormat|Shop|B-502, km 1|+34937591139|http://www.ormat.es/|4.4|298|41.5139923|2.3953132|13327932040713942756
+Direct Bike|Bicycle store|Camí del Mig, 106|+34937566022|http://www.directbike.shop/|4.8|277|41.5224496|2.404371|13947769897698500319
+OKSofàs Cabrera|Furniture store|Camí del Mig, 112|+34637087576|http://www.oksofas.es/|4.7|271|41.522103|2.40402|15195882489644236912
+Windparadise|Water sports|Camí les Corts, 23|+34937510320|http://www.windparadise.com/|4.9|207|41.5227011|2.4032188|12805885091747419377
+Mas Pujol|Wedding venue|Ctra. de Vilassar de Mar a Argentona, km 2,7|+34695833347|http://maspujol.cat/|4.6|203|41.5266034|2.4068063|11709963331560096141
+El Rebost de la Juliette|Bakery|Carrer les Corts, nau 9|+34937598554|https://elrebostdelajuliette.com/|4.5|200|41.5217192|2.4024037|2016300873603467153
+JRB Off Road Center|Motorcycle repair shop|Camí les Corts, 28|+34667520834|https://jrboffroad.es/|4.7|174|41.5232751|2.4045716|9303666315802473111
+Roig Roig Vins|Wine bar|Plaça de l'Ajuntament, 1|+34937378042||4.5|145|41.5258667|2.3935971|8846021188277417182
+Ignasi Pastisser Cabrera|Bakery|Av. Pare Jaume Català, 30-36|+34937592937||4.5|140|41.5275821|2.3935678|8237762095733019513
+Pint.Aya|Shop|Camí del Mig, 104|+34937566060|https://pintaya.com/|4.7|113|41.522583|2.4045014|1368398706178689058
+Bosch Car Service Pitman Motors|Auto repair shop|Camí les Corts, 21|+34937566052|https://pitman.pro/|4.7|112|41.5226283|2.4031167|7483234040406625705
+Livimas Toldos y Cortinas|Home services|Camí les Corts, 16|+34937566186|http://www.livimastoldos.es/|4.6|108|41.5225631|2.4039006|15284050585820250993
+Màrmara|Wedding venue|Carrer Sant Sebastià, 1|+34935179778|http://www.santahelena.cat/|4.3|99|41.5262699|2.40435|15620135438284437852
+La Taverna del Teatre|Tapas bar|Plaça de la Cooperativa, 4|+34666681903|https://mirestaurante.app/la-taverna-del-teatre|4.7|95|41.5285494|2.3932312|16303411273325720214
+El Blau Tren de Rentat|Car wash|Ctra. B-502, km 1|||4.5|94|41.5144254|2.3946594|7286962886737466740
+Delokos Soul Catering|Caterer|Camí del Mig, 102|+34634464551|https://delokos-soulcatering.com/|4.7|88|41.5227371|2.4047259|10924787675952035450
+Tallers Zamora Maresme|Auto repair shop|Passatge Can Roibas, 8, nau 7|+34937590386|http://www.tallerszamora.com/|4.4|81|41.5215522|2.4021034|6156345095983984202
+Triticum|Bakery|Camí les Corts, 15|+34937566139|http://www.triticum.net/|4.7|71|41.5217407|2.402403|1672955372516933470
+Can Kin Gos|Pet services|Camí d'Agell, 32-34|+34610070870|http://cankingos.com/|4.8|70|41.5296211|2.3978741|6392653793205011448
+ZE Hair Salon|Hair salon|Ctra. d'Argentona, km 1,1|+34613782799||5.0|70|41.5161902|2.3954279|982508537933817740
+L'Hostal (des de 1923)|Butcher shop|Carrer Anselm Clavé, 3|+34937590449|http://www.hostal.cat/|4.8|56|41.5281706|2.3932912|15439744215616476164
+Escola de Ball Chango|Dance school|Camí les Corts, 18|+34654396884||4.9|52|41.5227441|2.4039054|14879256450395487298
+Merkia360|Computer store|Camí del Mig||https://merkia.es/|4.6|52|41.5221033|2.4042995|5037280387317454261
+Agrobotiga Cal Mamà|Farm shop|Camí del Mig, 86|+34605011502||4.7|51|41.5241762|2.4072387|2299692518379752418
+Taxi Cabrera de Mar|Taxi service|Av. Pare Jaume Català, 8|+34667438533|http://www.taxicabrerademar.com/|4.6|50|41.52579|2.39391|16322451009018735158
+Attack Training Klub|Gym|Carrer de les Corts, 27 B|+34609423071|http://www.attack.training/|5.0|48|41.5231602|2.404421|13428433679776098664
+Perruqueria MA&O|Hair salon|Av. Pare Jaume Català, 1|+34937592385||4.6|46|41.5253517|2.3937758|1133038083621677050
+Irripiscina Maresme|Shop|Carrer les Corts, 1-3|+34937032109|https://www.irripiscina.es/magasins/mataro|4.8|40|41.5212728|2.4024498|17386583787169254832
+Sonpetit|Baby store|Carrer del Pi Gros, 10|+34937541093|http://sonpetit.com/|4.8|36|41.5242832|2.3918728|13527100891586707961
+Els Hortets de Cabrera|Farm shop|Torrent dels Viñals, s/n|+34679497501|http://www.elshortets.com/|4.5|31|41.513121|2.397694|12561248714074868274
+Centre d'Estètica Cristina|Beauty salon|Av. Pare Jaume Català, 20|+34690091948||4.7|29|41.5270719|2.3936472|1589204938583646325
+Whitesalon|Hair salon|Carrer Torrent Sant Feliu, 28|+34937591254||4.9|28|41.5299259|2.3930062|8956963526853015810
+Clavell Formatgers|Cheese shop|Camí les Corts, 31|+34937993455|http://www.clavellformatgers.com/|4.3|26|41.5231248|2.403736|6030769756414625312
+Casa Marblava|Event venue|Camí d'Agell, 39|+34666404718|https://www.casamarblava.com/|5.0|25|41.5306693|2.3999059|11492597658662579779

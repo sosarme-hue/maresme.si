@@ -1,0 +1,47 @@
+Restaurant L'Era|Mediterranean restaurant|Carrer Torrent d'en Puig, 11|+34661878384|http://www.lerarestaurant.com/|4.4|2675|41.6058552|2.5364641|8985333522832682202
+Restaurant Ca la Pepa Fornera|Mediterranean restaurant|Rambla Sant Martí, 10|+34937951619||4.5|1161|41.6084653|2.5408358|5114601273040189846
+Món La Cata|Wine store|Passatge Can Jalpí, s/n|+34937937509|http://www.monlacata.es/|4.5|881|41.60282|2.540598|1579499830364637337
+Bar El Centre|Bar|Rambla Francesc Macià, 57|+34937951659||4.3|628|41.6112718|2.539529|7834678008283438470
+El Caliu|Restaurant|Rambla Francesc Macià, 54|+34936387635||4.5|624|41.6113563|2.5398839|5068061850347607253
+Ziam Club|Bar & grill|Carrer Torrent d'en Puig, 21|+34937950672||4.4|607|41.6045917|2.539592|8333002869904727066
+Taxi Rubén (9 places i adaptat)|Taxi service|Plaça de l'Església, 5|+34677501636|https://www.taxiarenys.eu/|4.9|411|41.6092311|2.540348|5219420477255363959
+Forn de Pa Can Puig|Bakery|Rambla Sant Martí, 39|+34937938455|http://www.forndepacanpuig.com/|4.6|351|41.6097805|2.5403892|11480763300163035098
+Espai d'Oci Munt-Mar|Sports club|Carrer Joan Portabella, 6|+34937939181|https://ocimuntmar.com/|4.4|270|41.6041563|2.5382862|16460427005015471073
+Nigirú|Sushi restaurant|Ctra. de Lourdes, 23|+34691977583|https://www.nigiruadm.com/ca/|4.8|262|41.6144292|2.5339042|14999894094617631259
+Peps de la Plaça|Tapas bar|Plaça de l'Església, 3|+34937931864||4.3|260|41.609207|2.540098|6178525488976016576
+El Rostidor|Takeaway|Rambla Sant Martí, 46|+34937937107|https://www.elrostidor.com/|4.8|253|41.6093524|2.5406876|17428563639894031302
+Cafè Rous|Bar|Rambla Sant Martí|+34937937762||4.3|235|41.608531|2.5408221|17158265218294065319
+Munt Bikes Arenys|Bicycle store|Rambla Riera i Penya, 22|+34937939135|http://www.muntbikes.com/|4.6|234|41.6058089|2.540553|13624380066747118662
+Restaurant Fogons|Catalonian restaurant|Rambla Francesc Macià, 34|+34932807156|http://restaurantfogons.com/|4.5|228|41.6109222|2.540045|7070066896894126114
+Almica|Takeaway|Passeig Joan XXIII|+34640358349||4.8|206|41.6034776|2.5411202|18267942686172698913
+Pastisseria L'Obrador|Pastry shop|Ctra. de Lourdes, 7|+34937938046|http://www.lobradorarenysdemunt.com/|4.6|180|41.6137012|2.5360235|1587542426428245465
+Kangura Portanadons|Baby store|Carrer Torrent d'en Puig, 12 B|+34931757540|https://kangura.com/|5.0|180|41.6059133|2.5367516|5433316647028596908
+Transporterra|Garden center|Carrer Torrent d'en Puig, 23|+34681608428|http://www.transporterra.com/|5.0|173|41.6065638|2.5345855|8801897039114281368
+Fruites i Verdures Arenys|Greengrocer|Rambla Francesc Macià, 98|||4.5|168|41.6125083|2.5384|2188907573356743611
+Ferreteria Arenys de Munt|Hardware store|Rambla Riera i Penya, 2|+34664299493|https://ferreteriaarenys.com/|4.5|155|41.6048938|2.5405705|1433099853529992073
+CBM|Locksmith|Carrer Torrent d'en Puig, 4 (P.I. Can Bernat)|+34937951301|http://www.cbm.cat/|4.9|151|41.6057206|2.5349284|1587423777152197823
+Poti-Poti|Candy store|Carrer de les Flors, 9|+34937951748||4.6|141|41.6100715|2.5392787|11844553309529806228
+Agrosalichs|Greengrocer|Rambla Riera i Penya, 81|+34937951595||4.6|130|41.6081115|2.540688|9529215796584820249
+La Pelu de la Mimi|Hair salon|Carrer de les Flors, 21|+34937077618||4.8|129|41.6107697|2.5389136|13457041856597175570
+Gos i Gat Alimentació|Pet supply store|Passeig Joan XXIII, 24|+34936018589|https://www.gosigatalimentacio.com/|4.4|129|41.6037852|2.5411244|6766874777312206361
+Granja i Formatgeria Can Xicoy|Farm shop|Ctra. de Sant Iscle de Vallalta, s/n|+34629414503|http://www.canxicoy.com/|4.7|124|41.6179325|2.5466808|13177330162340350056
+Menjars Cuinats Ramón|Takeaway|Av. Panagall, 5|+34637840305||4.6|119|41.6123846|2.5388524|16656917207304388671
+Amunt Veterinària|Veterinarian|Rambla Sant Martí, 31|+34937951402|http://www.amuntveterinaria.com/|4.6|113|41.6096175|2.540346|11089963518105197627
+Vidres Artigas|Shop|Av. Panagall, 51|+34699956289|http://www.vidresartigas.cat/|4.8|108|41.6133378|2.539561|9876659633384610526
+La Scarpetta|Pizza restaurant|Carrer de les Flors, 15|+34936274099|https://www.lascarpetta.es/|4.5|106|41.6102586|2.5390976|5787532425580716201
+Forn de Dalt|Bakery|BV-5031, 18|||4.5|98|41.612872|2.5358965|7150109306821356890
+Clínica Dental Ariadna Barrachina|Dentist|Plaça de l'Església, 1|+34937939846|https://clinicadentalariadnabarrachina.com/|4.9|97|41.6087099|2.5404732|15381640096322219477
+BarberAmunt|Barber shop|Carrer Lluís Companys, 31|+34633043223||4.9|97|41.6166512|2.541581|2937517070504375736
+Tot X Ells|Pet supply store|Rambla Francesc Macià, 77|+34937938525||4.6|96|41.6118595|2.5391487|4893172852223080939
+Mateu Closa Pastisseria|Pastry shop|Rambla Sant Martí, 12|+34931023135|http://www.mateuclosa.com/|4.8|94|41.6085164|2.5408305|12494649715589236297
+Vanan's Perruqueria|Hair salon|Rambla Francesc Macià, 45|+34937937932||4.7|84|41.6110187|2.5398002|10308311976762483509
+La Botiga de les Tovalloles|Home goods store|Ctra. de Sant Celoni, 121|+34932435803||4.8|83|41.6129628|2.540784|5449159258621116318
+Peixos Guitart|Fish store|Carrer Sant Josep, 21|+34937939860|http://www.peixosguitart.com/|4.4|80|41.6100965|2.5413116|6797075670330019418
+Serveis Veterinaris Arenys de Munt|Veterinarian|Rambla Francesc Macià, 81|+34937939413||4.6|79|41.6119006|2.5389934|15702941128872817688
+Perruqueria Neus|Hair salon|Rambla Francesc Macià, 76|+34937938952||4.6|79|41.6119124|2.5393062|15921851349917073735
+La Riera|Cafe|Carrer Sant Antoni, 2|+34630610878||4.5|76|41.6118393|2.5395143|17655097821098049389
+Buena Onda Frankfurt|Hamburger restaurant|Ctra. de Lourdes, 21|+34652969415||4.5|72|41.6142876|2.5343288|5348373164048743015
+Can Pujadas (Maria Pujadas Majó)|Bookstore|Rambla Francesc Macià, 6|+34937951041|http://www.canpujadas.com/|4.3|66|41.6103201|2.5405222|7202917340610200334
+La Lyonesa|Pastry shop|Rambla Francesc Macià, 33|+34937938594||4.3|64|41.6106816|2.5399353|9471114523293458886
+Bar Manduka|Bar|Ctra. de Lourdes, 21|+34622293491||4.3|59|41.6142876|2.5343288|2691443821334136120
+Sentits Centre d'Estètica|Beauty salon|Av. Panagall, 73|+34931097751||4.8|58|41.6142177|2.5397192|1482572933070308490

@@ -1,0 +1,44 @@
+Can Valls|Butcher shop|Carrer Gran, 39|+34937970207|http://www.canvallsargentona.com/|4.9|1415|41.5547691|2.4009618|5714005053949093830
+Beerburg Factory|Hamburger restaurant|Carrer Dr. Samsó, 44|+34936387464||4.4|1332|41.5516824|2.4042695|13211869037598264673
+Restaurant Atahualpa|Argentinian restaurant|Carretera de Vilassar, 16|+34930384836|https://qgomez.wixsite.com/atahualpa|4.7|934|41.550154|2.4035572|8069384415793237303
+La Nova Fonda|Catalonian restaurant|Carrer Gran, 28|+34937074078|http://www.lanovafonda.cat/|4.4|725|41.5547409|2.4013529|4130668472244438298
+El Celler d'Argentona|Catalonian restaurant|Carrer Bernat de Riudemeia, 6|+34937970269|http://www.cellerargentona.com/|4.3|704|41.5536111|2.4008333|15737527789960756295
+Can Cachi|Hamburger restaurant|Carrer Gran, 16|+34686955767|https://cancachi.wordpress.com/|4.6|506|41.554585|2.4018786|6512381680336968211
+Bar Avenida|Tapas bar|Avinguda de Puig i Cadafalch, 44|+34931265692||4.3|492|41.5526385|2.4040353|5632738694440278443
+Argentona&Nails|Nail salon|Carrer Gran, 37|+34623531019||5.0|474|41.5546753|2.4010023|6675320441933364306
+Museu del Càntir d'Argentona|Museum|Plaça de l'Església, 9|+34937972152||4.5|471|41.554039|2.400335|16172404624685907004
+Forn de Pa Can Moré|Bakery|Carrer Gran, 40|+34937970275|http://www.forncanmore.com/|4.3|416|41.5549693|2.4009838|8317564385185323868
+La Sala|Theatre|Plaça Nova, 14|+34937974900|https://argentona.cat/lasala|4.4|382|41.5544081|2.4033551|6866806224313749447
+Casino d'Argentona|Social club|Plaça Ballot, 13|+34937971206|https://www.casinoargentona.com/|4.3|336|41.5502799|2.3985075|1996218865786352273
+Restaurant El Racó d'en Binu|Fine dining restaurant|Avinguda de Puig i Cadafalch, 14|+34937970101|http://elracodenbinu.cat/|4.5|332|41.5539703|2.4029259|13103605467018474264
+Restaurant Taula Nostra|Catalonian restaurant|Carrer Gran, 64|+34934307190||4.9|297|41.5556846|2.4005721|15951918976797074953
+Bota Fogo Motos|Motorcycle repair shop|Carrer General Llauder, 42|+34934002740|http://botafogomotos.es/|4.7|267|41.5558016|2.4034611|17464821109492518058
+Garden Casino Argentona|Pizza restaurant|Plaça Ballot, 13|+34935952130|https://www.gardenpizza.cat/|4.4|257|41.5505449|2.3989132|10008430835484225327
+9Odon|Catalonian restaurant|Carrer Torras i Bages, 9|+34934304159||4.4|256|41.5543921|2.400384|3287769869199569558
+BIBA Outlet Argentona|Shop|Carrer Montserrat Roig, 6|+34617959056|https://www.bibashops.com/es/outlet-bolsos/|4.6|240|41.556928|2.4044134|2143446587294757739
+La Granj@|Cafe|Avinguda de Puig i Cadafalch, 8|+34937561268||4.4|225|41.5541619|2.4026676|14217711545058248071
+Ferreteria l'Equip|Hardware store|Carrer General Llauder, 5|+34937970268|http://www.femlequip.com/|4.7|222|41.5541826|2.4042112|7573827270331451795
+Pizzeria Peperoni|Pizza restaurant|Carrer Barcelona, 5|+34937972836|https://www.pizzeriapeperoniargentona.com/|4.7|202|41.55375|2.40239|14222246995247540465
+Xalavia|Mediterranean restaurant|Carrer Gran, 8|+34937070461|https://www.xalavia.cat/|4.3|197|41.554483|2.402166|4022991294970855170
+Joieria Marta Trens|Jewelry store|Carrer Gran, 98|+34605246389|http://www.martatrens.com/|4.5|192|41.5569|2.4006815|17853143231411113959
+Mobilitza't Argentona|Electronics store|Carrer Gran, 8|+34660190106|https://mobilitzatargentona.com/|5.0|184|41.5545137|2.4021735|7982000216485602605
+Perruqueria Canina i Felina Argentona|Pet groomer|Carrer de Joan XXIII, 1, local 3|+34663189299||4.8|167|41.5538047|2.40391|17752867172618121210
+Rostisseria Can Doro|Takeaway|Carrer Gran, 48|+34937972160||4.6|156|41.5551833|2.4008574|11213650993696538241
+El Taller del PC|Computer store|Carrer Gran, 8|+34937022727||4.9|127|41.5544786|2.4021323|1792493118479459373
+Miliunsabors|Catalonian restaurant|Carrer Bernat de Riudemeia|+34623911695||4.7|125|41.5537726|2.4011928|12306079524168962956
+Bar Turó|Bar|Carrer Badalona, 31|+34938536118||4.4|125|41.5574166|2.4029012|5858075371491142518
+Tallers Cudi Automoció|Auto repair shop|Carrer Sant Jaume, 59|+34937971961||4.6|119|41.5564457|2.4051175|4452217781852056133
+Taller Argentona|Auto repair shop|Carrer de Montserrat Roig i Fransitorra, 12|+34937561081|https://www.tallerargentona.cat/|4.9|113|41.557253|2.4043409|10147597407338918512
+Marta Tudela Fotografia|Photographer|Ronda Llevant, 4|+34664573437|https://www.martatudelafotografia.com/|5.0|108|41.5516707|2.4063834|13560765780666664272
+Montse Zamora Nails & Beauty|Nail salon|Carrer de Joan XXIII, 2|+34605318351||5.0|104|41.5537017|2.403936|9961331081325236606
+Perruqueria Argentona (Elegance)|Hair salon|Carrer Gran, 20|+34674193134||4.8|101|41.5547158|2.4017106|11268022796996931091
+La Pelu|Hair salon|Carrer General Llauder, 2|+34619514742||4.7|101|41.5542854|2.4043312|9989118467582588544
+Hache Nails Argentona|Nail salon|Carrer Gran, 36|+34632740034||4.9|100|41.5548369|2.4011364|13522811641076282935
+Arenas Llibreria Papereria|Bookstore|Carrer Gran, 18|+34937970616||4.9|100|41.5546446|2.401675|14328756733964153940
+Finques Eduard|Real estate agency|Carrer Gran, 1B|+34937972372|http://www.finqueseduard.com/|4.4|94|41.5543251|2.4021968|12676355079226055213
+Llibreria Casabella|Bookstore|Avinguda de Puig i Cadafalch, 10|+34937971290|http://www.grupcasabella.com/|4.3|94|41.5541461|2.4026849|17623409874265425358
+Perruqueria La Teva|Hair salon|Carrer Barcelona, 50|+34937971189||4.8|92|41.5527311|2.4039204|3048973847194407638
+Taller Creatiu Núria Calsapeu|Shop|Carrer Josep Soler, 70|+34699634838|http://www.nuriacalsapeu.com/|5.0|87|41.5520652|2.3980493|2500441644640916922
+Perruqueria Pere Maco|Hair salon|Av. Dr. Farrero, 2|+34937560860||4.7|86|41.5532035|2.403342|2420819756452320634
++QSalut|Beauty salon|Carrer Carreras Candi, 22|+34640159381|http://www.mesqsalut.com/|5.0|86|41.5548942|2.4047385|4548482625945328667
+Espai Kybalion|Country house|Carrer 18, 19 (Can Raimi)|+34690210059|https://www.espaciokybalion.com/|4.8|236|41.564108|2.3711536|6560644203094098541

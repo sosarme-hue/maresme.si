@@ -51,7 +51,7 @@ def agenda(slug):
         a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
         out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
     return ''.join(out)
-CSS=open(f'{GEN}/town.css').read()
+CSS=open(f'{GEN}/town.css').read()+open(f'{GEN}/dir.css').read()
 def page(T_):
     s=T_['slug']; base=TOWNS[T_.get('key',T_['name'])]; coast=base['coast']; img=json.load(open(f'{GEN}/towns/{s}.img.json'))
     upd=AG.get('updated','')
@@ -96,3 +96,27 @@ for s in args:
 # lista de fichas publicadas para la portada
 pub=sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json'))
 open(f'{ROOT}/municipios.js','w').write('window.PAGES='+json.dumps({(lambda j:j.get("key",j["name"]))(json.load(open(f"{GEN}/towns/{p}.json"))):p for p in pub},ensure_ascii=False)+'\n')
+# Municipios con directorio completo (_gen/dir/<slug>.txt): secciones enlazadas a fichas
+import re
+sys.path.insert(0,GEN)
+import dirdata,dirpages
+for s in args:
+    if not os.path.exists(f'{GEN}/dir/{s}.txt'): continue
+    T_=json.load(open(f'{GEN}/towns/{s}.json')); name=T_['name']; items=dirdata.load(s)
+    n=dirpages.build(s,name,items)
+    out=[]
+    for i,(k,es,ca,en) in enumerate(dirdata.SECTIONS):
+        xs=[x for x in items if x['sec']==k]
+        if not xs:
+            if k=='dormir': out.append(f'<section id="dormir"><div class="wrap"><h2 data-t="Dónde dormir|On dormir|Where to stay"></h2><p class="note" data-t="{tr("No hay hoteles con buenas valoraciones dentro del municipio: la oferta más cercana está en los pueblos vecinos.","No hi ha hotels amb bones valoracions dins del municipi: l’oferta més propera és als pobles veïns.","There are no well-rated hotels within the town itself: the nearest are in neighbouring towns.")}"></p></div></section>')
+            continue
+        cards=''.join(dirpages.card(s,x) for x in xs[:9])
+        more=f'<p class="secmore"><a class="pill alt" href="/{s}/directorio/#{k}" data-t="{tr("Ver los "+str(len(xs))+" →","Veure’ls tots ("+str(len(xs))+") →","See all "+str(len(xs))+" →")}"></a></p>' if len(xs)>9 else ''
+        anchor={'comer':'comer','dormir':'dormir'}.get(k,k)
+        out.append(f'<section class="{"band" if len(out)%2==0 else ""}" id="{anchor}"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="{tr(es,ca,en)}"></h2><div class="dgrid">{cards}</div>{more}</div></section>')
+    out.append(f'<section class="wrap row more"><a class="pill" href="/{s}/directorio/" data-t="{tr("Directorio completo: "+str(n)+" negocios →","Directori complet: "+str(n)+" negocis →","Full directory: "+str(n)+" places →")}"></a></section>')
+    h=open(f'{ROOT}/{s}/index.html').read()
+    h=re.sub(r'<section class="band" id="comer">.*?(?=<section class="wrap" id="agenda">)',lambda m:''.join(out),h,flags=re.S)
+    h=h.replace('<a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="/'+s+'/directorio/" data-t="Directorio|Directori|Directory"></a>')
+    open(f'{ROOT}/{s}/index.html','w').write(h)
+    print('dir',s,n)
