@@ -1,0 +1,102 @@
+{
+ "slug": "alella",
+ "name": "Alella",
+ "agenda": "alella",
+ "hero": "Vinyes d'Alella.jpg",
+ "intro": {
+  "es": "Pueblo del vino a 18 km de Barcelona, entre viñas, masías y la Serralada de Marina.",
+  "ca": "Poble del vi a 18 km de Barcelona, entre vinyes, masies i la Serralada de Marina.",
+  "en": "Wine village 18 km from Barcelona, among vineyards, farmhouses and the Serralada de Marina hills."
+ },
+ "hist": {
+  "es": "Alella aparece documentada por primera vez en el año 975 y su parroquia de Sant Feliu, en 993. Fue villa de jurisdicción real, ligada a los condes de Barcelona. Durante siglos vivió del viñedo, que dio nombre a una de las denominaciones de origen más antiguas de Cataluña. En el siglo XIX su antiguo barrio marinero, Alella de Mar, pasó a formar parte de El Masnou. Hoy conserva un centro histórico tranquilo, masías catalogadas y bodegas que se pueden visitar.",
+  "ca": "Alella apareix documentada per primer cop l'any 975 i la seva parròquia de Sant Feliu, el 993. Va ser vila de jurisdicció reial, lligada als comtes de Barcelona. Durant segles va viure de la vinya, que va donar nom a una de les denominacions d'origen més antigues de Catalunya. Al segle XIX el seu antic barri mariner, Alella de Mar, va passar a formar part del Masnou. Avui conserva un nucli antic tranquil, masies catalogades i cellers que es poden visitar.",
+  "en": "Alella is first recorded in 975, and its parish of Sant Feliu in 993. It was a royal town, tied to the Counts of Barcelona. For centuries it lived from its vineyards, which gave their name to one of Catalonia's oldest wine appellations. In the 19th century its old seaside quarter, Alella de Mar, became part of El Masnou. Today it keeps a quiet old centre, listed farmhouses and wineries open to visitors."
+ },
+ "sights": [
+  {
+   "key": "santfeliu",
+   "img": "2016 Església de Sant Feliu d'Alella - 03.JPG",
+   "name": {
+    "es": "Iglesia de Sant Feliu",
+    "ca": "Església de Sant Feliu",
+    "en": "Sant Feliu Church"
+   },
+   "d": {
+    "es": "Templo parroquial gótico tardío en el corazón del pueblo, junto a la plaza de l'Església.",
+    "ca": "Temple parroquial gòtic tardà al cor del poble, al costat de la plaça de l'Església.",
+    "en": "Late Gothic parish church in the heart of the village, by Plaça de l'Església."
+   }
+  },
+  {
+   "key": "celler",
+   "img": "Celler Cooperatiu Alella Vinícola.jpg",
+   "name": {
+    "es": "Celler Cooperatiu Alella Vinícola",
+    "ca": "Celler Cooperatiu Alella Vinícola",
+    "en": "Alella Vinícola co-op winery"
+   },
+   "d": {
+    "es": "Bodega modernista de 1906, una de las primeras cooperativas vinícolas de Cataluña.",
+    "ca": "Celler modernista del 1906, una de les primeres cooperatives vinícoles de Catalunya.",
+    "en": "Modernista winery from 1906, one of Catalonia's first wine co-operatives."
+   }
+  },
+  {
+   "key": "lleonart",
+   "img": "Alella - Can Lleonart - 002.JPG",
+   "name": {
+    "es": "Can Lleonart",
+    "ca": "Can Lleonart",
+    "en": "Can Lleonart"
+   },
+   "d": {
+    "es": "Casa señorial catalogada del centro histórico, con fachada esgrafiada.",
+    "ca": "Casa senyorial catalogada del nucli antic, amb façana esgrafiada.",
+    "en": "Listed manor house in the old centre, with a sgraffito façade."
+   }
+  },
+  {
+   "key": "fabra",
+   "img": "Escoles Fabra (Alella).jpg",
+   "name": {
+    "es": "Escuelas Fabra",
+    "ca": "Escoles Fabra",
+    "en": "Fabra Schools"
+   },
+   "d": {
+    "es": "Edificio escolar de 1934, levantado con el apoyo del marqués de Alella, Ferran Fabra i Puig.",
+    "ca": "Edifici escolar del 1934, aixecat amb el suport del marquès d'Alella, Ferran Fabra i Puig.",
+    "en": "School building from 1934, built with the support of the Marquis of Alella, Ferran Fabra i Puig."
+   }
+  }
+ ],
+ "rest": [
+  "Companyia d'Alella, Celler i Taverna|Wine bar|Carrer de la Riera Fosca, 28-30, Alella|+34935400341|http://www.ciadalella.com/|4.5|2866",
+  "Restaurant Els Garrofers|Restaurant|Passeig d'Antoni Borrell, 13, Alella||| 4.3|1038",
+  "Restaurant El Renaixement|Mediterranean restaurant|Carrer de la Riera Fosca, 41, Alella|+34619741440||4.5|802",
+  "1789 Restaurante|Mediterranean restaurant|Rambla Àngel Guimerà, 1, Alella|+34935553455|http://www.restaurante1789.com/|4.6|595",
+  "Vermuteria Xavi Estrany|Tapas bar|Carrer del Mig, 30, Alella||https://www.facebook.com/vermuteriaxaviestrany/|4.5|505",
+  "Leandre Gastro - Bar|Restaurant|Rambla Àngel Guimerà, 20, Alella|+34935405826|https://leandregastrobar.com/ca/|4.8|481",
+  "Celler Jordana|Wine bar|Rambla Àngel Guimerà, 60, Alella|+34931806678|https://www.cellerjordana.com/|4.5|466",
+  "La Gravella Club Sistres|Restaurant|Carrer Berlín, 8, Alella|+34931431278|https://lagravella.com/es/|4.6|299",
+  "La Magrana|Bar & grill|Carrer Santa Madrona, 6, Alella|+34935556970||4.5|279",
+  "Ca La Nena|Restaurant|Plaça de l'Església, 6, Alella|+34937823110||4.6|264"
+ ],
+ "hotel": [
+  "Hotel Arrey Alella|Hotel|Carrer de Charles Rivel, 6, Alella|+34937379787|https://www.hotelarreyalella.com/|4.2|1129",
+  "Villa Alella|Holiday apartment rental|Carrer Segarra, 4, Alella|+34633943089|http://villaalella.com/|5.0|11"
+ ],
+ "near": [
+  "Hotel Llar de Capitans|Hotel|Passeig Prat de la Riba, 48, El Masnou|+34935407309|https://www.llardecapitanshotel.com/|4.1|358",
+  "Hotel Torino|Hotel|Carrer de Pere Grau, 21, El Masnou|+34935552313|http://www.hoteltorinoelmasnou.com/|4.0|395"
+ ],
+ "biz": [
+  "Art Laietà d'Alta Alella|Winery|Camí Baix de Tiana, s/n, Alella|+34628624182|https://artlaieta.wine/ca/visites/|4.8|851",
+  "Bouquet d'Alella|Winery|Av. Sant Josep de Calassanç, 8, Alella|+34935556997|http://www.bouquetdalella.com/|4.8|450",
+  "Garden Arenas|Garden center|Carrer de la Riera Fosca, 11, Alella|+34935551243|https://www.gardenarenas.cat/|4.5|1021",
+  "Alella Organic Spa|Spa|Carrer de la Riera Fosca, 41D, Alella|+34640974995||4.9|252",
+  "Frizzant Alella|Café|Rambla Àngel Guimerà, 23, Alella|+34667678925|https://frizzant.com/frizzant-alella/|4.5|184",
+  "Masia Mas Coll|Wedding venue|Carrer Mas Coll, 3, Alella|+34935553516|http://www.masiamascoll.com/|4.5|568"
+ ]
+}

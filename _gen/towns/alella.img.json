@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Vinyes d'Alella.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vinyes_d%27Alella.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "santfeliu": {
+  "file": "2016 Església de Sant Feliu d'Alella - 03.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Esgl%C3%A9sia_de_Sant_Feliu_d%27Alella_-_03.JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordiferrer"
+ },
+ "celler": {
+  "file": "Celler Cooperatiu Alella Vinícola.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Celler_Cooperatiu_Alella_Vin%C3%ADcola.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ },
+ "lleonart": {
+  "file": "Alella - Can Lleonart - 002.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Alella_-_Can_Lleonart_-_002.JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jordiferrer"
+ },
+ "fabra": {
+  "file": "Escoles Fabra (Alella).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Escoles_Fabra_(Alella).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Carlos Pino Andújar"
+ }
+}

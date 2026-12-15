@@ -1,0 +1,227 @@
+{
+"updated": "2026-12-15",
+"events": {
+"mataro": [
+{
+"title": "Exposició \"Gaudí, Pagès i l’Obrera\"",
+"start": "2026-07-01",
+"end": "2027-03-07",
+"place": "Nau Gaudí",
+"url": "https://www.naugaudi.cat/"
+},
+{
+"title": "Exposició \"Nulla dies sine linea. Una mirada a edificis de Mataró\"",
+"start": "2026-07-08",
+"end": "2027-01-31",
+"place": "Can Serra. Museu de Mataró",
+"url": "https://www.culturamataro.cat/can-serra-historia-de-la-ciutat-museu-de-mataro"
+},
+{
+"title": "Fira de Nadal a Mataró",
+"start": "2026-11-27",
+"end": "2026-12-23",
+"place": "Plaça de Santa Anna",
+"url": "https://agenda.cultura.gencat.cat/"
+},
+{
+"title": "El llac dels cignes",
+"start": "2026-12-16",
+"end": "2026-12-16",
+"place": "Teatre Monumental",
+"url": "https://www.culturamataro.cat/teatre-monumental"
+},
+{
+"title": "Els Pastorets de Mataró",
+"start": "2026-12-20",
+"end": "2027-01-17",
+"place": "Sala Cabanyes",
+"url": "https://salacabanyes.cat/"
+},
+{
+"title": "Salvador Pagès i l’Obrera",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"place": "Nau Gaudí",
+"url": "https://www.naugaudi.cat/"
+},
+{
+"title": "Ákri",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"place": "Teatre Monumental",
+"url": "https://www.culturamataro.cat/teatre-monumental"
+},
+{
+"title": "Cor Madrigalista de Mataró",
+"start": "2026-12-25",
+"end": "2026-12-25",
+"place": "Església de Sant Josep",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"arenys-de-mar": [
+{
+"title": "Concert d'Any Nou",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"place": "Teatre Principal d'Arenys de Mar",
+"url": "https://www.teatreprincipal.cat/"
+},
+{
+"title": "Els Pastorets de Seràfics",
+"start": "2026-12-26",
+"end": "2027-01-03",
+"place": "Teatre dels Seràfics",
+"url": "https://www.serafics.cat/"
+}
+],
+"vilassar-de-mar": [
+{
+"title": "Melic, Teixint Memòries",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"place": "Teatre de l'Ateneu Vilassanès",
+"url": "https://ateneuvilassanes.cat/"
+},
+{
+"title": "Impro Side Story",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"place": "Teatre de l'Ateneu Vilassanès",
+"url": "https://ateneuvilassanes.cat/"
+},
+{
+"title": "Arts Simfònica Jove",
+"start": "2027-01-10",
+"end": "2027-01-10",
+"place": "Teatre de l'Ateneu Vilassanès",
+"url": "https://ateneuvilassanes.cat/"
+}
+],
+"cabrera-de-mar": [
+{
+"title": "37è Cicle de Concerts d’Orgue de Cabrera de Mar",
+"start": "2026-10-04",
+"end": "2026-12-24",
+"place": "Església Parroquial de Sant Feliu",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"cabrils": [
+{
+"title": "Caga, Tió! (o les aventures de l'Oncle Buscall)",
+"start": "2026-12-24",
+"end": "2026-12-24",
+"place": "Plaça de l'Església",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"montgat": [
+{
+"title": "Cap a Mirmanda (o l'últim nas de l'any)",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"place": "Sala Polivalent Pau Casals",
+"url": "https://www.montgat.cat"
+}
+],
+"canet-de-mar": [
+{
+"title": "Dins el cor del món",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"place": "Teatre Municipal de Canet de Mar - Sala del Centru",
+"url": "https://teatrecanet.cat/"
+},
+{
+"title": "Avi et trauré d'aquí",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"place": "Teatre Municipal de Canet de Mar - Sala del Centru",
+"url": "https://teatrecanet.cat/"
+}
+],
+"el-masnou": [
+{
+"title": "Exposició \"Xesco Boix encara canta!\"",
+"start": "2026-12-04",
+"end": "2026-12-31",
+"place": "Sala d'Exposicions Gent del Masnou – Fundació La Calàndria",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"arenys-de-munt": [
+{
+"title": "Autoficció",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"place": "Sala Municipal d'Arenys de Munt",
+"url": "https://www.arenysdemunt.cat"
+}
+],
+"premia-de-mar": [
+{
+"title": "Nadal a Premià de Mar",
+"start": "2026-11-27",
+"end": "2027-01-05",
+"place": "Diferents espais",
+"url": "https://agenda.cultura.gencat.cat/"
+},
+{
+"title": "L'Estel de Natzaret",
+"start": "2026-12-19",
+"end": "2027-01-03",
+"place": "Patronat Teatre",
+"url": "https://www.patronatpremia.cat/"
+},
+{
+"title": "En Tomeu, el ratolí que anava a peu",
+"start": "2027-01-10",
+"end": "2027-01-10",
+"place": "Patronat Teatre",
+"url": "https://www.patronatpremia.cat/"
+},
+{
+"title": "Ebri Knight",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"place": "Sala Polivalent Espai L'Amistat",
+"url": "https://www.espailamistat.cat/"
+}
+],
+"santa-susanna": [
+{
+"title": "Nadal a Espais Susanna",
+"start": "2026-12-05",
+"end": "2027-01-05",
+"place": "Espais Susanna",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"caldes-d-estrac": [
+{
+"title": "Exposició \"Mots robats, d'Anet Duncan\"",
+"start": "2026-10-17",
+"end": "2027-01-10",
+"place": "Fundació Palau",
+"url": "http://www.fundaciopalau.cat"
+},
+{
+"title": "Exposició \"El cos revelat. Col·lecció Victoria Combalia\"",
+"start": "2026-11-07",
+"end": "2027-04-04",
+"place": "Fundació Palau",
+"url": "http://www.fundaciopalau.cat"
+}
+],
+"argentona": [
+{
+"title": "Exposició \"Elogi a la forma\"",
+"start": "2026-11-13",
+"end": "2027-01-10",
+"place": "Museu del Càntir",
+"url": "http://www.museucantir.org"
+}
+]
+}
+}

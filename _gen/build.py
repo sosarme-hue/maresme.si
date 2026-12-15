@@ -1,0 +1,98 @@
+# Genera /<municipio>/index.html y /<municipio>/logo.svg a partir de _gen/towns/<slug>.json
+# Uso: python3 _gen/build.py [slug ...]   (sin argumentos: todos los que tengan ficha)
+import os,sys,json,html,glob,datetime,urllib.parse
+GEN=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(GEN)
+E=html.escape
+TOWNS={t['name']:t for t in json.load(open(f'{GEN}/data/towns.json'))}
+AG=json.load(open(f'{GEN}/data/agenda.json')) if os.path.exists(f'{GEN}/data/agenda.json') else {}
+CAT={'Restaurant':('Restaurante','Restaurant','Restaurant'),'Mediterranean restaurant':('Cocina mediterránea','Cuina mediterrània','Mediterranean'),
+'Catalonian restaurant':('Cocina catalana','Cuina catalana','Catalan cuisine'),'Seafood restaurant':('Marisquería','Marisqueria','Seafood'),
+'Tapas bar':('Tapas','Tapes','Tapas'),'Wine bar':('Vinoteca','Vinoteca','Wine bar'),'Bar & grill':('Brasa','Brasa','Grill'),
+'Pizza restaurant':('Pizzería','Pizzeria','Pizza'),'Italian restaurant':('Italiano','Italià','Italian'),'Japanese restaurant':('Japonés','Japonès','Japanese'),
+'Café':('Cafetería','Cafeteria','Café'),'Bakery':('Panadería','Fleca','Bakery'),'Pastry shop':('Pastelería','Pastisseria','Pastry shop'),
+'Ice cream shop':('Heladería','Gelateria','Ice cream'),'Beach bar':('Chiringuito','Xiringuito','Beach bar'),'Bar':('Bar','Bar','Bar'),
+'Hotel':('Hotel','Hotel','Hotel'),'Holiday apartment rental':('Apartamento turístico','Apartament turístic','Holiday rental'),
+'Campground':('Camping','Càmping','Campsite'),'Guest house':('Pensión','Pensió','Guest house'),'Bed & breakfast':('Casa de huéspedes','Casa d\'hostes','B&B'),
+'Country house':('Casa rural','Casa rural','Country house'),'Hostel':('Albergue','Alberg','Hostel'),
+'Winery':('Bodega','Celler','Winery'),'Garden center':('Centro de jardinería','Centre de jardineria','Garden centre'),'Spa':('Spa','Spa','Spa'),
+'Wedding venue':('Masía para eventos','Masia per a esdeveniments','Event venue'),'Museum':('Museo','Museu','Museum'),'Marina':('Puerto deportivo','Port esportiu','Marina'),
+'Shop':('Tienda','Botiga','Shop'),'Gourmet grocery store':('Tienda gourmet','Botiga gourmet','Gourmet shop'),'Butcher shop':('Carnicería','Carnisseria','Butcher'),
+'Market':('Mercado','Mercat','Market'),'Bookstore':('Librería','Llibreria','Bookshop'),'Boat tour agency':('Excursiones en barco','Excursions en vaixell','Boat trips'),
+'Water sports':('Deportes náuticos','Esports nàutics','Water sports'),'Golf course':('Golf','Golf','Golf course'),'Amusement park':('Parque de ocio','Parc de lleure','Leisure park'),
+'Chocolate shop':('Chocolatería','Xocolateria','Chocolate shop'),'Wine store':('Tienda de vinos','Botiga de vins','Wine shop'),'Florist':('Floristería','Floristeria','Florist'),
+'Brewery':('Cervecería artesana','Cerveseria artesana','Brewery'),'Diving center':('Centro de buceo','Centre de busseig','Diving centre'),'Riding school':('Hípica','Hípica','Riding school'),
+'Escape room center':('Escape room','Escape room','Escape room'),'Farm shop':('Tienda de payés','Botiga de pagès','Farm shop'),'Bicycle rental':('Alquiler de bicis','Lloguer de bicis','Bike hire')}
+def tr(es,ca,en): return E(f'{es}|{ca}|{en}',quote=True)
+def T(d): return tr(d['es'],d['ca'],d['en'])
+def cat(c): return tr(*CAT.get(c,(c,c,c)))
+def biz(line):
+    n,c,a,p,u,r,v=[x.strip() for x in line.split('|')]
+    q=urllib.parse.quote(f'{n}, {a}')
+    web=f'<a href="{E(u,quote=True)}" target="_blank" rel="noopener nofollow">Web</a>' if u else ''
+    tel=f'<a href="tel:{E(p)}">{E(p[:3]+" "+p[3:6]+" "+p[6:8]+" "+p[8:10]+" "+p[10:])}</a>' if p else ''
+    return (f'<article class="biz"><div class="r"><b>★ {float(r):.1f}</b><small>{int(v):,} <span data-t="{tr("opiniones","opinions","reviews")}"></span></small></div>'
+            f'<div><h4>{E(n)}</h4><small class="c" data-t="{cat(c)}"></small><p>{E(a)}</p><nav>{tel}{web}'
+            f'<a href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener" data-t="{tr("Mapa","Mapa","Map")}"></a></nav></div></article>').replace(',',',') 
+def logo(name,coast):
+    w=60+len(name)*19
+    icon=('<circle cx="16" cy="9" r="5"/><path d="M2 19q4 -4 9 0t10 0t9 0M2 25q4 -4 9 0t10 0t9 0"/>' if coast else '<path d="M2 25L13 6 24 25ZM18 15L22 10 30 25H21M9 14l4 2 4 -2"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w+70} 52" role="img" aria-label="{E(name)} Sí">'
+            f'<circle cx="26" cy="26" r="24" fill="{"#dbf3f5" if coast else "#e8efd9"}"/><g transform="translate(10 10)" fill="none" stroke="{"#137789" if coast else "#507747"}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">{icon}</g>'
+            f'<text x="60" y="36" font-family="Georgia,serif" font-size="30" letter-spacing="-1.4" fill="#103548">{E(name)} <tspan fill="#d95121" font-weight="bold">Sí</tspan></text></svg>')
+MES={'es':'ene feb mar abr may jun jul ago sep oct nov dic','ca':'gen febr març abr maig juny jul ag set oct nov des','en':'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'}
+def fd(iso):
+    d=datetime.date.fromisoformat(iso[:10]); return '|'.join(f'{d.day} {MES[l].split()[d.month-1]}' for l in ('es','ca','en'))
+def agenda(slug):
+    ev=AG.get('events',{}).get(slug,[])
+    if not ev:
+        return f'<p class="muted" data-t="{tr("No hay actos publicados en la agenda cultural para las próximas semanas.","No hi ha actes publicats a l’agenda cultural per a les properes setmanes.","No events listed in the cultural agenda for the coming weeks.")}"></p>'
+    out=[]
+    for e in ev[:8]:
+        a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
+        out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
+    return ''.join(out)
+CSS=open(f'{GEN}/town.css').read()
+def page(T_):
+    s=T_['slug']; base=TOWNS[T_['name']]; coast=base['coast']; img=json.load(open(f'{GEN}/towns/{s}.img.json'))
+    upd=AG.get('updated','')
+    sights=''.join(f'<figure class="sight"><img src="/img/{s}/{x["key"]}.jpg" alt="" loading="lazy" width="800" height="560"><figcaption><h4 data-t="{T(x["name"])}"></h4><p data-t="{T(x["d"])}"></p></figcaption></figure>' for x in T_['sights'])
+    hotels=''.join(biz(x) for x in T_.get('hotel',[]))
+    near=T_.get('near',[])
+    nearh=(f'<h3 class="sub" data-t="{tr("Cerca, en "+T_.get("near_town","municipios vecinos"),"A prop, a "+T_.get("near_town","municipis veïns"),"Nearby, in "+T_.get("near_town","neighbouring towns"))}"></h3><div class="list">'+''.join(biz(x) for x in near)+'</div>') if near else ''
+    credits=' · '.join(f'<a href="{E(m["page"],quote=True)}" target="_blank" rel="noopener">{E(m["artist"] or "Wikimedia Commons")}</a> ({E(m["lic"])})' for m in img.values())
+    idx=base['idescat']
+    return f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(T_["name"])} · Maresme Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
+<link rel="icon" href="/{s}/logo.svg"><link rel="alternate" hreflang="es" href="https://maresme.si/{s}/?lang=es"><link rel="alternate" hreflang="ca" href="https://maresme.si/{s}/?lang=ca"><link rel="alternate" hreflang="en" href="https://maresme.si/{s}/?lang=en">
+<style>{CSS}</style>
+<header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
+<main><div class="hero" style="background-image:linear-gradient(90deg,#08222fcc,#08222f55 55%,#0000),url(/img/{s}/hero.jpg)"><div class="wrap">
+<img class="logo" src="/{s}/logo.svg" alt="{E(T_["name"])} Sí" width="300" height="52">
+<div class="tag"><a href="/" data-t="Maresme|Maresme|Maresme"></a> / <span data-t="{tr("Costa","Costa","Coast") if coast else tr("Interior","Interior","Inland")}"></span></div>
+<h1>{E(T_["name"])}</h1><p data-t="{T(T_["intro"])}"></p></div></div>
+<section class="wrap two"><div><div class="tag" data-t="Breve historia|Breu història|A short history"></div><h2 data-t="{tr("Un poco de historia","Una mica d’història","A little history")}"></h2></div><p class="lead" data-t="{T(T_["hist"])}"></p></section>
+<section class="wrap" id="ver"><div class="tag" data-t="Imprescindibles|Imprescindibles|Must-sees"></div><h2 data-t="{tr("Qué ver en "+T_["name"],"Què veure a "+T_["name"],"What to see in "+T_["name"])}"></h2><div class="sights">{sights}</div></section>
+<section class="band" id="comer"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="Dónde comer|On menjar|Where to eat"></h2><div class="list">{"".join(biz(x) for x in T_["rest"])}</div></div></section>
+<section class="wrap" id="dormir"><div class="tag" data-t="Alojamiento|Allotjament|Accommodation"></div><h2 data-t="Dónde dormir|On dormir|Where to stay"></h2>{'<div class="list">'+hotels+'</div>' if hotels else ''}{nearh}</section>
+<section class="band" id="negocios"><div class="wrap"><div class="tag" data-t="Comercio y experiencias|Comerç i experiències|Shops & experiences"></div><h2 data-t="Negocios destacados|Negocis destacats|Local favourites"></h2><div class="list">{"".join(biz(x) for x in T_.get("biz",[]))}</div>
+<p class="muted" data-t="{tr("Valoraciones y número de opiniones de Google Maps. Selección por nota y volumen de opiniones.","Valoracions i nombre d’opinions de Google Maps. Selecció per nota i volum d’opinions.","Ratings and review counts from Google Maps. Chosen by score and number of reviews.")}"></p></div></section>
+<section class="wrap" id="agenda"><div class="tag" data-t="{tr("Se actualiza cada semana","S’actualitza cada setmana","Updated weekly")}"></div><h2 data-t="{tr("Agenda en "+T_["name"],"Agenda a "+T_["name"],"What’s on in "+T_["name"])}"></h2><div class="agenda">{agenda(s)}</div>
+<p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{" · "+upd if upd else ""}</p></section>
+<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 30 municipios|← Els 30 municipis|← All 30 towns"></a></section></main>
+<footer class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small></footer>
+<script>
+let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))
+const t=s=>s.split('|')[l]
+function translate(){{document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l]}}
+document.getElementById('lang').onchange=e=>{{l=e.target.selectedIndex;translate()}}
+translate()
+</script></html>'''
+args=sys.argv[1:] or [os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json')]
+for s in args:
+    T_=json.load(open(f'{GEN}/towns/{s}.json')); os.makedirs(f'{ROOT}/{s}',exist_ok=True)
+    open(f'{ROOT}/{s}/index.html','w').write(page(T_))
+    open(f'{ROOT}/{s}/logo.svg','w').write(logo(T_['name'],TOWNS[T_['name']]['coast']))
+    print('ok',s)
+# lista de fichas publicadas para la portada
+pub=sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json'))
+open(f'{ROOT}/municipios.js','w').write('window.PAGES='+json.dumps({json.load(open(f"{GEN}/towns/{p}.json"))["name"]:p for p in pub},ensure_ascii=False)+'\n')
