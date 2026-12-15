@@ -1,0 +1,25 @@
+Can Suñé|Catalonian restaurant|Carrer del Callao, 4|+34937910051|http://www.cansune.com/|4.6|1242|41.5688852|2.5265581|7538529954223104044
+El Taller|Bar & grill|Passatge Sant Pere, 2|+34937912601|http://www.restauranteltaller.com/|4.3|1206|41.5695419|2.5273634|14670922597180679193
+Pizzeria Estrac|Pizza restaurant|Camí Ral, 5|+34937913188|http://www.pizzeriaestrac.com/|4.4|1172|41.5699498|2.5267612|13708369668157379544
+La Tasqueta de Caldes|Mediterranean restaurant|La Riera, 10|+34937913272|http://www.latasquetadecaldes.com/|4.2|817|41.5695123|2.5277031|18090337662979847262
+Balneari a Caldetes|Spa|La Riera, 29|+34937912605|https://www.balnearicaldetes.com/|4.2|642|41.5722753|2.5277929|13525522106451467133
+Metru|Restaurant|Carrer de Sant Josep, 1|+34682839614|http://www.instagram.com/metru_caldes|4.6|312|41.5702635|2.5276678|16394054092861251602
+Tête-à-Tête|Restaurant|La Riera, 38|+34937915186||4.2|254|41.5705714|2.5272983|18074467962937992325
+Ca l'Adela|Tapas bar|Camí Ral, 19|+34938489621|http://www.caladela.com/|4.6|240|41.5703478|2.5275014|7850197114615316150
+Immotècnics|Real estate agency|La Riera, 32|+34938537024|http://www.immotecnics.com/|4.8|235|41.5704144|2.5271581|2445414194572498591
+Casa Calda|Italian restaurant|Parc de Joan Maragall, 1-2|+34934001503||4.4|176|41.5686791|2.5272224|8850995775202837058
+The Burger Trip|Hamburger restaurant|Parc de Joan Maragall, 1|+34937442963||4.7|167|41.5686802|2.5274279|9133269844571037570
+Soletico|Cafe|La Riera, 30|+34931747675||4.5|152|41.5703753|2.5271446|4707900686067566399
+Elisabeth Torres Hair & Beauty|Hair salon|Camí Ral, 15|+34670607289|http://www.elisabethtorres.es/|5.0|147|41.5702578|2.5274706|10438062836517956938
+Hostel Kalima|Hotel|Passeig de les Moreres, 7|+34601581864|https://kalima.cat/|4.2|131|41.5693331|2.529433|12990375286659579642
+Casa Viveca|Mediterranean restaurant|Parc de Joan Maragall, 9|+34658416426||4.6|126|41.5686114|2.5273619|6897001808448782046
+Airam Flors|Florist|La Riera, 64|+34606606745|http://www.airamflors.cat/|5.0|109|41.5729597|2.5267922|4894919109985063659
+Santa Romana Apartments, Suites & Events|Hotel|Carrer del Pont del Sergent, 26|+34937881747|https://www.santaromana.es/|4.4|105|41.5689213|2.5238584|10593253615924050885
+Can Serra|Bakery|La Riera, 50|+34937910616|http://www.flecaserra.com/|4.6|96|41.5708846|2.5274843|16568774227202586925
+Daima Estanc i Papereria|Bookstore|La Riera, 4|+34937925344||4.6|90|41.5694101|2.5278622|11502956142545890719
+Fundació Palau|Museum|La Riera, 54|+34937913593|https://www.fundaciopalau.cat/|4.8|86|41.5711321|2.527602|2253336399710901011
+Mercat Municipal de Caldes d'Estrac|Market|La Riera, 17|+34937910005|http://www.caldetes.cat/|4.3|85|41.5705636|2.5269527|9951499623203889147
+Arenals Platja|Restaurant|Passeig dels Anglesos, 2|+34636191896||4.2|80|41.5674308|2.5257627|17230015480414538584
+Miko's|Takeaway|Parc de Joan Maragall|+34613126267||4.7|79|41.5685441|2.5271775|11514511094572088072
+Vives Homes|Real estate agency|La Riera, 12|+34937913051|https://vives-homes.com/|4.9|64|41.5695566|2.5276621|17457017762020077394
+Harada Sushi|Sushi restaurant|La Riera, 17 (Mercat, parada 2)|+34692958997||4.9|59|41.570487|2.5269039|3335786186952053191

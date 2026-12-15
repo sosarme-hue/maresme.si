@@ -1,0 +1,44 @@
+Restaurant Can Rin|Restaurant|Carrer Torrent Roig, 2|+34937509001|http://www.canrin.net/|4.5|2585|41.5259186|2.3661429|16491820369374758952
+Ca l'Estrany|Catalonian restaurant|Carrer Camí de Coll de Port, 19|+34937507066|https://calestrany.com/|4.3|2278|41.5308962|2.3601463|11684717465208231368
+Hostal de la Plaça|Restaurant|Carrer Castell, 1|+34933485314|https://restaurant.hostaldecabrils.com/|4.5|1599|41.5257155|2.3686176|12923504413031800300
+Restaurant Xeflis|Catalonian restaurant|Ctra. Vilassar de Dalt, 15|+34937508195|http://www.xeflis.cat/|4.3|1391|41.5234794|2.3662034|16586034392532917800
+Nou Gras Restaurant|Catalonian restaurant|Carrer Cal Gras, 4|+34937531953|https://www.nougras.es/|4.2|715|41.5334855|2.3597129|5010425615385747379
+Sal i Pebre|Mediterranean restaurant|Passatge Horts de Santa Creu, 8|+34937538090|https://www.salipebre.es/|4.4|699|41.5267066|2.3671049|8799779412145040041
+Tempo de l'Hort|Catalonian restaurant|Passeig de Cabrils, 8|+34937508671|https://www.hort.cat/es/tempo-de-lhort-cabrils|4.4|600|41.5253897|2.3673838|1173785620648389425
+L'Hort Banquets|Event venue|Passeig de Cabrils, 6|+34937533350|https://www.hort.cat/es/lhort-banquets-cabrils|4.4|474|41.5254746|2.3672888|15543765408591298100
+Club Tennis & Pàdel La Llobera|Sports club|Carrer Pollancres, 15|+34937530504|http://www.tenislallobera.com/|4.2|295|41.5340423|2.3702583|6111630080277359846
+Kuko Studio|Shop|Masia Blanca, Carretera de Cabrils km 2|+34934617203|http://www.kukostudio.com/|4.8|232|41.5180732|2.3747313|1117068092296089977
+Masia Can Tosca|Event venue|Carretera de Vilassar de Mar a Cabrils, s/n|+34609410202|http://www.masiacantosca.com/|4.2|232|41.5188816|2.3723201|11474495989532189204
+Una Pizza Foodtruck Cabrils|Pizza restaurant|Carrer de Can Tosca|+34644690102|https://www.unapizzafoodtruck.es/es/|4.8|184|41.5202918|2.3722313|11477326237671020690
+Club Tennis Cabrils|Sports club|Passatge Piscina|+34937532257|http://www.ctcabrils.com/|4.3|184|41.5169334|2.3856135|712146228623053468
+Restaurant Xaret|Mediterranean restaurant|Passatge Can Xurroia, 3|+34937507549|http://www.restaurantxaret.com/|4.3|176|41.5279971|2.3672632|6335827633461828903
+Forn Vias Ca La Rosi|Bakery|Carrer Anselm Clavé, 2|+34937533154||4.3|166|41.5268662|2.3660681|18287036473041002425
+BestMaresme|Real estate agency|Ctra. Vilassar de Dalt, 6|+34937594692|https://bestmaresme.com/|4.8|144|41.5243961|2.366288|2955288533569096599
+Mas Vives, Casa Rural|Country house|Carrer del Sant Crist, 15|+34930412845|https://www.masvives.com/|4.9|143|41.5161216|2.3840329|2470502388524655823
+Centre d'Acollida d'Animals de Cabrils|Pet services|Carrer A, 5|+34627162550|https://www.protectoramataro.org/|4.6|140|41.5341863|2.361811|7837251212614350349
+Hostal de la Plaça, Hotel Boutique|Hotel|Carrer Castell, 1|+34933485314|https://www.hostaldecabrils.com/|4.7|59|41.5257155|2.3686176|2410561277976637382
+Mas de Baix|Hotel|Passeig Tolrà, 1||https://www.hotelmasdebaix.com/|4.6|80|41.5245762|2.3691467|10954344499164064973
+Denis Perruquers|Hair salon|Carrer Emília Carles, 31|+34931733483|http://www.denisperruqueres.com/|4.8|124|41.5269762|2.3671767|5291585471890666125
+Il Forno di Papa|Italian restaurant|Carrer Pollancres, 15|+34937530504||4.4|110|41.5340363|2.3705223|18144873761128194970
+La Bodegueta Espai Gastronòmic|Wine bar|Passatge Horts de Santa Creu, 14|+34673542712|http://www.bodeguetavermuteria.com/|4.9|94|41.5269239|2.3670107|13775701840699970271
+Clínica Veterinària Nou Cabrils|Veterinarian|Av. Santa Elena, 34|+34937532269|http://www.veteralia.com/clinica-veterinaria-nou-cabrils/|4.5|93|41.5248696|2.3662864|1022797992236807816
+Clínica Dental FigueraSala|Dentist|Carrer Torrent Roig, 9|+34937538758|https://figuerasala.com/|4.3|75|41.527071|2.3664203|9628027287637040769
+Perruqueria Volum|Hair salon|Carrer Torrent Roig, 9|+34937509300|http://instagram.com/perruqueria_volum|4.9|71|41.5270645|2.3664302|11796693365827280502
+ShiaSlow|Yoga studio|Av. Santa Elena|+34658943108|http://shiaslow.com/|5.0|70|41.5246063|2.3668762|6977791438786070011
+Natural Verd|Home services|Carrer Josep Maria Batista i Roca, 11|+34691207006|https://naturalverd.com/|4.8|67|41.5271788|2.3649915|16552776511475847413
+Finques Dorca|Real estate agency|Passeig de Cabrils, 12|+34937533871|http://www.finquesdorca.com/|4.3|63|41.5247946|2.3672419|4308712821060344579
+Carpi Pizza Cabrils|Pizza restaurant|Carrer Batista i Roca, 8|+34937508568|http://www.carpipizza.com/|4.5|62|41.5270003|2.3648879|9624888883834432424
+Perruqueria Glam|Hair salon|Carrer Emília Carles, 18-20|+34937530358||4.6|59|41.5268435|2.3675514|296964628404918154
+Sellés|Butcher shop|Carrer Emília Carles, 7|+34937531806|https://www.canselles.com/|4.7|56|41.5263955|2.3678079|18047262454139968578
+Taxi Cabrils, Joan Pons|Taxi service|Av. Santa Elena|+34672015347|http://www.taxicabrils.com/|4.9|47|41.524606|2.3669618|8228766081831595260
+Centre Veterinari Cabrils|Veterinarian|Passatge Horts de Santa Creu, 12|+34937509573|https://www.unavets.com/cabrils/ca/|4.9|46|41.526852|2.367107|16607688376650556204
+Xarcuteria Casa Barba|Butcher shop|Carrer Emília Carles, 27|+34937531905||4.7|39|41.52687|2.36718|784186665295699435
+ServiCan Cabrils|Pet services|Carrer de Can Tosca, 6|+34689753601|http://www.servicancabrils.com/|4.7|38|41.5195884|2.3711454|1081822238714416200
+Che Guille|Caterer|Passatge Cal Cucut, 10|+34600701278|http://www.cheguille.com/|4.9|38|41.5287388|2.361684|4079768856642891817
+Farmàcia Mena|Pharmacy|Carrer Emília Carles, 3|+34626482243|https://www.farmaciamena.com/|4.6|36|41.526207|2.3678897|11309128924298849660
+Taxi Cabrils 24h|Taxi service|Carrer Torrent Roig, 10|+34617909194|https://taxicabrils24h.com/|4.9|35|41.5269218|2.3665324|17541220423175672195
+Amèlia Patchwork|Shop|Plaça de l'Església, 7|+34937507071|https://www.ameliapatchwork.com/|4.6|33|41.5255573|2.3682137|7889801785043137412
+TinuFoodtruck|Hamburger restaurant|Carrer de Can Tosca, 5|+34623813319||5.0|32|41.5202055|2.3720239|1839319582814071897
+Jungle Barber|Barber shop|Av. Santa Elena, 36|+34631302777||4.7|30|41.5247923|2.3663422|13514047455833507897
+AIDA Espai de Cura Personal|Beauty salon|Carrer Emília Carles, 18-20, local 3|+34651540560|https://esteticaida.com/|5.0|28|41.5268435|2.3675514|14939526438233854984
+Integrosalus|Physical therapist|Carrer Anselm Clavé, 8|+34937537701|https://integrosalus.com/|4.9|28|41.52683|2.365924|903882094251156323

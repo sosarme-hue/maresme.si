@@ -1,0 +1,41 @@
+6Q Restaurant Modernista|Mediterranean restaurant|Riera de Sant Domènec, 1|+34937940509|http://www.6qrestaurant.com/|4.4|1327|41.5878577|2.5817927|2596342188517496599
+Gatzara|Mediterranean restaurant|Carrer de la Font, 7|+34691139623||4.5|1284|41.588949|2.581768|8217667976605594480
+Camping Globo Barcelona|Campground|Carrer de les Drassanes de Pla, 46|+34937941143|http://www.campingglobobarcelona.com/|4.4|1212|41.5913202|2.5917749|11923649409757192356
+Piccoloso|Italian restaurant|Carrer de la Font, 21|+34937424895||4.6|1151|41.5890342|2.5822261|16756629872949128524
+El Santuari|Restaurant|Parc del Santuari, s/n|+34937941007|http://www.restaurantelsantuari.com/|4.3|1102|41.5971885|2.5820124|14252825080888146225
+Paquita Slow Bistro|Restaurant|Riera de Buscarons, 8|+34696345494|https://www.instagram.com/paquitaslow/|4.6|1037|41.5886321|2.5814358|802106611085151485
+La Nona|Pizza restaurant|Riera de la Gavarra, 77|+34636634330|http://lanonarestaurant.com/|4.6|981|41.5901283|2.5749881|5611586748470594490
+AMediaLuz|Tapas bar|Carrer Ample, 9|+34937943725||4.6|945|41.5883786|2.5819012|14633506124263400286
+El Celler Moments|Mediterranean restaurant|Riera de la Gavarra, 76|+34937956946||4.3|906|41.5898381|2.575652|7075523406434016873
+La Trinca|Mediterranean restaurant|Carrer Nou, 54|+34931934637||4.4|905|41.591963|2.582785|16607287801933246557
+La Font|Mediterranean restaurant|Carrer de Rafael Masó, 1-3|+34937943673|http://www.restaurantlafontdecanet.com/|4.5|770|41.5921112|2.5737|548568588024168662
+Hotel Rocatel|Hotel|Av. del Maresme, 1|+34937940350|http://www.hotelrocatel-playacanetdemar.com/|4.5|764|41.5848686|2.5755193|13084873741677475624
+Cafeteria Flama del Canigó|Cafe|Ronda del Dr. Anglès, 2|+34937943711||4.5|757|41.5918872|2.5776097|12565603056241968414
+Les Nenes Platja|Cocktail bar|Passeig Marítim, s/n|+34606919047|http://www.lesnenesbar.com/|4.5|716|41.5873724|2.5849788|7069458523252558035
+Jijonenca Canet|Ice cream shop|Riera de la Gavarra, 83|+34937956545||4.3|674|41.5905601|2.574649|1777637895176701975
+Tot Càmping Canet|Camping store|Carrer de la Vall, 63|+34937956799|http://www.totcampingcanet.com/|4.6|635|41.5884232|2.5860666|11970007125032459271
+Tuti Fruti|Greengrocer|Carrer de Cuba, 23|+34632384312||4.9|625|41.5900572|2.5755838|14840965451113921193
+Casa Museu Lluís Domènech i Montaner|Museum|Riera de la Gavarra, 2|+34937954615|https://casamuseu.canetdemar.cat/|4.5|619|41.5883911|2.5813026|8887172304183197698
+La Plaça de la Llenya|Pizza restaurant|Riera de Sant Domènec, 12|+34937954392||4.3|610|41.5880562|2.5813933|15846277159834364620
+La Gela|Ice cream shop|Riera de Sant Domènec, 6|+34937956276|http://www.lagelateria.es/|4.5|579|41.5881793|2.5812968|11226421801863299618
+Frankfurt Chiky|Hamburger restaurant|Riera de la Gavarra, 77-85|+34937954968||4.4|550|41.5904864|2.574705|2897196696098486875
+Habitat Canet Centre Veterinari|Veterinarian|Carrer de Castañer, 20|+34937943819|http://www.habitatcanet.com/|4.9|503|41.589035|2.5827212|13446945986301442341
+Massamare|Hamburger restaurant|Riera del Pinar, 16|+34937942746|http://www.massamare.com/|4.5|404|41.5927853|2.5803318|2279801044017664536
+Masvidal, Serralleria i Persianes|Locksmith|Ronda del Dr. Anglès, 39-41|+34623362868|https://persianasmasvidal.com/|4.9|404|41.5945245|2.5777423|6346018991898545184
+Brunch & More|Restaurant|Riera de Buscarons, 67|+34682935682||4.9|390|41.5902122|2.5811627|12226075931194733651
+Aurora Centre Veterinari|Veterinarian|Plaça Busquets, 3|+34937954065|https://www.auroracentreveterinari.com/|4.8|389|41.5914043|2.5745052|9592520223063593060
+Sake Tasca Japonesa|Sushi restaurant|Carrer de Francesc Cambó, 7|+34931298374||4.8|377|41.5901357|2.5738145|4470902002536590904
+Madame (Bar Restaurant Odèon)|Restaurant|Plaça 1 d'Octubre, s/n|+34937444597||4.5|322|41.5903727|2.5823411|502348101574442247
+Different Bikes|Bicycle store|Ronda de Sant Elm, 10|+34937956708|http://www.differentbikes.es/|4.6|292|41.5869148|2.5754172|15855444868471215788
+Ancla|Tapas bar|Carrer de la Verge de Montserrat, 6|+34937942200||4.5|270|41.5888388|2.5776058|17879942741646696270
+Can Torrent|Cafe|Ronda del Dr. Anglès, 36|+34937940026||4.4|264|41.593103|2.577877|3781958291636635478
+Dau al Set|Bar|Plaça del Venerable Gabriel Macià|||4.5|236|41.5891446|2.5828625|369892980822535116
+La Sardina Lola|Tapas bar|Carrer de la Verge de la Mercè, 6|+34616009263||4.5|203|41.5872616|2.5810267|9441237204310808600
+Agrobotiga El Sindicat|Farm shop|Carrer d'Àngel Guimerà, 21|+34937942779||4.6|199|41.5891681|2.5784348|7821010036227189017
+Immaclé Novias|Bridal shop|Ronda de Sant Elm, 6-8|+34672691985|http://www.immacle.com/|4.9|194|41.5865381|2.5751808|3451525541078121981
+Bar Musical Olas|Cocktail bar|Carrer de la Vall, 18|+34657862104||4.4|189|41.5881458|2.5844727|7217099457316330809
+Pastisseria Alsina|Pastry shop|Riera del Pinar, 67|+34937940662||4.6|170|41.5930759|2.5799008|17724041136891266720
+Blau Veterinaris Canet de Mar|Veterinarian|Carrer de Tarragona, 11|+34937943329|http://blauveterinaris.com/|4.6|168|41.588124|2.57869|433340854933201397
+Forn Vell|Bakery|Riera de la Gavarra, 68|+34937941412||4.6|164|41.5893065|2.5760678|310940826457227032
+Finques Tortosa|Real estate agency|Carrer de la Vall, 41|+34937941495|http://fincastortosa.es/|4.3|158|41.5881057|2.585087|7190939008527585321
+Fisioteràpia Oriol Parella|Physical therapist|Riera de la Gavarra, 24|+34613894458|https://oriolparellafisioterapia.com/|5.0|150|41.5886459|2.5800035|15818001944864080436
