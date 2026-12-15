@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Can_Triador-Orrius.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Alberto-g-rovi"
+ },
+ "iberic": {
+  "file": "Poblat Ibèric del Turó de Céllec1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Poblat_Ib%C3%A8ric_del_Tur%C3%B3_de_C%C3%A9llec1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
+ },
+ "cunill": {
+  "file": "Vista parcial de Can Cunill amb galeria porxada.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_parcial_de_Can_Cunill_amb_galeria_porxada.jpeg",
+  "lic": "Public domain",
+  "artist": "Marcel·lí Gausachs i Gausachs"
+ },
+ "rectoral": {
+  "file": "Casa Rectoral-Orrius (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_Rectoral-Orrius_(1).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "turorodo": {
+  "file": "Turó Rodö de Céllecs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_Rod%C3%B6_de_C%C3%A9llecs.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
  }
 }

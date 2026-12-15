@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Ca_l%27Arnau.jpg",
   "lic": "CC BY 4.0",
   "artist": "Bestiasonica"
+ },
+ "palomeres": {
+  "file": "Can Palomeres, Malgrat de Mar, 2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Palomeres,_Malgrat_de_Mar,_2026.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Joandrés"
+ },
+ "platja": {
+  "file": "Playa del centro-Malgrat de Mar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Playa_del_centro-Malgrat_de_Mar.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "riera": {
+  "file": "Torre d'en Riera Malgrat 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_d%27en_Riera_Malgrat_3.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Carlos Pino Andújar"
  }
 }

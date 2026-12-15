@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Museu_Cus%C3%AD_de_Farm%C3%A0cia_-_interior.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Carlos Pino Andújar"
+ },
+ "ocata": {
+  "file": "Jardins dels Països Catalans.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jardins_dels_Pa%C3%AFsos_Catalans.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
+ },
+ "cusso": {
+  "file": "Casa Francesc Cussó.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_Francesc_Cuss%C3%B3.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
+ },
+ "india": {
+  "file": "Ca l'Indià (El Masnou).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ca_l%27Indi%C3%A0_(El_Masnou).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "targa": {
+  "file": "Can Targa (El Masnou).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Targa_(El_Masnou).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
  }
 }

@@ -82,6 +82,48 @@
     "ca": "El gran parc urbà de la ciutat, amb llac, prats i zones de joc.",
     "en": "The city's large urban park, with a lake, lawns and play areas."
    }
+  },
+  {
+   "key": "museu",
+   "img": "Can Serra.jpg",
+   "name": {
+    "es": "Museo de Mataró (Can Serra)",
+    "ca": "Museu de Mataró (Can Serra)",
+    "en": "Mataró Museum (Can Serra)"
+   },
+   "d": {
+    "es": "Sede del museo de la ciudad en una casa señorial del casco antiguo.",
+    "ca": "Seu del museu de la ciutat en una casa senyorial del nucli antic.",
+    "en": "The town museum, in a manor house in the old quarter."
+   }
+  },
+  {
+   "key": "marfa",
+   "img": "MataroMuseuGenereDePunt6.jpg",
+   "name": {
+    "es": "Can Marfà, Museo del Género de Punto",
+    "ca": "Can Marfà, Museu del Gènere de Punt",
+    "en": "Can Marfà Knitwear Museum"
+   },
+   "d": {
+    "es": "Antigua fábrica textil que explica la industria que hizo crecer Mataró.",
+    "ca": "Antiga fàbrica tèxtil que explica la indústria que va fer créixer Mataró.",
+    "en": "Former textile mill telling the story of the industry that built Mataró."
+   }
+  },
+  {
+   "key": "simo",
+   "img": "Ermita-Sant-Simo2.jpg",
+   "name": {
+    "es": "Ermita de Sant Simó",
+    "ca": "Ermita de Sant Simó",
+    "en": "Sant Simó chapel"
+   },
+   "d": {
+    "es": "Ermita junto al mar, centro de la fiesta de los pescadores cada octubre.",
+    "ca": "Ermita a tocar del mar, centre de la festa dels pescadors cada octubre.",
+    "en": "Seaside chapel, the focus of the fishermen’s festival every October."
+   }
   }
  ],
  "rest": [

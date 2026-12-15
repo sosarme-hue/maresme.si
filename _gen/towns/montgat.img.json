@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Ca_l%27Umbert_Montgat.jpg",
   "lic": "CC BY-SA 3.0",
   "artist": "Deosringas"
+ },
+ "quinta": {
+  "file": "147 Quinta Santana, c. Riera de Sant Jordi (Montgat).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:147_Quinta_Santana,_c._Riera_de_Sant_Jordi_(Montgat).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "alsina": {
+  "file": "126 Torre de Ca n'Alsina, c. del Mar (Montgat).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:126_Torre_de_Ca_n%27Alsina,_c._del_Mar_(Montgat).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "ventura": {
+  "file": "031 Can Ventura, Camí Ral (Montgat).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:031_Can_Ventura,_Cam%C3%AD_Ral_(Montgat).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
  }
 }

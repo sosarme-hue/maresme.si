@@ -1,0 +1,37 @@
+La Torreta|Bar & grill|Av. de la Costa Brava, 79|+34937610546|http://www.restaurantlatorreta.com/|4.4|3404|41.651366|2.739554|5454230697258851700
+Aqua Hotel Silhouette & Spa|Hotel|Carrer de Roger de Flor, s/n|+34937654118|https://www.aquahotel.com/|4.6|3234|41.6418401|2.7356988|8094857208813546827
+Bar Restaurant Antonio|Bar & grill|Passeig Marítim, 24|+34937654253|http://www.antoniorestaurant.com/|4.6|2359|41.6397532|2.7342811|11331866761585826503
+Can Xam&Pa|Bar & grill|Carrer de l'Abat Oliba, 62|+34663839690|https://canxamandpa.com/|4.4|2249|41.644538|2.7467952|13498347049769465302
+Lo Herroduro|Restaurant|Av. del Bon Pastor, 16|+34937654694||4.4|1978|41.6422806|2.7379729|7859666993109226435
+Restaurant Bei Pepe|Seafood restaurant|Passeig Marítim, 24|+34937654241|http://www.beipepe.com/|4.4|1650|41.6394842|2.7349139|1790449944682155563
+Hotel Rosa Nàutica|Hotel|Passeig Marítim, 2|+34937654316|http://www.hotelrosanautica.com/|4.3|1379|41.64073|2.73774|18092804546901498514
+Gelateria Núria|Ice cream shop|Carrer de Marià Cubí, 70|+34937654589||4.4|1353|41.6422101|2.7410044|17925024806848291198
+Bodega La Bota|Restaurant|Carrer d'en Blanch, 20|+34937610342||4.5|1245|41.6441956|2.7406651|5560586073951525268
+Classic Pizza|Pizza restaurant|Carrer de Fonlladosa, 1|+34937655385|http://www.laclassicpizza.com/|4.4|1222|41.6445969|2.7389271|15626218834195345239
+Mallorca Boutique Hotel|Hotel|Carrer de Mallorca, 37|+34660102674|http://www.mallorcaboutiquehotel.es/|4.6|940|41.6440246|2.7423384|5735617224926633964
+Amvet Clínica Veterinària Alt Maresme|Veterinarian|Av. de la Costa Brava, 94|+34931735132|http://www.amvet.cat/|4.7|919|41.6479868|2.7368024|14715055932205192573
+Pizzeria Roma|Pizza restaurant|Carrer de Sant Esteve, 52|+34937655366||4.5|895|41.6418076|2.7402995|777872901309663941
+Restaurant El Cortijo|Bar & grill|Carrer de Ramon Turró, 15|+34937654707||4.4|865|41.6445312|2.7411721|16700413544695118042
+Al Chile con Todo!|Mexican restaurant|Av. dels Països Catalans, 32, local 3|+34636671450||4.9|829|41.6404805|2.733122|3551105691434967924
+Klein84|Restaurant|Carrer de Sant Esteve, 84|||4.5|802|41.641272|2.738692|14036193635063700000
+Shaan-e-India|Indian restaurant|Av. de Barcelona, 32, local 5|+34632816954|http://shaaneindia.com/|4.8|799|41.6404184|2.7333368|3836352980414057028
+Celmar Ca la Cèlia|Seafood restaurant|Carrer de Mallorca, 69-71|+34937610968|http://www.restaurantcalacelia.com/|4.4|799|41.6432714|2.7430927|7206672574132331267
+Restaurant Sancho Panza|Mediterranean restaurant|Carrer de Sant Esteve, 48B|+34937653241||4.4|760|41.6419871|2.7407739|8902433689451892900
+The Anchor Malgrat|Bar|Plaça de l'Àncora, 1|+34644263453||4.5|737|41.6410844|2.7380682|12040606621814891379
+Morro Chico Tasca|Restaurant|Carrer de Mallorca, 2|+34937611870|http://www.soydemorrofino.com/|4.6|678|41.6447818|2.7415538|9337908957587764453
+Bar Restaurant Aruba|Tapas bar|Passeig de Mar|||4.3|674|41.6405214|2.7388556|18047610790770408939
+Restaurant L'Abadia|Restaurant|Av. de Tarragona, 24|+34937612883||4.5|652|41.6448706|2.7358203|4234029463578967700
+Òptica Andorrana Malgrat|Optician|Carrer de Mar, 7|+34935183127|https://www.optica-andorrana.com/tiendas/malgrat-de-mar/|4.9|617|41.645832|2.741923|10955784221163665760
+Simpatia & Friends Gastrobar|Restaurant|Passeig Marítim, 12|+34683467068||4.3|571|41.640015|2.736368|12616613262425844043
+Underground, Coques Vins i Copes|Wine bar|Carrer de Mossèn Fèlix Paradeda, 1|+34681240478|http://www.undergroundmalgrat.com/|4.6|539|41.644042|2.7374404|6214375891162378908
+La Formigueta|Cafe|Carrer de Roger de Flor, 3|+34930299610||4.4|518|41.6424525|2.7371245|15568238273420286428
+Pizzeria Núria|Pizza restaurant|Carrer de Sant Esteve, 48|+34937654589|https://pizzeria-nuria.com/|4.5|464|41.6421276|2.7409243|9737235850206398465
+Barca Xica|Restaurant|Passeig Marítim, 30|+34672550588|https://www.barcaxica.es/|4.6|450|41.6392352|2.7343257|5514140399313829704
+PCMontajes|Computer store|Av. de Josep Ragull i Vilaró, 20-22|+34936096081|http://www.pcmontajes.com/|4.9|399|41.65076|2.74614|17735024802135768779
+Shadow Tattoo Studio|Tattoo shop|Av. de la Verge de Montserrat, 10|+34675316019|https://www.shadowtattoostudio.com/|5.0|398|41.6419586|2.7374561|15735369113446634806
+Aviva Restaurant|Restaurant|Av. de Tarragona, 25|+34623986431||4.8|375|41.6443409|2.7353706|5689251968185978440
+Pizzeria Ciao Gio|Italian restaurant|Carrer de Sant Esteve, 48, D1|+34930317461|http://www.ciaogio.com/|4.7|363|41.6419443|2.7405752|9594501137782357576
+Immobiliària Flamat|Real estate agency|Carrer del Carme, 22|+34687872563|https://inmobiliariamalgrat.com/|4.9|361|41.6459719|2.7414938|1147728082504638901
+Clínica Dental Catar|Dentist|Carrer de Desclapers, 6|+34937619088|https://www.clinicadentalcatar.com/|4.9|351|41.6464872|2.7411777|5148890294936164203
+Vladimir Shopping Center|Gift shop|Passeig Marítim, 18|+34937612387|http://www.tiendaelena.com/|4.4|335|41.6397126|2.7357355|8549095963515160151
+Perruqueria Anvi23|Hair salon|Carrer de Sant Antoni Abat, 13|+34643533441||4.9|304|41.6462779|2.7455195|217361489912117094

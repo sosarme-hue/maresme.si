@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Matar%C3%B3_-_Parc_Central.jpg",
   "lic": "CC0",
   "artist": "Zarateman"
+ },
+ "museu": {
+  "file": "Can Serra.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Serra.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Josep Ramis (talk)"
+ },
+ "marfa": {
+  "file": "MataroMuseuGenereDePunt6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MataroMuseuGenereDePunt6.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
+ },
+ "simo": {
+  "file": "Ermita-Sant-Simo2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ermita-Sant-Simo2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Araceli Merino"
  }
 }

@@ -69,6 +69,62 @@
     "ca": "Col·lecció de pots, llibres i objectes de farmàcia reunida per la família Cusí.",
     "en": "A collection of apothecary jars, books and pharmacy objects gathered by the Cusí family."
    }
+  },
+  {
+   "key": "ocata",
+   "img": "Jardins dels Països Catalans.jpg",
+   "name": {
+    "es": "Jardines de Ocata",
+    "ca": "Jardins d’Ocata",
+    "en": "Ocata gardens"
+   },
+   "d": {
+    "es": "Jardines del barrio de Ocata, junto a la playa del mismo nombre.",
+    "ca": "Jardins del barri d’Ocata, al costat de la platja del mateix nom.",
+    "en": "Gardens in the Ocata district, next to the beach of the same name."
+   }
+  },
+  {
+   "key": "cusso",
+   "img": "Casa Francesc Cussó.jpg",
+   "name": {
+    "es": "Casa Francesc Cussó",
+    "ca": "Casa Francesc Cussó",
+    "en": "Casa Francesc Cussó"
+   },
+   "d": {
+    "es": "Casa de la burguesía del siglo XIX, catalogada como patrimonio local.",
+    "ca": "Casa de la burgesia del segle XIX, catalogada com a patrimoni local.",
+    "en": "19th-century bourgeois house, listed as local heritage."
+   }
+  },
+  {
+   "key": "india",
+   "img": "Ca l'Indià (El Masnou).jpg",
+   "name": {
+    "es": "Ca l’Indià",
+    "ca": "Ca l’Indià",
+    "en": "Ca l’Indià"
+   },
+   "d": {
+    "es": "Casa de un indiano, uno de los capitanes que hicieron fortuna en América.",
+    "ca": "Casa d’un indià, un dels capitans que van fer fortuna a Amèrica.",
+    "en": "House of an ‘indiano’, one of the sea captains who made a fortune in the Americas."
+   }
+  },
+  {
+   "key": "targa",
+   "img": "Can Targa (El Masnou).jpg",
+   "name": {
+    "es": "Can Targa",
+    "ca": "Can Targa",
+    "en": "Can Targa"
+   },
+   "d": {
+    "es": "Edificio histórico del casco urbano, testimonio del Masnou marinero.",
+    "ca": "Edifici històric del nucli urbà, testimoni del Masnou mariner.",
+    "en": "Historic building in the town centre, a reminder of seafaring Masnou."
+   }
   }
  ],
  "rest": [

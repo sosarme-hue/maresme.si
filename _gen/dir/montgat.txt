@@ -1,0 +1,25 @@
+MiPelazo|Beauty supply store|Carrer Riera de Sant Jordi, 13|+34937098660|https://www.mipelazo.com/|4.9|6638|41.463223|2.2712812|17580278052963466952
+El Mercat de Montgat|Market|Plaça de la Mare|+34935950881|http://mercatdemontgat.cat/|4.4|2070|41.4724133|2.284419|12923084667882352957
+La Placeta de Montgat|Restaurant|Plaça Sant Joan, 3-5|+34930189110|https://www.instagram.com/laplacetademontgat/|4.3|1502|41.4675727|2.2837386|4713699574549516438
+Fonda Marina|Mediterranean restaurant|Carrer Camí Ral, 151|+34646415422|http://www.fondamarina.com/|4.3|1484|41.4701671|2.2895877|1774496177584140080
+Restaurant El Mirall|Mediterranean restaurant|Carrer del Mar, 35|+34934691375|http://www.elmirall.es/|4.5|810|41.4671617|2.2824086|1279941016389284459
+El Asador de Montgat|Castilian restaurant|Avinguda de les Vilares, 4|+34934691870||4.5|762|41.4706948|2.2784693|932268928156260284
+La Perla Montgat|Bakery|Ctra. de Mataró, 103|+34934693186||4.4|750|41.463616|2.272814|16513084543445336175
+La Stazione Pizzeria|Pizza restaurant|Ctra. de Mataró, 55|+34933224836|https://www.lastazionepizzeria.es/|4.4|719|41.462619|2.2710082|1254923674220185369
+Can Chimi|Mediterranean restaurant|Plaça de les Mallorquines, 3|+34934691020||4.5|622|41.4634695|2.2717336|17287891277625118920
+Braseria Marina|Bar & grill|Plaça de les Mallorquines, 6|+34937308443|https://www.instagram.com/restaurante_braseria_marina|4.4|595|41.4636111|2.2719444|7597363272591772062
+Celler Berenguer|Wine bar|Carrer Riera d'en Font, 23|+34934691037|http://cellerberenguer.eatbu.com/?lang=es|4.4|486|41.4686747|2.2843902|17230384824057215156
+Bodega el Casquivano|Tapas bar|Rambla Turó, 8|+34936894704|https://www.instagram.com/bodegaelcasquivano/|4.6|444|41.4693157|2.2803978|13811947566748725137
+Ferreteria Rodrigo|Hardware store|Ctra. de Mataró, 35|+34934691906|http://www.rodrigofer.com/|4.4|341|41.462165|2.2702189|2611361162982049757
+Positive +|Bar & grill|Ctra. de Mataró, 17|+34650961910||4.6|203|41.4619358|2.2697886|12605722315822301569
+Autoescola Montgat|Driving school|Avinguda de les Vilares, 1|+34934698024|https://www.autoescolamontgat.cat/|4.9|203|41.4699884|2.2785567|8939027195192939405
+Bar Takumi|Cafe|Avinguda de les Vilares, 3|+34931642797||4.5|200|41.4703538|2.2777096|16306166087068627516
+DENTaDENT Clínica Dental|Dentist|Carrer Ramón y Cajal, 9|+34934693458|http://www.dentadent.cat/|4.8|198|41.463749|2.270139|5757639572979899263
+Mambô Barbers|Barber shop|Carrer Riera de Sant Jordi, 9|+34935847127|http://www.quieresmambo.com/|4.8|196|41.4631569|2.2713419|2508249516011009156
+Espai Sentits|Beauty salon|Rambla Turó, 11, local 14|+34637966256|https://espaisentitsmontgat.com/|5.0|195|41.4690735|2.2810782|3788274039973435105
+Can Soler Montgat|Ice cream shop|Mercat de Montgat, Plaça de la Mare|+34937608349|https://cansoler.com/|4.4|183|41.4724198|2.284484|15174618286576746968
+Julià Automòbils|Auto repair shop|Carrer Enriqueta Pujal, 10|+34934511878|http://www.julia-automobile.com/|4.8|163|41.4640443|2.2711497|2823840855893748410
+Somiapampes|Tapas bar|Rambla Turó, 13, local 21|+34654779567||4.5|154|41.4688528|2.2813609|16206067258824413686
+LA 29 by Noé Puigpey|Hair salon|Carrer Riera de Sant Jordi, 13|+34934691654|http://www.la29.com/|4.8|133|41.463223|2.2712812|14871585370744631056
+Fisio Salut Montgat|Physical therapist|Carrer Riera de Sant Jordi, 33|+34934692917|https://www.fisiosalutmontgat.cat/|4.9|120|41.4637185|2.2708288|2809244429818934397
+GatBar|Vegan restaurant|Plaça Antoni Gaudí, 8|+34633289756||4.8|119|41.47032|2.2781561|2834014675630173333
