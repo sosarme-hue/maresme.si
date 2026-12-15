@@ -1,0 +1,87 @@
+{
+ "slug": "sant-andreu-de-llavaneres",
+ "name": "Sant Andreu de Llavaneres",
+ "hero": "Port balis-4-2014.JPG",
+ "intro": {
+  "es": "Entre el mar y el Montalt: Port Balís, el campo de golf más antiguo del Maresme, casas de veraneo y un casco antiguo tranquilo.",
+  "ca": "Entre el mar i el Montalt: Port Balís, el camp de golf més antic del Maresme, cases d'estiueig i un nucli antic tranquil.",
+  "en": "Between the sea and Montalt: Port Balís marina, the Maresme's oldest golf course, summer villas and a quiet old centre."
+ },
+ "hist": {
+  "es": "El testimonio más antiguo es un asentamiento neolítico entre grandes rocas en los Rocs de Sant Magí, en la sierra de Montalt. En época romana la llanura se cultivaba desde villas como la de Cal Sanç, con viña, olivo y cereal. Llavaneres aparece en documentos de finales del siglo X, dentro de los dominios del castillo de Mata; en 1480 Fernando el Católico incorporó el territorio de Mataró a la Corona y a mediados del siglo XVI logró su independencia municipal. Durante siglos fue un conjunto de masías dispersas con la iglesia sobre un cerro; el núcleo actual se formó desde el siglo XVII junto a la riera, y desde el siglo XIX llegaron los veraneantes barceloneses.",
+  "ca": "El testimoni més antic és un assentament neolític entre grans roques als Rocs de Sant Magí, a la serra de Montalt. En època romana la plana es conreava des de vil·les com la de Cal Sanç, amb vinya, olivera i cereal. Llavaneres apareix en documents de finals del segle X, dins els dominis del castell de Mata; el 1480 Ferran el Catòlic va incorporar el territori de Mataró a la Corona i a mitjan segle XVI va obtenir la independència municipal. Durant segles va ser un conjunt de masies disperses amb l'església dalt d'un turó; el nucli actual es va formar des del segle XVII vora la riera, i des del segle XIX hi van arribar els estiuejants barcelonins.",
+  "en": "The oldest trace is a Neolithic settlement among great boulders at Rocs de Sant Magí, in the Montalt hills. In Roman times the plain was farmed from villas such as Cal Sanç, growing vines, olives and cereals. Llavaneres appears in documents from the late 10th century, within the lands of Mata castle; in 1480 Ferdinand the Catholic brought the Mataró area under the Crown, and in the mid-16th century it became an independent municipality. For centuries it was a scatter of farmhouses with the church on a hill; today's centre grew from the 17th century by the stream, and from the 19th century Barcelona families came to summer here."
+ },
+ "sights": [
+  {
+   "key": "esglesia",
+   "img": "026 Església de Sant Andreu (Sant Andreu de Llavaneres).JPG",
+   "name": {
+    "es": "Iglesia de Sant Andreu",
+    "ca": "Església de Sant Andreu",
+    "en": "Church of Sant Andreu"
+   },
+   "d": {
+    "es": "La parroquia del núcleo antiguo, junto a la riera.",
+    "ca": "La parròquia del nucli antic, vora la riera.",
+    "en": "The parish church of the old centre, by the stream."
+   }
+  },
+  {
+   "key": "morell",
+   "img": "006 Església de Sant Pere del Morell (Sant Andreu de Llavaneres).JPG",
+   "name": {
+    "es": "Sant Pere del Morell",
+    "ca": "Sant Pere del Morell",
+    "en": "Sant Pere del Morell"
+   },
+   "d": {
+    "es": "Pequeña iglesia rural entre bosques y masías.",
+    "ca": "Petita església rural entre boscos i masies.",
+    "en": "A small rural church among woods and farmhouses."
+   }
+  },
+  {
+   "key": "torregran",
+   "img": "167 La Torre Gran, av. Catalunya 63 (Sant Andreu de Llavaneres).JPG",
+   "name": {
+    "es": "La Torre Gran",
+    "ca": "La Torre Gran",
+    "en": "La Torre Gran"
+   },
+   "d": {
+    "es": "Una de las grandes torres de veraneo de finales del siglo XIX.",
+    "ca": "Una de les grans torres d'estiueig de finals del segle XIX.",
+    "en": "One of the large late-19th-century summer villas."
+   }
+  },
+  {
+   "key": "montalt",
+   "img": "Montalt - P1110065.jpg",
+   "name": {
+    "es": "Montalt",
+    "ca": "Montalt",
+    "en": "Montalt"
+   },
+   "d": {
+    "es": "La montaña del pueblo, con senderos y vistas sobre toda la costa.",
+    "ca": "La muntanya del poble, amb senders i vistes sobre tota la costa.",
+    "en": "The village's mountain, with paths and views along the whole coast."
+   }
+  }
+ ],
+ "rest": [
+  "Can Perich|Restaurant|Carrer Munt, 59, Sant Andreu de Llavaneres|+34937929793|https://www.canperich.com/|4.5|719",
+  "L'Ibèric del Mar|Seafood restaurant|Port Balís, 6, Sant Andreu de Llavaneres|+34937910514|https://ibericdelmar.es/|4.5|502",
+  "Pins Mar|Mediterranean restaurant|Passeig Marítim, 86, Sant Andreu de Llavaneres|+34937926902|http://restaurantpinsmar.com/|4.4|2995",
+  "La Cuina del Pou|Mediterranean restaurant|Av. de Sant Andreu, 43, Sant Andreu de Llavaneres|+34619825372|http://lacuinadelpou.com/|4.4|954",
+  "Can Jaume|Mediterranean restaurant|Port Balís, Sant Andreu de Llavaneres|+34937926960|http://www.canjaume.cat/|4.3|1335",
+  "Al Duomo|Restaurant|Av. de Catalunya, 45, Sant Andreu de Llavaneres|+34608686707||4.6|421"
+ ],
+ "hotel": [
+  "Hostal Santa Gemma|Hotel|N-II, km 652, Sant Andreu de Llavaneres|+34689536360|http://www.hostalsantagemma.es/|4.4|407"
+ ],
+ "biz": [
+  "Club de Golf Llavaneras|Sports club|Camí del Golf, 49, Sant Andreu de Llavaneres|+34937926050|https://golfllavaneras.com/|4.3|563"
+ ]
+}

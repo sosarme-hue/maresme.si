@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Port balis-4-2014.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_balis-4-2014.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "esglesia": {
+  "file": "026 Església de Sant Andreu (Sant Andreu de Llavaneres).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:026_Esgl%C3%A9sia_de_Sant_Andreu_(Sant_Andreu_de_Llavaneres).JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "morell": {
+  "file": "006 Església de Sant Pere del Morell (Sant Andreu de Llavaneres).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:006_Esgl%C3%A9sia_de_Sant_Pere_del_Morell_(Sant_Andreu_de_Llavaneres).JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "torregran": {
+  "file": "167 La Torre Gran, av. Catalunya 63 (Sant Andreu de Llavaneres).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:167_La_Torre_Gran,_av._Catalunya_63_(Sant_Andreu_de_Llavaneres).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enric"
+ },
+ "montalt": {
+  "file": "Montalt - P1110065.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Montalt_-_P1110065.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ }
+}
