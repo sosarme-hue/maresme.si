@@ -58,6 +58,7 @@ $('#list').innerHTML=a.map(x=>'<button class="town" onclick="show('+data.indexOf
 }
 function resetSearch(){q.value='';f=0;render()}
 function show(i){
+if(self.PAGES&&PAGES[data[i][0]]){location.href='/'+PAGES[data[i][0]]+'/?lang='+['es','ca','en'][l];return}
 let x=data[i],n=x[0],links=[...(self.PAGES&&PAGES[n]?[[t('Guía completa|Guia completa|Full guide'),'/'+PAGES[n]+'/?lang='+['es','ca','en'][l]]]:[]),[t('Ver en el mapa|Veure al mapa|View map'),map(spot(x)+', '+n)],[t('Cómo llegar|Com arribar-hi|Directions'),'https://www.google.com/maps/dir/?api=1&destination='+enc(n+', Barcelona, Catalunya')],[t('Dónde comer|On menjar|Restaurants'),map('restaurants '+n)],[t('Dónde dormir|On dormir|Hotels'),map('hotels '+n)],['Idescat','https://www.idescat.cat/emex/?id='+x[1]]]
 $('#detail').innerHTML='<div class="tag">'+t(x[2]?'Costa|Costa|Coast':'Interior|Interior|Inland')+'</div><h2>'+n+'</h2><p>'+t('Visita sugerida|Visita suggerida|Suggested stop')+' · <b>'+spot(x)+'</b></p>'+links.map(([s,u],j)=>'<a target="_blank" rel="noopener" class="'+(j?'':'pill')+'" href="'+u+'">'+s+' →</a>').join('')
 dialog.showModal()
