@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Barcelona coastal aerial centered at Port de Masnou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barcelona_coastal_aerial_centered_at_Port_de_Masnou.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Joe Mabel"
+ },
+ "port": {
+  "file": "Vista del port del Masnou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_del_port_del_Masnou.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "nautica": {
+  "file": "Museu Nàutica Masnou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museu_N%C3%A0utica_Masnou.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Raquel Piernas, Museu de Nàutica del Masnou"
+ },
+ "marques": {
+  "file": "Casamarques1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casamarques1.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Cervoldenlloc"
+ },
+ "mines": {
+  "file": "Mina d'aigua Murot-Patrana - El Masnou - 20221009 113309.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mina_d%27aigua_Murot-Patrana_-_El_Masnou_-_20221009_113309.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "cusi": {
+  "file": "Museu Cusí de Farmàcia - interior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museu_Cus%C3%AD_de_Farm%C3%A0cia_-_interior.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Carlos Pino Andújar"
+ }
+}
