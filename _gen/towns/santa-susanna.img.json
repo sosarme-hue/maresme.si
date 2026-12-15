@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Playa al amanecer en Santa Susana - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Playa_al_amanecer_en_Santa_Susana_-_panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "r_santos"
+ },
+ "esglesia": {
+  "file": "Santa-Susanna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santa-Susanna.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Araceli Merino"
+ },
+ "rates": {
+  "file": "Torre Can Ratés vista.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_Can_Rat%C3%A9s_vista.jpg",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Carlos Pino Andújar"
+ },
+ "torremar": {
+  "file": "Torre del Mar Santa Susanna.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_del_Mar_Santa_Susanna.jpg",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Carlos Pino Andújar"
+ },
+ "xirau": {
+  "file": "Torre Xirau 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_Xirau_2.jpg",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Carlos Pino Andújar"
+ },
+ "capella": {
+  "file": "Capella de Santa Susanna Façana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Capella_de_Santa_Susanna_Fa%C3%A7ana.jpg",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Carlos Pino Andújar"
+ }
+}

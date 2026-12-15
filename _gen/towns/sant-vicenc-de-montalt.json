@@ -1,0 +1,27 @@
+{
+"slug":"sant-vicenc-de-montalt","name":"Sant Vicenç de Montalt",
+"hero":"Sant Vicenç de Montalt - P1110069.jpg",
+"intro":{"es":"Pueblo tranquilo entre la montaña del Montalt y el mar: casco antiguo de calles empinadas, paseo marítimo y masías convertidas en hoteles con encanto.","ca":"Poble tranquil entre la muntanya del Montalt i el mar: nucli antic de carrers costeruts, passeig marítim i masies convertides en hotels amb encant.","en":"A quiet village between Montalt mountain and the sea: a hilly old centre, a seafront promenade and farmhouses turned into charming hotels."},
+"hist":{"es":"La parroquia de Sant Vicenç ya era autónoma antes de 1174, y en 1230 el noble barcelonés Pere Gruny levantó una capilla a la Virgen y un hospital de peregrinos en el lugar de Starach. Formó parte, con Mataró y Sant Andreu, de los dominios del castillo de Mata, y a mediados del siglo XVI obtuvo su propio municipio. Se llamó Sant Vicenç de Llavaneres hasta que en 1935 la Generalitat aprobó el nombre actual, por el Montalt, uno de los tres cerros que cierran el término. Desde el siglo XIX fue lugar de veraneo, con villas junto al mar.","ca":"La parròquia de Sant Vicenç ja era autònoma abans del 1174, i el 1230 el noble barceloní Pere Gruny va aixecar una capella a la Mare de Déu i un hospital de pelegrins al lloc de Starach. Va formar part, amb Mataró i Sant Andreu, dels dominis del castell de Mata, i a mitjan segle XVI va obtenir municipi propi. Es va dir Sant Vicenç de Llavaneres fins que el 1935 la Generalitat va aprovar el nom actual, pel Montalt, un dels tres turons que tanquen el terme. Des del segle XIX va ser lloc d'estiueig, amb torres vora el mar.","en":"The parish of Sant Vicenç was already independent before 1174, and in 1230 the Barcelona nobleman Pere Gruny built a chapel to the Virgin and a pilgrims' hospital at Starach. With Mataró and Sant Andreu it belonged to the lands of Mata castle, and in the mid-16th century it became a municipality. It was called Sant Vicenç de Llavaneres until 1935, when the Catalan government approved today's name, after Montalt, one of the three hills that enclose it. From the 19th century it was a summer retreat, with villas by the sea."},
+"sights":[
+{"key":"esglesia","img":"Catalonia-SantVicençDeMontal Parroquia.JPG","name":{"es":"Iglesia de Sant Vicenç","ca":"Església de Sant Vicenç","en":"Church of Sant Vicenç"},"d":{"es":"La parroquia, en lo alto del casco antiguo.","ca":"La parròquia, dalt del nucli antic.","en":"The parish church, at the top of the old centre."}},
+{"key":"carrer","img":"Carrer de l'Església (Sant Vicenç de Montalt).jpg","name":{"es":"Calle de l'Església","ca":"Carrer de l'Església","en":"Carrer de l'Església"},"d":{"es":"Calle del casco antiguo con casas tradicionales catalogadas.","ca":"Carrer del nucli antic amb cases tradicionals catalogades.","en":"An old-town street of listed traditional houses."}},
+{"key":"pont","img":"Pont de la riera (Sant Vicenç de Montalt).jpg","name":{"es":"Puente de la riera","ca":"Pont de la riera","en":"Stream bridge"},"d":{"es":"Antiguo puente de piedra sobre la riera.","ca":"Antic pont de pedra sobre la riera.","en":"An old stone bridge over the stream."}},
+{"key":"platja","img":"Platja de Sant Vicenç.jpg","name":{"es":"Playa de Sant Vicenç","ca":"Platja de Sant Vicenç","en":"Sant Vicenç beach"},"d":{"es":"Playa tranquila con paseo marítimo y villas de veraneo.","ca":"Platja tranquil·la amb passeig marítim i torres d'estiueig.","en":"A quiet beach with a promenade and summer villas."}}
+],
+"rest":[
+"Turó del Sol|Mediterranean restaurant|Ctra. de Sant Vicenç, km 0,7, Sant Vicenç de Montalt|+34937911274|http://www.turodelsol.com/|4.6|1835",
+"Racó 19|Restaurant|Carrer Vinyes d'en Mandri, 82, Sant Vicenç de Montalt|+34937914937|https://raco19.com/|4.4|862",
+"El Jardí del Vellard|Mediterranean restaurant|Carrer Riera de Torrentbó, 1, Sant Vicenç de Montalt|+34937910003|http://www.eljardidelvellard.com/|4.4|609",
+"La Terraza de Don Julio|Bar & grill|Carrer de la Costa Brava, 1, Sant Vicenç de Montalt|+34664106412|http://www.laterrazadedonjulio.com/|4.4|641",
+"Guingueta Acamar|Restaurant|Passeig del Marquès de Casa Riera, 23, Sant Vicenç de Montalt|+34663397060||4.5|204"
+],
+"hotel":[
+"Can Mora de Dalt|Hotel|Raval de Font Mitjana, 3, Sant Vicenç de Montalt|+34937910570|http://www.canmoradedalt.com/|4.6|250",
+"Montaltmar|Hotel|Av. de Montaltmar, 1, Sant Vicenç de Montalt|+34937911017|https://montaltmar.com/es/|4.5|198",
+"AB Boutique Hotel|Hotel|Passeig del Marquès de Casa Riera, 7, Sant Vicenç de Montalt|+34930330888|https://www.abboutiquehotel.com/|4.3|198"
+],
+"biz":[
+"Pastisseria del Montalt|Bakery|Plaça del Poble, 4, Sant Vicenç de Montalt|+34671471482||4.3|159"
+]
+}
