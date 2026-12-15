@@ -1,0 +1,96 @@
+{
+ "slug": "argentona",
+ "name": "Argentona",
+ "hero": "Argentona (El Maresme, Catalunya)-1.jpg",
+ "intro": {
+  "es": "Villa del botijo, con modernismo de Puig i Cadafalch, fuentes y caminos hacia el castillo de Burriac.",
+  "ca": "Vila del càntir, amb modernisme de Puig i Cadafalch, fonts i camins cap al castell de Burriac.",
+  "en": "Home of the càntir water jug, with Puig i Cadafalch's Modernisme, springs and trails up to Burriac Castle."
+ },
+ "hist": {
+  "es": "La necrópolis de Ca l'Estrada demuestra que aquí ya vivía gente en la edad del bronce, y hay una treintena de yacimientos romanos. La primera cita escrita es de 873. En la Edad Media dependía del castillo de Sant Vicenç (Burriac) y fue villa real entre 1419 y 1480. En 1840 cedió su franja de costa a Mataró. A finales del siglo XIX se llenó de casas de veraneo de la burguesía barcelonesa, varias firmadas por Josep Puig i Cadafalch.",
+  "ca": "La necròpolis de Ca l'Estrada demostra que aquí ja hi vivia gent a l'edat del bronze, i hi ha una trentena de jaciments romans. La primera cita escrita és del 873. A l'edat mitjana depenia del castell de Sant Vicenç (Burriac) i va ser vila reial entre el 1419 i el 1480. El 1840 va cedir la franja de costa a Mataró. A finals del segle XIX es va omplir de cases d'estiueig de la burgesia barcelonina, diverses signades per Josep Puig i Cadafalch.",
+  "en": "The Ca l'Estrada burial site shows people lived here in the Bronze Age, and there are some thirty Roman sites. The first written record dates from 873. In the Middle Ages it depended on the castle of Sant Vicenç (Burriac), and it was a royal town from 1419 to 1480. In 1840 it gave its strip of coast to Mataró. In the late 19th century it filled with summer houses for Barcelona's bourgeoisie, several designed by Josep Puig i Cadafalch."
+ },
+ "sights": [
+  {
+   "key": "santjulia",
+   "img": "Església parroquial d'Argentona 2.JPG",
+   "name": {
+    "es": "Iglesia de Sant Julià",
+    "ca": "Església de Sant Julià",
+    "en": "Sant Julià Church"
+   },
+   "d": {
+    "es": "Gótico tardío del siglo XVI con un gran rosetón y una capilla modernista de Puig i Cadafalch (1897).",
+    "ca": "Gòtic tardà del segle XVI amb una gran rosassa i una capella modernista de Puig i Cadafalch (1897).",
+    "en": "Late Gothic, 16th century, with a large rose window and a Modernista chapel by Puig i Cadafalch (1897)."
+   }
+  },
+  {
+   "key": "cantir",
+   "img": "Museu del Càntir Argentona Catalunya.JPG",
+   "name": {
+    "es": "Museo del Càntir",
+    "ca": "Museu del Càntir",
+    "en": "Càntir Museum"
+   },
+   "d": {
+    "es": "Cerámica para el agua desde la edad del bronce hasta cuatro piezas de Picasso.",
+    "ca": "Ceràmica per a l'aigua des de l'edat del bronze fins a quatre peces de Picasso.",
+    "en": "Pottery for water from the Bronze Age to four pieces by Picasso."
+   }
+  },
+  {
+   "key": "puigcadafalch",
+   "img": "049 Can Puig i Cadafalch, c. Dolors Monserdà - pl. de Vendre (Argentona).jpg",
+   "name": {
+    "es": "Casa Puig i Cadafalch",
+    "ca": "Casa Puig i Cadafalch",
+    "en": "Casa Puig i Cadafalch"
+   },
+   "d": {
+    "es": "Casa de veraneo modernista que el arquitecto se proyectó para sí mismo.",
+    "ca": "Casa d'estiueig modernista que l'arquitecte es va projectar per a ell mateix.",
+    "en": "Modernista summer house the architect designed for himself."
+   }
+  },
+  {
+   "key": "fontpicant",
+   "img": "348 Font Picant (Argentona).jpg",
+   "name": {
+    "es": "Font Picant",
+    "ca": "Font Picant",
+    "en": "Font Picant spring"
+   },
+   "d": {
+    "es": "Fuente de agua con gas natural en un parque arbolado, punto de partida hacia Burriac.",
+    "ca": "Font d'aigua amb gas natural en un parc arbrat, punt de sortida cap a Burriac.",
+    "en": "Naturally sparkling spring in a wooded park, a starting point for the walk up to Burriac."
+   }
+  }
+ ],
+ "rest": [
+  "Restaurant Atahualpa|Argentinian restaurant|Carretera de Vilassar, 16, Argentona|+34930384836|https://qgomez.wixsite.com/atahualpa|4.7|934",
+  "Restaurant Taula Nostra|Catalonian restaurant|Carrer Gran, 64, Argentona|+34934307190||4.9|297",
+  "La Nova Fonda|Catalonian restaurant|Carrer Gran, 28, Argentona|+34937074078|http://www.lanovafonda.cat/|4.4|725",
+  "El Racó d'en Binu|Fine dining restaurant|Av. de Puig i Cadafalch, 14, Argentona|+34937970101|http://elracodenbinu.cat/|4.5|332",
+  "El Celler d'Argentona|Catalonian restaurant|Carrer Bernat de Riudemeia, 6, Argentona|+34937970269|http://www.cellerargentona.com/|4.3|704",
+  "Can Cachi|Hamburger restaurant|Carrer Gran, 16, Argentona|+34686955767|https://cancachi.wordpress.com/|4.6|506",
+  "Beerburg Factory|Hamburger restaurant|Carrer Dr. Samsó, 44, Argentona|+34936387464|https://beerburgfactory.eatbu.com/?lang=es|4.4|1332",
+  "Garden Casino Argentona|Pizza restaurant|Plaça Ballot, 13, Argentona|+34935952130|https://www.gardenpizza.cat/|4.4|257",
+  "Masia Quatre Rellotges|Catalonian restaurant|BV-5106 / C-1415c, Argentona|+34630715947||4.3|302",
+  "Bar Avenida|Tapas bar|Av. de Puig i Cadafalch, 44, Argentona|+34931265692|https://www.facebook.com/bar.avenida/|4.3|492"
+ ],
+ "hotel": [
+  "Espai Kybalion|Country house|Carrer 18, 19, Argentona|+34690210059|https://www.espaciokybalion.com/|4.8|236"
+ ],
+ "biz": [
+  "Can Valls|Butcher shop|Carrer Gran, 39, Argentona|+34937970207|http://www.canvallsargentona.com/|4.9|1415",
+  "Museu del Càntir|Museum|Plaça de l'Església, 9, Argentona|+34937972152||4.5|471",
+  "Forn de pa Can Moré|Bakery|Carrer Gran, 40, Argentona|+34937970275|http://www.forncanmore.com/|4.3|416",
+  "La Sala|Theatre|Plaça Nova, 14, Argentona|+34937974900|https://argentona.cat/lasala|4.4|382",
+  "Casino d'Argentona|Social club|Plaça Ballot, 13, Argentona|+34937971206|https://www.casinoargentona.com/|4.3|336",
+  "Mas Cabanyes|Wedding venue|Veïnat de la Pujada, 12, Argentona||http://www.mascabanyes.com/|4.6|293"
+ ]
+}

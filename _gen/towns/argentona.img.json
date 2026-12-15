@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Argentona (El Maresme, Catalunya)-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Argentona_(El_Maresme,_Catalunya)-1.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "1997"
+ },
+ "santjulia": {
+  "file": "Església parroquial d'Argentona 2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_d%27Argentona_2.JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Josep Maria Viñolas Esteva"
+ },
+ "cantir": {
+  "file": "Museu del Càntir Argentona Catalunya.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Museu_del_C%C3%A0ntir_Argentona_Catalunya.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "No machine-readable author provided. 1997 assumed (based on copyright claims)."
+ },
+ "puigcadafalch": {
+  "file": "049 Can Puig i Cadafalch, c. Dolors Monserdà - pl. de Vendre (Argentona).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:049_Can_Puig_i_Cadafalch,_c._Dolors_Monserd%C3%A0_-_pl._de_Vendre_(Argentona).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "fontpicant": {
+  "file": "348 Font Picant (Argentona).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:348_Font_Picant_(Argentona).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ }
+}
