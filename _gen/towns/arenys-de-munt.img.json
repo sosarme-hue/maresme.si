@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Panoramica-2013 (7).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramica-2013_(7).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "santmarti": {
+  "file": "Catalonia ArenysDeMunt ParròquiaDeSantMartí 1841.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_ArenysDeMunt_Parr%C3%B2quiaDeSantMart%C3%AD_1841.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
+ },
+ "canjalpi": {
+  "file": "Catalonia ArenysDeMunt CanJalpi 1818.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_ArenysDeMunt_CanJalpi_1818.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Friviere"
+ },
+ "riera": {
+  "file": "Riera d'Arenys.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riera_d%27Arenys.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Mgclape"
+ },
+ "torrentbo": {
+  "file": "Parroquia Santa Cecilia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parroquia_Santa_Cecilia.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Cabirol"
+ }
+}

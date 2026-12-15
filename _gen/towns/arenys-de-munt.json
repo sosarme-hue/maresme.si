@@ -1,0 +1,101 @@
+{
+ "slug": "arenys-de-munt",
+ "name": "Arenys de Munt",
+ "hero": "Panoramica-2013 (7).JPG",
+ "intro": {
+  "es": "Pueblo de interior junto a la riera, rodeado de huertos de fresas y cerezos, a las puertas del Montnegre.",
+  "ca": "Poble d'interior al costat de la riera, envoltat d'horts de maduixes i cirerers, a les portes del Montnegre.",
+  "en": "Inland village along the riera, surrounded by strawberry fields and cherry orchards, at the gateway to the Montnegre hills."
+ },
+ "hist": {
+  "es": "La parroquia de Sant Martí d'Arenys aparece citada ya en el año 878, y el nombre Arenys, por los arenales de la riera, en 998. Su campanario se levantó entre 1514 y 1518. En 1599 el barrio marinero se separó y nació Arenys de Mar. El pueblo tuvo un papel destacado en la Guerra del Francés. Durante siglos vivió del campo, con la fresa, los cerezos y la viña, y en 2009 fue noticia en todo el mundo por celebrar la primera consulta sobre la independencia de Cataluña.",
+  "ca": "La parròquia de Sant Martí d'Arenys ja apareix citada l'any 878, i el nom Arenys, pels sorrals de la riera, el 998. El campanar es va aixecar entre el 1514 i el 1518. El 1599 el barri mariner es va separar i va néixer Arenys de Mar. El poble va tenir un paper destacat a la Guerra del Francès. Durant segles va viure del camp, amb la maduixa, els cirerers i la vinya, i el 2009 va ser notícia arreu del món per fer la primera consulta sobre la independència de Catalunya.",
+  "en": "The parish of Sant Martí d'Arenys is recorded as early as 878, and the name Arenys, after the sandbanks of the riera, in 998. Its bell tower was built between 1514 and 1518. In 1599 the seaside quarter split off to become Arenys de Mar. The village played a notable part in the Peninsular War. For centuries it lived from farming, with strawberries, cherries and vines, and in 2009 it made world news by holding the first vote on Catalan independence."
+ },
+ "sights": [
+  {
+   "key": "santmarti",
+   "img": "Catalonia ArenysDeMunt ParròquiaDeSantMartí 1841.jpg",
+   "name": {
+    "es": "Iglesia de Sant Martí",
+    "ca": "Església de Sant Martí",
+    "en": "Sant Martí Church"
+   },
+   "d": {
+    "es": "Parroquia del siglo XVI con campanario de 1518, en la plaza de l'Església.",
+    "ca": "Parròquia del segle XVI amb campanar del 1518, a la plaça de l'Església.",
+    "en": "16th-century parish church with a bell tower from 1518, on Plaça de l'Església."
+   }
+  },
+  {
+   "key": "canjalpi",
+   "img": "Catalonia ArenysDeMunt CanJalpi 1818.jpg",
+   "name": {
+    "es": "Can Jalpí y su parque",
+    "ca": "Can Jalpí i el seu parc",
+    "en": "Can Jalpí and its park"
+   },
+   "d": {
+    "es": "Casa señorial de los Jalpí, con un gran parque público, lago y un faro decorativo.",
+    "ca": "Casa senyorial dels Jalpí, amb un gran parc públic, llac i un far decoratiu.",
+    "en": "Manor house of the Jalpí family, with a large public park, lake and an ornamental lighthouse."
+   }
+  },
+  {
+   "key": "riera",
+   "img": "Riera d'Arenys.jpg",
+   "name": {
+    "es": "La riera d'Arenys",
+    "ca": "La riera d'Arenys",
+    "en": "The Arenys riera"
+   },
+   "d": {
+    "es": "El cauce que da nombre al pueblo y lo une con Arenys de Mar; hoy, rambla y paseo.",
+    "ca": "La llera que dona nom al poble i l'uneix amb Arenys de Mar; avui, rambla i passeig.",
+    "en": "The stream bed that gives the village its name and links it to Arenys de Mar; today a promenade."
+   }
+  },
+  {
+   "key": "torrentbo",
+   "img": "Parroquia Santa Cecilia.jpg",
+   "name": {
+    "es": "Santa Cecília de Torrentbò",
+    "ca": "Santa Cecília de Torrentbò",
+    "en": "Santa Cecília de Torrentbò"
+   },
+   "d": {
+    "es": "Pequeña iglesia del barrio rural de Torrentbò, entre masías y bosque.",
+    "ca": "Petita església del veïnat rural de Torrentbò, entre masies i bosc.",
+    "en": "Small church in the rural hamlet of Torrentbò, among farmhouses and woods."
+   }
+  }
+ ],
+ "rest": [
+  "Restaurant L'Era|Mediterranean restaurant|Carrer Torrent d'en Puig, 11, Arenys de Munt|+34661878384|http://www.lerarestaurant.com/|4.4|2675",
+  "Restaurant Collsacreu|Catalonian restaurant|Urbanització Collsacreu, 158, Arenys de Munt|+34937938499|https://www.collsacreu.com/|4.4|1520",
+  "Ca la Pepa Fornera|Restaurant|Rambla Sant Martí, 10, Arenys de Munt|+34937951619||4.5|1161",
+  "El Caliu|Restaurant|Rambla Francesc Macià, 54, Arenys de Munt|+34936387635|http://www.facebook.com/El-Caliu-1504653939832160|4.5|624",
+  "Subirans|Mediterranean restaurant|Barri Sobirans, 1, Arenys de Munt|+34937951290|http://www.restaurantsubirans.com/|4.4|560",
+  "Nigirú|Japanese restaurant|Ctra. Lourdes, 23, Arenys de Munt|+34691977583|https://www.nigiruadm.com/ca/|4.8|262",
+  "Restaurant Fogons|Catalonian restaurant|Rambla Francesc Macià, 34, Arenys de Munt|+34932807156|http://restaurantfogons.com/|4.5|228",
+  "Ziam Club|Bar & grill|Carrer Torrent d'en Puig, 21, Arenys de Munt|+34937950672||4.4|603",
+  "Bar El Centre|Bar|Rambla Francesc Macià, 57, Arenys de Munt|+34937951659||4.3|628",
+  "Peps de la Plaça|Tapas bar|Plaça de l'Església, 3, Arenys de Munt|+34937931864||4.3|260"
+ ],
+ "hotel": [
+  "Masia Can Colomer|Country house|Ctra. Lourdes, s/n, Arenys de Munt|+34626515416|http://masiacancolomer.com/|4.6|165"
+ ],
+ "near_town": "Arenys de Mar",
+ "near": [
+  "Hotel & Spa Sa Voga|Hotel|Rial de sa Clavella, 12, Arenys de Mar|+34937959293|http://www.savoga.cat/|4.8|404",
+  "Vila Arenys Hotel|Hotel|Riera del Bisbe Pol, 89, Arenys de Mar|+34937958886|https://www.hotelvilaarenys.com/|4.5|806"
+ ],
+ "biz": [
+  "Món La Cata|Wine store|Passatge Can Jalpí, s/n, Arenys de Munt|+34937937509|http://www.monlacata.es/|4.5|881",
+  "Golem Arenys|Climbing gym|Carrer de Can Victoriano, 8, Arenys de Munt|+34931469565|https://salagolem.com/|4.7|512",
+  "Can Nan|Amusement park|Rial d'en Terra, s/n, Arenys de Munt|+34607924169|https://cannan.cat/|4.7|281",
+  "Forn de pa Can Puig|Bakery|Rambla Sant Martí, 39, Arenys de Munt|+34937938455|http://www.forndepacanpuig.com/|4.6|351",
+  "El Rostidor|Takeaway|Rambla Sant Martí, 46, Arenys de Munt|+34937937107|https://www.elrostidor.com/|4.8|253",
+  "Munt Bikes Arenys|Bicycle store|Rambla Riera i Penya, 22, Arenys de Munt|+34937939135|http://www.muntbikes.com/|4.6|234"
+ ]
+}
