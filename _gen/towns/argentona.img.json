@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:348_Font_Picant_(Argentona).jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Enric"
+ },
+ "gaillard": {
+  "file": "207 Can Gaillard, av. Catalunya 8 (Argentona).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:207_Can_Gaillard,_av._Catalunya_8_(Argentona).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "ferraters": {
+  "file": "334 Can Ferraters (Argentona).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:334_Can_Ferraters_(Argentona).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "pedra": {
+  "file": "PedraGravadaTuroCastellans1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PedraGravadaTuroCastellans1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
+ },
+ "dori": {
+  "file": "TurodenDori.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TurodenDori.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
  }
 }

@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Escoles_Fabra_(Alella).jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Carlos Pino Andújar"
+ },
+ "vinyes": {
+  "file": "Vinyes d'Alella.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vinyes_d%27Alella.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "caldero": {
+  "file": "Can Calderó (Alella) - 6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Calder%C3%B3_(Alella)_-_6.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "MARIA ROSA FERRE ✿"
+ },
+ "cortes": {
+  "file": "129 Can Cortès (Alella), des del camí del Greny.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:129_Can_Cort%C3%A8s_(Alella),_des_del_cam%C3%AD_del_Greny.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "galzeran": {
+  "file": "Turó d'en Galzeran.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_d%27en_Galzeran.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
  }
 }

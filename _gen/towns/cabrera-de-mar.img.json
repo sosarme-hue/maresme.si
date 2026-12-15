@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Cova_de_les_Encantades.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Quico Iglesias"
+ },
+ "montcabrer": {
+  "file": "104 El Montcabrer, vist des de Vilassar de Mar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:104_El_Montcabrer,_vist_des_de_Vilassar_de_Mar.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "trescercles": {
+  "file": "Cova dels Tres Cercles.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cova_dels_Tres_Cercles.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Quico Iglesias"
+ },
+ "dalmases": {
+  "file": "Can Dalmases (Cabrera de Mar).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Dalmases_(Cabrera_de_Mar).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "agell": {
+  "file": "16 Can Moreu (Santa Elena d'Agell, Cabrera de Mar).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:16_Can_Moreu_(Santa_Elena_d%27Agell,_Cabrera_de_Mar).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
  }
 }

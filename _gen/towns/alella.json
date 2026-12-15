@@ -69,6 +69,62 @@
     "ca": "Edifici escolar del 1934, aixecat amb el suport del marquès d'Alella, Ferran Fabra i Puig.",
     "en": "School building from 1934, built with the support of the Marquis of Alella, Ferran Fabra i Puig."
    }
+  },
+  {
+   "key": "vinyes",
+   "img": "Vinyes d'Alella.jpg",
+   "name": {
+    "es": "Viñedos de la DO Alella",
+    "ca": "Vinyes de la DO Alella",
+    "en": "DO Alella vineyards"
+   },
+   "d": {
+    "es": "Las viñas de pansa blanca que dan nombre a una de las denominaciones de origen más pequeñas y antiguas de Cataluña.",
+    "ca": "Les vinyes de pansa blanca que donen nom a una de les denominacions d’origen més petites i antigues de Catalunya.",
+    "en": "Pansa blanca vineyards behind one of Catalonia’s smallest and oldest wine appellations."
+   }
+  },
+  {
+   "key": "caldero",
+   "img": "Can Calderó (Alella) - 6.jpg",
+   "name": {
+    "es": "Can Calderó",
+    "ca": "Can Calderó",
+    "en": "Can Calderó"
+   },
+   "d": {
+    "es": "Masía catalogada del patrimonio de Alella, rodeada de campos y viñas.",
+    "ca": "Masia catalogada del patrimoni d’Alella, envoltada de camps i vinyes.",
+    "en": "Listed farmhouse of Alella’s heritage, set among fields and vines."
+   }
+  },
+  {
+   "key": "cortes",
+   "img": "129 Can Cortès (Alella), des del camí del Greny.jpg",
+   "name": {
+    "es": "Can Cortès y el camí del Greny",
+    "ca": "Can Cortès i el camí del Greny",
+    "en": "Can Cortès and the Greny path"
+   },
+   "d": {
+    "es": "Paseo entre masías y viñedos por uno de los caminos rurales del municipio.",
+    "ca": "Passeig entre masies i vinyes per un dels camins rurals del municipi.",
+    "en": "A walk among farmhouses and vineyards along one of the town’s rural paths."
+   }
+  },
+  {
+   "key": "galzeran",
+   "img": "Turó d'en Galzeran.jpg",
+   "name": {
+    "es": "Turó d'en Galzeran",
+    "ca": "Turó d'en Galzeran",
+    "en": "Turó d'en Galzeran"
+   },
+   "d": {
+    "es": "Cima de la Serralada de Marina sobre Alella, con vistas al mar y al Vallès.",
+    "ca": "Cim de la Serralada de Marina sobre Alella, amb vistes al mar i al Vallès.",
+    "en": "Serralada de Marina summit above Alella, with views of the sea and the Vallès."
+   }
   }
  ],
  "rest": [

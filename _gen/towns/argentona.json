@@ -68,6 +68,62 @@
     "ca": "Font d'aigua amb gas natural en un parc arbrat, punt de sortida cap a Burriac.",
     "en": "Naturally sparkling spring in a wooded park, a starting point for the walk up to Burriac."
    }
+  },
+  {
+   "key": "gaillard",
+   "img": "207 Can Gaillard, av. Catalunya 8 (Argentona).jpg",
+   "name": {
+    "es": "Can Gaillard",
+    "ca": "Can Gaillard",
+    "en": "Can Gaillard"
+   },
+   "d": {
+    "es": "Casa de veraneo de principios del siglo XX, de cuando Argentona era destino de la burguesía barcelonesa.",
+    "ca": "Casa d’estiueig de principis del segle XX, de quan Argentona era destinació de la burgesia barcelonina.",
+    "en": "Early 20th-century summer villa, from when Argentona was a retreat for Barcelona’s middle class."
+   }
+  },
+  {
+   "key": "ferraters",
+   "img": "334 Can Ferraters (Argentona).jpg",
+   "name": {
+    "es": "Can Ferraters",
+    "ca": "Can Ferraters",
+    "en": "Can Ferraters"
+   },
+   "d": {
+    "es": "Masía catalogada del patrimonio de Argentona.",
+    "ca": "Masia catalogada del patrimoni d’Argentona.",
+    "en": "Listed farmhouse of Argentona’s heritage."
+   }
+  },
+  {
+   "key": "pedra",
+   "img": "PedraGravadaTuroCastellans1.jpg",
+   "name": {
+    "es": "Piedra grabada del Turó dels Castellans",
+    "ca": "Pedra gravada del Turó dels Castellans",
+    "en": "Turó dels Castellans engraved stone"
+   },
+   "d": {
+    "es": "Roca con grabados antiguos en las colinas del municipio.",
+    "ca": "Roca amb gravats antics als turons del municipi.",
+    "en": "Rock with ancient engravings in the town’s hills."
+   }
+  },
+  {
+   "key": "dori",
+   "img": "TurodenDori.jpg",
+   "name": {
+    "es": "Turó d'en Dori",
+    "ca": "Turó d'en Dori",
+    "en": "Turó d'en Dori"
+   },
+   "d": {
+    "es": "Cima de la Serralada de Marina con vistas al Maresme y al mar.",
+    "ca": "Cim de la Serralada de Marina amb vistes al Maresme i al mar.",
+    "en": "Serralada de Marina summit overlooking the Maresme and the sea."
+   }
   }
  ],
  "rest": [

@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Parroquia_Santa_Cecilia.jpg",
   "lic": "CC BY-SA 3.0",
   "artist": "Cabirol"
+ },
+ "bruixes": {
+  "file": "MenhirPlaBruixes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MenhirPlaBruixes.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Clemens Schmillen"
+ },
+ "arquer": {
+  "file": "Ca l'Arquer-Arenys de Munt (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ca_l%27Arquer-Arenys_de_Munt_(1).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "remei": {
+  "file": "Capella del remei-2014 (1).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Capella_del_remei-2014_(1).JPG",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Alberto-g-rovi"
+ },
+ "saladalt": {
+  "file": "Can Sala de Dalt-2016 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Sala_de_Dalt-2016_(1).jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
  }
 }

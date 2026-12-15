@@ -68,6 +68,62 @@
     "ca": "Petita església del veïnat rural de Torrentbò, entre masies i bosc.",
     "en": "Small church in the rural hamlet of Torrentbò, among farmhouses and woods."
    }
+  },
+  {
+   "key": "bruixes",
+   "img": "MenhirPlaBruixes.jpg",
+   "name": {
+    "es": "Menhir del Pla de les Bruixes",
+    "ca": "Menhir del Pla de les Bruixes",
+    "en": "Pla de les Bruixes menhir"
+   },
+   "d": {
+    "es": "Monumento megalítico en la montaña de Arenys, rodeado de leyendas de brujas.",
+    "ca": "Monument megalític a la muntanya d’Arenys, envoltat de llegendes de bruixes.",
+    "en": "Megalith in the Arenys hills, surrounded by witch legends."
+   }
+  },
+  {
+   "key": "arquer",
+   "img": "Ca l'Arquer-Arenys de Munt (1).jpg",
+   "name": {
+    "es": "Ca l'Arquer",
+    "ca": "Ca l'Arquer",
+    "en": "Ca l'Arquer"
+   },
+   "d": {
+    "es": "Casa histórica catalogada del núcleo de Arenys de Munt.",
+    "ca": "Casa històrica catalogada del nucli d’Arenys de Munt.",
+    "en": "Listed historic house in the centre of Arenys de Munt."
+   }
+  },
+  {
+   "key": "remei",
+   "img": "Capella del remei-2014 (1).JPG",
+   "name": {
+    "es": "Capilla del Remei",
+    "ca": "Capella del Remei",
+    "en": "Remei chapel"
+   },
+   "d": {
+    "es": "Pequeña capilla popular del municipio, punto de encuentro en fiestas.",
+    "ca": "Petita capella popular del municipi, punt de trobada en festes.",
+    "en": "Small local chapel, a gathering point during festivities."
+   }
+  },
+  {
+   "key": "saladalt",
+   "img": "Can Sala de Dalt-2016 (1).jpg",
+   "name": {
+    "es": "Can Sala de Dalt",
+    "ca": "Can Sala de Dalt",
+    "en": "Can Sala de Dalt"
+   },
+   "d": {
+    "es": "Masía catalogada que muestra el pasado agrícola del valle.",
+    "ca": "Masia catalogada que mostra el passat agrícola de la vall.",
+    "en": "Listed farmhouse showing the valley’s farming past."
+   }
   }
  ],
  "rest": [

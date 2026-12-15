@@ -1,36 +1,155 @@
-{"slug":"arenys-de-mar","name":"Arenys de Mar",
-"hero":"Arenys de Mar port.jpg",
-"intro":{"es":"Villa marinera con el principal puerto pesquero de la provincia de Barcelona, playas y un casco antiguo lleno de historia.","ca":"Vila marinera amb el principal port pesquer de la província de Barcelona, platges i un nucli antic ple d'història.","en":"Seafaring town with the main fishing port in the province of Barcelona, beaches and a historic old quarter."},
-"hist":{"es":"Hace mil años la zona era una bahía deshabitada por miedo a la piratería. Desde el siglo XIII, vecinos de Sant Martí d'Arenys (hoy Arenys de Munt) bajaron a la costa para pescar, construir barcas y comerciar por el Mediterráneo. El barrio marinero creció hasta convertirse en villa en 1599. En los siglos XVIII y XIX vivió su gran época marítima, con astilleros y una escuela de náutica. Hoy su puerto sigue siendo el motor de la economía local.","ca":"Fa mil anys la zona era una badia deshabitada per por a la pirateria. Des del segle XIII, veïns de Sant Martí d'Arenys (avui Arenys de Munt) van baixar a la costa per pescar, construir barques i comerciar pel Mediterrani. El barri mariner va créixer fins a esdevenir vila el 1599. Als segles XVIII i XIX va viure la seva gran època marítima, amb drassanes i una escola de nàutica. Avui el port continua sent el motor de l'economia local.","en":"A thousand years ago the area was an empty bay, avoided for fear of pirates. From the 13th century, people from Sant Martí d'Arenys (today Arenys de Munt) moved down to the shore to fish, build boats and trade across the Mediterranean. The seaside quarter grew into a town in 1599. Its great maritime age came in the 18th and 19th centuries, with shipyards and a nautical school. Today the port is still the heart of the local economy."},
-"sights":[
-{"key":"santamaria","img":"005 Església de Santa Maria (Arenys de Mar), pl. de l'Església - c. de l'Església.jpg","name":{"es":"Iglesia de Santa Maria","ca":"Església de Santa Maria","en":"Santa Maria Church"},"d":{"es":"Templo parroquial con un gran retablo barroco del escultor Pau Costa.","ca":"Temple parroquial amb un gran retaule barroc de l'escultor Pau Costa.","en":"Parish church with a large Baroque altarpiece by the sculptor Pau Costa."}},
-{"key":"cementiri","img":"Cementiri d'Arenys 2.jpg","name":{"es":"Cementerio de Sinera","ca":"Cementiri de Sinera","en":"Sinera Cemetery"},"d":{"es":"Cementerio marinero sobre la villa, inmortalizado por el poeta Salvador Espriu.","ca":"Cementiri mariner damunt la vila, immortalitzat pel poeta Salvador Espriu.","en":"Seaside cemetery above the town, immortalised by the poet Salvador Espriu."}},
-{"key":"xifre","img":"23 Edifici Xifré (Arenys de Mar), escalinata i jardins.jpg","name":{"es":"Edificio Xifré","ca":"Edifici Xifré","en":"Xifré Building"},"d":{"es":"Antiguo hospital promovido por el indiano Josep Xifré, con escalinata y jardines.","ca":"Antic hospital promogut per l'indià Josep Xifré, amb escalinata i jardins.","en":"Former hospital founded by the returning emigrant Josep Xifré, with grand steps and gardens."}},
-{"key":"cavaio","img":"Playa del Cavallò-2016.JPG","name":{"es":"Playa del Cavaió","ca":"Platja del Cavaió","en":"Cavaió Beach"},"d":{"es":"Playa amplia al este del puerto, que une Arenys de Mar con Canet de Mar.","ca":"Platja àmplia a llevant del port, que uneix Arenys de Mar amb Canet de Mar.","en":"Wide beach east of the port, linking Arenys de Mar with Canet de Mar."}}
-],
-"rest":[
-"Blau de Mar|Mediterranean restaurant|Passeig Xifré, 2, Arenys de Mar|+34931586065|https://blaudemar.cat/|4.6|1653",
-"La Marina|Mediterranean restaurant|Riera del Bisbe Pol, 2, Arenys de Mar|+34931433401|http://www.restaurantlamarina.cat/|4.6|1592",
-"El Portinyol|Seafood restaurant|Zona Portuària, Arenys de Mar|+34646157045|http://www.elportinyol.com/|4.3|4003",
-"La Nona|Pizza restaurant|Passeig Xifré, 22, Arenys de Mar|+34931747736|http://www.lanonarestaurant.com/|4.4|2027",
-"Guingueta La Musclera|Beach bar|Platja del Cavaió, Arenys de Mar|+34626102389||4.6|826",
-"Guingueta La Perla|Beach bar|Platja del Cavaió, Arenys de Mar|+34654139493|https://www.facebook.com/laperlaarenyss|4.4|1490",
-"Casa Poncio|Seafood restaurant|Platja de J.B. Cassà, 24, Arenys de Mar|+34937921132||4.4|874",
-"Pebre Negre|Tapas bar|Riera del Pare Fita, 65 bis, Arenys de Mar|+34622823548||4.6|733",
-"La Mar de Tapes d'Arenys|Tapas bar|Riera del Bisbe Pol, 88, Arenys de Mar|+34656692220||4.6|671",
-"Restaurant La Raclette|Mediterranean restaurant|Riera del Bisbe Pol, 104, Arenys de Mar|+34937925856|https://laraclettearenys.com/|4.6|550"
-],
-"hotel":[
-"Hotel & Spa Sa Voga|Hotel|Rial de sa Clavella, 12, Arenys de Mar|+34937959293|http://www.savoga.cat/|4.8|404",
-"Vila Arenys Hotel|Hotel|Riera del Bisbe Pol, 89, Arenys de Mar|+34937958886|https://www.hotelvilaarenys.com/|4.5|806",
-"L'Hostalet d'Arenys de Mar|Hotel|Arenys de Mar|+34930043280|http://lhostaletarenys.com/|4.4|297",
-"Hostal la Lluna|Hotel|Carrer d'Avall, 52, Arenys de Mar|+34937959788|http://www.hostallalluna.es/|4.4|198"
-],
-"biz":[
-"JetSKY|Water sports|Zona Portuària, s/n, Arenys de Mar|+34603616127|http://jetskiarenys.com/|4.9|2783",
-"Club Nàutic Arenys de Mar|Marina|Av. Rial de les Canalies, 8, Arenys de Mar|+34937921600|http://www.cnarenys.com/|4.4|521",
-"Can Farigola Escape Room|Escape room center|Riera del Bisbe Pol, 85, Arenys de Mar|+34693729998|http://www.virusroomescape.com/|4.9|708",
-"Mas Taxonera|Restaurant|Carrer de les Doedes, 1, Arenys de Mar|+34937925220|https://mastaxonera.com/|4.3|1054",
-"Restaurant El Turó|Wine bar|Baixada del Turó, 1, Arenys de Mar|+34937958081|http://www.elturorestaurant.com/|4.5|473",
-"Jijonenca|Ice cream shop|Riera del Bisbe Pol, 33, Arenys de Mar|||4.3|519"
-]}
+{
+ "slug": "arenys-de-mar",
+ "name": "Arenys de Mar",
+ "hero": "Arenys de Mar port.jpg",
+ "intro": {
+  "es": "Villa marinera con el principal puerto pesquero de la provincia de Barcelona, playas y un casco antiguo lleno de historia.",
+  "ca": "Vila marinera amb el principal port pesquer de la província de Barcelona, platges i un nucli antic ple d'història.",
+  "en": "Seafaring town with the main fishing port in the province of Barcelona, beaches and a historic old quarter."
+ },
+ "hist": {
+  "es": "Hace mil años la zona era una bahía deshabitada por miedo a la piratería. Desde el siglo XIII, vecinos de Sant Martí d'Arenys (hoy Arenys de Munt) bajaron a la costa para pescar, construir barcas y comerciar por el Mediterráneo. El barrio marinero creció hasta convertirse en villa en 1599. En los siglos XVIII y XIX vivió su gran época marítima, con astilleros y una escuela de náutica. Hoy su puerto sigue siendo el motor de la economía local.",
+  "ca": "Fa mil anys la zona era una badia deshabitada per por a la pirateria. Des del segle XIII, veïns de Sant Martí d'Arenys (avui Arenys de Munt) van baixar a la costa per pescar, construir barques i comerciar pel Mediterrani. El barri mariner va créixer fins a esdevenir vila el 1599. Als segles XVIII i XIX va viure la seva gran època marítima, amb drassanes i una escola de nàutica. Avui el port continua sent el motor de l'economia local.",
+  "en": "A thousand years ago the area was an empty bay, avoided for fear of pirates. From the 13th century, people from Sant Martí d'Arenys (today Arenys de Munt) moved down to the shore to fish, build boats and trade across the Mediterranean. The seaside quarter grew into a town in 1599. Its great maritime age came in the 18th and 19th centuries, with shipyards and a nautical school. Today the port is still the heart of the local economy."
+ },
+ "sights": [
+  {
+   "key": "santamaria",
+   "img": "005 Església de Santa Maria (Arenys de Mar), pl. de l'Església - c. de l'Església.jpg",
+   "name": {
+    "es": "Iglesia de Santa Maria",
+    "ca": "Església de Santa Maria",
+    "en": "Santa Maria Church"
+   },
+   "d": {
+    "es": "Templo parroquial con un gran retablo barroco del escultor Pau Costa.",
+    "ca": "Temple parroquial amb un gran retaule barroc de l'escultor Pau Costa.",
+    "en": "Parish church with a large Baroque altarpiece by the sculptor Pau Costa."
+   }
+  },
+  {
+   "key": "cementiri",
+   "img": "Cementiri d'Arenys 2.jpg",
+   "name": {
+    "es": "Cementerio de Sinera",
+    "ca": "Cementiri de Sinera",
+    "en": "Sinera Cemetery"
+   },
+   "d": {
+    "es": "Cementerio marinero sobre la villa, inmortalizado por el poeta Salvador Espriu.",
+    "ca": "Cementiri mariner damunt la vila, immortalitzat pel poeta Salvador Espriu.",
+    "en": "Seaside cemetery above the town, immortalised by the poet Salvador Espriu."
+   }
+  },
+  {
+   "key": "xifre",
+   "img": "23 Edifici Xifré (Arenys de Mar), escalinata i jardins.jpg",
+   "name": {
+    "es": "Edificio Xifré",
+    "ca": "Edifici Xifré",
+    "en": "Xifré Building"
+   },
+   "d": {
+    "es": "Antiguo hospital promovido por el indiano Josep Xifré, con escalinata y jardines.",
+    "ca": "Antic hospital promogut per l'indià Josep Xifré, amb escalinata i jardins.",
+    "en": "Former hospital founded by the returning emigrant Josep Xifré, with grand steps and gardens."
+   }
+  },
+  {
+   "key": "cavaio",
+   "img": "Playa del Cavallò-2016.JPG",
+   "name": {
+    "es": "Playa del Cavaió",
+    "ca": "Platja del Cavaió",
+    "en": "Cavaió Beach"
+   },
+   "d": {
+    "es": "Playa amplia al este del puerto, que une Arenys de Mar con Canet de Mar.",
+    "ca": "Platja àmplia a llevant del port, que uneix Arenys de Mar amb Canet de Mar.",
+    "en": "Wide beach east of the port, linking Arenys de Mar with Canet de Mar."
+   }
+  },
+  {
+   "key": "port",
+   "img": "Port d'Arenys de Mar.jpg",
+   "name": {
+    "es": "Puerto de Arenys",
+    "ca": "Port d'Arenys",
+    "en": "Arenys harbour"
+   },
+   "d": {
+    "es": "Puerto pesquero y deportivo; por la tarde se puede ver llegar la flota y la subasta del pescado.",
+    "ca": "Port pesquer i esportiu; a la tarda s’hi pot veure arribar la flota i la subhasta del peix.",
+    "en": "Fishing and leisure harbour; in the afternoon the fleet returns for the fish auction."
+   }
+  },
+  {
+   "key": "museu",
+   "img": "065 Museu Marès de la Punta, c. Església 41-43 - c. Frederic Marès (Arenys de Mar).jpg",
+   "name": {
+    "es": "Museo de Arenys de Mar",
+    "ca": "Museu d'Arenys de Mar",
+    "en": "Arenys de Mar Museum"
+   },
+   "d": {
+    "es": "Museo municipal con la colección Marès de encaje de bolillos, tradición textil de la villa.",
+    "ca": "Museu municipal amb la col·lecció Marès de puntes al coixí, tradició tèxtil de la vila.",
+    "en": "Town museum with the Marès collection of bobbin lace, a local textile tradition."
+   }
+  },
+  {
+   "key": "picordia",
+   "img": "251 La platja de la Picòrdia des del port.jpg",
+   "name": {
+    "es": "Playa de la Picòrdia",
+    "ca": "Platja de la Picòrdia",
+    "en": "Picòrdia beach"
+   },
+   "d": {
+    "es": "Playa urbana junto al puerto, con paseo marítimo.",
+    "ca": "Platja urbana al costat del port, amb passeig marítim.",
+    "en": "Town beach next to the harbour, with a seafront promenade."
+   }
+  },
+  {
+   "key": "montcalvari",
+   "img": "Edifici Montcalvari.jpg",
+   "name": {
+    "es": "Edificio Montcalvari",
+    "ca": "Edifici Montcalvari",
+    "en": "Montcalvari building"
+   },
+   "d": {
+    "es": "Edificio singular de Arenys de Mar, junto al puerto deportivo.",
+    "ca": "Edifici singular d’Arenys de Mar, al costat del port esportiu.",
+    "en": "Distinctive Arenys de Mar building by the marina."
+   }
+  }
+ ],
+ "rest": [
+  "Blau de Mar|Mediterranean restaurant|Passeig Xifré, 2, Arenys de Mar|+34931586065|https://blaudemar.cat/|4.6|1653",
+  "La Marina|Mediterranean restaurant|Riera del Bisbe Pol, 2, Arenys de Mar|+34931433401|http://www.restaurantlamarina.cat/|4.6|1592",
+  "El Portinyol|Seafood restaurant|Zona Portuària, Arenys de Mar|+34646157045|http://www.elportinyol.com/|4.3|4003",
+  "La Nona|Pizza restaurant|Passeig Xifré, 22, Arenys de Mar|+34931747736|http://www.lanonarestaurant.com/|4.4|2027",
+  "Guingueta La Musclera|Beach bar|Platja del Cavaió, Arenys de Mar|+34626102389||4.6|826",
+  "Guingueta La Perla|Beach bar|Platja del Cavaió, Arenys de Mar|+34654139493|https://www.facebook.com/laperlaarenyss|4.4|1490",
+  "Casa Poncio|Seafood restaurant|Platja de J.B. Cassà, 24, Arenys de Mar|+34937921132||4.4|874",
+  "Pebre Negre|Tapas bar|Riera del Pare Fita, 65 bis, Arenys de Mar|+34622823548||4.6|733",
+  "La Mar de Tapes d'Arenys|Tapas bar|Riera del Bisbe Pol, 88, Arenys de Mar|+34656692220||4.6|671",
+  "Restaurant La Raclette|Mediterranean restaurant|Riera del Bisbe Pol, 104, Arenys de Mar|+34937925856|https://laraclettearenys.com/|4.6|550"
+ ],
+ "hotel": [
+  "Hotel & Spa Sa Voga|Hotel|Rial de sa Clavella, 12, Arenys de Mar|+34937959293|http://www.savoga.cat/|4.8|404",
+  "Vila Arenys Hotel|Hotel|Riera del Bisbe Pol, 89, Arenys de Mar|+34937958886|https://www.hotelvilaarenys.com/|4.5|806",
+  "L'Hostalet d'Arenys de Mar|Hotel|Arenys de Mar|+34930043280|http://lhostaletarenys.com/|4.4|297",
+  "Hostal la Lluna|Hotel|Carrer d'Avall, 52, Arenys de Mar|+34937959788|http://www.hostallalluna.es/|4.4|198"
+ ],
+ "biz": [
+  "JetSKY|Water sports|Zona Portuària, s/n, Arenys de Mar|+34603616127|http://jetskiarenys.com/|4.9|2783",
+  "Club Nàutic Arenys de Mar|Marina|Av. Rial de les Canalies, 8, Arenys de Mar|+34937921600|http://www.cnarenys.com/|4.4|521",
+  "Can Farigola Escape Room|Escape room center|Riera del Bisbe Pol, 85, Arenys de Mar|+34693729998|http://www.virusroomescape.com/|4.9|708",
+  "Mas Taxonera|Restaurant|Carrer de les Doedes, 1, Arenys de Mar|+34937925220|https://mastaxonera.com/|4.3|1054",
+  "Restaurant El Turó|Wine bar|Baixada del Turó, 1, Arenys de Mar|+34937958081|http://www.elturorestaurant.com/|4.5|473",
+  "Jijonenca|Ice cream shop|Riera del Bisbe Pol, 33, Arenys de Mar|||4.3|519"
+ ]
+}
