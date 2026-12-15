@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Panoramica del castillo de palafolls.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramica_del_castillo_de_palafolls.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "castell": {
+  "file": "Castillo de Palafolls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Palafolls.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "santgenis": {
+  "file": "Església parroquial de Sant Genís de Palafolls.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_de_Sant_Gen%C3%ADs_de_Palafolls.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "vivelles": {
+  "file": "Sant Pere de Vivelles, Palafolls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Pere_de_Vivelles,_Palafolls.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Mferna7"
+ },
+ "moli": {
+  "file": "Moli d'puigvert-2014 (1).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Moli_d%27puigvert-2014_(1).JPG",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Alberto-g-rovi"
+ }
+}

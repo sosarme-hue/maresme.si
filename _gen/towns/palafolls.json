@@ -1,0 +1,83 @@
+{
+ "slug": "palafolls",
+ "name": "Palafolls",
+ "hero": "Panoramica del castillo de palafolls.JPG",
+ "intro": {
+  "es": "El norte del Maresme junto al río Tordera: las ruinas de uno de los mayores castillos de Cataluña, iglesias románicas y la vega agrícola.",
+  "ca": "El nord del Maresme vora el riu Tordera: les ruïnes d'un dels castells més grans de Catalunya, esglésies romàniques i la plana agrícola.",
+  "en": "The northern Maresme by the Tordera river: the ruins of one of Catalonia's largest castles, Romanesque churches and farmland."
+ },
+ "hist": {
+  "es": "El origen es romano, igual que el nombre, que viene de Palatiolo, «pequeño palacio». En la Edad Media el castillo de Palafolls fue el centro de una gran baronía que dominaba el norte del Maresme, incluida la actual Malgrat, que nació como Vilanova de Palafolls. La parroquia antigua es Sant Genís, románica. Palafolls perteneció a la veguería de Girona hasta el Decreto de Nueva Planta y pasó a la provincia de Barcelona en el siglo XIX. Hoy combina urbanizaciones, polígonos y campos de cultivo junto a la Tordera.",
+  "ca": "L'origen és romà, igual que el nom, que ve de Palatiolo, «petit palau». A l'edat mitjana el castell de Palafolls va ser el centre d'una gran baronia que dominava el nord del Maresme, inclosa l'actual Malgrat, que va néixer com a Vilanova de Palafolls. La parròquia antiga és Sant Genís, romànica. Palafolls va pertànyer a la vegueria de Girona fins al Decret de Nova Planta i va passar a la província de Barcelona al segle XIX. Avui combina urbanitzacions, polígons i camps de conreu vora la Tordera.",
+  "en": "Its origin is Roman, as is its name, from Palatiolo, 'little palace'. In the Middle Ages Palafolls castle was the seat of a large barony that ruled the northern Maresme, including today's Malgrat, which began as Vilanova de Palafolls. The old parish church is Romanesque Sant Genís. Palafolls belonged to the vegueria of Girona until the Nueva Planta decrees and joined the province of Barcelona in the 19th century. Today it mixes housing estates, industry and farmland along the Tordera."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Castillo de Palafolls.jpg",
+   "name": {
+    "es": "Castillo de Palafolls",
+    "ca": "Castell de Palafolls",
+    "en": "Palafolls castle"
+   },
+   "d": {
+    "es": "Ruinas de una gran fortaleza medieval sobre un cerro, con vistas a la Tordera y a la costa.",
+    "ca": "Ruïnes d'una gran fortalesa medieval sobre un turó, amb vistes a la Tordera i a la costa.",
+    "en": "The ruins of a large medieval fortress on a hill, overlooking the Tordera and the coast."
+   }
+  },
+  {
+   "key": "santgenis",
+   "img": "Església parroquial de Sant Genís de Palafolls.JPG",
+   "name": {
+    "es": "Sant Genís de Palafolls",
+    "ca": "Sant Genís de Palafolls",
+    "en": "Sant Genís de Palafolls"
+   },
+   "d": {
+    "es": "La antigua iglesia parroquial, de origen románico.",
+    "ca": "L'antiga església parroquial, d'origen romànic.",
+    "en": "The old parish church, of Romanesque origin."
+   }
+  },
+  {
+   "key": "vivelles",
+   "img": "Sant Pere de Vivelles, Palafolls.jpg",
+   "name": {
+    "es": "Sant Pere de Vivelles",
+    "ca": "Sant Pere de Vivelles",
+    "en": "Sant Pere de Vivelles"
+   },
+   "d": {
+    "es": "Pequeña ermita entre campos y bosques del término.",
+    "ca": "Petita ermita entre camps i boscos del terme.",
+    "en": "A small chapel among the town's fields and woods."
+   }
+  },
+  {
+   "key": "moli",
+   "img": "Moli d'puigvert-2014 (1).JPG",
+   "name": {
+    "es": "Molino d'en Puigvert",
+    "ca": "Molí d'en Puigvert",
+    "en": "Puigvert mill"
+   },
+   "d": {
+    "es": "Antiguo molino harinero junto al agua, recuerdo del pasado agrícola.",
+    "ca": "Antic molí fariner vora l'aigua, record del passat agrícola.",
+    "en": "An old flour mill by the water, a reminder of the farming past."
+   }
+  }
+ ],
+ "rest": [
+  "Mas Carbó|Catalonian restaurant|Camí del Castell, Palafolls|+34937620149||4.5|1089",
+  "Casa Estevenet|Catalonian restaurant|Carrer Ramon Turró, 45, Palafolls|+34937620108||4.3|876",
+  "Restaurant Caprichos|Restaurant|Carrer Sol Roig, 2, Palafolls|+34931262294||4.4|394",
+  "La Porxada|Restaurant|Carrer Passada, 15, Palafolls|+34937652263|https://www.la-porxada.com/|4.4|213",
+  "Lloc 9|Pizza restaurant|Av. Costa Brava, 23, Palafolls|+34937620468|https://www.tragaldaba.com/lloc-9-cat/|4.4|1816",
+  "El Cafè de Palafolls|Bar|Carrer Francesc Macià, 1, Palafolls|+34937620855|http://cafedepalafolls.com/|4.3|1627"
+ ],
+ "hotel": [],
+ "biz": []
+}
