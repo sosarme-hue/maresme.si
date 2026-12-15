@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Panoràmica Malgrat de Mar 01.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A0mica_Malgrat_de_Mar_01.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Jmercader"
+ },
+ "esglesia": {
+  "file": "Iglesia de Sant Nicolau-Malgrat de Mar (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Sant_Nicolau-Malgrat_de_Mar_(6).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "castell": {
+  "file": "Pujada del Castell Malgrat de Mar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pujada_del_Castell_Malgrat_de_Mar.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "macia": {
+  "file": "Panoramica entrada parque Francesc Maciá - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramica_entrada_parque_Francesc_Maci%C3%A1_-_panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "sito.rm"
+ },
+ "santarita": {
+  "file": "Ermita de Santa Rita - Malgrat de Mar.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ermita_de_Santa_Rita_-_Malgrat_de_Mar.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "arnau": {
+  "file": "Torre de Ca l'Arnau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Ca_l%27Arnau.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Bestiasonica"
+ }
+}
