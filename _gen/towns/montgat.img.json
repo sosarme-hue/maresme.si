@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Montgat (52168796547).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Montgat_(52168796547).jpg",
+  "lic": "CC0",
+  "artist": "Nicolas Vigier from Spain"
+ },
+ "turo": {
+  "file": "Turó de Montgat P1480035.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_de_Montgat_P1480035.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Pere López"
+ },
+ "gatnegre": {
+  "file": "Cala Gat Negre 001A.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cala_Gat_Negre_001A.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Manuel C."
+ },
+ "santjoan": {
+  "file": "117 Sant Joan (Montgat), des del Camí Ral.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:117_Sant_Joan_(Montgat),_des_del_Cam%C3%AD_Ral.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "templet": {
+  "file": "097 Templet mirador del turó del Mar (Montgat).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:097_Templet_mirador_del_tur%C3%B3_del_Mar_(Montgat).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "umbert": {
+  "file": "Torre de Ca l'Umbert Montgat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Ca_l%27Umbert_Montgat.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Deosringas"
+ }
+}
