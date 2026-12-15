@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Vista de Sant pol de mar - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Sant_pol_de_mar_-_panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "miki"
+ },
+ "santpau": {
+  "file": "Ermita de Sant Pau (Sant Pol).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ermita_de_Sant_Pau_(Sant_Pol).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "1997"
+ },
+ "pescadors": {
+  "file": "Sant Pol - Casa dels Pescadors.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Pol_-_Casa_dels_Pescadors.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Herodotptlomeu"
+ },
+ "tribunes": {
+  "file": "Les Tribunes (Sant Pol de Mar).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Les_Tribunes_(Sant_Pol_de_Mar).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "murtra": {
+  "file": "Platja de la Murtra 02.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Platja_de_la_Murtra_02.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Isidro Jabato"
+ },
+ "roques": {
+  "file": "Platja de les Roques Blanques 03.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Platja_de_les_Roques_Blanques_03.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Isidro Jabato"
+ }
+}
