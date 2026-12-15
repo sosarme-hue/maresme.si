@@ -1,0 +1,23 @@
+{
+"slug":"tiana","name":"Tiana","hero":"Tiana 2025.jpg",
+"intro":{"es":"Pueblo de viñas de la DO Alella a los pies de la Serralada de Marina, con la cartuja de Montalegre en lo alto.","ca":"Poble de vinyes de la DO Alella als peus de la Serralada de Marina, amb la cartoixa de Montalegre al capdamunt.","en":"A wine village of the Alella DO at the foot of the Serralada de Marina hills, with the Montalegre charterhouse above."},
+"hist":{"es":"El nombre viene del latino Titius y aparece en el siglo XI como «villa titiana». Su antiguo templo parroquial, la ermita de la Mare de Déu de l'Alegria, fue consagrado en 1104, y en la sierra se levanta la cartuja de Montalegre. Montgat fue el barrio marinero de Tiana hasta que se independizó en 1933. En 1906 Isaac Albéniz dio aquí su último concierto en España, y entre 1916 y los años cincuenta un tranvía unió el pueblo con Montgat. Dos tercios del término están dentro del Parque de la Serralada de Marina.","ca":"El nom ve del llatí Titius i apareix al segle XI com a «villa titiana». El seu antic temple parroquial, l'ermita de la Mare de Déu de l'Alegria, va ser consagrat el 1104, i a la serra s'alça la cartoixa de Montalegre. Montgat va ser el barri mariner de Tiana fins que es va independitzar el 1933. El 1906 Isaac Albéniz hi va fer el seu últim concert a Espanya, i entre 1916 i els anys cinquanta un tramvia va unir el poble amb Montgat. Dues terceres parts del terme són dins el Parc de la Serralada de Marina.","en":"The name comes from the Latin Titius and appears in the 11th century as \"villa titiana\". Its old parish church, the hermitage of the Mare de Déu de l'Alegria, was consecrated in 1104, and the Montalegre charterhouse stands in the hills. Montgat was Tiana's fishing quarter until it became independent in 1933. In 1906 Isaac Albéniz gave his last concert in Spain here, and from 1916 until the 1950s a tram linked the village with Montgat. Two thirds of the land lies within the Serralada de Marina Park."},
+"sights":[
+{"key":"cartoixa","img":"Cartoixa de Montalegre.jpg","name":{"es":"Cartuja de Montalegre","ca":"Cartoixa de Montalegre","en":"Montalegre Charterhouse"},"d":{"es":"Monasterio cartujo en la sierra, rodeado de bosque, con monjes todavía hoy.","ca":"Monestir cartoixà a la serra, envoltat de bosc, amb monjos encara avui.","en":"Carthusian monastery in the hills, surrounded by woods and still home to monks."}},
+{"key":"santcebria","img":"Església parroquial (Tiana) 2.jpg","name":{"es":"Iglesia de Sant Cebrià","ca":"Església de Sant Cebrià","en":"Sant Cebrià Church"},"d":{"es":"Parroquia del patrón del pueblo, en el núcleo antiguo.","ca":"Parròquia del patró del poble, al nucli antic.","en":"Church of the village's patron saint, in the old centre."}},
+{"key":"aqueducte","img":"01 Aqüeducte d'en Gili, sobre el camí dels Francesos (Tiana).jpg","name":{"es":"Acueducto d'en Gili","ca":"Aqüeducte d'en Gili","en":"En Gili Aqueduct"},"d":{"es":"Antiguo acueducto sobre el camino dels Francesos, en plena sierra.","ca":"Antic aqüeducte sobre el camí dels Francesos, en plena serra.","en":"Old aqueduct over the Camí dels Francesos path, in the hills."}},
+{"key":"canroca","img":"Can Roca (Tiana) 1.jpg","name":{"es":"Can Roca","ca":"Can Roca","en":"Can Roca"},"d":{"es":"Masía histórica entre las viñas del término.","ca":"Masia històrica entre les vinyes del terme.","en":"Historic farmhouse among the local vineyards."}},
+{"key":"rectoria","img":"La rectoria de Sant Cebrià.jpg","name":{"es":"Rectoría de Sant Cebrià","ca":"Rectoria de Sant Cebrià","en":"Sant Cebrià Rectory"},"d":{"es":"Antigua casa del rector, junto a la iglesia parroquial.","ca":"Antiga casa del rector, al costat de l'església parroquial.","en":"The old rector's house, next to the parish church."}}
+],
+"rest":[
+"Restaurant Ca L'Anibal|Mediterranean restaurant|Avda. de l'Onze de setembre, 69, Tiana|+34676833475||4.3|371",
+"Restaurant Club Casino de Tiana|Restaurant|C. Edith Llaurador, Tiana|+34933954902|https://casinodetiana.com/serveis/restaurant/|4.3|285",
+"Bàrbar|Bar|Parc de l'antic camp de futbol, Tiana|+34668535366||4.6|115"
+],
+"hotel":[],
+"biz":[
+"Forn de Pa Enric Solà (Can Pau)|Bakery|Carrer de Sant Jaume, 6, Tiana|+34933952602||4.5|173",
+"La Bodega del Mascaró|Wine store|Carrer Dr. Mascaró, 22, Tiana|+34691077443||5.0|63",
+"Malenkas|Pastry shop|Carrer Jaume Amat, 18, Tiana|||4.9|52"
+]
+}

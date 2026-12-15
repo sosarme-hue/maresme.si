@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Vista de Teia.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Teia.JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "DoriyakiSan"
+ },
+ "santmarti": {
+  "file": "Església parroquial de Sant Martí de Teià vista.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_de_Sant_Mart%C3%AD_de_Tei%C3%A0_vista.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Carlos Pino Andújar"
+ },
+ "castell": {
+  "file": "Barri del Castell a Teià.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barri_del_Castell_a_Tei%C3%A0.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ },
+ "monges": {
+  "file": "29 Les Monjes - Teià.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:29_Les_Monjes_-_Tei%C3%A0.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Herodotptlomeu (talk)"
+ },
+ "godo": {
+  "file": "36 Les Torres d'en Godó.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:36_Les_Torres_d%27en_God%C3%B3.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Herodotptlomeu (talk)"
+ },
+ "mirador": {
+  "file": "Mirador de teia-2013.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mirador_de_teia-2013.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Alberto-g-rovi"
+ }
+}

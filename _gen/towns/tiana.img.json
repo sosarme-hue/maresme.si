@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Tiana 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tiana_2025.jpg",
+  "lic": "CC0",
+  "artist": "Alan Mattingly"
+ },
+ "cartoixa": {
+  "file": "Cartoixa de Montalegre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cartoixa_de_Montalegre.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Carquinyol from Badalona, Catalunya"
+ },
+ "santcebria": {
+  "file": "Església parroquial (Tiana) 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_(Tiana)_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Mario Martinez Arrabal"
+ },
+ "aqueducte": {
+  "file": "01 Aqüeducte d'en Gili, sobre el camí dels Francesos (Tiana).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:01_Aq%C3%BCeducte_d%27en_Gili,_sobre_el_cam%C3%AD_dels_Francesos_(Tiana).jpg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "canroca": {
+  "file": "Can Roca (Tiana) 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Roca_(Tiana)_1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pallares"
+ },
+ "rectoria": {
+  "file": "La rectoria de Sant Cebrià.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_rectoria_de_Sant_Cebri%C3%A0.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ }
+}
