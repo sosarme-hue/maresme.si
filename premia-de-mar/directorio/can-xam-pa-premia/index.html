@@ -39,4 +39,4 @@ const t=s=>s.split('|')[l]
 function translate(){document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.querySelectorAll('[data-p]').forEach(x=>x.placeholder=t(x.dataset.p));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l];if(self.onlang)onlang()}
 document.getElementById('lang').onchange=e=>{l=e.target.selectedIndex;translate()}
 translate()
-</script></html>
+</script><script src="/lang.js"></script></html>

@@ -46,7 +46,7 @@ page = f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="view
 <header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="/#towns" data-t="Municipios|Municipis|Towns"></a>{G}</nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main>{body}</main>
 <footer class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><small>Maresme Sí × Guias.ai</small></footer>
-{SCRIPT}{js}</html>'''
+{SCRIPT}{js}<script src="/lang.js"></script></html>'''
 os.makedirs(f'{ROOT}/anade-tu-negocio', exist_ok=True)
 open(f'{ROOT}/anade-tu-negocio/index.html', 'w').write(page)
 print('ok alta')

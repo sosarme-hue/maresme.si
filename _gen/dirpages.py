@@ -34,7 +34,7 @@ def shell(title, desc, slug, town, body, extra_js='', canon=''):
 <header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="/{slug}/"><img src="/{slug}/logo.svg" alt="{E(town)} Sí" height="30" style="height:30px;width:auto;vertical-align:middle"></a><a href="/{slug}/#ver" data-t="Qué ver|Què veure|Sights"></a><a href="/{slug}/directorio/" data-t="Directorio|Directori|Directory"></a><a href="/{slug}/#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=maresme.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main>{body}</main>
 <footer class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><small data-t="{tr('Datos públicos de Google Maps (valoraciones y contacto). Si es tu negocio y algo no es correcto, escríbenos.','Dades públiques de Google Maps (valoracions i contacte). Si és el teu negoci i alguna cosa no és correcta, escriu-nos.','Public data from Google Maps (ratings and contact details). If this is your business and something is wrong, let us know.')}"></small></footer>
-{SCRIPT}{extra_js}</html>'''
+{SCRIPT}{extra_js}<script src="/lang.js"></script></html>'''
 
 def card(slug, x):
     return (f'<a class="dcard" href="/{slug}/directorio/{x["slug"]}/" data-s="{x["sec"]}" data-n="{E(x["name"].lower(), quote=True)} {E(" ".join(x["lab"]).lower(), quote=True)}">'

@@ -86,7 +86,7 @@ const t=s=>s.split('|')[l]
 function translate(){{document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l]}}
 document.getElementById('lang').onchange=e=>{{l=e.target.selectedIndex;translate()}}
 translate()
-</script></html>'''
+</script><script src="/lang.js"></script></html>'''
 args=sys.argv[1:] or [os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json')]
 for s in args:
     T_=json.load(open(f'{GEN}/towns/{s}.json')); os.makedirs(f'{ROOT}/{s}',exist_ok=True)

@@ -58,4 +58,4 @@ document.getElementById('alta').onsubmit=e=>{e.preventDefault();const F=new Form
 lab=['Solicitud','Municipio','Negocio','Tipo','Dirección','Teléfono','Web','Descripción y horario'],sel=e.target.tipo;
 const v=k.map((x,i)=>lab[i]+': '+(x=='tipo'?sel.options[sel.selectedIndex].text:(F.get(x)||'')));
 location.href='mailto:info@guias.ai?subject='+encodeURIComponent('Maresme Sí · '+F.get('municipio')+' · '+F.get('negocio'))+'&body='+encodeURIComponent(v.join('\n')+'\n\nOrigen: maresme.si')}
-</script></html>
+</script><script src="/lang.js"></script></html>

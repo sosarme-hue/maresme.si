@@ -39,4 +39,4 @@ translate()
 const cs=[...document.querySelectorAll('#dl .dcard')],bs=[...document.querySelectorAll('.filters button')],q=document.getElementById('q');let f=(location.hash||'#').slice(1)
 function run(){const w=q.value.toLowerCase().trim();let n=0;cs.forEach(c=>{const ok=(!f||c.dataset.s===f)&&(!w||c.dataset.n.includes(w));c.hidden=!ok;n+=ok});bs.forEach(b=>b.classList.toggle('on',b.dataset.f===f));document.getElementById('none').hidden=!!n}
 bs.forEach(b=>b.onclick=()=>{f=b.dataset.f;history.replaceState(0,'',f?'#'+f:location.pathname+location.search);run()});q.oninput=run;run()
-</script></html>
+</script><script src="/lang.js"></script></html>
