@@ -1,0 +1,24 @@
+{
+"slug":"sant-cebria-de-vallalta","name":"Sant Cebrià de Vallalta",
+"hero":"Sant Cebrià de Vallalta-2020.jpg",
+"intro":{"es":"Pueblo del valle de Vallalta, a los pies del Montnegre: campanario gótico, la casa gótica de Can Coris, campos de fresas y un pitch & putt.","ca":"Poble de la vall de Vallalta, als peus del Montnegre: campanar gòtic, la casa gòtica de Can Coris, camps de maduixes i un pitch & putt.","en":"A village in the Vallalta valley below Montnegre: a Gothic bell tower, the Gothic house of Can Coris, strawberry fields and a pitch & putt course."},
+"hist":{"es":"El municipio nació de la división en parroquias del dominio de Montpalau tras la conquista franca. En 1019 el obispo de Girona Pere de Carcassona consagró como Sant Cebrià de Vallalta la antigua ermita de Santa Maria. El campanario de la iglesia parroquial es gótico, de 1577, igual que la casa de Can Coris, del siglo XV, con un gran ventanal de decoración plateresca. Perteneció a la veguería de Girona hasta el Decreto de Nueva Planta y pasó a la provincia de Barcelona en el siglo XIX. Hoy combina el núcleo con urbanizaciones como Castellar d'Índies o Vistamar y cultivos de fresa.","ca":"El municipi va néixer de la divisió en parròquies del domini de Montpalau després de la conquesta franca. El 1019 el bisbe de Girona Pere de Carcassona va consagrar com a Sant Cebrià de Vallalta l'antiga ermita de Santa Maria. El campanar de l'església parroquial és gòtic, del 1577, igual que la casa de Can Coris, del segle XV, amb un gran finestral d'ornamentació plateresca. Va pertànyer a la vegueria de Girona fins al Decret de Nova Planta i va passar a la província de Barcelona al segle XIX. Avui combina el nucli amb urbanitzacions com Castellar d'Índies o Vistamar i conreus de maduixa.","en":"The municipality grew out of the division of the Montpalau domain into parishes after the Frankish conquest. In 1019 the Bishop of Girona, Pere de Carcassona, consecrated the old chapel of Santa Maria as Sant Cebrià de Vallalta. The parish church's bell tower is Gothic, from 1577, as is the 15th-century house of Can Coris, with a large Plateresque window. It belonged to the vegueria of Girona until the Nueva Planta decrees and joined the province of Barcelona in the 19th century. Today the village sits among housing estates such as Castellar d'Índies and Vistamar and strawberry fields."},
+"sights":[
+{"key":"esglesia","img":"Iglesia de Sant Cebria de Vallalta (1).jpg","name":{"es":"Iglesia de Sant Cebrià","ca":"Església de Sant Cebrià","en":"Church of Sant Cebrià"},"d":{"es":"Parroquia con campanario gótico de 1577 en el centro del pueblo.","ca":"Parròquia amb campanar gòtic del 1577 al centre del poble.","en":"The parish church, with a Gothic bell tower from 1577, in the village centre."}},
+{"key":"cancoris","img":"Can Coris-Sant Cebrià de Vallalta.jpg","name":{"es":"Can Coris","ca":"Can Coris","en":"Can Coris"},"d":{"es":"Casa gótica del siglo XV con un gran ventanal plateresco.","ca":"Casa gòtica del segle XV amb un gran finestral plateresc.","en":"A 15th-century Gothic house with a large Plateresque window."}},
+{"key":"cangoita","img":"Can Goita-2020.jpg","name":{"es":"Masía de Can Goita","ca":"Masia de Can Goita","en":"Can Goita farmhouse"},"d":{"es":"Una de las masías históricas del valle.","ca":"Una de les masies històriques de la vall.","en":"One of the valley's historic farmhouses."}},
+{"key":"parc","img":"Parc Puigvert-Sant Cebria de Vallalta-2014.JPG","name":{"es":"Parque Puigvert","ca":"Parc Puigvert","en":"Puigvert park"},"d":{"es":"El parque del pueblo, para pasear a la sombra.","ca":"El parc del poble, per passejar a l'ombra.","en":"The village park, for a shady stroll."}},
+{"key":"montnegre","img":"Panoramica del Montnegre-Corredor.JPG","name":{"es":"Parque del Montnegre","ca":"Parc del Montnegre","en":"Montnegre park"},"d":{"es":"Bosques y senderos del parque natural del Montnegre i el Corredor, sobre el pueblo.","ca":"Boscos i senders del parc natural del Montnegre i el Corredor, sobre el poble.","en":"Woods and trails of the Montnegre i el Corredor nature park above the village."}}
+],
+"rest":[
+"Restaurant La Vinya|Catalonian restaurant|Av. Maresme, 24, Sant Cebrià de Vallalta|+34937630242||4.4|1079",
+"Ca l'Adri|Catalonian restaurant|Camí de Sant Pol a Sant Cebrià, Sant Cebrià de Vallalta|+34638240346||4.3|774",
+"Ca la Fina|Mediterranean restaurant|Av. Maresme, 33, Sant Cebrià de Vallalta|+34937632566||4.3|446",
+"Can Martri|Mediterranean restaurant|Carrer Centre, 3, Sant Cebrià de Vallalta|+34937631115|https://www.canmartri.com/|4.2|1318"
+],
+"hotel":[],
+"biz":[
+"Pitch and Putt Sant Cebrià|Sports club|Afores, Sant Cebrià de Vallalta|+34607081479|http://www.santcebriapitchandputt.cat/|4.5|568",
+"Sauleda Pastissers|Bakery|Av. Sot de les Vernedes, 20, Sant Cebrià de Vallalta|+34937630330|http://www.sauleda.cat/|4.5|329"
+]
+}

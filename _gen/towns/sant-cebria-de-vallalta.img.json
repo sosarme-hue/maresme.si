@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Sant Cebrià de Vallalta-2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Cebri%C3%A0_de_Vallalta-2020.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "esglesia": {
+  "file": "Iglesia de Sant Cebria de Vallalta (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Sant_Cebria_de_Vallalta_(1).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "cancoris": {
+  "file": "Can Coris-Sant Cebrià de Vallalta.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Coris-Sant_Cebri%C3%A0_de_Vallalta.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "cangoita": {
+  "file": "Can Goita-2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Goita-2020.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "parc": {
+  "file": "Parc Puigvert-Sant Cebria de Vallalta-2014.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Parc_Puigvert-Sant_Cebria_de_Vallalta-2014.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "montnegre": {
+  "file": "Panoramica del Montnegre-Corredor.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramica_del_Montnegre-Corredor.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ }
+}
