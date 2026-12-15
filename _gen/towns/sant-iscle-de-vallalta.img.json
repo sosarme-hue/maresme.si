@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Montnegre-GR-83-2012_(3).JPG",
   "lic": "CC BY-SA 3.0",
   "artist": "Alberto-g-rovi"
+ },
+ "turovives": {
+  "file": "Turó d'en Vives.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_d%27en_Vives.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "AMP-SCE"
+ },
+ "canpera": {
+  "file": "Can Pera-Sant iscle de vallalta.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Pera-Sant_iscle_de_vallalta.JPG",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "canpona": {
+  "file": "Can Pona-Sant Iscle de Vallalta.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Pona-Sant_Iscle_de_Vallalta.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
  }
 }

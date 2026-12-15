@@ -1,0 +1,22 @@
+Danus|Restaurant|Carrer Ausiàs March, 3|+34937643803||4.5|2281|41.7061474|2.7282902|701875955682372368
+Bar Carrión|Restaurant|Carrer Camí Ral, 191|+34937079137||4.3|1246|41.6931243|2.722987|11703930029222266378
+La Tapa Ibérica|Tapas bar|Carrer Camí Ral, 6|+34937643371||4.3|1140|41.7010826|2.7175672|7076224325866868690
+La Torrada|Bar|Carrer Miguel de Unamuno, 68|+34626839599||4.4|1062|41.6972828|2.7135597|727770309382012417
+Cooperativa Agrària Baixa Tordera|Farm shop|Carrer Camí Ral, 13|+34937640043|http://www.cooperativaagrariatordera.cat/|4.4|752|41.7006406|2.7178536|5933211470424807082
+Carns i Embotits Torra|Butcher shop|Ctra. de Fogars, 29|+34937640372|https://carnsiembotitstorra.cat/ca|4.4|690|41.7012841|2.7152562|14035601215206811796
+Clínica Veterinària Tordera|Veterinarian|Ctra. de Fogars, 25|+34937642257|https://www.unavets.com/clinicaveterinariatordera/ca/|4.4|632|41.7014454|2.7160032|1457977940680548967
+Totoro Sushi|Sushi restaurant|Plaça Lluís Companys, 28|+34931479190||4.3|480|41.697936|2.7220965|2675528089987485819
+Restaurant Beltran 9|Catalonian restaurant|Polígon Industrial Can Verdalet, 112|+34937643504||4.3|448|41.7079412|2.7181535|13648634619789213656
+Rostisseria Montse|Takeaway|Carrer de Maragall, 29|+34937645882||4.3|418|41.6956155|2.7211302|1027497773633566631
+La Tasca by Carlos|Tapas bar|Carrer Puigvert, 81|+34640555312||4.6|395|41.7022115|2.7194524|12366079104684055646
+Sallentaventura|Tour operator|Carrer Amadeu Vives, 35|+34671635988|http://www.sallentaventura.com/|4.9|313|41.69856|2.72257|12059245369798185947
+Ferreteria Grimal|Hardware store|Carrer Puigvert, 26|+34937642530|http://www.ferreteriagrimal.com/|4.4|307|41.7007557|2.7218631|9370204367340581420
+Gràfiques Punset|Gift shop|Carrer dels Ferrers, 8|+34937640143|https://www.7laser.es/|4.9|286|41.7014456|2.7183139|9053029925004992043
+Electro Norma|Electronics store|Carrer Camí Ral, 182|+34937640634|https://www.electronorma.com/|4.4|264|41.6944478|2.7212656|1996905695650082846
+Tecnoinformàtica Tordera|Computer store|Carrer dels Ciutadans, 4|+34931735341||4.9|233|41.701321|2.7191789|9896735278338408041
+Pizzeria La Cantina|Pizza restaurant|Carrer de Gaudí, 4|+34722184024||4.5|232|41.6975317|2.7190642|7603804923098242389
++Dental Tordera|Dentist|Carrer Camí Ral, 158|+34937947723|https://www.mas-dental.es/|4.8|215|41.6951501|2.7206502|2158192073292015273
+J. Canals Perruquers|Barber shop|Carrer Alcalde Vendrell, 9|+34937640950||4.8|193|41.6980342|2.7162019|2158939178562727735
+Agrícola Tordera|Garden center|Carrer Camí Ral, 127|+34937641559|http://www.agricolatordera.com/|4.4|189|41.6959496|2.7203891|5795645917547807770
+Xampeny Estilistes|Hair salon|Carrer Camí Ral, 17|+34937642908||4.8|188|41.700403|2.717928|3783017550591092276
+Restaurant Camí Ral|Restaurant|Carrer Camí Ral, 146|+34643944289|http://restaurantcamiral.com/|4.7|175|41.6958655|2.720197|16606164075334165166

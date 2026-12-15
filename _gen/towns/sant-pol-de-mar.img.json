@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Platja_de_les_Roques_Blanques_03.JPG",
   "lic": "CC BY-SA 3.0",
   "artist": "Isidro Jabato"
+ },
+ "canvillar": {
+  "file": "Platja de Can Villar 03.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Platja_de_Can_Villar_03.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Isidro Jabato"
+ },
+ "adroher": {
+  "file": "Ca l'Adroher (Sant Pol de Mar).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ca_l%27Adroher_(Sant_Pol_de_Mar).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "villagrau": {
+  "file": "Sant Pol - Casa Villà del Grau.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Pol_-_Casa_Vill%C3%A0_del_Grau.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Herodotptlomeu"
  }
 }

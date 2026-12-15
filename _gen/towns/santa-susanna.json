@@ -1,25 +1,141 @@
 {
-"slug":"santa-susanna","name":"Santa Susanna",
-"hero":"Playa al amanecer en Santa Susana - panoramio.jpg",
-"intro":{"es":"Gran destino de playa del Alt Maresme: hoteles junto al mar, el paseo marítimo y, tierra adentro, torres de defensa y masías entre campos.","ca":"Gran destinació de platja de l'Alt Maresme: hotels vora el mar, el passeig marítim i, terra endins, torres de defensa i masies entre camps.","en":"A major beach destination in the Alt Maresme: seafront hotels, the promenade and, inland, defence towers and farmhouses among fields."},
-"hist":{"es":"Hay datos del pueblo desde 1024. Nació en el valle entre el turó de Gràcia y el turó de la Guàrdia, cuando los payeses de la zona se instalaron primero en la parte alta de la riera para protegerse de los peligros del mar; poco a poco se poblaron las tierras cercanas a la costa, con masías fortificadas como Can Ratés, cuya torre recuerda los ataques de piratas. Perteneció a la veguería de Girona hasta el Decreto de Nueva Planta. Durante la Guerra Civil se llamó Montagut de Mar, y en 1939 recuperó el nombre. Desde los años 1960 el turismo de playa la transformó.","ca":"Hi ha dades del poble des del 1024. Va néixer a la vall entre el turó de Gràcia i el turó de la Guàrdia, quan els pagesos de la zona es van establir primer a la part alta de la riera per protegir-se dels perills del mar; a poc a poc es van poblar les terres properes a la costa, amb masies fortificades com Can Ratés, la torre de la qual recorda els atacs de pirates. Va pertànyer a la vegueria de Girona fins al Decret de Nova Planta. Durant la Guerra Civil es va dir Montagut de Mar, i el 1939 va recuperar el nom. Des dels anys 1960 el turisme de platja la va transformar.","en":"The village is recorded from 1024. It began in the valley between Gràcia and Guàrdia hills, when local farmers first settled the upper stream to stay safe from the sea; gradually the land near the coast was settled, with fortified farmhouses such as Can Ratés, whose tower recalls pirate raids. It belonged to the vegueria of Girona until the Nueva Planta decrees. During the Civil War it was renamed Montagut de Mar, regaining its name in 1939. From the 1960s beach tourism transformed it."},
-"sights":[
-{"key":"esglesia","img":"Santa-Susanna.jpg","name":{"es":"Iglesia de Santa Susanna","ca":"Església de Santa Susanna","en":"Church of Santa Susanna"},"d":{"es":"La parroquia del núcleo antiguo, tierra adentro.","ca":"La parròquia del nucli antic, terra endins.","en":"The parish church of the old village, inland."}},
-{"key":"rates","img":"Torre Can Ratés vista.jpg","name":{"es":"Torre de Can Ratés","ca":"Torre de Can Ratés","en":"Can Ratés tower"},"d":{"es":"Masía con torre de defensa contra los piratas, hoy equipamiento cultural.","ca":"Masia amb torre de defensa contra els pirates, avui equipament cultural.","en":"A farmhouse with a tower built against pirates, now a cultural venue."}},
-{"key":"torremar","img":"Torre del Mar Santa Susanna.jpg","name":{"es":"Torre de Can Torrent de Mar","ca":"Torre de Can Torrent de Mar","en":"Can Torrent de Mar tower"},"d":{"es":"Torre de vigía junto a la costa.","ca":"Torre de guaita vora la costa.","en":"A watchtower by the coast."}},
-{"key":"xirau","img":"Torre Xirau 2.jpg","name":{"es":"Torre del Xirau","ca":"Torre del Xirau","en":"Xirau tower"},"d":{"es":"Otra de las torres de defensa que salpican el término.","ca":"Una altra de les torres de defensa que esquitxen el terme.","en":"Another of the defence towers dotted around the area."}},
-{"key":"capella","img":"Capella de Santa Susanna Façana.jpg","name":{"es":"Capilla de Santa Susanna","ca":"Capella de Santa Susanna","en":"Santa Susanna chapel"},"d":{"es":"Pequeña capilla dedicada a la patrona.","ca":"Petita capella dedicada a la patrona.","en":"A small chapel dedicated to the patron saint."}}
-],
-"rest":[
-"Trattoria Rivolto|Pizza restaurant|N-II, km 672, Santa Susanna|+34937678402|https://www.rivolto.es/trattoria-pizzeria/|4.7|1744",
-"The Drunken Duck|Restaurant|Plaça Europa, local 2, Santa Susanna|||4.7|1041",
-"King's Grand Cafe|Bar & grill|Carrer del Pla de la Torre, 23, Santa Susanna||http://www.kingsgrandcafe.com/|4.4|4665"
-],
-"hotel":[
-"Atzavara Hotel & Spa|Hotel|Carrer del Pla de la Torre, 16, Santa Susanna|+34936699100|https://www.atzavarahotel.com/|4.7|5062",
-"Hotel Montemar Maritim|Hotel|Av. del Mar, 5, Santa Susanna|+34937677660|http://www.montemarmaritim.com/|4.6|2293",
-"Mar Mediterrània|Hotel|Passeig Marítim, Santa Susanna|+34937679055|https://alegria-hotels.com/|4.6|2185",
-"AQUA Hotel Onabrava & Spa|Hotel|Carrer del Pla de la Torre, 12, Santa Susanna|+34937678370|https://www.aquahotel.com/|4.5|5136"
-],
-"biz":[]
+ "slug": "santa-susanna",
+ "name": "Santa Susanna",
+ "hero": "Playa al amanecer en Santa Susana - panoramio.jpg",
+ "intro": {
+  "es": "Gran destino de playa del Alt Maresme: hoteles junto al mar, el paseo marítimo y, tierra adentro, torres de defensa y masías entre campos.",
+  "ca": "Gran destinació de platja de l'Alt Maresme: hotels vora el mar, el passeig marítim i, terra endins, torres de defensa i masies entre camps.",
+  "en": "A major beach destination in the Alt Maresme: seafront hotels, the promenade and, inland, defence towers and farmhouses among fields."
+ },
+ "hist": {
+  "es": "Hay datos del pueblo desde 1024. Nació en el valle entre el turó de Gràcia y el turó de la Guàrdia, cuando los payeses de la zona se instalaron primero en la parte alta de la riera para protegerse de los peligros del mar; poco a poco se poblaron las tierras cercanas a la costa, con masías fortificadas como Can Ratés, cuya torre recuerda los ataques de piratas. Perteneció a la veguería de Girona hasta el Decreto de Nueva Planta. Durante la Guerra Civil se llamó Montagut de Mar, y en 1939 recuperó el nombre. Desde los años 1960 el turismo de playa la transformó.",
+  "ca": "Hi ha dades del poble des del 1024. Va néixer a la vall entre el turó de Gràcia i el turó de la Guàrdia, quan els pagesos de la zona es van establir primer a la part alta de la riera per protegir-se dels perills del mar; a poc a poc es van poblar les terres properes a la costa, amb masies fortificades com Can Ratés, la torre de la qual recorda els atacs de pirates. Va pertànyer a la vegueria de Girona fins al Decret de Nova Planta. Durant la Guerra Civil es va dir Montagut de Mar, i el 1939 va recuperar el nom. Des dels anys 1960 el turisme de platja la va transformar.",
+  "en": "The village is recorded from 1024. It began in the valley between Gràcia and Guàrdia hills, when local farmers first settled the upper stream to stay safe from the sea; gradually the land near the coast was settled, with fortified farmhouses such as Can Ratés, whose tower recalls pirate raids. It belonged to the vegueria of Girona until the Nueva Planta decrees. During the Civil War it was renamed Montagut de Mar, regaining its name in 1939. From the 1960s beach tourism transformed it."
+ },
+ "sights": [
+  {
+   "key": "esglesia",
+   "img": "Santa-Susanna.jpg",
+   "name": {
+    "es": "Iglesia de Santa Susanna",
+    "ca": "Església de Santa Susanna",
+    "en": "Church of Santa Susanna"
+   },
+   "d": {
+    "es": "La parroquia del núcleo antiguo, tierra adentro.",
+    "ca": "La parròquia del nucli antic, terra endins.",
+    "en": "The parish church of the old village, inland."
+   }
+  },
+  {
+   "key": "rates",
+   "img": "Torre Can Ratés vista.jpg",
+   "name": {
+    "es": "Torre de Can Ratés",
+    "ca": "Torre de Can Ratés",
+    "en": "Can Ratés tower"
+   },
+   "d": {
+    "es": "Masía con torre de defensa contra los piratas, hoy equipamiento cultural.",
+    "ca": "Masia amb torre de defensa contra els pirates, avui equipament cultural.",
+    "en": "A farmhouse with a tower built against pirates, now a cultural venue."
+   }
+  },
+  {
+   "key": "torremar",
+   "img": "Torre del Mar Santa Susanna.jpg",
+   "name": {
+    "es": "Torre de Can Torrent de Mar",
+    "ca": "Torre de Can Torrent de Mar",
+    "en": "Can Torrent de Mar tower"
+   },
+   "d": {
+    "es": "Torre de vigía junto a la costa.",
+    "ca": "Torre de guaita vora la costa.",
+    "en": "A watchtower by the coast."
+   }
+  },
+  {
+   "key": "xirau",
+   "img": "Torre Xirau 2.jpg",
+   "name": {
+    "es": "Torre del Xirau",
+    "ca": "Torre del Xirau",
+    "en": "Xirau tower"
+   },
+   "d": {
+    "es": "Otra de las torres de defensa que salpican el término.",
+    "ca": "Una altra de les torres de defensa que esquitxen el terme.",
+    "en": "Another of the defence towers dotted around the area."
+   }
+  },
+  {
+   "key": "capella",
+   "img": "Capella de Santa Susanna Façana.jpg",
+   "name": {
+    "es": "Capilla de Santa Susanna",
+    "ca": "Capella de Santa Susanna",
+    "en": "Santa Susanna chapel"
+   },
+   "d": {
+    "es": "Pequeña capilla dedicada a la patrona.",
+    "ca": "Petita capella dedicada a la patrona.",
+    "en": "A small chapel dedicated to the patron saint."
+   }
+  },
+  {
+   "key": "bunquer",
+   "img": "Búnquer Guerra Civil Santa Susanna 2.jpg",
+   "name": {
+    "es": "Búnker antiaéreo",
+    "ca": "Búnquer antiaeri",
+    "en": "Air-raid bunker"
+   },
+   "d": {
+    "es": "Refugio de la Guerra Civil que hoy se puede visitar.",
+    "ca": "Refugi de la Guerra Civil que avui es pot visitar.",
+    "en": "Spanish Civil War shelter that can be visited today."
+   }
+  },
+  {
+   "key": "montagut",
+   "img": "Torre Montagut.JPG",
+   "name": {
+    "es": "Torre de Montagut",
+    "ca": "Torre de Montagut",
+    "en": "Montagut tower"
+   },
+   "d": {
+    "es": "Torre de defensa en la ladera, con vistas a la costa.",
+    "ca": "Torre de defensa al vessant, amb vistes a la costa.",
+    "en": "Watchtower on the hillside, overlooking the coast."
+   }
+  },
+  {
+   "key": "canjorda",
+   "img": "Masia de Can Jordà (Santa Susanna).JPG",
+   "name": {
+    "es": "Masía de Can Jordà",
+    "ca": "Masia de Can Jordà",
+    "en": "Can Jordà farmhouse"
+   },
+   "d": {
+    "es": "Masía tradicional catalogada del municipio.",
+    "ca": "Masia tradicional catalogada del municipi.",
+    "en": "Listed traditional farmhouse in the municipality."
+   }
+  }
+ ],
+ "rest": [
+  "Trattoria Rivolto|Pizza restaurant|N-II, km 672, Santa Susanna|+34937678402|https://www.rivolto.es/trattoria-pizzeria/|4.7|1744",
+  "The Drunken Duck|Restaurant|Plaça Europa, local 2, Santa Susanna|||4.7|1041",
+  "King's Grand Cafe|Bar & grill|Carrer del Pla de la Torre, 23, Santa Susanna||http://www.kingsgrandcafe.com/|4.4|4665"
+ ],
+ "hotel": [
+  "Atzavara Hotel & Spa|Hotel|Carrer del Pla de la Torre, 16, Santa Susanna|+34936699100|https://www.atzavarahotel.com/|4.7|5062",
+  "Hotel Montemar Maritim|Hotel|Av. del Mar, 5, Santa Susanna|+34937677660|http://www.montemarmaritim.com/|4.6|2293",
+  "Mar Mediterrània|Hotel|Passeig Marítim, Santa Susanna|+34937679055|https://alegria-hotels.com/|4.6|2185",
+  "AQUA Hotel Onabrava & Spa|Hotel|Carrer del Pla de la Torre, 12, Santa Susanna|+34937678370|https://www.aquahotel.com/|4.5|5136"
+ ],
+ "biz": []
 }

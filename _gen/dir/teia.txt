@@ -1,0 +1,21 @@
+Restaurant Cambray|Catalonian restaurant|Passeig de la Riera, 194|+34935552401|http://restaurantcambray.com/|4.3|3922|41.5052146|2.3172936|18085707143545492224
+Can Gassó|Catalonian restaurant|Passeig de la Plana, 31|+34935400544|https://www.cangasso.com/|4.3|1470|41.49282|2.32864|7441994893751856513
+Ca la Rosi|Bar & grill|Passeig de la Riera, 105|+34935555330|http://calarosi.com/|4.3|1129|41.5004253|2.3196326|714039506301013205
+Mas Padellàs|Catalonian restaurant|Passeig de Massarosa, 74|+34935407546|https://maspadellas.com/|4.4|989|41.495042|2.3253099|8628838965283980685
+La Palma Gastrobar|Tapas bar|Carrer Pere Noguera, 6|+34933213979|http://lapalmagastrobar.com/|4.3|711|41.4995825|2.3203308|7369640573006360854
+Restaurant l'Antigó|Catalonian restaurant|Plaça Sant Jaume, 6|+34935400423|http://www.restaurantantigo.com/|4.4|701|41.4998479|2.3191178|15158996076375826537
+El Nou Antigó|Mediterranean restaurant|Plaça Sant Jaume, 5|+34935400423||4.4|605|41.4999123|2.3191325|9467728260988741468
+Club de Tennis Barcelona-Teià|Tennis club|Carrer Ramon Llull, 12|+34935553700|https://clubsaccura.es/teia|4.3|522|41.4949986|2.3315684|16352493060969814506
+La Bona Estrella|Tapas bar|Passeig de la Riera, 142|+34935402550||4.5|380|41.5004146|2.3199674|6791227971130332898
+Queviures Can Marcual|Wine store|Plaça Catalunya, 5|+34935553168|http://www.marcual.es/|4.7|304|41.4986578|2.3208963|1624227813587056353
+Dit i Fet|Bar|Avinguda José Roca Suárez Llanos, 51|+34935551035||4.4|293|41.4948221|2.3225911|12194970058882571106
+Restaurant Sabors|Asian restaurant|Plaça Sant Jaume, 6|+34619707874||4.6|284|41.499773|2.3189186|7823712062406850368
+Vila Taliano|Pizza restaurant|Carrer Ramon Llull, 12|+34935557709||4.3|201|41.4949986|2.3315684|5861748511019435776
+Ferreteria Teià|Hardware store|Passeig de la Riera, 46|+34935559772|http://www.cadena88.com/teia|4.4|162|41.4968795|2.3223326|16912220816674209360
+La Flor de la Palma|Theatre|Carrer Pere Noguera, 6|+34935403017||4.5|130|41.4996696|2.3203119|9186783921090146999
+Pastisseria Biel|Pastry shop|Plaça Catalunya, 6|+34935553171||4.8|123|41.4988349|2.3207388|11566089666299636823
+Centre Veterinari Teià|Veterinarian|Passeig de la Riera, 12|+34935404121|http://www.cvteia.com/|4.7|116|41.4957729|2.3229126|16372430493473649098
+Farmàcia Teià|Pharmacy|Passeig de la Riera, 130|+34689989927|http://www.farmaciateia.com/|4.9|107|41.4999745|2.3204791|1118436464089903512
+Més Metres|Real estate agency|Passeig de la Riera, 86|+34935407171|http://www.mesmetres.com/|4.8|102|41.498587|2.3216615|12275270285480496511
+Forn Nou Jaume Novell|Bakery|Torrent Dr. Barrera, 12|+34935553787||4.7|90|41.4985945|2.3222585|12772692367933486105
+Perruqueria Elisabeth Creus|Hair salon|Passeig de la Riera, 82|+34935403706||4.9|81|41.4983424|2.3216904|15653675167501278347

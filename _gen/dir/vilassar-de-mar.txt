@@ -1,0 +1,22 @@
+Casanita|Restaurant|Carrer de Ca l'Aduana, 69|+34699566291|http://www.casanitavilassar.com/|4.8|2065|41.5050145|2.3934035|13585753358285078693
+Can Matías Bar Zamora|Bar & grill|Carrer Jeroni Marsal, 62|+34937592386||4.6|1279|41.5095826|2.3879249|1324984765219775725
+Anxaneta|Bar & grill|Carrer de Mossèn Joan Rebull|+34937541394|http://www.anxanetavilassar.com/|4.5|1276|41.504571|2.3906807|16714368660409106138
+Cafeteria Granja Navas|Hamburger restaurant|Av. de l'Arquitecte Eduard Ferrés, 132|+34937506827||4.5|1253|41.5087827|2.3931647|11815848710524456356
+Granada|Bar & grill|Carrer Manuel Roca i Guàrdia, 117|+34937594267|http://restaurantegranada.net/|4.4|1157|41.5103169|2.3876356|14127959385403825457
+Verdaguer Vilassar|Catalonian restaurant|Carrer de Josep Anselm Clavé, 14|+34937975298||4.6|969|41.502922|2.392932|16019340793433666967
+El Terral|Mediterranean restaurant|Carrer de Sant Joan, 46|+34937506915|http://www.elterral.cat/|4.5|885|41.5033603|2.392102|4994200033423769582
+Reilos Carns & Grill|Bar & grill|Avinguda de Lluís Companys, 23|+34930244776||4.6|817|41.5045255|2.3844903|4571844917462285549
+Yume Sushi & Oysters|Japanese restaurant|Carrer de Ca l'Aduana, 71|+34937825039|http://www.yumesushi.cat/|4.5|764|41.5050509|2.393353|4050878137282508180
+Glops|Brewery|Carrer d'en Roig, 6|+34657975346|http://glopsvilassar.com/|4.7|671|41.502546|2.3929559|15417059047883428113
+Salvana Restaurant|Restaurant|Carrer de Sant Pau, 19|+34613007228||4.7|557|41.5016587|2.3914156|1787205229546163954
+Frankfurt Parera|Takeaway|Carrer de Santa Rosa de Lima, 64|+34937502131|http://www.frankfurtparera.com/|4.4|555|41.5045201|2.391528|2068398873234021066
+Clínica Dental Bellmunt|Dentist|Carrer Sant Artur, 65|+34937592971|https://bellmuntdental.com/|4.9|552|41.5043872|2.3846626|186342115307265363
+A Legna|Pizza restaurant|Carrer de Maria Vidal, 6|+34931480997||4.7|551|41.5019825|2.3877067|8472551008282314639
+La JijoVdm|Ice cream shop|Avinguda Montevideo, 68|+34937500054||4.4|528|41.506359|2.3898358|5211772299411976482
+Caffè il Forno|Cafe|Carrer de Sant Jaume, 1|+34936737960||4.4|508|41.5012906|2.3907358|2376354367990144030
+Òptica Andorrana|Optician|Carrer de Narcís Monturiol, 8|+34937506669|https://www.optica-andorrana.com/|5.0|475|41.5049989|2.388285|6994012046975264779
+Deunidó Restaurant|Catalonian restaurant|Carrer Sant Artur, 63|+34937548539||4.6|427|41.5041569|2.3848886|3960094636256080305
+Ignasi Pastisser|Bakery|Via Octaviana, 46|+34937541567||4.4|413|41.5011777|2.3858007|3415202604587398566
+Pastisseria Falgueras|Pastry shop|Plaça d'Àngel Guimerà, 5|+34937590691|http://www.pastisseriesfalgueras.com/|4.4|395|41.5032009|2.3933322|13302200272717743978
+Gran Chef|Takeaway|Plaça de Vicenç Martí Oliver, 1|+34937595508|http://www.granchef.net/|4.6|386|41.508467|2.3861617|17940009871873829379
+Coffee Ride Maresme|Cafe|Carrer de Narcís Monturiol, 76-82|+34640114299|https://coffeeride.es/|4.7|353|41.5063801|2.3910124|10995752278229580269

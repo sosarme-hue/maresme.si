@@ -1,0 +1,15 @@
+Can Martri|Mediterranean restaurant|Carrer Centre, 3|+34937631115|https://www.canmartri.com/|4.2|1318|41.6200441|2.6014349|11159157400179660380
+Restaurant La Vinya|Catalonian restaurant|Avinguda Maresme, 24|+34937630242||4.4|1079|41.6173919|2.6047167|4103817192746601030
+Ca l'Adri|Catalonian restaurant|Camí de Sant Pol a Sant Cebrià, km 2,6|+34638240346||4.3|774|41.614004|2.6047571|2988720768893499736
+Pitch and Putt Sant Cebrià|Golf course|Afores, s/n|+34607081479|http://www.santcebriapitchandputt.cat/|4.5|568|41.6128306|2.6047945|9604505775049909380
+Braseria Ca la Fina|Mediterranean restaurant|Avinguda Maresme, 33|+34937632566||4.3|446|41.6187813|2.6046075|3536684332959171812
+La Hacienda|Wedding venue|Camí de Can Roca, s/n|+34608110261|http://www.lahacienda.cat/|4.6|412|41.6129493|2.61079|7577238639116631487
+Sauleda Pastissers|Pastry shop|Avinguda Sot de les Vernedes, 20|+34937630330|http://www.sauleda.cat/|4.5|329|41.6099378|2.6003524|8088532225589735205
+Rodi Motor Services|Auto repair shop|Avinguda Sot de les Vernedes, 10|+34937630899|https://www.rodi.es/talleres-mecanicos/barcelona/sant-cebria/|4.2|216|41.6103676|2.6013971|17751067462724477946
+Hilario Pollastres a l'Ast|Takeaway|Avinguda Maresme, 23|+34937630630||4.4|198|41.619835|2.603958|6540108500320175363
+Bar Ba's|Tapas bar|Carrer de l'Esplanada, 4|+34937632636||4.3|192|41.6200024|2.6028628|11068469768687394216
+Hiper Planta|Garden center|Camí de Sant Pol a Sant Cebrià, km 2,5|+34937631200||4.3|179|41.6125243|2.6041295|5513391049008529189
+Clínica Vallalta|Veterinarian|Avinguda Maresme, 15, local 2|+34650806490|https://vetmontnegre.com/|4.6|132|41.6202488|2.6031185|16493242203021192496
+La Pizzeria|Pizza restaurant|Avinguda Maresme, 1, local 7|+34937630500||4.5|114|41.6200477|2.6015742|1140071173751597927
+Carnisseria Can Martri|Butcher shop|Carrer Centre|+34937630043|http://www.canmartri.com/|4.5|105|41.6201754|2.6013719|12988073830192265418
+Can Plana de Baix|Holiday apartment rental|Can Plana de Baix, 50|+34636908262||4.3|70|41.6108301|2.6019342|11810532149403837491

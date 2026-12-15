@@ -1,0 +1,22 @@
+Restaurant Margot|Mediterranean restaurant|Carrer Manzanillo, 15|+34937600302||4.5|1150|41.6012493|2.6223621|1316409117331470419
+Cuina Sant Pau|Restaurant|Carrer Nou, 10|+34937600950|http://www.cuina-santpau.cat/|4.6|1005|41.6014174|2.6231629|11955160673026571380
+La Casa Nostra|Italian restaurant|Carrer Riera, 13|+34937601162|http://lacasanostra.cat/|4.4|935|41.6001123|2.6196185|496449029205656653
+Restaurant L'Ermita (Hotel Gran Sol)|Mediterranean restaurant|N-II, km 664|+34937600051|https://www.lermitarestaurant.com/|4.3|705|41.6020645|2.627214|14226563398640662035
+L'Ombra d'un Sifó|Cocktail bar|Carrer Riera, 19|+34644567356||4.4|485|41.6004107|2.6191045|14101456095605894848
+El Jardí del Sant Pau|Bar|Carrer Nou, 8|+34937602488|https://www.eljardidelsantpau.com/|4.5|408|41.6013828|2.6230876|5426899554409086537
+Pizzes Can Vilà|Pizza restaurant|Carrer Nou, 11|+34937600572|http://www.pizzesvila.cat/|4.7|338|41.6015593|2.6231719|15532365359783522513
+La República de Burinons|Tapas bar|Carrer Abat Deas, 28|+34691905680|https://larepublicadeburinons.cat/|4.5|334|41.60067|2.62176|8477716534346614411
+Casafina Sant Pol|Catalonian restaurant|Carrer de Santa Clara, 3|+34930376559||4.7|314|41.6019269|2.6218371|15068987418013826139
+Ruby's Bar|Bar|Plaça Anselm Clavé, 6|+34937604637||4.5|295|41.6049267|2.6246775|16339523284804098705
+Sant Pol Veterinari|Veterinarian|N-II, 19|+34937600217|https://veterinarisantpol.com/|4.7|291|41.6036706|2.6257244|15788197614743552296
+Ca La Manolita|Restaurant|Carrer Tobella, 31|+34605708676|https://calamanolita.co/|4.9|220|41.6032033|2.624399|1565424344025655355
+Finques Pi|Real estate agency|Carrer Nou, 17|+34937603036|https://www.finquespi.com/|4.8|214|41.6016588|2.6233412|13145191223575936586
+B&B Sant Pol|Bed & breakfast|Carrer de Santa Clara, 5|+34680448831|http://www.bandbsantpol.cat/|4.9|201|41.6020197|2.6219787|15200393957522000040
+Pala Pizza|Pizza restaurant|Carrer Consulat del Mar, 59|+34931273587||4.7|191|41.6010862|2.6227223|7832117795254081220
+Adorat|Tapas bar|Avinguda Doctor Furest, 22|+34623054077||4.5|185|41.6019713|2.6276904|17246630662232328111
+Sauleda Pastissers Sant Pol|Pastry shop|Carrer Manzanillo, 20|+34937600465|http://www.sauleda.cat/|4.5|179|41.60188|2.62305|3878223931104766506
+Club Tennis Sant Pol de Mar|Tennis club|Carrer de Jordi Carrasco i Azemar, 1|+34937602198|http://tennissantpol.cat/|4.3|178|41.6076453|2.6230108|17224981796536585014
+El Racó Argentí|Takeaway|Carrer Nou, 15|+34685629428||4.8|177|41.6016253|2.6232621|6307246824082467597
+Daniel de Celis Fisioteràpia|Physical therapist|Carrer Ignasi Mas Morell, 15|+34633843858||5.0|137|41.6010193|2.6204994|15478411702534747167
+Trencall|Takeaway|Carrer Nou, 23|+34937603642||4.3|117|41.6017369|2.6234449|7204472143602796545
+Tallers Ribas Castrol Service|Auto repair shop|Carrer Sant Galderic, 8|+34937604643||4.8|143|41.6075285|2.6048572|14863333352284270575

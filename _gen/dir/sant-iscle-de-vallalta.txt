@@ -1,0 +1,9 @@
+Can Joan|Mediterranean restaurant|BV-5128, 15C, Can Ginebre|+34937632084||4.3|501|41.6222468|2.5832322|8255122148666425869
+La Remor del Molí|Restaurant|Carretera BV-5128, km 22,7|+34643219858|http://www.laremordelmoli.com/|4.0|338|41.6216103|2.576126|10833024159893839243
+Frankfurt Can Mingo|Bar|Plaça Major, 1|||4.3|167|41.6243461|2.5688495|13522570113622775264
+Can Castellar|Country house|Masia Can Castellar, s/n|+34696179525|http://www.masiacancastellar.es/|4.6|135|41.6476663|2.581464|9137848026540253223
+Juanitas Taller Dolç & Salat|Pastry shop|Carrer de la Generalitat, 1|+34937946177|http://www.postresjuanitas.com/|4.7|65|41.6219802|2.5757124|6251577419057905676
+Epicurus|Wine bar|Carrer Baixada del Forn, 5|+34613058277||5.0|61|41.6240552|2.5684222|16411209094132152577
+El Molí de Can Jordi|Catalonian restaurant|BV-5128, km 22|||4.3|58|41.6216096|2.5762197|16618038489857031367
+Masia Can Bosc|Country house|Camí del Mas Salut, 12|+34655880312||5.0|54|41.635834|2.5618955|1497521108441027703
+Can Casas|Country house|Camí de Can Casas, s/n|+34615335154|http://www.cancasas.cat/|5.0|23|41.623464|2.5756761|6327884373615929564

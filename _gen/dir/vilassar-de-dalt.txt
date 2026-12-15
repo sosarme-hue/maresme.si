@@ -1,0 +1,20 @@
+Horrorland|Amusement park|Finca Mas Brassó, s/n|||4.5|2202|41.5039122|2.3634005|4246649628483605865
+1890 Pizza Cafè|Argentinian restaurant|Carrer Mestra Viladrosa, 56|+34697539384||4.7|1232|41.5178837|2.3580848|9389566339363426580
+La Massa Teatre|Theatre|Plaça del Teatre, 3|+34937509090|http://www.lamassateatre.cat/|4.4|571|41.5180923|2.3582211|12800246596241597734
+La Xurreria de Vilassar de Dalt|Cafe|Carrer Orfeó Català|+34672158322|http://ilovexurro.com/|4.6|552|41.5099944|2.3619471|1473183686796878056
+Dry Law Wine & Cocktail Bar|Cocktail bar|Carrer Vidal i Barraquer, 24|+34692976752||4.7|520|41.5155953|2.3625958|14212961195226712150
+Forn Cal Mosso|Bakery|Carrer Nou, 16|+34937531039|https://forncalmosso.cat/|4.6|394|41.5176632|2.3597506|12547550315320863176
+Panoramic Club Pàdel & Gym|Tennis club|Carrer Cadí, 8|+34661040550||4.4|317|41.5105553|2.3561404|1424093900186820114
+Bar Manelic|Restaurant|Carrer Rafel Riera i Prats, 15|+34629385993||4.6|309|41.5166909|2.3617195|10670945329056138980
+Cotauto|Auto repair shop|Riera de Targa, 69|+34937537500|http://www.cotauto.es/|4.8|304|41.5132678|2.3644692|1764773481587540165
+La Caseta Vilassar|Restaurant|Carrer Pere Calders, 30|+34937533870||4.3|283|41.5204568|2.3520695|12444852774403965264
+Pizzeria Da Bruno|Pizza restaurant|Carrer Rafel Riera i Prats|+34937538399||4.5|263|41.516635|2.3617149|14887993734832509251
+Denis Perruqueres|Hair salon|Riera Salvet, 45|+34937538719|http://www.denisperruqueres.com/|4.9|246|41.51508|2.36028|10218530317449235347
+Can Cros|Pastry shop|Carrer Murillo, 1|+34937507955|http://www.cancros.cat/|4.6|237|41.5144326|2.3594753|10340548696250065791
+L'Exquisit|Bakery|Carrer Font de la Teula, 1|+34686454632||4.8|166|41.5179103|2.3577124|5565643937822611470
+Súper bonÀrea|Supermarket|Carrer Vidal i Barraquer, 16|+34937530302|http://www.bonarea.com/|4.6|164|41.5152698|2.3621027|18151960677787184743
+Grup Autoescoles|Driving school|Riera de Targa, 53|+34937532208|https://autoescoles.grupintec.com/|4.7|147|41.5159102|2.3627449|17268051938259258867
+Nacho Borracho|Mexican restaurant|Carrer Dr. Martí Soler, 13|+34613016913|https://www.nachoborracho.es/|4.8|143|41.5189977|2.3591236|9958847899676024625
+Artero|Pet supply store|Carrer Narcís Monturiol, 2|+34937509750|http://www.artero.com/|4.6|139|41.5116316|2.3656933|15264891905319607391
+Espai Habitat|Real estate agency|Carrer Pius XII, 9|+34935554156|http://www.espaihabitatbcn.com/|4.9|136|41.514109|2.3594996|9540479561049873392
+Bar Casinet|Bar|Carrer Manuel Moreno, 15|+34937530451||4.4|136|41.516262|2.3593797|9577567124103071575

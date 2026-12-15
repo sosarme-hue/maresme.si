@@ -1,23 +1,140 @@
 {
-"slug":"teia","name":"Teià","hero":"Vista de Teia.JPG",
-"intro":{"es":"Pueblo de veraneo entre viñas y bosque, con un casco antiguo tranquilo y vistas al mar desde la sierra.","ca":"Poble d'estiueig entre vinyes i bosc, amb un nucli antic tranquil i vistes al mar des de la serra.","en":"A summer-retreat village among vineyards and woods, with a quiet old centre and sea views from the hills."},
-"hist":{"es":"El nombre de Teià viene de la villa romana de Taliano, y en Vallmora se conserva una bodega romana donde se elaboraba vino. La «Vila Taliano» aparece en un documento del año 958 y la parroquia se cita en 965, en el testamento del conde Miró I. En 1283 pasó a los señores de Burriac, y en 1362 el rey Pedro III la vendió a Pere Desbosc; el pueblo compró su libertad por 12.000 sueldos. Desde el siglo XIX fue lugar de veraneo de familias barcelonesas, que dejaron casas y torres señoriales.","ca":"El nom de Teià ve de la vil·la romana de Taliano, i a Vallmora es conserva un celler romà on s'elaborava vi. La «Vila Taliano» apareix en un document de l'any 958 i la parròquia se cita el 965, al testament del comte Miró I. El 1283 va passar als senyors de Burriac, i el 1362 el rei Pere III la va vendre a Pere Desbosc; el poble va comprar la seva llibertat per 12.000 sous. Des del segle XIX va ser lloc d'estiueig de famílies barcelonines, que hi van deixar cases i torres senyorials.","en":"Teià takes its name from the Roman villa of Taliano, and at Vallmora a Roman wine cellar still survives. The \"Vila Taliano\" appears in a document from 958 and the parish is mentioned in 965, in the will of Count Miró I. In 1283 it passed to the lords of Burriac, and in 1362 King Peter III sold it to Pere Desbosc; the villagers bought back their freedom for 12,000 sous. From the 19th century it became a summer retreat for Barcelona families, who left fine houses and towers."},
-"sights":[
-{"key":"santmarti","img":"Església parroquial de Sant Martí de Teià vista.jpg","name":{"es":"Iglesia de Sant Martí","ca":"Església de Sant Martí","en":"Sant Martí Church"},"d":{"es":"Parroquia del pueblo, citada ya en el siglo X, en el centro del núcleo antiguo.","ca":"Parròquia del poble, citada ja al segle X, al centre del nucli antic.","en":"The village parish, recorded as early as the 10th century, in the old centre."}},
-{"key":"castell","img":"Barri del Castell a Teià.jpg","name":{"es":"Barrio del Castell","ca":"Barri del Castell","en":"El Castell quarter"},"d":{"es":"Calles antiguas en la parte alta del pueblo, con casas tradicionales.","ca":"Carrers antics a la part alta del poble, amb cases tradicionals.","en":"Old streets in the upper part of the village, with traditional houses."}},
-{"key":"monges","img":"29 Les Monjes - Teià.jpg","name":{"es":"Les Monges","ca":"Les Monges","en":"Les Monges"},"d":{"es":"Antigua casa señorial, una de las joyas del patrimonio de Teià.","ca":"Antiga casa senyorial, una de les joies del patrimoni de Teià.","en":"Old manor house, one of the gems of Teià's heritage."}},
-{"key":"godo","img":"36 Les Torres d'en Godó.jpg","name":{"es":"Torres d'en Godó","ca":"Torres d'en Godó","en":"Torres d'en Godó"},"d":{"es":"Casas de veraneo de familias barcelonesas, testimonio del Teià de principios del siglo XX.","ca":"Cases d'estiueig de famílies barcelonines, testimoni del Teià de principis del segle XX.","en":"Summer houses of Barcelona families, a reminder of early 20th-century Teià."}},
-{"key":"mirador","img":"Mirador de teia-2013.JPG","name":{"es":"Mirador de Teià","ca":"Mirador de Teià","en":"Teià viewpoint"},"d":{"es":"Balcón sobre el pueblo, las viñas y el mar.","ca":"Balcó sobre el poble, les vinyes i el mar.","en":"A balcony over the village, the vineyards and the sea."}}
-],
-"rest":[
-"La Palma Gastrobar|Mediterranean restaurant|Carrer Pere Noguera, 6, Teià|+34933213979|http://lapalmagastrobar.com/|4.3|711",
-"Restaurant El Nou Antigó|Catalonian restaurant|Plaça Sant Jaume, 5, Teià|+34935400423|https://www.instagram.com/nouantigo_rest/|4.4|605",
-"Dit I Fet|Bar|Avinguda José Roca Suárez Llanos, 51, Teià|+34935551035||4.4|293",
-"Restaurant Vila Taliano|Pizza restaurant|Carrer Ramon Llull, 12, Teià|+34935557709||4.3|201"
-],
-"hotel":[],
-"biz":[
-"Queviures Can Marcual|Wine store|Plaça Catalunya, 5, Teià|+34935553168|http://www.marcual.es/|4.7|304",
-"Pastisseria Biel|Pastry shop|Plaça Catalunya, 6, Teià|+34935553171||4.8|123"
-]
+ "slug": "teia",
+ "name": "Teià",
+ "hero": "Vista de Teia.JPG",
+ "intro": {
+  "es": "Pueblo de veraneo entre viñas y bosque, con un casco antiguo tranquilo y vistas al mar desde la sierra.",
+  "ca": "Poble d'estiueig entre vinyes i bosc, amb un nucli antic tranquil i vistes al mar des de la serra.",
+  "en": "A summer-retreat village among vineyards and woods, with a quiet old centre and sea views from the hills."
+ },
+ "hist": {
+  "es": "El nombre de Teià viene de la villa romana de Taliano, y en Vallmora se conserva una bodega romana donde se elaboraba vino. La «Vila Taliano» aparece en un documento del año 958 y la parroquia se cita en 965, en el testamento del conde Miró I. En 1283 pasó a los señores de Burriac, y en 1362 el rey Pedro III la vendió a Pere Desbosc; el pueblo compró su libertad por 12.000 sueldos. Desde el siglo XIX fue lugar de veraneo de familias barcelonesas, que dejaron casas y torres señoriales.",
+  "ca": "El nom de Teià ve de la vil·la romana de Taliano, i a Vallmora es conserva un celler romà on s'elaborava vi. La «Vila Taliano» apareix en un document de l'any 958 i la parròquia se cita el 965, al testament del comte Miró I. El 1283 va passar als senyors de Burriac, i el 1362 el rei Pere III la va vendre a Pere Desbosc; el poble va comprar la seva llibertat per 12.000 sous. Des del segle XIX va ser lloc d'estiueig de famílies barcelonines, que hi van deixar cases i torres senyorials.",
+  "en": "Teià takes its name from the Roman villa of Taliano, and at Vallmora a Roman wine cellar still survives. The \"Vila Taliano\" appears in a document from 958 and the parish is mentioned in 965, in the will of Count Miró I. In 1283 it passed to the lords of Burriac, and in 1362 King Peter III sold it to Pere Desbosc; the villagers bought back their freedom for 12,000 sous. From the 19th century it became a summer retreat for Barcelona families, who left fine houses and towers."
+ },
+ "sights": [
+  {
+   "key": "santmarti",
+   "img": "Església parroquial de Sant Martí de Teià vista.jpg",
+   "name": {
+    "es": "Iglesia de Sant Martí",
+    "ca": "Església de Sant Martí",
+    "en": "Sant Martí Church"
+   },
+   "d": {
+    "es": "Parroquia del pueblo, citada ya en el siglo X, en el centro del núcleo antiguo.",
+    "ca": "Parròquia del poble, citada ja al segle X, al centre del nucli antic.",
+    "en": "The village parish, recorded as early as the 10th century, in the old centre."
+   }
+  },
+  {
+   "key": "castell",
+   "img": "Barri del Castell a Teià.jpg",
+   "name": {
+    "es": "Barrio del Castell",
+    "ca": "Barri del Castell",
+    "en": "El Castell quarter"
+   },
+   "d": {
+    "es": "Calles antiguas en la parte alta del pueblo, con casas tradicionales.",
+    "ca": "Carrers antics a la part alta del poble, amb cases tradicionals.",
+    "en": "Old streets in the upper part of the village, with traditional houses."
+   }
+  },
+  {
+   "key": "monges",
+   "img": "29 Les Monjes - Teià.jpg",
+   "name": {
+    "es": "Les Monges",
+    "ca": "Les Monges",
+    "en": "Les Monges"
+   },
+   "d": {
+    "es": "Antigua casa señorial, una de las joyas del patrimonio de Teià.",
+    "ca": "Antiga casa senyorial, una de les joies del patrimoni de Teià.",
+    "en": "Old manor house, one of the gems of Teià's heritage."
+   }
+  },
+  {
+   "key": "godo",
+   "img": "36 Les Torres d'en Godó.jpg",
+   "name": {
+    "es": "Torres d'en Godó",
+    "ca": "Torres d'en Godó",
+    "en": "Torres d'en Godó"
+   },
+   "d": {
+    "es": "Casas de veraneo de familias barcelonesas, testimonio del Teià de principios del siglo XX.",
+    "ca": "Cases d'estiueig de famílies barcelonines, testimoni del Teià de principis del segle XX.",
+    "en": "Summer houses of Barcelona families, a reminder of early 20th-century Teià."
+   }
+  },
+  {
+   "key": "mirador",
+   "img": "Mirador de teia-2013.JPG",
+   "name": {
+    "es": "Mirador de Teià",
+    "ca": "Mirador de Teià",
+    "en": "Teià viewpoint"
+   },
+   "d": {
+    "es": "Balcón sobre el pueblo, las viñas y el mar.",
+    "ca": "Balcó sobre el poble, les vinyes i el mar.",
+    "en": "A balcony over the village, the vineyards and the sea."
+   }
+  },
+  {
+   "key": "llaurador",
+   "img": "Can Llaurador de Dalt.jpg",
+   "name": {
+    "es": "Can Llaurador de Dalt",
+    "ca": "Can Llaurador de Dalt",
+    "en": "Can Llaurador de Dalt"
+   },
+   "d": {
+    "es": "Masía histórica en la parte alta del pueblo.",
+    "ca": "Masia històrica a la part alta del poble.",
+    "en": "Historic farmhouse in the upper village."
+   }
+  },
+  {
+   "key": "barrera",
+   "img": "Can Barrera a Teià vista de Llevant.jpg",
+   "name": {
+    "es": "Can Barrera",
+    "ca": "Can Barrera",
+    "en": "Can Barrera"
+   },
+   "d": {
+    "es": "Casa señorial catalogada del casco antiguo.",
+    "ca": "Casa senyorial catalogada del nucli antic.",
+    "en": "Listed manor house in the old town."
+   }
+  },
+  {
+   "key": "casapol",
+   "img": "08 Casa Pol - Teià.jpg",
+   "name": {
+    "es": "Casa Pol",
+    "ca": "Casa Pol",
+    "en": "Casa Pol"
+   },
+   "d": {
+    "es": "Casa catalogada en el centro histórico de Teià.",
+    "ca": "Casa catalogada al centre històric de Teià.",
+    "en": "Listed house in Teià’s historic centre."
+   }
+  }
+ ],
+ "rest": [
+  "La Palma Gastrobar|Mediterranean restaurant|Carrer Pere Noguera, 6, Teià|+34933213979|http://lapalmagastrobar.com/|4.3|711",
+  "Restaurant El Nou Antigó|Catalonian restaurant|Plaça Sant Jaume, 5, Teià|+34935400423|https://www.instagram.com/nouantigo_rest/|4.4|605",
+  "Dit I Fet|Bar|Avinguda José Roca Suárez Llanos, 51, Teià|+34935551035||4.4|293",
+  "Restaurant Vila Taliano|Pizza restaurant|Carrer Ramon Llull, 12, Teià|+34935557709||4.3|201"
+ ],
+ "hotel": [],
+ "biz": [
+  "Queviures Can Marcual|Wine store|Plaça Catalunya, 5, Teià|+34935553168|http://www.marcual.es/|4.7|304",
+  "Pastisseria Biel|Pastry shop|Plaça Catalunya, 6, Teià|+34935553171||4.8|123"
+ ]
 }

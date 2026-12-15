@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Panoramica_del_Montnegre-Corredor.JPG",
   "lic": "CC BY 3.0",
   "artist": "Alberto-g-rovi"
+ },
+ "canmates": {
+  "file": "Masia de Can Mates-Sant Cebria de Vallalta (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Masia_de_Can_Mates-Sant_Cebria_de_Vallalta_(2).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alberto-g-rovi"
+ },
+ "santcosme": {
+  "file": "Cases al carrer de Sant Cosme.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cases_al_carrer_de_Sant_Cosme.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
+ },
+ "ajuntament": {
+  "file": "Casa consistorial de Sant Cebrià de Vallalta.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_consistorial_de_Sant_Cebri%C3%A0_de_Vallalta.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Friviere"
  }
 }

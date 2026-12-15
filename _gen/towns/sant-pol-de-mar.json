@@ -1,29 +1,145 @@
 {
-"slug":"sant-pol-de-mar","name":"Sant Pol de Mar",
-"hero":"Vista de Sant pol de mar - panoramio.jpg",
-"intro":{"es":"Uno de los pueblos más bonitos de la costa: casas blancas de pescadores, la ermita de Sant Pau sobre el mar, calas de roca y gran tradición gastronómica.","ca":"Un dels pobles més bonics de la costa: cases blanques de pescadors, l'ermita de Sant Pau sobre el mar, cales de roca i gran tradició gastronòmica.","en":"One of the prettiest towns on the coast: white fishermen's houses, the Sant Pau chapel above the sea, rocky coves and a great food tradition."},
-"hist":{"es":"El yacimiento del Morè fue un centro de producción de vino y ánforas entre los siglos I a.C. y V d.C. Entre los siglos V y VI se instaló en la desembocadura de la riera de Vallalta una comunidad religiosa bajo la advocación de Sant Pol, destruida con la invasión musulmana y refundada tras la conquista franca; en 950 ya consta el monasterio, y de él vienen el nombre del pueblo y la ermita de Sant Pau. En 1285 frente a su costa se libró la batalla naval de las Islas Formigues. Fue villa de pescadores y marinos y, desde el siglo XX, de veraneo; aquí estuvo el restaurante Sant Pau de Carme Ruscalleda, con tres estrellas Michelin.","ca":"El jaciment del Morè va ser un centre de producció de vi i àmfores entre els segles I aC i V dC. Entre els segles V i VI es va instal·lar a la desembocadura de la riera de Vallalta una comunitat religiosa sota l'advocació de Sant Pol, destruïda amb la invasió musulmana i refundada després de la conquesta franca; el 950 ja hi consta el monestir, i d'ell venen el nom del poble i l'ermita de Sant Pau. El 1285 davant de la seva costa es va lliurar la batalla naval de les Illes Formigues. Va ser vila de pescadors i mariners i, des del segle XX, d'estiueig; aquí hi va haver el restaurant Sant Pau de Carme Ruscalleda, amb tres estrelles Michelin.","en":"The Morè site produced wine and amphorae from the 1st century BC to the 5th century AD. In the 5th–6th centuries a religious community dedicated to Sant Pol settled at the mouth of the Vallalta stream; destroyed during the Muslim invasion, it was refounded after the Frankish conquest and is recorded by 950, giving the town its name and the Sant Pau chapel. In 1285 the naval Battle of the Formigues Islands was fought off its coast. It was a town of fishermen and sailors and, from the 20th century, a summer resort; it was home to Carme Ruscalleda's three-Michelin-star restaurant Sant Pau."},
-"sights":[
-{"key":"santpau","img":"Ermita de Sant Pau (Sant Pol).JPG","name":{"es":"Ermita de Sant Pau","ca":"Ermita de Sant Pau","en":"Sant Pau chapel"},"d":{"es":"La ermita que dio nombre al pueblo, sobre un promontorio con vistas a toda la costa.","ca":"L'ermita que va donar nom al poble, sobre un promontori amb vistes a tota la costa.","en":"The chapel that gave the town its name, on a headland overlooking the coast."}},
-{"key":"pescadors","img":"Sant Pol - Casa dels Pescadors.JPG","name":{"es":"Casa de los Pescadores","ca":"Casa dels Pescadors","en":"Fishermen's House"},"d":{"es":"Edificio de la antigua cofradía de pescadores, junto a la playa de les Barques.","ca":"Edifici de l'antiga confraria de pescadors, vora la platja de les Barques.","en":"The old fishermen's guild building, by the Barques beach."}},
-{"key":"tribunes","img":"Les Tribunes (Sant Pol de Mar).jpg","name":{"es":"Les Tribunes","ca":"Les Tribunes","en":"Les Tribunes"},"d":{"es":"Galería-mirador sobre el paseo, uno de los rincones más fotografiados.","ca":"Galeria mirador sobre el passeig, un dels racons més fotografiats.","en":"A viewing gallery above the promenade, one of the town's most photographed spots."}},
-{"key":"murtra","img":"Platja de la Murtra 02.JPG","name":{"es":"Playa de la Murtra","ca":"Platja de la Murtra","en":"La Murtra beach"},"d":{"es":"Cala tranquila entre rocas al sur del pueblo.","ca":"Cala tranquil·la entre roques al sud del poble.","en":"A quiet cove among rocks south of the town."}},
-{"key":"roques","img":"Platja de les Roques Blanques 03.JPG","name":{"es":"Playa de les Roques Blanques","ca":"Platja de les Roques Blanques","en":"Roques Blanques beach"},"d":{"es":"Playa de rocas blancas de granito, de aguas claras.","ca":"Platja de roques blanques de granit, d'aigües clares.","en":"A beach of white granite rocks with clear water."}}
-],
-"rest":[
-"Ca la Manolita|Restaurant|Carrer Tobella, 31, Sant Pol de Mar|+34605708676|https://calamanolita.co/|4.9|220",
-"Cuina Sant Pau|Restaurant|Carrer Nou, 10, Sant Pol de Mar|+34937600950|http://www.cuina-santpau.cat/|4.6|1005",
-"Casafina|Catalonian restaurant|Carrer de Santa Clara, 3, Sant Pol de Mar|+34930376559||4.7|314",
-"Restaurant Margot|Mediterranean restaurant|Carrer Manzanillo, 15, Sant Pol de Mar|+34937600302||4.5|1150",
-"La República de Burinons|Tapas bar|Carrer Abat Deas, 28, Sant Pol de Mar|+34691905680|https://larepublicadeburinons.cat/|4.5|334",
-"Pizzes Can Vilà|Pizza restaurant|Carrer Nou, 11, Sant Pol de Mar|+34937600572|http://www.pizzesvila.cat/|4.7|338"
-],
-"hotel":[
-"B&B Sant Pol|Bed & breakfast|Carrer de Santa Clara, 5, Sant Pol de Mar|+34680448831|http://www.bandbsantpol.cat/|4.9|197",
-"Hotel Gran Sol|Hotel|N-II, km 664, Sant Pol de Mar|+34937600051|http://www.hotelgransol.info/|4.1|1031"
-],
-"biz":[
-"Platja de Sant Pol|Beach|Carrer Consolat del Mar, Sant Pol de Mar|||4.5|422",
-"Platja de les Escaletes|Beach|Av. Doctor Furest, Sant Pol de Mar|||4.5|220"
-]
+ "slug": "sant-pol-de-mar",
+ "name": "Sant Pol de Mar",
+ "hero": "Vista de Sant pol de mar - panoramio.jpg",
+ "intro": {
+  "es": "Uno de los pueblos más bonitos de la costa: casas blancas de pescadores, la ermita de Sant Pau sobre el mar, calas de roca y gran tradición gastronómica.",
+  "ca": "Un dels pobles més bonics de la costa: cases blanques de pescadors, l'ermita de Sant Pau sobre el mar, cales de roca i gran tradició gastronòmica.",
+  "en": "One of the prettiest towns on the coast: white fishermen's houses, the Sant Pau chapel above the sea, rocky coves and a great food tradition."
+ },
+ "hist": {
+  "es": "El yacimiento del Morè fue un centro de producción de vino y ánforas entre los siglos I a.C. y V d.C. Entre los siglos V y VI se instaló en la desembocadura de la riera de Vallalta una comunidad religiosa bajo la advocación de Sant Pol, destruida con la invasión musulmana y refundada tras la conquista franca; en 950 ya consta el monasterio, y de él vienen el nombre del pueblo y la ermita de Sant Pau. En 1285 frente a su costa se libró la batalla naval de las Islas Formigues. Fue villa de pescadores y marinos y, desde el siglo XX, de veraneo; aquí estuvo el restaurante Sant Pau de Carme Ruscalleda, con tres estrellas Michelin.",
+  "ca": "El jaciment del Morè va ser un centre de producció de vi i àmfores entre els segles I aC i V dC. Entre els segles V i VI es va instal·lar a la desembocadura de la riera de Vallalta una comunitat religiosa sota l'advocació de Sant Pol, destruïda amb la invasió musulmana i refundada després de la conquesta franca; el 950 ja hi consta el monestir, i d'ell venen el nom del poble i l'ermita de Sant Pau. El 1285 davant de la seva costa es va lliurar la batalla naval de les Illes Formigues. Va ser vila de pescadors i mariners i, des del segle XX, d'estiueig; aquí hi va haver el restaurant Sant Pau de Carme Ruscalleda, amb tres estrelles Michelin.",
+  "en": "The Morè site produced wine and amphorae from the 1st century BC to the 5th century AD. In the 5th–6th centuries a religious community dedicated to Sant Pol settled at the mouth of the Vallalta stream; destroyed during the Muslim invasion, it was refounded after the Frankish conquest and is recorded by 950, giving the town its name and the Sant Pau chapel. In 1285 the naval Battle of the Formigues Islands was fought off its coast. It was a town of fishermen and sailors and, from the 20th century, a summer resort; it was home to Carme Ruscalleda's three-Michelin-star restaurant Sant Pau."
+ },
+ "sights": [
+  {
+   "key": "santpau",
+   "img": "Ermita de Sant Pau (Sant Pol).JPG",
+   "name": {
+    "es": "Ermita de Sant Pau",
+    "ca": "Ermita de Sant Pau",
+    "en": "Sant Pau chapel"
+   },
+   "d": {
+    "es": "La ermita que dio nombre al pueblo, sobre un promontorio con vistas a toda la costa.",
+    "ca": "L'ermita que va donar nom al poble, sobre un promontori amb vistes a tota la costa.",
+    "en": "The chapel that gave the town its name, on a headland overlooking the coast."
+   }
+  },
+  {
+   "key": "pescadors",
+   "img": "Sant Pol - Casa dels Pescadors.JPG",
+   "name": {
+    "es": "Casa de los Pescadores",
+    "ca": "Casa dels Pescadors",
+    "en": "Fishermen's House"
+   },
+   "d": {
+    "es": "Edificio de la antigua cofradía de pescadores, junto a la playa de les Barques.",
+    "ca": "Edifici de l'antiga confraria de pescadors, vora la platja de les Barques.",
+    "en": "The old fishermen's guild building, by the Barques beach."
+   }
+  },
+  {
+   "key": "tribunes",
+   "img": "Les Tribunes (Sant Pol de Mar).jpg",
+   "name": {
+    "es": "Les Tribunes",
+    "ca": "Les Tribunes",
+    "en": "Les Tribunes"
+   },
+   "d": {
+    "es": "Galería-mirador sobre el paseo, uno de los rincones más fotografiados.",
+    "ca": "Galeria mirador sobre el passeig, un dels racons més fotografiats.",
+    "en": "A viewing gallery above the promenade, one of the town's most photographed spots."
+   }
+  },
+  {
+   "key": "murtra",
+   "img": "Platja de la Murtra 02.JPG",
+   "name": {
+    "es": "Playa de la Murtra",
+    "ca": "Platja de la Murtra",
+    "en": "La Murtra beach"
+   },
+   "d": {
+    "es": "Cala tranquila entre rocas al sur del pueblo.",
+    "ca": "Cala tranquil·la entre roques al sud del poble.",
+    "en": "A quiet cove among rocks south of the town."
+   }
+  },
+  {
+   "key": "roques",
+   "img": "Platja de les Roques Blanques 03.JPG",
+   "name": {
+    "es": "Playa de les Roques Blanques",
+    "ca": "Platja de les Roques Blanques",
+    "en": "Roques Blanques beach"
+   },
+   "d": {
+    "es": "Playa de rocas blancas de granito, de aguas claras.",
+    "ca": "Platja de roques blanques de granit, d'aigües clares.",
+    "en": "A beach of white granite rocks with clear water."
+   }
+  },
+  {
+   "key": "canvillar",
+   "img": "Platja de Can Villar 03.JPG",
+   "name": {
+    "es": "Playa de Can Villar",
+    "ca": "Platja de Can Villar",
+    "en": "Can Villar beach"
+   },
+   "d": {
+    "es": "Playa tranquila al sur del pueblo, entre rocas.",
+    "ca": "Platja tranquil·la al sud del poble, entre roques.",
+    "en": "Quiet beach south of the village, among the rocks."
+   }
+  },
+  {
+   "key": "adroher",
+   "img": "Ca l'Adroher (Sant Pol de Mar).jpg",
+   "name": {
+    "es": "Ca l’Adroher",
+    "ca": "Ca l’Adroher",
+    "en": "Ca l’Adroher"
+   },
+   "d": {
+    "es": "Casa histórica catalogada del casco antiguo.",
+    "ca": "Casa històrica catalogada del nucli antic.",
+    "en": "Listed historic house in the old town."
+   }
+  },
+  {
+   "key": "villagrau",
+   "img": "Sant Pol - Casa Villà del Grau.JPG",
+   "name": {
+    "es": "Casa Villà del Grau",
+    "ca": "Casa Villà del Grau",
+    "en": "Casa Villà del Grau"
+   },
+   "d": {
+    "es": "Casa señorial junto a la playa de Can Villar.",
+    "ca": "Casa senyorial a tocar de la platja de Can Villar.",
+    "en": "Manor house next to Can Villar beach."
+   }
+  }
+ ],
+ "rest": [
+  "Ca la Manolita|Restaurant|Carrer Tobella, 31, Sant Pol de Mar|+34605708676|https://calamanolita.co/|4.9|220",
+  "Cuina Sant Pau|Restaurant|Carrer Nou, 10, Sant Pol de Mar|+34937600950|http://www.cuina-santpau.cat/|4.6|1005",
+  "Casafina|Catalonian restaurant|Carrer de Santa Clara, 3, Sant Pol de Mar|+34930376559||4.7|314",
+  "Restaurant Margot|Mediterranean restaurant|Carrer Manzanillo, 15, Sant Pol de Mar|+34937600302||4.5|1150",
+  "La República de Burinons|Tapas bar|Carrer Abat Deas, 28, Sant Pol de Mar|+34691905680|https://larepublicadeburinons.cat/|4.5|334",
+  "Pizzes Can Vilà|Pizza restaurant|Carrer Nou, 11, Sant Pol de Mar|+34937600572|http://www.pizzesvila.cat/|4.7|338"
+ ],
+ "hotel": [
+  "B&B Sant Pol|Bed & breakfast|Carrer de Santa Clara, 5, Sant Pol de Mar|+34680448831|http://www.bandbsantpol.cat/|4.9|197",
+  "Hotel Gran Sol|Hotel|N-II, km 664, Sant Pol de Mar|+34937600051|http://www.hotelgransol.info/|4.1|1031"
+ ],
+ "biz": [
+  "Platja de Sant Pol|Beach|Carrer Consolat del Mar, Sant Pol de Mar|||4.5|422",
+  "Platja de les Escaletes|Beach|Av. Doctor Furest, Sant Pol de Mar|||4.5|220"
+ ]
 }

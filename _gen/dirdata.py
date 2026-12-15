@@ -87,6 +87,7 @@ TYPES = {
  'Dance school': ('ocio', 'Escuela de baile', 'Escola de ball', 'Dance school'),
  'Escape room center': ('ocio', 'Escape room', 'Escape room', 'Escape room'),
  'Marina': ('ocio', 'Puerto y club náutico', 'Port i club nàutic', 'Marina & yacht club'),
+ 'Bed & breakfast': ('dormir', 'Bed & breakfast', 'Bed & breakfast', 'Bed & breakfast'),
  'Golf course': ('ocio', 'Golf', 'Golf', 'Golf'),
  'Tennis club': ('ocio', 'Club de tenis y pádel', 'Club de tennis i pàdel', 'Tennis & padel club'),
  'Water sports': ('ocio', 'Deportes náuticos', 'Esports nàutics', 'Water sports'),

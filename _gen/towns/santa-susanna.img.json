@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Capella_de_Santa_Susanna_Fa%C3%A7ana.jpg",
   "lic": "CC BY-SA 3.0 es",
   "artist": "Carlos Pino Andújar"
+ },
+ "bunquer": {
+  "file": "Búnquer Guerra Civil Santa Susanna 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAnquer_Guerra_Civil_Santa_Susanna_2.jpg",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Carlos Pino Andújar"
+ },
+ "montagut": {
+  "file": "Torre Montagut.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_Montagut.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Jmercader"
+ },
+ "canjorda": {
+  "file": "Masia de Can Jordà (Santa Susanna).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Masia_de_Can_Jord%C3%A0_(Santa_Susanna).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Carlos Pino Andújar"
  }
 }

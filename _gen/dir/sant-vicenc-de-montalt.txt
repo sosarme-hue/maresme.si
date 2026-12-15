@@ -1,0 +1,9 @@
+Racó 19|Restaurant|Carrer Vinyes d'en Mandri, 82|+34937914937|https://raco19.com/|4.4|862|41.572223|2.4999658|16447567266059066368
+Sant Vicenç de Montalt Golf Club|Golf course|Carrer Vinyes d'en Mandri, 82|+34937915111||4.3|358|41.5719629|2.499847|17829648653234498882
+Escola de Golf Hcp1|Golf course|Ctra. de Cornellà a Fogars de Tordera, km 7|+34937913001|http://www.hcp1.es/|4.4|207|41.5751363|2.4951184|7817467617576560907
+Hotel Montaltmar|Hotel|Av. de Montaltmar, 1|+34937911017|https://montaltmar.com/es/|4.5|198|41.5800429|2.5042504|9423678793793611351
+Pastisseria del Montalt|Bakery|Plaça del Poble, 4|+34671471482||4.3|159|41.5789148|2.5081906|6046471234426968009
+Cosmética Emocional|Beauty supply store|Carrer Vinyes d'en Mandri, 64|+34691632581|https://cosmeticaemocional.net/|5.0|149|41.5744842|2.5009391|4271261674015365598
+Auto Montalt|Auto repair shop|Carrer de la Costa Brava, 30|+34937910864||4.9|99|41.5661433|2.5179787|17621298597314176143
+Supermercats Sorli|Supermarket|Avinguda Montalnou, 52|+34932554950|https://www.sorliclic.com/|4.5|81|41.578852|2.5140104|18309237641667397104
+SorliSport Montalnou|Gym|Avinguda Montalnou, 54|+34931037882|https://www.sorlisport.es/|4.3|42|41.5792394|2.5136415|9814309642656100547
