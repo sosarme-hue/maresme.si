@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Arenys de Mar port.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arenys_de_Mar_port.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Calella79"
+ },
+ "santamaria": {
+  "file": "005 Església de Santa Maria (Arenys de Mar), pl. de l'Església - c. de l'Església.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:005_Esgl%C3%A9sia_de_Santa_Maria_(Arenys_de_Mar),_pl._de_l%27Esgl%C3%A9sia_-_c._de_l%27Esgl%C3%A9sia.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "cementiri": {
+  "file": "Cementiri d'Arenys 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cementiri_d%27Arenys_2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Mgclape"
+ },
+ "xifre": {
+  "file": "23 Edifici Xifré (Arenys de Mar), escalinata i jardins.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:23_Edifici_Xifr%C3%A9_(Arenys_de_Mar),_escalinata_i_jardins.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "cavaio": {
+  "file": "Playa del Cavallò-2016.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Playa_del_Cavall%C3%B2-2016.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ }
+}
