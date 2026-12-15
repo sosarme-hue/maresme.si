@@ -1,30 +1,91 @@
 {
-"slug":"el-masnou","name":"El Masnou","key":"el Masnou",
-"hero":"Barcelona coastal aerial centered at Port de Masnou.jpg",
-"intro":{"es":"Villa de capitanes de barco a un paso de Barcelona: puerto deportivo, playas de Ocata, casas de indianos y minas de agua para visitar.","ca":"Vila de capitans de vaixell a tocar de Barcelona: port esportiu, platges d'Ocata, cases d'indians i mines d'aigua visitables.","en":"A town of sea captains right next to Barcelona: a marina, the Ocata beaches, 'indiano' mansions and water mines you can visit."},
-"hist":{"es":"El territorio perteneció a Sant Feliu d'Alella y a Sant Martí de Teià, pueblos alejados del mar para protegerse de los piratas; en la playa se instalaron comunidades de pescadores y, con el tiempo, masías fortificadas. Con la Constitución de 1812 eligió alcalde, pero no se separó de Teià hasta 1825; después incorporó Ocata y, en 1846, Alella de Mar. En el siglo XIX fue tierra de pilotos y capitanes de la marina mercante, y obtuvo el título de villa en 1876. A finales de siglo muchas familias de la burguesía barcelonesa veranearon aquí y dejaron casas modernistas. En la playa de Ocata termina el meridiano verde, que empieza en Dunkerque.","ca":"El territori va pertànyer a Sant Feliu d'Alella i a Sant Martí de Teià, pobles allunyats del mar per protegir-se dels pirates; a la platja s'hi van establir comunitats de pescadors i, amb el temps, masos fortificats. Amb la Constitució de 1812 va elegir alcalde, però no es va separar de Teià fins al 1825; després va incorporar Ocata i, el 1846, Alella de Mar. Al segle XIX va ser terra de pilots i capitans de la marina mercant, i va obtenir el títol de vila el 1876. A finals de segle moltes famílies de la burgesia barcelonina hi van estiuejar i hi van deixar cases modernistes. A la platja d'Ocata hi acaba el meridià verd, que comença a Dunkerque.","en":"The area belonged to Sant Feliu d'Alella and Sant Martí de Teià, villages set back from the sea for protection against pirates; fishing communities settled on the beach and, over time, fortified farmhouses appeared. It elected its first mayor under the 1812 Constitution but only became independent from Teià in 1825, later adding Ocata and, in 1846, Alella de Mar. In the 19th century it was a town of merchant-navy pilots and captains, and became a 'vila' in 1876. Late in the century many wealthy Barcelona families summered here, leaving Modernista houses. The green meridian that starts in Dunkirk ends on Ocata beach."},
-"sights":[
-{"key":"port","img":"Vista del port del Masnou.jpg","name":{"es":"Puerto del Masnou","ca":"Port del Masnou","en":"El Masnou marina"},"d":{"es":"Puerto deportivo con paseo, restaurantes y una de las playas más anchas del Maresme.","ca":"Port esportiu amb passeig, restaurants i una de les platges més amples del Maresme.","en":"A marina with a promenade, restaurants and one of the widest beaches in the Maresme."}},
-{"key":"nautica","img":"Museu Nàutica Masnou.jpg","name":{"es":"Museo de Náutica","ca":"Museu de Nàutica","en":"Nautical Museum"},"d":{"es":"La historia de los capitanes y pilotos masnovenses, con maquetas, instrumentos y cartas náuticas.","ca":"La història dels capitans i pilots masnovins, amb maquetes, instruments i cartes nàutiques.","en":"The story of El Masnou's captains and pilots, with models, instruments and charts."}},
-{"key":"marques","img":"Casamarques1.jpg","name":{"es":"Casa del Marquès","ca":"Casa del Marquès","en":"Casa del Marquès"},"d":{"es":"Mansión del marqués del Masnou rodeada de un palmeral junto a la riera.","ca":"Casal del marquès del Masnou envoltat d'un palmerar a tocar de la riera.","en":"The Marquis of El Masnou's mansion, surrounded by a palm grove by the stream."}},
-{"key":"mines","img":"Mina d'aigua Murot-Patrana - El Masnou - 20221009 113309.jpg","name":{"es":"Minas de agua","ca":"Mines d'aigua","en":"Water mines"},"d":{"es":"Galerías subterráneas que abastecían de agua al pueblo; se pueden visitar con guía.","ca":"Galeries subterrànies que proveïen d'aigua el poble; es poden visitar amb guia.","en":"Underground galleries that supplied the town with water; guided visits available."}},
-{"key":"cusi","img":"Museu Cusí de Farmàcia - interior.jpg","name":{"es":"Museo Cusí de Farmacia","ca":"Museu Cusí de Farmàcia","en":"Cusí Pharmacy Museum"},"d":{"es":"Colección de botámenes, libros y objetos de farmacia reunida por la familia Cusí.","ca":"Col·lecció de pots, llibres i objectes de farmàcia reunida per la família Cusí.","en":"A collection of apothecary jars, books and pharmacy objects gathered by the Cusí family."}}
-],
-"rest":[
-"Cobalto|Restaurant|Passeig del Port Esportiu, 86, El Masnou|+34613072711|http://cobaltorestaurante.es/|4.8|693",
-"Tra Amici|Pizza restaurant|Plaça de les Dones del Tèxtil, 11, El Masnou|+34686832154|http://www.traamici.cat/|4.7|644",
-"Ca la Farrera|Bar & grill|Passeig Prat de la Riba, 100, El Masnou|+34931431137||4.5|571",
-"Les Caves Rekondo|Mediterranean restaurant|Carrer Mossèn Jacint Verdaguer, 9, El Masnou|+34935402160|http://www.lescavesrekondo.com/|4.5|395",
-"Ple de Bo|Mediterranean restaurant|Passeig Prat de la Riba, 64, El Masnou|+34935551304|http://www.restaurantpledebo.com/|4.4|539",
-"La Proa|Restaurant|Port Esportiu, local 100, El Masnou|+34935401529||4.3|506"
-],
-"hotel":[
-"Llar de Capitans|Hotel|Passeig Prat de la Riba, 48, El Masnou|+34935407309|https://www.llardecapitanshotel.com/|4.1|358",
-"Hotel Torino|Hotel|Carrer de Pere Grau, 21, El Masnou|+34935552313|http://www.hoteltorinoelmasnou.com/|4.0|395",
-"Alberg El Masnou|Hostel|Av. Srs. Cusí i Fortunet, 52, El Masnou|+34935555600|https://xanascat.gencat.cat/ca/albergs/albergs/el-masnou-xanascat|4.1|85"
-],
-"biz":[
-"Platja d'Ocata|Beach|Passeig Marítim, El Masnou|||4.4|674",
-"El Vins|Tapas bar|Carrer de Barcelona, 3, El Masnou|+34935409750||4.3|903"
-]
+ "slug": "el-masnou",
+ "name": "El Masnou",
+ "key": "el Masnou",
+ "hero": "Vista panoràmica del Masnou.jpg",
+ "intro": {
+  "es": "Villa de capitanes de barco a un paso de Barcelona: puerto deportivo, playas de Ocata, casas de indianos y minas de agua para visitar.",
+  "ca": "Vila de capitans de vaixell a tocar de Barcelona: port esportiu, platges d'Ocata, cases d'indians i mines d'aigua visitables.",
+  "en": "A town of sea captains right next to Barcelona: a marina, the Ocata beaches, 'indiano' mansions and water mines you can visit."
+ },
+ "hist": {
+  "es": "El territorio perteneció a Sant Feliu d'Alella y a Sant Martí de Teià, pueblos alejados del mar para protegerse de los piratas; en la playa se instalaron comunidades de pescadores y, con el tiempo, masías fortificadas. Con la Constitución de 1812 eligió alcalde, pero no se separó de Teià hasta 1825; después incorporó Ocata y, en 1846, Alella de Mar. En el siglo XIX fue tierra de pilotos y capitanes de la marina mercante, y obtuvo el título de villa en 1876. A finales de siglo muchas familias de la burguesía barcelonesa veranearon aquí y dejaron casas modernistas. En la playa de Ocata termina el meridiano verde, que empieza en Dunkerque.",
+  "ca": "El territori va pertànyer a Sant Feliu d'Alella i a Sant Martí de Teià, pobles allunyats del mar per protegir-se dels pirates; a la platja s'hi van establir comunitats de pescadors i, amb el temps, masos fortificats. Amb la Constitució de 1812 va elegir alcalde, però no es va separar de Teià fins al 1825; després va incorporar Ocata i, el 1846, Alella de Mar. Al segle XIX va ser terra de pilots i capitans de la marina mercant, i va obtenir el títol de vila el 1876. A finals de segle moltes famílies de la burgesia barcelonina hi van estiuejar i hi van deixar cases modernistes. A la platja d'Ocata hi acaba el meridià verd, que comença a Dunkerque.",
+  "en": "The area belonged to Sant Feliu d'Alella and Sant Martí de Teià, villages set back from the sea for protection against pirates; fishing communities settled on the beach and, over time, fortified farmhouses appeared. It elected its first mayor under the 1812 Constitution but only became independent from Teià in 1825, later adding Ocata and, in 1846, Alella de Mar. In the 19th century it was a town of merchant-navy pilots and captains, and became a 'vila' in 1876. Late in the century many wealthy Barcelona families summered here, leaving Modernista houses. The green meridian that starts in Dunkirk ends on Ocata beach."
+ },
+ "sights": [
+  {
+   "key": "port",
+   "img": "Vista del port del Masnou.jpg",
+   "name": {
+    "es": "Puerto del Masnou",
+    "ca": "Port del Masnou",
+    "en": "El Masnou marina"
+   },
+   "d": {
+    "es": "Puerto deportivo con paseo, restaurantes y una de las playas más anchas del Maresme.",
+    "ca": "Port esportiu amb passeig, restaurants i una de les platges més amples del Maresme.",
+    "en": "A marina with a promenade, restaurants and one of the widest beaches in the Maresme."
+   }
+  },
+  {
+   "key": "nautica",
+   "img": "Museu Nàutica Masnou.jpg",
+   "name": {
+    "es": "Museo de Náutica",
+    "ca": "Museu de Nàutica",
+    "en": "Nautical Museum"
+   },
+   "d": {
+    "es": "La historia de los capitanes y pilotos masnovenses, con maquetas, instrumentos y cartas náuticas.",
+    "ca": "La història dels capitans i pilots masnovins, amb maquetes, instruments i cartes nàutiques.",
+    "en": "The story of El Masnou's captains and pilots, with models, instruments and charts."
+   }
+  },
+  {
+   "key": "marques",
+   "img": "Casamarques1.jpg",
+   "name": {
+    "es": "Casa del Marquès",
+    "ca": "Casa del Marquès",
+    "en": "Casa del Marquès"
+   },
+   "d": {
+    "es": "Mansión del marqués del Masnou rodeada de un palmeral junto a la riera.",
+    "ca": "Casal del marquès del Masnou envoltat d'un palmerar a tocar de la riera.",
+    "en": "The Marquis of El Masnou's mansion, surrounded by a palm grove by the stream."
+   }
+  },
+  {
+   "key": "cusi",
+   "img": "Museu Cusí de Farmàcia - interior.jpg",
+   "name": {
+    "es": "Museo Cusí de Farmacia",
+    "ca": "Museu Cusí de Farmàcia",
+    "en": "Cusí Pharmacy Museum"
+   },
+   "d": {
+    "es": "Colección de botámenes, libros y objetos de farmacia reunida por la familia Cusí.",
+    "ca": "Col·lecció de pots, llibres i objectes de farmàcia reunida per la família Cusí.",
+    "en": "A collection of apothecary jars, books and pharmacy objects gathered by the Cusí family."
+   }
+  }
+ ],
+ "rest": [
+  "Cobalto|Restaurant|Passeig del Port Esportiu, 86, El Masnou|+34613072711|http://cobaltorestaurante.es/|4.8|693",
+  "Tra Amici|Pizza restaurant|Plaça de les Dones del Tèxtil, 11, El Masnou|+34686832154|http://www.traamici.cat/|4.7|644",
+  "Ca la Farrera|Bar & grill|Passeig Prat de la Riba, 100, El Masnou|+34931431137||4.5|571",
+  "Les Caves Rekondo|Mediterranean restaurant|Carrer Mossèn Jacint Verdaguer, 9, El Masnou|+34935402160|http://www.lescavesrekondo.com/|4.5|395",
+  "Ple de Bo|Mediterranean restaurant|Passeig Prat de la Riba, 64, El Masnou|+34935551304|http://www.restaurantpledebo.com/|4.4|539",
+  "La Proa|Restaurant|Port Esportiu, local 100, El Masnou|+34935401529||4.3|506"
+ ],
+ "hotel": [
+  "Llar de Capitans|Hotel|Passeig Prat de la Riba, 48, El Masnou|+34935407309|https://www.llardecapitanshotel.com/|4.1|358",
+  "Hotel Torino|Hotel|Carrer de Pere Grau, 21, El Masnou|+34935552313|http://www.hoteltorinoelmasnou.com/|4.0|395",
+  "Alberg El Masnou|Hostel|Av. Srs. Cusí i Fortunet, 52, El Masnou|+34935555600|https://xanascat.gencat.cat/ca/albergs/albergs/el-masnou-xanascat|4.1|85"
+ ],
+ "biz": [
+  "Platja d'Ocata|Beach|Passeig Marítim, El Masnou|||4.4|674",
+  "El Vins|Tapas bar|Carrer de Barcelona, 3, El Masnou|+34935409750||4.3|903"
+ ]
 }

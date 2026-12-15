@@ -1,9 +1,9 @@
 {
  "hero": {
-  "file": "Barcelona coastal aerial centered at Port de Masnou.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Barcelona_coastal_aerial_centered_at_Port_de_Masnou.jpg",
+  "file": "Vista panoràmica del Masnou.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A0mica_del_Masnou.jpg",
   "lic": "CC BY-SA 4.0",
-  "artist": "Joe Mabel"
+  "artist": "Friviere"
  },
  "port": {
   "file": "Vista del port del Masnou.jpg",
@@ -22,12 +22,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Casamarques1.jpg",
   "lic": "CC BY-SA 3.0",
   "artist": "Cervoldenlloc"
- },
- "mines": {
-  "file": "Mina d'aigua Murot-Patrana - El Masnou - 20221009 113309.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mina_d%27aigua_Murot-Patrana_-_El_Masnou_-_20221009_113309.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Pere López Brosa"
  },
  "cusi": {
   "file": "Museu Cusí de Farmàcia - interior.jpg",
