@@ -1,0 +1,38 @@
+{
+ "hero": {
+  "file": "Port de Mataró i platja del Varador - P1100969.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_de_Matar%C3%B3_i_platja_del_Varador_-_P1100969.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "basilica": {
+  "file": "092 Basílica de Santa Maria (Mataró).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:092_Bas%C3%ADlica_de_Santa_Maria_(Matar%C3%B3).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "naugaudi": {
+  "file": "137 Nau Gaudí, pl. Antoni Gaudí i Cornet (Mataró), façana sud,.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:137_Nau_Gaud%C3%AD,_pl._Antoni_Gaud%C3%AD_i_Cornet_(Matar%C3%B3),_fa%C3%A7ana_sud,.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "collregas": {
+  "file": "003 Casa Coll i Regàs, c. Argentona 55 (Mataró).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:003_Casa_Coll_i_Reg%C3%A0s,_c._Argentona_55_(Matar%C3%B3).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "llauder": {
+  "file": "Catalonia Mataró Vil·laRomanaDeCanLlauder VistaGeneral.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Matar%C3%B3_Vil%C2%B7laRomanaDeCanLlauder_VistaGeneral.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "parccentral": {
+  "file": "Mataró - Parc Central.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matar%C3%B3_-_Parc_Central.jpg",
+  "lic": "CC0",
+  "artist": "Zarateman"
+ }
+}

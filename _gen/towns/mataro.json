@@ -1,0 +1,105 @@
+{
+ "slug": "mataro",
+ "name": "Mataró",
+ "hero": "Port de Mataró i platja del Varador - P1100969.jpg",
+ "intro": {
+  "es": "La capital del Maresme: ciudad romana de Iluro, primera obra de Gaudí, modernismo, puerto, playas urbanas y el mejor mercado de la comarca.",
+  "ca": "La capital del Maresme: ciutat romana d'Iluro, primera obra de Gaudí, modernisme, port, platges urbanes i el millor mercat de la comarca.",
+  "en": "The capital of the Maresme: the Roman town of Iluro, Gaudí's first work, Modernisme, a marina, town beaches and the area's best market."
+ },
+ "hist": {
+  "es": "Sus orígenes se remontan a la ciudad romana de Iluro, fundada en el siglo I a.C., sobre la que se levanta el casco antiguo; en las afueras quedan villas romanas como Can Llauder. En la Edad Media y la Edad Moderna destacó por la viña, el comercio marítimo y la construcción naval, y en 1702 recibió el título de ciudad. En 1848 se inauguró aquí el primer ferrocarril de la península, el Barcelona–Mataró, y la ciudad se convirtió en uno de los motores de la Revolución Industrial catalana gracias al género de punto. Hoy tiene más de 130.000 habitantes, es la capital comarcal y cuenta con puerto deportivo y el TecnoCampus universitario.",
+  "ca": "Els seus orígens es remunten a la ciutat romana d'Iluro, fundada al segle I aC, sobre la qual s'aixeca el nucli antic; als afores hi queden vil·les romanes com la de Can Llauder. A l'edat mitjana i moderna va destacar per la vinya, el comerç marítim i la construcció naval, i el 1702 va rebre el títol de ciutat. El 1848 s'hi va inaugurar el primer ferrocarril de la península, el Barcelona–Mataró, i la ciutat es va convertir en un dels motors de la Revolució Industrial catalana gràcies al gènere de punt. Avui té més de 130.000 habitants, és la capital comarcal i té port esportiu i el TecnoCampus universitari.",
+  "en": "Its origins go back to the Roman town of Iluro, founded in the 1st century BC, on which the old town stands; Roman villas such as Can Llauder survive on the outskirts. In medieval and early modern times it thrived on vineyards, maritime trade and shipbuilding, and became a city in 1702. In 1848 the first railway in the Iberian Peninsula, Barcelona–Mataró, opened here, and knitwear made the city one of the engines of Catalonia's Industrial Revolution. Today it has over 130,000 inhabitants, is the county capital and has a marina and the TecnoCampus university."
+ },
+ "sights": [
+  {
+   "key": "basilica",
+   "img": "092 Basílica de Santa Maria (Mataró).jpg",
+   "name": {
+    "es": "Basílica de Santa Maria",
+    "ca": "Basílica de Santa Maria",
+    "en": "Basilica of Santa Maria"
+   },
+   "d": {
+    "es": "Templo del casco antiguo con la capilla barroca dels Dolors, una joya del barroco catalán.",
+    "ca": "Temple del nucli antic amb la capella barroca dels Dolors, una joia del barroc català.",
+    "en": "The old-town church, home to the Baroque Dolors chapel, a gem of Catalan Baroque."
+   }
+  },
+  {
+   "key": "naugaudi",
+   "img": "137 Nau Gaudí, pl. Antoni Gaudí i Cornet (Mataró), façana sud,.jpg",
+   "name": {
+    "es": "Nau Gaudí",
+    "ca": "Nau Gaudí",
+    "en": "Nau Gaudí"
+   },
+   "d": {
+    "es": "La primera obra construida de Antoni Gaudí (1883), con arcos parabólicos; hoy sala de arte contemporáneo.",
+    "ca": "La primera obra construïda d'Antoni Gaudí (1883), amb arcs parabòlics; avui sala d'art contemporani.",
+    "en": "Antoni Gaudí's first built work (1883), with parabolic arches; now a contemporary art space."
+   }
+  },
+  {
+   "key": "collregas",
+   "img": "003 Casa Coll i Regàs, c. Argentona 55 (Mataró).jpg",
+   "name": {
+    "es": "Casa Coll i Regàs",
+    "ca": "Casa Coll i Regàs",
+    "en": "Casa Coll i Regàs"
+   },
+   "d": {
+    "es": "Casa modernista de Josep Puig i Cadafalch (1898), visitable.",
+    "ca": "Casa modernista de Josep Puig i Cadafalch (1898), visitable.",
+    "en": "A Modernista house by Josep Puig i Cadafalch (1898), open to visitors."
+   }
+  },
+  {
+   "key": "llauder",
+   "img": "Catalonia Mataró Vil·laRomanaDeCanLlauder VistaGeneral.JPG",
+   "name": {
+    "es": "Villa romana de Can Llauder",
+    "ca": "Vil·la romana de Can Llauder",
+    "en": "Can Llauder Roman villa"
+   },
+   "d": {
+    "es": "Restos de una villa romana con mosaicos, testimonio de la Iluro antigua.",
+    "ca": "Restes d'una vil·la romana amb mosaics, testimoni de l'antiga Iluro.",
+    "en": "The remains of a Roman villa with mosaics, a witness to ancient Iluro."
+   }
+  },
+  {
+   "key": "parccentral",
+   "img": "Mataró - Parc Central.jpg",
+   "name": {
+    "es": "Parc Central",
+    "ca": "Parc Central",
+    "en": "Parc Central"
+   },
+   "d": {
+    "es": "El gran parque urbano de la ciudad, con lago, prados y zonas de juego.",
+    "ca": "El gran parc urbà de la ciutat, amb llac, prats i zones de joc.",
+    "en": "The city's large urban park, with a lake, lawns and play areas."
+   }
+  }
+ ],
+ "rest": [
+  "Dos Cuiners|Mediterranean restaurant|Muralla de Sant Llorenç, 18, Mataró|+34930029093|https://doscuiners.com/|4.7|1891",
+  "La Marineta|Mediterranean restaurant|Carrer de Cuba, 76, Mataró|+34935126022|http://lamarineta.com/|4.6|2170",
+  "Allium|Catalonian restaurant|Camí Ral de la Mercè, 504, Mataró|+34644555010|https://restauranteallium.com/|4.7|850",
+  "Dale Steakhouse|Bar & grill|Carrer de la Concepció, 4, Mataró|+34681222412|http://www.dalesteakhouse.com/|4.8|1054",
+  "El Pont de Pedra|Mediterranean restaurant|El Carreró, 43, Mataró|+34937901354||4.5|844",
+  "Pizzeria Lluís|Pizza restaurant|Carrer Sant Cristòfor, 1, Mataró|+34937962968|https://pizzerialluis.com/|4.5|1483"
+ ],
+ "hotel": [
+  "Hotel Atenea Port|Hotel|Passeig Marítim, 324, Mataró|+34932226006|http://www.hotelateneaport.com/|4.3|2964",
+  "New Hotel Colón|Hotel|Carrer de Cristòfor Colom, 6, Mataró|+34931785839|http://www.newhotelcolon.com/|4.2|1166"
+ ],
+ "biz": [
+  "Mercat de la Plaça de Cuba|Market|Plaça de Cuba, 47, Mataró|+34937582430|https://mercatcuba.com/|4.3|2971",
+  "Granja Caralt|Ice cream shop|Carrer de la Riera, 91, Mataró|+34937903225|https://www.granjacaralt.com/|4.3|1015",
+  "Platja del Varador|Beach|Passeig del Callao, Mataró|||4.3|1724",
+  "Can Marfà|Museum|Passatge Can Marfà, 1, Mataró|||4.4|365"
+ ]
+}
