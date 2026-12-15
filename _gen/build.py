@@ -53,7 +53,7 @@ def agenda(slug):
     return ''.join(out)
 CSS=open(f'{GEN}/town.css').read()
 def page(T_):
-    s=T_['slug']; base=TOWNS[T_['name']]; coast=base['coast']; img=json.load(open(f'{GEN}/towns/{s}.img.json'))
+    s=T_['slug']; base=TOWNS[T_.get('key',T_['name'])]; coast=base['coast']; img=json.load(open(f'{GEN}/towns/{s}.img.json'))
     upd=AG.get('updated','')
     sights=''.join(f'<figure class="sight"><img src="/img/{s}/{x["key"]}.jpg" alt="" loading="lazy" width="800" height="560"><figcaption><h4 data-t="{T(x["name"])}"></h4><p data-t="{T(x["d"])}"></p></figcaption></figure>' for x in T_['sights'])
     hotels=''.join(biz(x) for x in T_.get('hotel',[]))
@@ -91,8 +91,8 @@ args=sys.argv[1:] or [os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/
 for s in args:
     T_=json.load(open(f'{GEN}/towns/{s}.json')); os.makedirs(f'{ROOT}/{s}',exist_ok=True)
     open(f'{ROOT}/{s}/index.html','w').write(page(T_))
-    open(f'{ROOT}/{s}/logo.svg','w').write(logo(T_['name'],TOWNS[T_['name']]['coast']))
+    open(f'{ROOT}/{s}/logo.svg','w').write(logo(T_['name'],TOWNS[T_.get('key',T_['name'])]['coast']))
     print('ok',s)
 # lista de fichas publicadas para la portada
 pub=sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json'))
-open(f'{ROOT}/municipios.js','w').write('window.PAGES='+json.dumps({json.load(open(f"{GEN}/towns/{p}.json"))["name"]:p for p in pub},ensure_ascii=False)+'\n')
+open(f'{ROOT}/municipios.js','w').write('window.PAGES='+json.dumps({(lambda j:j.get("key",j["name"]))(json.load(open(f"{GEN}/towns/{p}.json"))):p for p in pub},ensure_ascii=False)+'\n')
