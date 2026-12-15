@@ -1,0 +1,13 @@
+La Nova Cisa|Catalonian restaurant|Carrer de la Cisa, 136|+34645096185|https://lanovacisa.com/|4.3|1164|41.5105402|2.351039|1639305182919306051
+La Poma BikePark|Bicycle store|Carretera dels Sis Pobles, s/n|+34659259603|https://lapomashop.com/|4.5|806|41.50204|2.352306|7735981764076957288
+Ca la Pilar|Bar & grill|Av. Girona, 10|+34937638023||4.5|476|41.4984551|2.3613484|217109649678516746
+Torre del Pi|Event venue|Carretera a Premià de Mar, 27|+34662630438|http://www.torredelpi.com/|4.8|475|41.4994187|2.3463281|13977933734972671624
+El Txoko de Premià de Dalt|Bar & grill|Carretera a Premià de Mar, 139-141|+34937523142|https://eltxokodepremiadedalt.com/|4.3|413|41.5067193|2.3427095|5653644284892669587
+Car Condal Premià de Dalt|Auto repair shop|Carrer Montseny, 4|+34937514893|https://www.carcondal.com/|4.6|312|41.5012561|2.3556209|4784083820072704617
+El Celleret|Catalonian restaurant|Passatge Cooperativa, 26|+34937523017||4.6|284|41.5067936|2.3447491|18235230646445935190
+Punt Immobiliari|Real estate agency|Riera de Sant Pere, 105|+34937516546|http://www.puntimmobiliari.com/|4.6|207|41.5052792|2.3454249|9595131174332795786
+La Piazza de Dalt|Mediterranean restaurant|Plaça de la Fàbrica, 2, local 9-10|+34937523351|http://www.lapiazzadedalt.com/|4.3|191|41.5053181|2.3460573|15780948378487101136
+Taxi Premià de Dalt|Taxi service|Carretera d'Enllaç, 46|+34678298808|https://taxipremiadedalt.com/|4.8|159|41.5052899|2.3458791|18302750993236089219
+BarberChop|Barber shop|Carrer Jacint Verdaguer, 2-4|+34693248877||4.5|146|41.4967617|2.3621735|5126502639541695861
+Can Casadella|Hotel|Carrer de la Cisa, 53|+34656855299|http://www.cancasadella.com/|4.5|130|41.5076693|2.3472442|15289910969439969566
+Catalonia Ceramic|Hardware store|Carretera de Vilassar de Dalt, 21|+34935611206|http://www.cataloniaceramica.es/|4.4|101|41.4996657|2.359199|8737095360567622216

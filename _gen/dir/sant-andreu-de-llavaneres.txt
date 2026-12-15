@@ -1,0 +1,23 @@
+Mas Nadal|Catalonian restaurant|Carrer de la Riera d'Avall, 8|+34937927244|https://elmasnadal.com/|4.3|849|41.5767533|2.4723687|12599971150452892228
+Can Perich|Restaurant|Carrer Munt, 59|+34937929793|https://www.canperich.com/|4.5|719|41.5730086|2.4813387|8352941131441347588
+El Picarol|Cafe|Carrer Munt, 21|+34937926167||4.5|592|41.5738518|2.4823221|4150517270253046261
+Vil·la Minerva|Restaurant|Camí del Pla, 7|+34937926104|http://www.vil-laminerva.com/|4.7|564|41.5639512|2.4897482|6356551142032681165
+Club de Golf Llavaneras|Golf course|Camí Golf, 49-51|+34937926050|https://golfllavaneras.com/|4.3|563|41.5624752|2.4838489|8717432178511936278
+Flora Ferran|Garden center|Avinguda de Sant Andreu, 112|+34937929003||4.3|434|41.5641127|2.4915226|1819841908126405660
+Al Duomo|Italian restaurant|Avinguda de Catalunya, 45|+34608686707||4.6|421|41.5715686|2.4811695|12213616880425911749
+Can Blidu|Mediterranean restaurant|Passeig de Joaquim Matas, 31|+34937952641||4.3|404|41.5729397|2.48029|7729577269229529623
+Centre Odontològic Llavaneres|Dentist|Camí de la Masia, 7, local 2|+34937926018|http://www.dental-llavaneres.com/|4.9|296|41.5668082|2.4906363|7137607397369439621
+Pitch & Putt Handicap 1|Golf course|BV-5031|+34937913001|http://www.hcp1.es/|4.4|280|41.5749929|2.4953836|769884218987235502
+La Riera|Restaurant|Passeig de Joaquim Matas, 51|+34937952517||4.4|239|41.5740499|2.4787829|1494504989694169910
+Club Tennis Mora|Tennis club|Camí de Can Pi, 10|+34937926371|http://www.clubtennismora.com/|4.4|218|41.56362|2.49792|3843293078639231648
+Pastisseria Sala|Pastry shop|Carrer Munt, 36|+34937926048|http://pastisseriasala.com/|4.4|194|41.5734636|2.4817479|1340698229844599236
+Restaurant Golf|Mediterranean restaurant|Camí Golf, s/n|+34937926060||4.3|189|41.5644437|2.4858016|17891455300861060072
+Informat SCP|Computer store|Passeig de la Mare de Déu de Montserrat, 21|+34937929045|http://www.informatscp.com/|4.7|189|41.5741766|2.4842232|6871860911885101265
+Pastisseria Llavaneres|Pastry shop|Passeig de Joaquim Matas, 23|+34936253526||4.6|183|41.5725829|2.4806926|6684992917660464920
+Menjars Roseta|Takeaway|Av. Pau Casals, 29|+34937926164|https://menjarsroseta.cat/|4.6|164|41.5761726|2.4833622|13685052870475740497
+Buona Pizza|Pizza restaurant|Carrer dels Pintors Masriera, 2|+34931747876|http://www.buonapizza.es/|4.6|158|41.572913|2.481954|265802208872961554
+Munt Espai Dental|Dentist|Carrer Munt, 27-31|+34937952361|http://www.muntespaidental.com/|4.9|158|41.5736798|2.4822275|7675759873819076444
+Ferreteria Porras|Hardware store|Avinguda de Catalunya, 38|+34937926265|http://www.cadena88.com/porras|4.4|156|41.5724157|2.4820928|14632703550106746188
+Area Real Estate Llavaneres|Real estate agency|Passeig de la Mare de Déu de Montserrat, 22|+34937952906|https://areagestio.com/|4.3|156|41.573678|2.4838009|3093900647397466820
+Taqueria Mexicana El Dicho|Mexican restaurant|Camí de la Masia, 1|+34932449256|https://braseriamexicanaeldicho.es/|4.3|150|41.5667153|2.4905101|4831252793363124646
+Kairos Restaurant|Restaurant|Camí de la Masia, 1|+34933637997||4.8|148|41.5667153|2.4905101|14147517588983417689

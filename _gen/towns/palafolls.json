@@ -68,6 +68,62 @@
     "ca": "Antic molí fariner vora l'aigua, record del passat agrícola.",
     "en": "An old flour mill by the water, a reminder of the farming past."
    }
+  },
+  {
+   "key": "placa",
+   "img": "Plaça Major.jpg",
+   "name": {
+    "es": "Plaça Major",
+    "ca": "Plaça Major",
+    "en": "Main square"
+   },
+   "d": {
+    "es": "Centro de la vida del pueblo, con terrazas y el ayuntamiento cerca.",
+    "ca": "Centre de la vida del poble, amb terrasses i l’ajuntament a prop.",
+    "en": "Heart of village life, with terraces and the town hall nearby."
+   }
+  },
+  {
+   "key": "casacomu",
+   "img": "Casa de la Vila Palafolls.jpg",
+   "name": {
+    "es": "Casa Comú",
+    "ca": "Casa Comú",
+    "en": "Casa Comú"
+   },
+   "d": {
+    "es": "Edificio histórico que acoge el Ayuntamiento de Palafolls.",
+    "ca": "Edifici històric que acull l’Ajuntament de Palafolls.",
+    "en": "Historic building that houses Palafolls Town Hall."
+   }
+  },
+  {
+   "key": "canoms",
+   "img": "Masia de ca n'oms-2014.JPG",
+   "name": {
+    "es": "Masía de Ca n’Oms",
+    "ca": "Masia de Ca n’Oms",
+    "en": "Ca n’Oms farmhouse"
+   },
+   "d": {
+    "es": "Masía catalana tradicional en la llanura del Tordera.",
+    "ca": "Masia catalana tradicional a la plana de la Tordera.",
+    "en": "Traditional Catalan farmhouse on the Tordera plain."
+   }
+  },
+  {
+   "key": "canpuigvert",
+   "img": "Can puigvert-2014.JPG",
+   "name": {
+    "es": "Can Puigvert",
+    "ca": "Can Puigvert",
+    "en": "Can Puigvert"
+   },
+   "d": {
+    "es": "Gran masía histórica junto al molino d’en Puigvert.",
+    "ca": "Gran masia històrica al costat del molí d’en Puigvert.",
+    "en": "Large historic farmhouse next to the Puigvert mill."
+   }
   }
  ],
  "rest": [

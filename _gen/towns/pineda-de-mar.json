@@ -68,6 +68,62 @@
     "ca": "Antic pont de pedra, també dit de les Bruixes, envoltat de llegendes.",
     "en": "An old stone bridge, also called the Witches' Bridge, wrapped in legend."
    }
+  },
+  {
+   "key": "canteixidor",
+   "img": "Pineda canTeixidor-IPA8821 3409.jpg",
+   "name": {
+    "es": "Masía de Can Teixidor",
+    "ca": "Masia de Can Teixidor",
+    "en": "Can Teixidor farmhouse"
+   },
+   "d": {
+    "es": "Masía tradicional catalogada dentro del casco urbano.",
+    "ca": "Masia tradicional catalogada dins el nucli urbà.",
+    "en": "Listed traditional farmhouse inside the town."
+   }
+  },
+  {
+   "key": "santjaume",
+   "img": "Capella de sant jaume-2014.JPG",
+   "name": {
+    "es": "Capilla de Sant Jaume",
+    "ca": "Capella de Sant Jaume",
+    "en": "Sant Jaume chapel"
+   },
+   "d": {
+    "es": "Capilla junto a la antigua torre de defensa contra los piratas.",
+    "ca": "Capella al costat de l’antiga torre de defensa contra els pirates.",
+    "en": "Chapel beside the old watchtower built against pirate raids."
+   }
+  },
+  {
+   "key": "santantoni",
+   "img": "Pineda Capella-santAntoni IPA8816 3384.jpg",
+   "name": {
+    "es": "Capilla de Sant Antoni",
+    "ca": "Capella de Sant Antoni",
+    "en": "Sant Antoni chapel"
+   },
+   "d": {
+    "es": "Pequeña capilla popular del casco urbano.",
+    "ca": "Petita capella popular del nucli urbà.",
+    "en": "Small local chapel in the town centre."
+   }
+  },
+  {
+   "key": "rectoria",
+   "img": "Pineda de Mar, Masia la Rectoria Vella.jpg",
+   "name": {
+    "es": "La Rectoria Vella",
+    "ca": "La Rectoria Vella",
+    "en": "La Rectoria Vella"
+   },
+   "d": {
+    "es": "Antigua masía de la rectoría, hoy equipamiento municipal.",
+    "ca": "Antiga masia de la rectoria, avui equipament municipal.",
+    "en": "Former rectory farmhouse, now a municipal facility."
+   }
   }
  ],
  "rest": [

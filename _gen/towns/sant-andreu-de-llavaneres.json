@@ -68,6 +68,62 @@
     "ca": "La muntanya del poble, amb senders i vistes sobre tota la costa.",
     "en": "The village's mountain, with paths and views along the whole coast."
    }
+  },
+  {
+   "key": "portbalis",
+   "img": "Port balis-4-2014.JPG",
+   "name": {
+    "es": "Port Balís",
+    "ca": "Port Balís",
+    "en": "Port Balís marina"
+   },
+   "d": {
+    "es": "Puerto deportivo con restaurantes y paseo junto al mar.",
+    "ca": "Port esportiu amb restaurants i passeig vora el mar.",
+    "en": "Marina with restaurants and a seaside promenade."
+   }
+  },
+  {
+   "key": "ajuntament",
+   "img": "022 Ajuntament de Sant Andreu de Llavaneres.JPG",
+   "name": {
+    "es": "Ayuntamiento",
+    "ca": "Ajuntament",
+    "en": "Town Hall"
+   },
+   "d": {
+    "es": "Edificio del Ayuntamiento en el centro del pueblo.",
+    "ca": "Edifici de l’Ajuntament al centre del poble.",
+    "en": "Town Hall building in the village centre."
+   }
+  },
+  {
+   "key": "esglesiavella",
+   "img": "108 Església vella de Sant Andreu de Llavaneres.JPG",
+   "name": {
+    "es": "Iglesia vieja",
+    "ca": "Església vella",
+    "en": "Old church"
+   },
+   "d": {
+    "es": "Restos de la antigua iglesia parroquial del pueblo.",
+    "ca": "Restes de l’antiga església parroquial del poble.",
+    "en": "Remains of the village’s old parish church."
+   }
+  },
+  {
+   "key": "canamat",
+   "img": "Ca n'Amat (Sant Andreu de Llavaneres).jpg",
+   "name": {
+    "es": "Ca n’Amat",
+    "ca": "Ca n’Amat",
+    "en": "Ca n’Amat"
+   },
+   "d": {
+    "es": "Casa histórica catalogada en el término de Llavaneres.",
+    "ca": "Casa històrica catalogada al terme de Llavaneres.",
+    "en": "Listed historic house in Llavaneres."
+   }
   }
  ],
  "rest": [

@@ -1,27 +1,143 @@
 {
-"slug":"premia-de-mar","name":"Premià de Mar",
-"hero":"Vista de Premià de Mar.jpg",
-"intro":{"es":"Villa marinera e industrial a 20 km de Barcelona: puerto deportivo, un yacimiento romano visitable y el museo de la estampación textil.","ca":"Vila marinera i industrial a 20 km de Barcelona: port esportiu, un jaciment romà visitable i el museu de l'estampació tèxtil.","en":"A seafaring and industrial town 20 km from Barcelona: a marina, a Roman site you can visit and the textile-printing museum."},
-"hist":{"es":"Bajo el pueblo actual se han encontrado restos neolíticos de hacia el 4500 a.C. y poblados de la Edad del Bronce. En época romana hubo una gran villa en Can Farrerons, con un singular edificio octogonal usado entre los siglos III y VI, hoy convertida en museo. Durante siglos fue el barrio marítimo de Premià, hasta que en 1836 se independizó como Premià de Mar. Vivió de la pesca, la navegación y, desde el siglo XIX, de la industria textil, sobre todo la estampación de tejidos. Hoy es una ciudad de servicios con calles comerciales y puerto deportivo.","ca":"Sota el poble actual s'hi han trobat restes neolítiques de cap al 4500 aC i poblats de l'edat del bronze. En època romana hi va haver una gran vil·la a Can Farrerons, amb un singular edifici octogonal utilitzat entre els segles III i VI, avui convertida en museu. Durant segles va ser el barri marítim de Premià, fins que el 1836 es va independitzar com a Premià de Mar. Va viure de la pesca, la navegació i, des del segle XIX, de la indústria tèxtil, sobretot l'estampació de teixits. Avui és una ciutat de serveis amb carrers comercials i port esportiu.","en":"Neolithic remains from around 4500 BC and Bronze Age settlements have been found under the town. In Roman times there was a large villa at Can Farrerons, with an unusual octagonal building used from the 3rd to 6th centuries, now a museum. For centuries it was Premià's seaside quarter, until it became independent as Premià de Mar in 1836. It lived from fishing, seafaring and, from the 19th century, the textile industry, especially fabric printing. Today it is a service town with shopping streets and a marina."},
-"sights":[
-{"key":"estampacio","img":"142 Museu de l'Estampació, antiga Fàbrica del Gas, c. Joan XXIII 2-8 (Premià de Mar).jpg","name":{"es":"Museo de la Estampación","ca":"Museu de l'Estampació","en":"Textile Printing Museum"},"d":{"es":"En la antigua fábrica de gas, explica la industria de estampar tejidos que marcó la villa.","ca":"A l'antiga fàbrica del gas, explica la indústria d'estampar teixits que va marcar la vila.","en":"In the old gasworks, it tells the story of the fabric-printing industry that shaped the town."}},
-{"key":"roma","img":"Jaciment roma de Can Farrerons 005.jpg","name":{"es":"Museo Romano de Can Farrerons","ca":"Museu Romà de Can Farrerons","en":"Can Farrerons Roman Museum"},"d":{"es":"Yacimiento romano musealizado con un edificio octogonal único, con visitas inmersivas.","ca":"Jaciment romà museïtzat amb un edifici octogonal únic, amb visites immersives.","en":"A Roman site turned museum, with a unique octagonal building and immersive tours."}},
-{"key":"santcristofol","img":"Sant Cristòfol de Premià de Mar.jpg","name":{"es":"Iglesia de Sant Cristòfol","ca":"Església de Sant Cristòfol","en":"Church of Sant Cristòfol"},"d":{"es":"La parroquia de la villa, en el centro.","ca":"La parròquia de la vila, al centre.","en":"The town's parish church, in the centre."}},
-{"key":"amistat","img":"Centre l'Amistat (Premià de Mar).jpg","name":{"es":"Centre l'Amistat","ca":"Centre l'Amistat","en":"Centre l'Amistat"},"d":{"es":"Histórico ateneo popular, con teatro y vida asociativa.","ca":"Històric ateneu popular, amb teatre i vida associativa.","en":"A historic social club with a theatre and community life."}},
-{"key":"canmanent","img":"Can Manent - Premià de Mar - 20250202 114844.jpg","name":{"es":"Can Manent","ca":"Can Manent","en":"Can Manent"},"d":{"es":"Antigua masía convertida en equipamiento cultural.","ca":"Antiga masia convertida en equipament cultural.","en":"An old farmhouse turned into a cultural venue."}}
-],
-"rest":[
-"El Rebost de Premià|Mediterranean restaurant|Camí del Mig, 128, Premià de Mar|+34937523893|http://www.elrebostdepremia.com/|4.6|926",
-"Cal Tito|Seafood restaurant|Marina Port Premià, Premià de Mar|+34935769391|https://www.caltito.es/|4.4|1539",
-"O Peregrino|Tapas bar|Camí Ral, 109, Premià de Mar|+34935146999||4.6|458",
-"La Piparra|Restaurant|Carrer de Joan Prim, 90, Premià de Mar|+34937522300||4.5|684",
-"Ué Ué Gourmet|Pizza restaurant|Carrer de l'Eixample, 70, Premià de Mar|+34937522825||4.6|473",
-"Bar Restaurant l'Amistat|Mediterranean restaurant|Carrer de Sant Antoni, 60, Premià de Mar|+34937520250||4.4|423"
-],
-"hotel":[],
-"biz":[
-"Museu Romà de Premià de Mar|Museum|Carrer de la Vil·la Romana, Premià de Mar|+34662418676|https://museuroma.pdm.cat/|4.4|252",
-"Momma Gelateria|Ice cream shop|Carrer de Francesc Moragas, 30, Premià de Mar|+34633977374||4.8|270",
-"Kairo's Coffee|Espresso bar|Carrer Rafael de Casanova, 4, Premià de Mar|+34680742627|http://www.kairosbakery.es/|4.8|264"
-]
+ "slug": "premia-de-mar",
+ "name": "Premià de Mar",
+ "hero": "Vista de Premià de Mar.jpg",
+ "intro": {
+  "es": "Villa marinera e industrial a 20 km de Barcelona: puerto deportivo, un yacimiento romano visitable y el museo de la estampación textil.",
+  "ca": "Vila marinera i industrial a 20 km de Barcelona: port esportiu, un jaciment romà visitable i el museu de l'estampació tèxtil.",
+  "en": "A seafaring and industrial town 20 km from Barcelona: a marina, a Roman site you can visit and the textile-printing museum."
+ },
+ "hist": {
+  "es": "Bajo el pueblo actual se han encontrado restos neolíticos de hacia el 4500 a.C. y poblados de la Edad del Bronce. En época romana hubo una gran villa en Can Farrerons, con un singular edificio octogonal usado entre los siglos III y VI, hoy convertida en museo. Durante siglos fue el barrio marítimo de Premià, hasta que en 1836 se independizó como Premià de Mar. Vivió de la pesca, la navegación y, desde el siglo XIX, de la industria textil, sobre todo la estampación de tejidos. Hoy es una ciudad de servicios con calles comerciales y puerto deportivo.",
+  "ca": "Sota el poble actual s'hi han trobat restes neolítiques de cap al 4500 aC i poblats de l'edat del bronze. En època romana hi va haver una gran vil·la a Can Farrerons, amb un singular edifici octogonal utilitzat entre els segles III i VI, avui convertida en museu. Durant segles va ser el barri marítim de Premià, fins que el 1836 es va independitzar com a Premià de Mar. Va viure de la pesca, la navegació i, des del segle XIX, de la indústria tèxtil, sobretot l'estampació de teixits. Avui és una ciutat de serveis amb carrers comercials i port esportiu.",
+  "en": "Neolithic remains from around 4500 BC and Bronze Age settlements have been found under the town. In Roman times there was a large villa at Can Farrerons, with an unusual octagonal building used from the 3rd to 6th centuries, now a museum. For centuries it was Premià's seaside quarter, until it became independent as Premià de Mar in 1836. It lived from fishing, seafaring and, from the 19th century, the textile industry, especially fabric printing. Today it is a service town with shopping streets and a marina."
+ },
+ "sights": [
+  {
+   "key": "estampacio",
+   "img": "142 Museu de l'Estampació, antiga Fàbrica del Gas, c. Joan XXIII 2-8 (Premià de Mar).jpg",
+   "name": {
+    "es": "Museo de la Estampación",
+    "ca": "Museu de l'Estampació",
+    "en": "Textile Printing Museum"
+   },
+   "d": {
+    "es": "En la antigua fábrica de gas, explica la industria de estampar tejidos que marcó la villa.",
+    "ca": "A l'antiga fàbrica del gas, explica la indústria d'estampar teixits que va marcar la vila.",
+    "en": "In the old gasworks, it tells the story of the fabric-printing industry that shaped the town."
+   }
+  },
+  {
+   "key": "roma",
+   "img": "Jaciment roma de Can Farrerons 005.jpg",
+   "name": {
+    "es": "Museo Romano de Can Farrerons",
+    "ca": "Museu Romà de Can Farrerons",
+    "en": "Can Farrerons Roman Museum"
+   },
+   "d": {
+    "es": "Yacimiento romano musealizado con un edificio octogonal único, con visitas inmersivas.",
+    "ca": "Jaciment romà museïtzat amb un edifici octogonal únic, amb visites immersives.",
+    "en": "A Roman site turned museum, with a unique octagonal building and immersive tours."
+   }
+  },
+  {
+   "key": "santcristofol",
+   "img": "Sant Cristòfol de Premià de Mar.jpg",
+   "name": {
+    "es": "Iglesia de Sant Cristòfol",
+    "ca": "Església de Sant Cristòfol",
+    "en": "Church of Sant Cristòfol"
+   },
+   "d": {
+    "es": "La parroquia de la villa, en el centro.",
+    "ca": "La parròquia de la vila, al centre.",
+    "en": "The town's parish church, in the centre."
+   }
+  },
+  {
+   "key": "amistat",
+   "img": "Centre l'Amistat (Premià de Mar).jpg",
+   "name": {
+    "es": "Centre l'Amistat",
+    "ca": "Centre l'Amistat",
+    "en": "Centre l'Amistat"
+   },
+   "d": {
+    "es": "Histórico ateneo popular, con teatro y vida asociativa.",
+    "ca": "Històric ateneu popular, amb teatre i vida associativa.",
+    "en": "A historic social club with a theatre and community life."
+   }
+  },
+  {
+   "key": "canmanent",
+   "img": "Can Manent - Premià de Mar - 20250202 114844.jpg",
+   "name": {
+    "es": "Can Manent",
+    "ca": "Can Manent",
+    "en": "Can Manent"
+   },
+   "d": {
+    "es": "Antigua masía convertida en equipamiento cultural.",
+    "ca": "Antiga masia convertida en equipament cultural.",
+    "en": "An old farmhouse turned into a cultural venue."
+   }
+  },
+  {
+   "key": "llevant",
+   "img": "A llevant del Port.JPG",
+   "name": {
+    "es": "Playa de Llevant",
+    "ca": "Platja de Llevant",
+    "en": "Llevant beach"
+   },
+   "d": {
+    "es": "Playa de arena junto al puerto deportivo.",
+    "ca": "Platja de sorra al costat del port esportiu.",
+    "en": "Sandy beach next to the marina."
+   }
+  },
+  {
+   "key": "xalet",
+   "img": "El Xalet (Premià de Mar).jpg",
+   "name": {
+    "es": "El Xalet",
+    "ca": "El Xalet",
+    "en": "El Xalet"
+   },
+   "d": {
+    "es": "Casa de veraneo de principios del siglo XX, catalogada.",
+    "ca": "Casa d’estiueig de principis del segle XX, catalogada.",
+    "en": "Early 20th-century summer villa, listed heritage."
+   }
+  },
+  {
+   "key": "unio",
+   "img": "Cooperativa La Unió (Premià de Mar).jpg",
+   "name": {
+    "es": "Cooperativa La Unió",
+    "ca": "Cooperativa La Unió",
+    "en": "La Unió cooperative"
+   },
+   "d": {
+    "es": "Edificio de la antigua cooperativa obrera del pueblo.",
+    "ca": "Edifici de l’antiga cooperativa obrera del poble.",
+    "en": "Building of the town’s old workers’ cooperative."
+   }
+  }
+ ],
+ "rest": [
+  "El Rebost de Premià|Mediterranean restaurant|Camí del Mig, 128, Premià de Mar|+34937523893|http://www.elrebostdepremia.com/|4.6|926",
+  "Cal Tito|Seafood restaurant|Marina Port Premià, Premià de Mar|+34935769391|https://www.caltito.es/|4.4|1539",
+  "O Peregrino|Tapas bar|Camí Ral, 109, Premià de Mar|+34935146999||4.6|458",
+  "La Piparra|Restaurant|Carrer de Joan Prim, 90, Premià de Mar|+34937522300||4.5|684",
+  "Ué Ué Gourmet|Pizza restaurant|Carrer de l'Eixample, 70, Premià de Mar|+34937522825||4.6|473",
+  "Bar Restaurant l'Amistat|Mediterranean restaurant|Carrer de Sant Antoni, 60, Premià de Mar|+34937520250||4.4|423"
+ ],
+ "hotel": [],
+ "biz": [
+  "Museu Romà de Premià de Mar|Museum|Carrer de la Vil·la Romana, Premià de Mar|+34662418676|https://museuroma.pdm.cat/|4.4|252",
+  "Momma Gelateria|Ice cream shop|Carrer de Francesc Moragas, 30, Premià de Mar|+34633977374||4.8|270",
+  "Kairo's Coffee|Espresso bar|Carrer Rafael de Casanova, 4, Premià de Mar|+34680742627|http://www.kairosbakery.es/|4.8|264"
+ ]
 }

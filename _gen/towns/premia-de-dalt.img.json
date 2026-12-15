@@ -34,5 +34,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sant_Mateu_-_P1140080.jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Pere López Brosa"
+ },
+ "vista": {
+  "file": "Catalonia PremiàDeDalt Vista.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Premi%C3%A0DeDalt_Vista.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
+ },
+ "masmoles": {
+  "file": "Mas Moles (Premià de Dalt).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mas_Moles_(Premi%C3%A0_de_Dalt).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "ajuntament": {
+  "file": "Catalonia PremiàDeDalt Ajuntament.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalonia_Premi%C3%A0DeDalt_Ajuntament.JPG",
+  "lic": "CC BY 3.0",
+  "artist": "Friviere"
  }
 }

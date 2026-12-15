@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Moli_d%27puigvert-2014_(1).JPG",
   "lic": "CC BY-SA 3.0 es",
   "artist": "Alberto-g-rovi"
+ },
+ "placa": {
+  "file": "Plaça Major.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Major.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Rosa domingo"
+ },
+ "casacomu": {
+  "file": "Casa de la Vila Palafolls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_de_la_Vila_Palafolls.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Rosa domingo"
+ },
+ "canoms": {
+  "file": "Masia de ca n'oms-2014.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Masia_de_ca_n%27oms-2014.JPG",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Alberto-g-rovi"
+ },
+ "canpuigvert": {
+  "file": "Can puigvert-2014.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_puigvert-2014.JPG",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Alberto-g-rovi"
  }
 }

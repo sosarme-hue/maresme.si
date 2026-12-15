@@ -1,19 +1,135 @@
 {
-"slug":"premia-de-dalt","name":"Premià de Dalt",
-"hero":"216 Premià de Dalt i el campanar de Sant Pere, des del camí de la Costa.jpg",
-"intro":{"es":"El Premià de la montaña: casco antiguo alrededor de Sant Pere, el poblado íbero de la Cadira del Bisbe y rutas hasta la ermita de Sant Mateu.","ca":"El Premià de muntanya: nucli antic al voltant de Sant Pere, el poblat ibèric de la Cadira del Bisbe i rutes fins a l'ermita de Sant Mateu.","en":"Premià in the hills: an old centre around Sant Pere church, the Iberian village of Cadira del Bisbe and walks up to Sant Mateu hermitage."},
-"hist":{"es":"Premià se fundó hacia finales del siglo V a.C., poblado por los layetanos; se conservan los restos del poblado íbero del turó de la Cadira del Bisbe (siglos V–I a.C.). El nombre viene probablemente de una villa romana llamada Primiliani. Durante siglos el término llegó hasta el mar, pero en 1836 su barrio marítimo se independizó y formó Premià de Mar. El pueblo creció alrededor de la iglesia de Sant Pere y de la riera, y durante la Guerra Civil, entre 1936 y 1937, se aprobó el nombre de Premià de Dalt. Desde los años 1980 los antiguos campos entre Can Figueres y Can Balet se convirtieron en el ensanche del pueblo.","ca":"Premià es va fundar cap a finals del segle V aC, poblat pels laietans; es conserven les restes del poblat ibèric del turó de la Cadira del Bisbe (segles V–I aC). El nom ve probablement d'una vil·la romana anomenada Primiliani. Durant segles el terme arribava fins al mar, però el 1836 el barri marítim es va independitzar i va formar Premià de Mar. El poble va créixer al voltant de l'església de Sant Pere i de la riera, i durant la Guerra Civil, entre 1936 i 1937, es va aprovar el nom de Premià de Dalt. Des dels anys 1980 els antics camps entre Can Figueres i Can Balet es van convertir en l'eixample del poble.","en":"Premià was founded around the late 5th century BC by the Laietani; the remains of the Iberian village on Cadira del Bisbe hill (5th–1st century BC) survive. The name probably comes from a Roman villa called Primiliani. For centuries the town reached down to the sea, but in 1836 its seaside quarter broke away to form Premià de Mar. The village grew around Sant Pere church and the stream, and during the Civil War, in 1936–37, the name Premià de Dalt was adopted. Since the 1980s the old fields between Can Figueres and Can Balet have become the town's newer quarter."},
-"sights":[
-{"key":"santpere","img":"Catalonia PremiàDeDalt EsglesiaDeSantPere.JPG","name":{"es":"Iglesia de Sant Pere","ca":"Església de Sant Pere","en":"Church of Sant Pere"},"d":{"es":"La parroquia que dio nombre al pueblo durante siglos, con su campanario visible desde la costa.","ca":"La parròquia que va donar nom al poble durant segles, amb el campanar visible des de la costa.","en":"The parish church that gave the village its name for centuries, its bell tower visible from the coast."}},
-{"key":"cadira","img":"PoblatIbèricCadiraBisbe2.jpg","name":{"es":"Poblado íbero de la Cadira del Bisbe","ca":"Poblat ibèric de la Cadira del Bisbe","en":"Cadira del Bisbe Iberian village"},"d":{"es":"Restos de un poblado layetano de los siglos V–I a.C. en lo alto del turó.","ca":"Restes d'un poblat laietà dels segles V–I aC dalt del turó.","en":"The remains of a Laietani village from the 5th–1st century BC on the hilltop."}},
-{"key":"santmateu","img":"20251129 Sant Mateu (Premià de Dalt).jpg","name":{"es":"Ermita de Sant Mateu","ca":"Ermita de Sant Mateu","en":"Sant Mateu hermitage"},"d":{"es":"Ermita en la sierra de Marina, meta de excursiones con vistas al mar y al Montseny.","ca":"Ermita a la serralada de Marina, punt d'arribada d'excursions amb vistes al mar i al Montseny.","en":"A hermitage in the Marina hills, a hiking goal with views of the sea and Montseny."}},
-{"key":"canfigueres","img":"075 Can Figueres (Premià de Dalt), riera de Sant Pere 88.jpg","name":{"es":"Museo Can Figueres","ca":"Museu Can Figueres","en":"Can Figueres Museum"},"d":{"es":"Museo municipal en una antigua casa junto a la riera, con historia y arqueología local.","ca":"Museu municipal en una antiga casa vora la riera, amb història i arqueologia local.","en":"The town museum in an old house by the stream, with local history and archaeology."}},
-{"key":"serra","img":"Sant Mateu - P1140080.jpg","name":{"es":"Sierra de Sant Mateu","ca":"Serra de Sant Mateu","en":"Sant Mateu ridge"},"d":{"es":"La cumbre del parque de la Serralada Litoral, con senderos entre pinares.","ca":"El cim del parc de la Serralada Litoral, amb senders entre pinedes.","en":"The summit of the Serralada Litoral park, with paths through pine woods."}}
-],
-"rest":[
-"Restaurante Mediterráneo|Mediterranean restaurant|Av. Tarragona, 16, Premià de Dalt|+34937523162||4.4|251",
-"L'Ecològic|Catalonian restaurant|Mas Xurigué, Premià de Dalt|+34690189178||4.4|247"
-],
-"hotel":[],
-"biz":[]
+ "slug": "premia-de-dalt",
+ "name": "Premià de Dalt",
+ "hero": "216 Premià de Dalt i el campanar de Sant Pere, des del camí de la Costa.jpg",
+ "intro": {
+  "es": "El Premià de la montaña: casco antiguo alrededor de Sant Pere, el poblado íbero de la Cadira del Bisbe y rutas hasta la ermita de Sant Mateu.",
+  "ca": "El Premià de muntanya: nucli antic al voltant de Sant Pere, el poblat ibèric de la Cadira del Bisbe i rutes fins a l'ermita de Sant Mateu.",
+  "en": "Premià in the hills: an old centre around Sant Pere church, the Iberian village of Cadira del Bisbe and walks up to Sant Mateu hermitage."
+ },
+ "hist": {
+  "es": "Premià se fundó hacia finales del siglo V a.C., poblado por los layetanos; se conservan los restos del poblado íbero del turó de la Cadira del Bisbe (siglos V–I a.C.). El nombre viene probablemente de una villa romana llamada Primiliani. Durante siglos el término llegó hasta el mar, pero en 1836 su barrio marítimo se independizó y formó Premià de Mar. El pueblo creció alrededor de la iglesia de Sant Pere y de la riera, y durante la Guerra Civil, entre 1936 y 1937, se aprobó el nombre de Premià de Dalt. Desde los años 1980 los antiguos campos entre Can Figueres y Can Balet se convirtieron en el ensanche del pueblo.",
+  "ca": "Premià es va fundar cap a finals del segle V aC, poblat pels laietans; es conserven les restes del poblat ibèric del turó de la Cadira del Bisbe (segles V–I aC). El nom ve probablement d'una vil·la romana anomenada Primiliani. Durant segles el terme arribava fins al mar, però el 1836 el barri marítim es va independitzar i va formar Premià de Mar. El poble va créixer al voltant de l'església de Sant Pere i de la riera, i durant la Guerra Civil, entre 1936 i 1937, es va aprovar el nom de Premià de Dalt. Des dels anys 1980 els antics camps entre Can Figueres i Can Balet es van convertir en l'eixample del poble.",
+  "en": "Premià was founded around the late 5th century BC by the Laietani; the remains of the Iberian village on Cadira del Bisbe hill (5th–1st century BC) survive. The name probably comes from a Roman villa called Primiliani. For centuries the town reached down to the sea, but in 1836 its seaside quarter broke away to form Premià de Mar. The village grew around Sant Pere church and the stream, and during the Civil War, in 1936–37, the name Premià de Dalt was adopted. Since the 1980s the old fields between Can Figueres and Can Balet have become the town's newer quarter."
+ },
+ "sights": [
+  {
+   "key": "santpere",
+   "img": "Catalonia PremiàDeDalt EsglesiaDeSantPere.JPG",
+   "name": {
+    "es": "Iglesia de Sant Pere",
+    "ca": "Església de Sant Pere",
+    "en": "Church of Sant Pere"
+   },
+   "d": {
+    "es": "La parroquia que dio nombre al pueblo durante siglos, con su campanario visible desde la costa.",
+    "ca": "La parròquia que va donar nom al poble durant segles, amb el campanar visible des de la costa.",
+    "en": "The parish church that gave the village its name for centuries, its bell tower visible from the coast."
+   }
+  },
+  {
+   "key": "cadira",
+   "img": "PoblatIbèricCadiraBisbe2.jpg",
+   "name": {
+    "es": "Poblado íbero de la Cadira del Bisbe",
+    "ca": "Poblat ibèric de la Cadira del Bisbe",
+    "en": "Cadira del Bisbe Iberian village"
+   },
+   "d": {
+    "es": "Restos de un poblado layetano de los siglos V–I a.C. en lo alto del turó.",
+    "ca": "Restes d'un poblat laietà dels segles V–I aC dalt del turó.",
+    "en": "The remains of a Laietani village from the 5th–1st century BC on the hilltop."
+   }
+  },
+  {
+   "key": "santmateu",
+   "img": "20251129 Sant Mateu (Premià de Dalt).jpg",
+   "name": {
+    "es": "Ermita de Sant Mateu",
+    "ca": "Ermita de Sant Mateu",
+    "en": "Sant Mateu hermitage"
+   },
+   "d": {
+    "es": "Ermita en la sierra de Marina, meta de excursiones con vistas al mar y al Montseny.",
+    "ca": "Ermita a la serralada de Marina, punt d'arribada d'excursions amb vistes al mar i al Montseny.",
+    "en": "A hermitage in the Marina hills, a hiking goal with views of the sea and Montseny."
+   }
+  },
+  {
+   "key": "canfigueres",
+   "img": "075 Can Figueres (Premià de Dalt), riera de Sant Pere 88.jpg",
+   "name": {
+    "es": "Museo Can Figueres",
+    "ca": "Museu Can Figueres",
+    "en": "Can Figueres Museum"
+   },
+   "d": {
+    "es": "Museo municipal en una antigua casa junto a la riera, con historia y arqueología local.",
+    "ca": "Museu municipal en una antiga casa vora la riera, amb història i arqueologia local.",
+    "en": "The town museum in an old house by the stream, with local history and archaeology."
+   }
+  },
+  {
+   "key": "serra",
+   "img": "Sant Mateu - P1140080.jpg",
+   "name": {
+    "es": "Sierra de Sant Mateu",
+    "ca": "Serra de Sant Mateu",
+    "en": "Sant Mateu ridge"
+   },
+   "d": {
+    "es": "La cumbre del parque de la Serralada Litoral, con senderos entre pinares.",
+    "ca": "El cim del parc de la Serralada Litoral, amb senders entre pinedes.",
+    "en": "The summit of the Serralada Litoral park, with paths through pine woods."
+   }
+  },
+  {
+   "key": "vista",
+   "img": "Catalonia PremiàDeDalt Vista.JPG",
+   "name": {
+    "es": "Vistas desde el Turó d’en Cases",
+    "ca": "Vistes des del Turó d’en Cases",
+    "en": "View from Turó d’en Cases"
+   },
+   "d": {
+    "es": "Mirador sobre el pueblo y la costa del Maresme.",
+    "ca": "Mirador sobre el poble i la costa del Maresme.",
+    "en": "Viewpoint over the village and the Maresme coast."
+   }
+  },
+  {
+   "key": "masmoles",
+   "img": "Mas Moles (Premià de Dalt).jpg",
+   "name": {
+    "es": "Mas Moles",
+    "ca": "Mas Moles",
+    "en": "Mas Moles"
+   },
+   "d": {
+    "es": "Masía fortificada catalogada como bien cultural.",
+    "ca": "Masia fortificada catalogada com a bé cultural.",
+    "en": "Fortified farmhouse listed as a heritage site."
+   }
+  },
+  {
+   "key": "ajuntament",
+   "img": "Catalonia PremiàDeDalt Ajuntament.JPG",
+   "name": {
+    "es": "Antiguo Ayuntamiento",
+    "ca": "Antic Ajuntament",
+    "en": "Old Town Hall"
+   },
+   "d": {
+    "es": "Edificio histórico de la riera de Sant Pere, en el centro del pueblo.",
+    "ca": "Edifici històric de la riera de Sant Pere, al centre del poble.",
+    "en": "Historic building on the Riera de Sant Pere, in the village centre."
+   }
+  }
+ ],
+ "rest": [
+  "Restaurante Mediterráneo|Mediterranean restaurant|Av. Tarragona, 16, Premià de Dalt|+34937523162||4.4|251",
+  "L'Ecològic|Catalonian restaurant|Mas Xurigué, Premià de Dalt|+34690189178||4.4|247"
+ ],
+ "hotel": [],
+ "biz": []
 }

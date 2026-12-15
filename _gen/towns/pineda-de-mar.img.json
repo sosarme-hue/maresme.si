@@ -28,5 +28,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pont_de_les_Bruixes_o_del_Diable_(Pineda_de_Mar).jpg",
   "lic": "CC BY-SA 4.0",
   "artist": "Carlos Pino Andújar"
+ },
+ "canteixidor": {
+  "file": "Pineda canTeixidor-IPA8821 3409.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pineda_canTeixidor-IPA8821_3409.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "amador (talk)"
+ },
+ "santjaume": {
+  "file": "Capella de sant jaume-2014.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Capella_de_sant_jaume-2014.JPG",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Alberto-g-rovi"
+ },
+ "santantoni": {
+  "file": "Pineda Capella-santAntoni IPA8816 3384.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pineda_Capella-santAntoni_IPA8816_3384.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "amador (talk)"
+ },
+ "rectoria": {
+  "file": "Pineda de Mar, Masia la Rectoria Vella.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pineda_de_Mar,_Masia_la_Rectoria_Vella.jpg",
+  "lic": "CC0",
+  "artist": "Karsten Ratzke"
  }
 }
