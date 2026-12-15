@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Paisatgecaldetes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paisatgecaldetes.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Mojel"
+ },
+ "palau": {
+  "file": "Façana de la Fundació Palau.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ana_de_la_Fundaci%C3%B3_Palau.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Patrimonicultural"
+ },
+ "banys": {
+  "file": "Banys Termals Caldes d'Estrac-.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Banys_Termals_Caldes_d%27Estrac-.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Deosringas"
+ },
+ "santamaria": {
+  "file": "Església de Santa Maria del Remei Caldes d'Estrac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Santa_Maria_del_Remei_Caldes_d%27Estrac.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Deosringas"
+ },
+ "torreverda": {
+  "file": "142 Torre Verda (Caldes d'Estrac).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:142_Torre_Verda_(Caldes_d%27Estrac).JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ }
+}

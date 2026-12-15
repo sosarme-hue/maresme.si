@@ -1,0 +1,27 @@
+{"slug":"caldes-d-estrac","name":"Caldes d'Estrac",
+"hero":"Paisatgecaldetes.jpg",
+"intro":{"es":"Caldetes: aguas termales desde época romana, playas tranquilas y la Fundació Palau con obra de Picasso.","ca":"Caldetes: aigües termals des d'època romana, platges tranquil·les i la Fundació Palau amb obra de Picasso.","en":"Caldetes: hot springs since Roman times, quiet beaches and the Fundació Palau with works by Picasso."},
+"hist":{"es":"Su nombre viene del latín caldarios, «baños calientes»: las aguas termales que brotan aquí ya las aprovechaban los romanos. Conocido popularmente como Caldetes, el pueblo creció alrededor de sus baños, y el balneario actual funciona desde 1818. En el siglo XIX y comienzos del XX se convirtió en lugar de veraneo y de cura para familias barcelonesas, que levantaron villas y torres que aún se ven en sus calles. Hoy su economía vive sobre todo del turismo de verano.","ca":"El nom ve del llatí caldarios, «banys calents»: les aigües termals que brollen aquí ja les aprofitaven els romans. Conegut popularment com a Caldetes, el poble va créixer al voltant dels banys, i el balneari actual funciona des del 1818. Al segle XIX i començament del XX es va convertir en lloc d'estiueig i de cura per a famílies barcelonines, que hi van aixecar torres i viles que encara es veuen pels carrers. Avui l'economia viu sobretot del turisme d'estiu.","en":"Its name comes from the Latin caldarios, 'hot baths': the Romans already used the hot springs that rise here. Known as Caldetes, the village grew around its baths, and the present spa has been running since 1818. In the 19th and early 20th centuries it became a summer and health retreat for Barcelona families, who built villas still seen in its streets. Today it lives mainly from summer tourism."},
+"sights":[
+{"key":"palau","img":"Façana de la Fundació Palau.JPG","name":{"es":"Fundació Palau","ca":"Fundació Palau","en":"Fundació Palau"},"d":{"es":"Centro de arte del escritor Josep Palau i Fabre, con obras de Picasso.","ca":"Centre d'art de l'escriptor Josep Palau i Fabre, amb obres de Picasso.","en":"Art centre of the writer Josep Palau i Fabre, with works by Picasso."}},
+{"key":"banys","img":"Banys Termals Caldes d'Estrac-.jpg","name":{"es":"Baños termales","ca":"Banys termals","en":"Thermal baths"},"d":{"es":"Agua caliente natural aprovechada desde los romanos; el balneario abre desde 1818.","ca":"Aigua calenta natural aprofitada des dels romans; el balneari obre des del 1818.","en":"Natural hot water used since Roman times; the spa has been open since 1818."}},
+{"key":"santamaria","img":"Església de Santa Maria del Remei Caldes d'Estrac.jpg","name":{"es":"Iglesia de Santa Maria","ca":"Església de Santa Maria","en":"Santa Maria Church"},"d":{"es":"La parroquia del pueblo, sobre el núcleo antiguo.","ca":"La parròquia del poble, damunt el nucli antic.","en":"The village parish church, above the old centre."}},
+{"key":"torreverda","img":"142 Torre Verda (Caldes d'Estrac).JPG","name":{"es":"Torre Verda","ca":"Torre Verda","en":"Torre Verda"},"d":{"es":"Una de las villas de veraneo catalogadas que salpican el pueblo.","ca":"Una de les torres d'estiueig catalogades que esquitxen el poble.","en":"One of the listed summer villas scattered around the village."}}
+],
+"rest":[
+"Can Suñé|Catalonian restaurant|Carrer del Callao, 4, Caldes d'Estrac|+34937910051|http://www.cansune.com/|4.6|1242",
+"El Taller|Bar & grill|Passatge Sant Pere, 2, Caldes d'Estrac|+34937912601|http://www.restauranteltaller.com/|4.3|1206",
+"Pizzeria Estrac|Pizza restaurant|Camí Ral, 5, Caldes d'Estrac|+34937913188|http://www.pizzeriaestrac.com/|4.4|1172",
+"Metru|Restaurant|Carrer de Sant Josep, 1, Caldes d'Estrac|+34682839614|http://www.instagram.com/metru_caldes|4.6|312",
+"La Tasqueta de Caldes|Mediterranean restaurant|La Riera, 10, Caldes d'Estrac|+34937913272|http://www.latasquetadecaldes.com/|4.2|817",
+"Tête-à-Tête|Restaurant|La Riera, 38, Caldes d'Estrac|+34937915186||4.2|254"
+],
+"hotel":[
+"Hostel Kalima|Hotel|Passeig de les Moreres, 7, Caldes d'Estrac|+34601581864|https://kalima.cat/|4.2|131",
+"DYH Dynamic Hotels|Hotel|Carrer de la Santema, 25, Caldes d'Estrac|+34620423774|https://www.dyhotels.com/|4.0|902"
+],
+"biz":[
+"Balneari a Caldetes|Spa|La Riera, 29, Caldes d'Estrac|+34937912605|https://www.balnearicaldetes.com/|4.2|642",
+"Parc de Can Muntanyà|Park|La Riera, 56, Caldes d'Estrac|||4.3|318",
+"Platja dels Tres Micos|Beach|Passeig dels Anglesos, Caldes d'Estrac|||4.4|954"
+]}
