@@ -72,7 +72,7 @@ def post_page(p, others):
 <p><a class="pill" href="/{p["town"]}/" data-t="{tr("Ver la guía de "+t+" →","Veure la guia de "+t+" →","Open the "+t+" guide →")}"></a></p>
 </article>
 <section class="wrap"><h2 data-t="Más del blog|Més del blog|More from the blog"></h2><div class="bgrid">{more}</div><p><a href="/blog/" data-t="Ver todos los posts →|Veure tots els posts →|See all posts →"></a></p></section>
-<script>self.onlang=()=>document.querySelectorAll('.lg').forEach(d=>d.hidden=+d.dataset.l!==l);onlang()</script>'''
+<script>self.onlang=()=>document.querySelectorAll('.lg').forEach(d=>d.hidden=+d.dataset.l!==l)</script>'''
     return shell(f'{p["title"]["es"]} · Maresme Sí', p['lead']['es'], p['url'], html_, p['img'])
 
 def build():

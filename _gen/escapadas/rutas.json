@@ -1,0 +1,620 @@
+[
+ {
+  "slug": "vinas-y-mar",
+  "color": "#e07a3f",
+  "stops": [
+   [
+    "alella",
+    [
+     "vinyes",
+     "celler",
+     "santfeliu",
+     "lleonart"
+    ]
+   ],
+   [
+    "el-masnou",
+    [
+     "port",
+     "nautica",
+     "cusi",
+     "ocata"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Viñas y mar",
+   "ca": "Vinyes i mar",
+   "en": "Vines and sea"
+  },
+  "sub": {
+   "es": "Del pueblo del vino de la DO Alella al puerto de los capitanes de El Masnou",
+   "ca": "Del poble del vi de la DO Alella al port dels capitans del Masnou",
+   "en": "From the DO Alella wine village to the sea captains' port of El Masnou"
+  },
+  "intro": {
+   "es": [
+    "Una escapada corta y muy completa a menos de media hora de Barcelona. Por la mañana, Alella: viñedos en terrazas sobre la Serralada de Marina, bodegas que se pueden visitar y un casco antiguo tranquilo alrededor de la iglesia de Sant Feliu.",
+    "Por la tarde se baja hacia el mar, a El Masnou, la villa que creció con los capitanes de barco del siglo XIX. Allí esperan el puerto deportivo, el Museo de Náutica, la curiosa farmacia del Museo Cusí y los jardines de Ocata, antes de terminar el día en la playa."
+   ],
+   "ca": [
+    "Una escapada curta i molt completa a menys de mitja hora de Barcelona. Al matí, Alella: vinyes en terrasses sobre la Serralada de Marina, cellers que es poden visitar i un nucli antic tranquil al voltant de l'església de Sant Feliu.",
+    "A la tarda es baixa cap al mar, al Masnou, la vila que va créixer amb els capitans de vaixell del segle XIX. Allà hi ha el port esportiu, el Museu de Nàutica, la curiosa farmàcia del Museu Cusí i els jardins d'Ocata, abans d'acabar el dia a la platja."
+   ],
+   "en": [
+    "A short, well-rounded day trip less than half an hour from Barcelona. In the morning, Alella: terraced vineyards on the Serralada de Marina, wineries you can visit and a quiet old quarter around Sant Feliu church.",
+    "In the afternoon you head down to the sea at El Masnou, the town that grew with the sea captains of the 19th century. There you have the marina, the Nautical Museum, the curious old pharmacy of the Cusí Museum and the Ocata gardens, before ending the day on the beach."
+   ]
+  },
+  "notes": {
+   "alella": {
+    "es": "Empieza por los viñedos y una bodega: la DO Alella es una de las más antiguas de Cataluña y su uva emblemática es la pansa blanca. Después, paseo por el centro histórico.",
+    "ca": "Comença per les vinyes i un celler: la DO Alella és una de les més antigues de Catalunya i el seu raïm emblemàtic és la pansa blanca. Després, passeig pel nucli antic.",
+    "en": "Start with the vineyards and a winery: DO Alella is one of the oldest wine appellations in Catalonia and its signature grape is pansa blanca. Then stroll through the old centre."
+   },
+   "el-masnou": {
+    "es": "Tarde junto al mar: el puerto, los museos y las casas de indianos y capitanes, con final en la playa de Ocata.",
+    "ca": "Tarda vora el mar: el port, els museus i les cases d'indians i capitans, amb final a la platja d'Ocata.",
+    "en": "An afternoon by the sea: the marina, the museums and the houses of returning emigrants and captains, ending on Ocata beach."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo, unos 5 km entre los dos pueblos.",
+    "Cómo llegar: El Masnou tiene estación de la línea R1 de Rodalies; Alella no tiene tren, se llega en coche o en autobús.",
+    "Mejor época: septiembre y octubre, con la vendimia y la Festa de la Verema de Alella.",
+    "Reserva con antelación las visitas a bodegas."
+   ],
+   "ca": [
+    "Durada: un dia sencer, uns 5 km entre els dos pobles.",
+    "Com arribar-hi: el Masnou té estació de la línia R1 de Rodalies; Alella no té tren, s'hi arriba en cotxe o en autobús.",
+    "Millor època: setembre i octubre, amb la verema i la Festa de la Verema d'Alella.",
+    "Reserva amb antelació les visites als cellers."
+   ],
+   "en": [
+    "Length: a full day, about 5 km between the two towns.",
+    "Getting there: El Masnou has a station on the R1 Rodalies line; Alella has no train, so come by car or bus.",
+    "Best time: September and October, with the grape harvest and Alella's Festa de la Verema.",
+    "Book winery visits in advance."
+   ]
+  }
+ },
+ {
+  "slug": "arte-y-arquitectura",
+  "color": "#1f7a86",
+  "stops": [
+   [
+    "mataro",
+    [
+     "naugaudi",
+     "basilica",
+     "collregas",
+     "museu"
+    ]
+   ],
+   [
+    "caldes-d-estrac",
+    [
+     "palau",
+     "banys",
+     "torreverda"
+    ]
+   ],
+   [
+    "canet-de-mar",
+    [
+     "casamuseu",
+     "ateneu",
+     "castell",
+     "santuari"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Arte y arquitectura",
+   "ca": "Art i arquitectura",
+   "en": "Art and architecture"
+  },
+  "sub": {
+   "es": "Gaudí en Mataró, arte en Caldes d'Estrac y el modernismo de Domènech i Montaner en Canet de Mar",
+   "ca": "Gaudí a Mataró, art a Caldes d'Estrac i el modernisme de Domènech i Montaner a Canet de Mar",
+   "en": "Gaudí in Mataró, art in Caldes d'Estrac and Domènech i Montaner's modernisme in Canet de Mar"
+  },
+  "intro": {
+   "es": [
+    "El Maresme guarda algunas de las obras más interesantes del modernismo catalán fuera de Barcelona, y esta ruta las une en un día siguiendo la costa.",
+    "En Mataró está la Nau Gaudí, la primera obra construida por Antoni Gaudí, y la Casa Coll i Regàs de Puig i Cadafalch. Caldes d'Estrac ofrece una pausa con arte y aguas termales, y Canet de Mar es la villa de Lluís Domènech i Montaner, con su casa museo y el castillo de Santa Florentina."
+   ],
+   "ca": [
+    "El Maresme guarda algunes de les obres més interessants del modernisme català fora de Barcelona, i aquesta ruta les uneix en un dia seguint la costa.",
+    "A Mataró hi ha la Nau Gaudí, la primera obra construïda per Antoni Gaudí, i la Casa Coll i Regàs de Puig i Cadafalch. Caldes d'Estrac ofereix una pausa amb art i aigües termals, i Canet de Mar és la vila de Lluís Domènech i Montaner, amb la seva casa museu i el castell de Santa Florentina."
+   ],
+   "en": [
+    "The Maresme holds some of the most interesting Catalan modernisme outside Barcelona, and this route links them in one day along the coast.",
+    "Mataró has the Nau Gaudí, the first building completed by Antoni Gaudí, and Puig i Cadafalch's Casa Coll i Regàs. Caldes d'Estrac offers a break with art and thermal waters, and Canet de Mar is the town of Lluís Domènech i Montaner, with his house museum and Santa Florentina castle."
+   ]
+  },
+  "notes": {
+   "mataro": {
+    "es": "Mañana en la capital del Maresme: la Nau Gaudí, la basílica de Santa Maria y las casas modernistas del centro.",
+    "ca": "Matí a la capital del Maresme: la Nau Gaudí, la basílica de Santa Maria i les cases modernistes del centre.",
+    "en": "Morning in the Maresme's capital: the Nau Gaudí, Santa Maria basilica and the modernista houses of the centre."
+   },
+   "caldes-d-estrac": {
+    "es": "Parada a mediodía: la Fundació Palau y un paseo junto a los baños termales que dieron fama a Caldetes.",
+    "ca": "Parada al migdia: la Fundació Palau i un passeig vora els banys termals que van donar fama a Caldetes.",
+    "en": "A midday stop: the Fundació Palau and a walk by the thermal baths that made Caldetes famous."
+   },
+   "canet-de-mar": {
+    "es": "Tarde modernista: la casa museo del arquitecto, el Ateneu y, si hay visita, el castillo de Santa Florentina.",
+    "ca": "Tarda modernista: la casa museu de l'arquitecte, l'Ateneu i, si hi ha visita, el castell de Santa Florentina.",
+    "en": "A modernista afternoon: the architect's house museum, the Ateneu and, when tours run, Santa Florentina castle."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo; los tres pueblos están en la costa, a pocos kilómetros entre sí.",
+    "Cómo llegar: los tres tienen estación de la línea R1 de Rodalies, así que la ruta se puede hacer entera en tren.",
+    "Consulta horarios: la Nau Gaudí, la Casa Coll i Regàs y el castillo de Santa Florentina abren con horario o visitas concretas.",
+    "Lleva calzado cómodo: los centros se recorren a pie."
+   ],
+   "ca": [
+    "Durada: un dia sencer; els tres pobles són a la costa, a pocs quilòmetres l'un de l'altre.",
+    "Com arribar-hi: tots tres tenen estació de la línia R1 de Rodalies, de manera que la ruta es pot fer sencera en tren.",
+    "Consulta horaris: la Nau Gaudí, la Casa Coll i Regàs i el castell de Santa Florentina obren amb horari o visites concretes.",
+    "Porta calçat còmode: els centres es recorren a peu."
+   ],
+   "en": [
+    "Length: a full day; the three towns are on the coast, a few kilometres apart.",
+    "Getting there: all three have stations on the R1 Rodalies line, so the whole route works by train.",
+    "Check opening times: the Nau Gaudí, Casa Coll i Regàs and Santa Florentina castle open on set hours or guided tours.",
+    "Wear comfortable shoes: the centres are best explored on foot."
+   ]
+  }
+ },
+ {
+  "slug": "del-pueblo-al-faro",
+  "color": "#6f9a52",
+  "stops": [
+   [
+    "sant-pol-de-mar",
+    [
+     "pescadors",
+     "santpau",
+     "tribunes",
+     "roques"
+    ]
+   ],
+   [
+    "calella",
+    [
+     "passeig",
+     "esglesia",
+     "torretes",
+     "far"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Del pueblo al faro",
+   "ca": "Del poble al far",
+   "en": "Village to lighthouse"
+  },
+  "sub": {
+   "es": "Las casas blancas de Sant Pol de Mar y el faro de Calella, con calas y paseo marítimo entre medias",
+   "ca": "Les cases blanques de Sant Pol de Mar i el far de Calella, amb cales i passeig marítim pel mig",
+   "en": "Sant Pol de Mar's white houses and Calella lighthouse, with coves and a seafront in between"
+  },
+  "intro": {
+   "es": [
+    "Una ruta tranquila de costa, ideal para hacer caminando. Sant Pol de Mar es uno de los pueblos más bonitos del litoral: casas blancas de pescadores, calles estrechas y la ermita de Sant Pau mirando al mar.",
+    "Desde allí la costa sigue hacia Calella, la capital turística del Alt Maresme, con su larga playa urbana, el paseo Manuel Puigvert bajo los plátanos y, en lo alto, Les Torretes y el faro."
+   ],
+   "ca": [
+    "Una ruta tranquil·la de costa, ideal per fer caminant. Sant Pol de Mar és un dels pobles més bonics del litoral: cases blanques de pescadors, carrers estrets i l'ermita de Sant Pau mirant al mar.",
+    "Des d'allà la costa continua cap a Calella, la capital turística de l'Alt Maresme, amb la seva llarga platja urbana, el passeig Manuel Puigvert sota els plàtans i, dalt de tot, Les Torretes i el far."
+   ],
+   "en": [
+    "A gentle coastal route, ideal on foot. Sant Pol de Mar is one of the prettiest villages on this coast: white fishermen's houses, narrow streets and the Sant Pau hermitage overlooking the sea.",
+    "From there the coast continues to Calella, the Alt Maresme's tourist capital, with its long town beach, the plane-tree-lined Passeig Manuel Puigvert and, up on the hill, Les Torretes and the lighthouse."
+   ]
+  },
+  "notes": {
+   "sant-pol-de-mar": {
+    "es": "Mañana en Sant Pol: el casco antiguo, la subida a la ermita de Sant Pau y un baño en las calas de rocas blancas.",
+    "ca": "Matí a Sant Pol: el nucli antic, la pujada a l'ermita de Sant Pau i un bany a les cales de roques blanques.",
+    "en": "Morning in Sant Pol: the old quarter, the climb to Sant Pau hermitage and a swim in the white-rock coves."
+   },
+   "calella": {
+    "es": "Tarde en Calella: paseo, iglesia y subida al faro y a Les Torretes para ver el atardecer sobre la costa.",
+    "ca": "Tarda a Calella: passeig, església i pujada al far i a Les Torretes per veure la posta de sol sobre la costa.",
+    "en": "Afternoon in Calella: the promenade, the church and the climb to the lighthouse and Les Torretes for sunset over the coast."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: medio día o un día tranquilo; unos 4 km entre Sant Pol y el faro de Calella.",
+    "Cómo llegar: ambos pueblos tienen estación de la línea R1 de Rodalies, junto al mar.",
+    "Se puede ir andando por la costa o volver en tren.",
+    "En verano, ve temprano a las calas: son pequeñas y se llenan."
+   ],
+   "ca": [
+    "Durada: mig dia o un dia tranquil; uns 4 km entre Sant Pol i el far de Calella.",
+    "Com arribar-hi: tots dos pobles tenen estació de la línia R1 de Rodalies, vora el mar.",
+    "Es pot anar caminant per la costa o tornar en tren.",
+    "A l'estiu, ves d'hora a les cales: són petites i s'omplen."
+   ],
+   "en": [
+    "Length: half a day or a relaxed day; about 4 km from Sant Pol to Calella lighthouse.",
+    "Getting there: both towns have R1 Rodalies stations right by the sea.",
+    "You can walk along the coast and return by train.",
+    "In summer, get to the coves early: they are small and fill up."
+   ]
+  }
+ },
+ {
+  "slug": "castillos-e-iberos",
+  "color": "#a4583a",
+  "stops": [
+   [
+    "cabrera-de-mar",
+    [
+     "burriac",
+     "modolell",
+     "agell"
+    ]
+   ],
+   [
+    "vilassar-de-dalt",
+    [
+     "castell",
+     "caudelcargol",
+     "fornaca"
+    ]
+   ],
+   [
+    "premia-de-dalt",
+    [
+     "cadira",
+     "santpere",
+     "santmateu"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Castillos e íberos",
+   "ca": "Castells i ibers",
+   "en": "Castles and Iberians"
+  },
+  "sub": {
+   "es": "El castillo de Burriac, el castillo de Vilassar y los poblados íberos de la Serralada de Marina",
+   "ca": "El castell de Burriac, el castell de Vilassar i els poblats ibers de la Serralada de Marina",
+   "en": "Burriac castle, Vilassar castle and the Iberian settlements of the Serralada de Marina"
+  },
+  "intro": {
+   "es": [
+    "Mucho antes de las playas, el Maresme fue tierra de layetanos, el pueblo íbero de esta costa, y después de castillos medievales que vigilaban el mar desde las colinas.",
+    "Esta escapada recorre ese pasado: el castillo de Burriac y el yacimiento de Can Modolell en Cabrera de Mar, el castillo y el dolmen del Cau del Cargol en Vilassar de Dalt, y el poblado íbero de la Cadira del Bisbe en Premià de Dalt, con vistas sobre toda la costa."
+   ],
+   "ca": [
+    "Molt abans de les platges, el Maresme va ser terra de laietans, el poble iber d'aquesta costa, i després de castells medievals que vigilaven el mar des dels turons.",
+    "Aquesta escapada recorre aquest passat: el castell de Burriac i el jaciment de Can Modolell a Cabrera de Mar, el castell i el dolmen del Cau del Cargol a Vilassar de Dalt, i el poblat iber de la Cadira del Bisbe a Premià de Dalt, amb vistes sobre tota la costa."
+   ],
+   "en": [
+    "Long before the beaches, the Maresme was home to the Laietani, the Iberian people of this coast, and later to medieval castles watching the sea from the hills.",
+    "This trip follows that past: Burriac castle and the Can Modolell site in Cabrera de Mar, the castle and the Cau del Cargol dolmen in Vilassar de Dalt, and the Iberian settlement of Cadira del Bisbe in Premià de Dalt, with views over the whole coast."
+   ]
+  },
+  "notes": {
+   "cabrera-de-mar": {
+    "es": "Sube por la mañana al castillo de Burriac (a pie, por camino de montaña) y visita el yacimiento de Can Modolell.",
+    "ca": "Puja al matí al castell de Burriac (a peu, per camí de muntanya) i visita el jaciment de Can Modolell.",
+    "en": "Walk up to Burriac castle in the morning (on a mountain path) and visit the Can Modolell site."
+   },
+   "vilassar-de-dalt": {
+    "es": "Mediodía en Vilassar de Dalt: el castillo, el casco antiguo y el dolmen del Cau del Cargol.",
+    "ca": "Migdia a Vilassar de Dalt: el castell, el nucli antic i el dolmen del Cau del Cargol.",
+    "en": "Midday in Vilassar de Dalt: the castle, the old quarter and the Cau del Cargol dolmen."
+   },
+   "premia-de-dalt": {
+    "es": "Tarde en Premià de Dalt: el poblado íbero de la Cadira del Bisbe y la ermita de Sant Mateu, con vistas al mar.",
+    "ca": "Tarda a Premià de Dalt: el poblat iber de la Cadira del Bisbe i l'ermita de Sant Mateu, amb vistes al mar.",
+    "en": "Afternoon in Premià de Dalt: the Iberian settlement of Cadira del Bisbe and Sant Mateu hermitage, with sea views."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo con varias subidas a pie.",
+    "Cómo llegar: lo más práctico es el coche; los tres pueblos están en la falda de la Serralada de Marina, a pocos kilómetros.",
+    "Calzado de montaña y agua: Burriac y la Cadira del Bisbe se alcanzan por caminos de tierra.",
+    "Algunos castillos son de propiedad privada o se visitan solo por fuera; respeta la señalización."
+   ],
+   "ca": [
+    "Durada: un dia sencer amb diverses pujades a peu.",
+    "Com arribar-hi: el més pràctic és el cotxe; els tres pobles són a la falda de la Serralada de Marina, a pocs quilòmetres.",
+    "Calçat de muntanya i aigua: Burriac i la Cadira del Bisbe s'hi arriba per camins de terra.",
+    "Alguns castells són de propietat privada o només es visiten per fora; respecta la senyalització."
+   ],
+   "en": [
+    "Length: a full day with several uphill walks.",
+    "Getting there: a car is easiest; the three towns sit on the slopes of the Serralada de Marina, a few kilometres apart.",
+    "Hiking shoes and water: Burriac and Cadira del Bisbe are reached on dirt paths.",
+    "Some castles are private or can only be seen from outside; follow the signs."
+   ]
+  }
+ },
+ {
+  "slug": "villas-marineras",
+  "color": "#2d6fa3",
+  "stops": [
+   [
+    "vilassar-de-mar",
+    [
+     "museu",
+     "torrenadal",
+     "astillero"
+    ]
+   ],
+   [
+    "premia-de-mar",
+    [
+     "estampacio",
+     "roma",
+     "llevant"
+    ]
+   ],
+   [
+    "arenys-de-mar",
+    [
+     "port",
+     "santamaria",
+     "cementiri",
+     "xifre"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Villas marineras",
+   "ca": "Viles marineres",
+   "en": "Seafaring towns"
+  },
+  "sub": {
+   "es": "Museos del mar, torres de defensa y el gran puerto pesquero de Arenys de Mar",
+   "ca": "Museus del mar, torres de defensa i el gran port pesquer d'Arenys de Mar",
+   "en": "Maritime museums, watchtowers and the big fishing port of Arenys de Mar"
+  },
+  "intro": {
+   "es": [
+    "La costa del Maresme vivió durante siglos del mar: pesca, astilleros y comercio con América. Esta ruta visita tres villas donde esa historia sigue muy presente.",
+    "Vilassar de Mar conserva su Museo de la Marina y las torres que protegían de los piratas; Premià de Mar suma el Museo de la Estampación y un museo romano; y Arenys de Mar tiene el principal puerto pesquero de la provincia de Barcelona, con subasta de pescado y el cementerio que inspiró a Salvador Espriu."
+   ],
+   "ca": [
+    "La costa del Maresme va viure durant segles del mar: pesca, drassanes i comerç amb Amèrica. Aquesta ruta visita tres viles on aquesta història és encara molt present.",
+    "Vilassar de Mar conserva el seu Museu de la Marina i les torres que protegien dels pirates; Premià de Mar hi afegeix el Museu de l'Estampació i un museu romà; i Arenys de Mar té el principal port pesquer de la província de Barcelona, amb subhasta de peix i el cementiri que va inspirar Salvador Espriu."
+   ],
+   "en": [
+    "For centuries the Maresme coast lived from the sea: fishing, shipyards and trade with the Americas. This route visits three towns where that history is still very present.",
+    "Vilassar de Mar keeps its Maritime Museum and the towers built against pirates; Premià de Mar adds the Printing Museum and a Roman museum; and Arenys de Mar has the largest fishing port in the province of Barcelona, with its fish auction and the cemetery that inspired the poet Salvador Espriu."
+   ]
+  },
+  "notes": {
+   "vilassar-de-mar": {
+    "es": "Mañana: el Museo de la Marina, las torres de defensa y un paseo junto a la playa.",
+    "ca": "Matí: el Museu de la Marina, les torres de defensa i un passeig vora la platja.",
+    "en": "Morning: the Maritime Museum, the watchtowers and a walk along the beach."
+   },
+   "premia-de-mar": {
+    "es": "Mediodía: el Museo de la Estampación, que cuenta la historia textil de la villa, y el museo romano de Can Farrerons.",
+    "ca": "Migdia: el Museu de l'Estampació, que explica la història tèxtil de la vila, i el museu romà de Can Farrerons.",
+    "en": "Midday: the Printing Museum, telling the town's textile history, and the Can Farrerons Roman museum."
+   },
+   "arenys-de-mar": {
+    "es": "Tarde en Arenys: el puerto con la llegada de las barcas, la iglesia de Santa Maria y el cementerio de Sinera.",
+    "ca": "Tarda a Arenys: el port amb l'arribada de les barques, l'església de Santa Maria i el cementiri de Sinera.",
+    "en": "Afternoon in Arenys: the port as the boats come in, Santa Maria church and the Sinera cemetery."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo.",
+    "Cómo llegar: las tres villas tienen estación de la línea R1 de Rodalies; se puede hacer toda en tren.",
+    "En Arenys, la vuelta de las barcas y la subasta suelen ser a media tarde en días laborables.",
+    "Termina con pescado del día en algún restaurante del puerto."
+   ],
+   "ca": [
+    "Durada: un dia sencer.",
+    "Com arribar-hi: les tres viles tenen estació de la línia R1 de Rodalies; es pot fer tota en tren.",
+    "A Arenys, la tornada de les barques i la subhasta solen ser a mitja tarda els dies feiners.",
+    "Acaba amb peix del dia en algun restaurant del port."
+   ],
+   "en": [
+    "Length: a full day.",
+    "Getting there: all three towns have R1 Rodalies stations, so it all works by train.",
+    "In Arenys, the boats return and the fish auction usually takes place mid-afternoon on weekdays.",
+    "Finish with the catch of the day at one of the port restaurants."
+   ]
+  }
+ },
+ {
+  "slug": "montnegre-y-corredor",
+  "color": "#3f7d4e",
+  "stops": [
+   [
+    "dosrius",
+    [
+     "corredor",
+     "castell",
+     "dolmen"
+    ]
+   ],
+   [
+    "sant-iscle-de-vallalta",
+    [
+     "donesaigua",
+     "salut",
+     "gr83"
+    ]
+   ],
+   [
+    "sant-cebria-de-vallalta",
+    [
+     "esglesia",
+     "cancoris",
+     "montnegre"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Montnegre y Corredor",
+   "ca": "Montnegre i Corredor",
+   "en": "Montnegre and Corredor"
+  },
+  "sub": {
+   "es": "Bosques, fuentes, un santuario en la cima y pueblos de montaña del Maresme interior",
+   "ca": "Boscos, fonts, un santuari al cim i pobles de muntanya del Maresme interior",
+   "en": "Forests, springs, a hilltop sanctuary and mountain villages of the inland Maresme"
+  },
+  "intro": {
+   "es": [
+    "El Maresme no es solo costa. Detrás de las playas se levanta el parque natural del Montnegre i el Corredor, un gran bosque de alcornoques, encinas y castaños con caminos, fuentes y masías.",
+    "Esta escapada combina el santuario del Corredor y el castillo de Dosrius con el valle de Vallalta: las fuentes de las Dones d'Aigua en Sant Iscle y el pueblo de Sant Cebrià, con su campanario gótico, a las puertas del Montnegre."
+   ],
+   "ca": [
+    "El Maresme no és només costa. Darrere de les platges s'aixeca el parc natural del Montnegre i el Corredor, un gran bosc de suros, alzines i castanyers amb camins, fonts i masies.",
+    "Aquesta escapada combina el santuari del Corredor i el castell de Dosrius amb la vall de Vallalta: les fonts de les Dones d'Aigua a Sant Iscle i el poble de Sant Cebrià, amb el seu campanar gòtic, a les portes del Montnegre."
+   ],
+   "en": [
+    "The Maresme is not only coast. Behind the beaches rises the Montnegre i el Corredor natural park, a large forest of cork oaks, holm oaks and chestnuts with trails, springs and old farmhouses.",
+    "This trip combines the Corredor sanctuary and Dosrius castle with the Vallalta valley: the Dones d'Aigua springs in Sant Iscle and the village of Sant Cebrià, with its Gothic bell tower, at the gateway to the Montnegre."
+   ]
+  },
+  "notes": {
+   "dosrius": {
+    "es": "Mañana en el Corredor: el santuario en la cima, con vistas al mar y al Montseny, y el castillo de Dosrius.",
+    "ca": "Matí al Corredor: el santuari al cim, amb vistes al mar i al Montseny, i el castell de Dosrius.",
+    "en": "Morning on the Corredor: the hilltop sanctuary, with views of the sea and the Montseny, and Dosrius castle."
+   },
+   "sant-iscle-de-vallalta": {
+    "es": "Mediodía en Sant Iscle: un tramo de sendero hasta las fuentes de las Dones d'Aigua y la ermita de la Salut.",
+    "ca": "Migdia a Sant Iscle: un tram de sender fins a les fonts de les Dones d'Aigua i l'ermita de la Salut.",
+    "en": "Midday in Sant Iscle: a stretch of trail to the Dones d'Aigua springs and the Salut hermitage."
+   },
+   "sant-cebria-de-vallalta": {
+    "es": "Tarde en Sant Cebrià: la iglesia, Can Coris y un paseo por la entrada del parque del Montnegre.",
+    "ca": "Tarda a Sant Cebrià: l'església, Can Coris i un passeig per l'entrada del parc del Montnegre.",
+    "en": "Afternoon in Sant Cebrià: the church, Can Coris and a walk at the edge of the Montnegre park."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo; ruta de montaña.",
+    "Cómo llegar: hace falta coche; no hay tren y las carreteras son de curvas.",
+    "Lleva agua, calzado de montaña y algo de abrigo: arriba hace más fresco que en la costa.",
+    "En verano puede haber restricciones de acceso al parque por riesgo de incendio; consúltalas antes de ir."
+   ],
+   "ca": [
+    "Durada: un dia sencer; ruta de muntanya.",
+    "Com arribar-hi: cal cotxe; no hi ha tren i les carreteres són de revolts.",
+    "Porta aigua, calçat de muntanya i alguna peça d'abric: a dalt fa més fresca que a la costa.",
+    "A l'estiu hi pot haver restriccions d'accés al parc per risc d'incendi; consulta-les abans d'anar-hi."
+   ],
+   "en": [
+    "Length: a full day; a mountain route.",
+    "Getting there: you need a car; there is no train and the roads are winding.",
+    "Bring water, hiking shoes and a warm layer: it is cooler up there than on the coast.",
+    "In summer, access to the park may be restricted due to fire risk; check before you go."
+   ]
+  }
+ },
+ {
+  "slug": "junto-a-la-tordera",
+  "color": "#c08a2d",
+  "stops": [
+   [
+    "palafolls",
+    [
+     "castell",
+     "santgenis",
+     "moli"
+    ]
+   ],
+   [
+    "malgrat-de-mar",
+    [
+     "esglesia",
+     "castell",
+     "platja"
+    ]
+   ],
+   [
+    "pineda-de-mar",
+    [
+     "aqueducte",
+     "montpalau",
+     "pontdiable"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Junto a la Tordera",
+   "ca": "Vora la Tordera",
+   "en": "Along the Tordera"
+  },
+  "sub": {
+   "es": "El castillo de Palafolls, la «catedral del Maresme» en Malgrat y el acueducto romano de Pineda",
+   "ca": "El castell de Palafolls, la «catedral del Maresme» a Malgrat i l'aqüeducte romà de Pineda",
+   "en": "Palafolls castle, Malgrat's 'cathedral of the Maresme' and Pineda's Roman aqueduct"
+  },
+  "intro": {
+   "es": [
+    "El extremo norte del Maresme, donde el río Tordera llega al mar, es una tierra llana de huertas y playas largas, con un patrimonio menos conocido que merece una visita.",
+    "Esta ruta empieza en las ruinas del castillo de Palafolls, uno de los mayores de Cataluña, baja a Malgrat de Mar con su gran iglesia de Sant Nicolau y el parque del Castell, y termina en Pineda de Mar con el acueducto romano de Can Cua y el castillo de Montpalau."
+   ],
+   "ca": [
+    "L'extrem nord del Maresme, on el riu Tordera arriba al mar, és una terra plana d'horts i platges llargues, amb un patrimoni menys conegut que val la pena visitar.",
+    "Aquesta ruta comença a les ruïnes del castell de Palafolls, un dels més grans de Catalunya, baixa a Malgrat de Mar amb la seva gran església de Sant Nicolau i el parc del Castell, i acaba a Pineda de Mar amb l'aqüeducte romà de Can Cua i el castell de Montpalau."
+   ],
+   "en": [
+    "The northern tip of the Maresme, where the Tordera river meets the sea, is flat land of market gardens and long beaches, with lesser-known heritage well worth a visit.",
+    "This route starts at the ruins of Palafolls castle, one of the largest in Catalonia, heads down to Malgrat de Mar with its great Sant Nicolau church and the Castell park, and ends in Pineda de Mar with the Roman aqueduct of Can Cua and Montpalau castle."
+   ]
+  },
+  "notes": {
+   "palafolls": {
+    "es": "Mañana en Palafolls: subida a las ruinas del castillo, con vistas al delta de la Tordera, y la iglesia de Sant Genís.",
+    "ca": "Matí a Palafolls: pujada a les ruïnes del castell, amb vistes al delta de la Tordera, i l'església de Sant Genís.",
+    "en": "Morning in Palafolls: climb to the castle ruins, overlooking the Tordera delta, and Sant Genís church."
+   },
+   "malgrat-de-mar": {
+    "es": "Mediodía en Malgrat: la iglesia de Sant Nicolau, el parque y la torre del Castell, y la playa.",
+    "ca": "Migdia a Malgrat: l'església de Sant Nicolau, el parc i la torre del Castell, i la platja.",
+    "en": "Midday in Malgrat: Sant Nicolau church, the Castell park and tower, and the beach."
+   },
+   "pineda-de-mar": {
+    "es": "Tarde en Pineda: el acueducto romano de Can Cua, el castillo de Montpalau y el puente del Diablo.",
+    "ca": "Tarda a Pineda: l'aqüeducte romà de Can Cua, el castell de Montpalau i el pont del Diable.",
+    "en": "Afternoon in Pineda: the Can Cua Roman aqueduct, Montpalau castle and the Devil's Bridge."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo.",
+    "Cómo llegar: Malgrat de Mar y Pineda de Mar tienen estación de la línea R1 de Rodalies; para Palafolls y los castillos va mejor el coche.",
+    "Montpalau y el castillo de Palafolls se alcanzan con una subida corta a pie.",
+    "En temporada baja estos pueblos están muy tranquilos y se recorren sin prisas."
+   ],
+   "ca": [
+    "Durada: un dia sencer.",
+    "Com arribar-hi: Malgrat de Mar i Pineda de Mar tenen estació de la línia R1 de Rodalies; per a Palafolls i els castells va millor el cotxe.",
+    "A Montpalau i al castell de Palafolls s'hi arriba amb una pujada curta a peu.",
+    "En temporada baixa aquests pobles són molt tranquils i es recorren sense presses."
+   ],
+   "en": [
+    "Length: a full day.",
+    "Getting there: Malgrat de Mar and Pineda de Mar have R1 Rodalies stations; a car is better for Palafolls and the castles.",
+    "Montpalau and Palafolls castle are reached by a short walk uphill.",
+    "Out of season these towns are very quiet and easy to explore at leisure."
+   ]
+  }
+ }
+]
