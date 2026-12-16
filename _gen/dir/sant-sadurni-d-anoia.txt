@@ -1,0 +1,29 @@
+Il Picarolo|Italian restaurant|Carrer de la Indústria, 54|+34938910527|http://www.ilpicarolo.com/|4.3|3182|41.4235|1.7877949|556474316809692228
+Restaurant Can Quetu|Grill|Carrer de Tarragona, 25|+34938910257|http://www.canquetu.com/|4.1|1563|41.4266264|1.7826258|1427522919921477603
+Restaurant Cal Blay Orígens|Catalonian restaurant|Carrer de Josep Rovira, 27|+34938910032|https://calblay.com/restaurants/calblay-origens/|4.4|1385|41.4226531|1.784257|14410210781592729354
+Restaurant Cal Joan Marina|Restaurant|Carretera de Sant Quintí, 22|+34938910724|https://www.caljoanmarina.com/|4.3|1272|41.4272499|1.7804416|7140358449405840935
+Restaurant AmBrasa|Mediterranean restaurant|Carrer Can Catassús, 42|+34938266959|http://www.ambrasa.cat/|4.5|1229|41.4429541|1.7963801|17362113896472822247
+Cal Ticus|Catalonian restaurant|Carrer Raval, 19|+34938184160|http://www.ticusrestaurant.cat/|4.4|1143|41.42394|1.7847|14468685256503544244
+La Cava d'en Sergi|Mediterranean restaurant|Carrer de València, 17|+34938911616|https://lacavadensergi.com/|4.5|1051|41.4272094|1.7812298|17024043936945211835
+Hatsukoi by El Centre|Japanese restaurant|Plaça de l'Era d'en Guineu|+34938911051|https://www.hatsukoi.es/|4.6|709|41.4234628|1.7877021|14939947269478196387
+La Torre de Codorníu|Restaurant|Carrer Can Codorníu|+34610486999|https://www.codorniu.com/ca/restaurante|4.4|663|41.4345983|1.796847|4794274713662144024
+Restaurant Canals & Casanovas|Grill|Carrer de Joan Maragall, 24|+34686583044|https://santsadurni.canalscasanovas.com/|4.2|568|41.4245806|1.7816306|4028322304153112731
+Restaurant Clàudia|Mediterranean restaurant|Carrer d'Aragó, 45|+34938912543||4.3|453|41.4282775|1.7832478|7421399028041153526
+El Cafè de la Plaça|Cafe|Plaça Ajuntament, 4|+34938910427||4.1|440|41.4239876|1.7864392|16892565742082198217
+La Plural|Restaurant|Plaça Ajuntament, 7|+34664420567|http://www.laplural.cat/|4.2|374|41.4242607|1.7863686|17546964136461109685
+Hotel Fonda Neus|Hotel|Carrer de Marc Mir, 14-16|+34938910365|http://www.fondaneus.com/|3.8|656|41.42408|1.7895098|15823351474797519403
+Hostal Sant Sadurní|Hotel|Carrer de Sant Antoni, 99|+34938914335|http://www.hss.com.es/|4.3|85|41.423558|1.78428|6315833352029832009
+Caves Codorníu|Winery|Avinguda Jaume Codorníu, s/n|+34935051551|http://www.codorniu.com/|4.5|1815|41.4336955|1.7968728|13319110299463725749
+Canals & Munné|Winery|Ctra. de Sant Sadurní a Vilafranca, km 0,5|+34938910318|https://www.canalsimunne.com/enoturisme|4.8|1477|41.4197573|1.7784954|1065173845205976616
+Freixenet|Winery|Carrer de Joan Sala, 2|+34938917000|https://www.freixenet.com/|4.5|1102|41.4203698|1.7936461|16168090965214393325
+Celler Castelo de Pedregosa|Winery|BP-2151, km 10,5|+34628221514|http://www.castelodepedregosa.com/|4.6|724|41.4335479|1.7615833|5761220326511372039
+Caves Torre-Blanca, Llàgrima d'Or|Winery|Passeig Baríton Maties Ferret, 27|+34938910352|http://www.llagrimador.com/|4.4|642|41.4274122|1.7900852|16203986647093666973
+Caves Vilarnau|Winery|Carretera d'Espiells, km 1,4|+34938912361|https://www.vilarnau.es/|4.7|566|41.445213|1.8033174|14368070987001651616
+Cava Conde de Valicourt|Winery|Carrer de Sant Antoni, 33-35|+34938910036|http://condedevalicourt.com/|5.0|500|41.423767|1.7865|12640738867680649472
+Caves Blancher|Winery|Plaça del Pont Romà, 15|+34938183286|http://www.blancher.es/|4.6|432|41.4251649|1.7910206|4130837391790553087
+Cava Solà Raventós|Winery|Carrer de la Indústria, 38|+34938910837|https://www.solaraventos.com/|5.0|336|41.4232363|1.7864591|269470042502313152
+Recaredo|Winery|Carrer de Tamarit, 10|+34938910214|http://www.recaredo.com/|4.9|331|41.4251853|1.7868881|5412460058042072964
+Gramona|Winery|Carrer de la Indústria, 36|+34938910113|https://www.gramona.com/|4.8|310|41.4232548|1.7863346|9690650044230758375
+Cavas Ventura Soler|Winery|Cinturó de circumval·lació, km 0,5|+34938183003|http://venturasoler.com/|4.7|292|41.423787|1.800698|14908936883707388868
+Pere Ventura|Winery|C-243a, km 0,4|+34938913422|http://www.pereventuragroup.com/|4.7|291|41.4203388|1.7786139|2654434275506396469
+Cal Feru eno·botiga|Wine store|Carrer de la Diputació, 51|+34938910163|http://www.calferu.com/|4.8|417|41.4221898|1.7906315|16016127564210086521

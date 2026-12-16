@@ -1,0 +1,112 @@
+# Páginas del directorio: /<municipio>/directorio/ y una ficha por negocio
+import os, html, json, urllib.parse, datetime
+from dirdata import SECTIONS, TYPES
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from footer import FO, FC
+E = html.escape
+GEN = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(GEN)
+CSS = open(f'{GEN}/town.css').read() + open(f'{GEN}/dir.css').read()
+SEC = {k: (es, ca, en) for k, es, ca, en in SECTIONS}
+MES = ('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre',
+       'gener febrer març abril maig juny juliol agost setembre octubre novembre desembre',
+       'January February March April May June July August September October November December')
+
+def tr(es, ca, en): return E(f'{es}|{ca}|{en}', quote=True)
+def T3(t): return tr(*t)
+def phone(p):
+    d = p.replace('+34', '')
+    return f'{d[:3]} {d[3:5]} {d[5:7]} {d[7:]}' if len(d) == 9 else p
+def num(n, l): return f'{n:,}'.replace(',', '.' if l < 2 else ',')
+def stamp():
+    d = datetime.date.today()
+    return '|'.join(f'{d.day} {MES[i].split()[d.month-1]} {d.year}' if i < 2 else f'{MES[2].split()[d.month-1]} {d.day}, {d.year}' for i in range(3))
+
+SCRIPT = '''<script>
+let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))
+const t=s=>s.split('|')[l]
+function translate(){document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.querySelectorAll('[data-p]').forEach(x=>x.placeholder=t(x.dataset.p));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l];if(self.onlang)onlang()}
+document.getElementById('lang').onchange=e=>{l=e.target.selectedIndex;translate()}
+translate()
+</script>'''
+
+def shell(title, desc, slug, town, body, extra_js='', canon=''):
+    return f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="https://penedes.si{canon}">
+<link rel="icon" href="/{slug}/logo.svg"><style>{CSS}</style>
+<header class="wrap"><a class="brand" href="/">Penedès <b>Sí</b></a><nav><a href="/{slug}/"><img src="/{slug}/logo.svg" alt="{E(town)} Sí" height="30" style="height:30px;width:auto;vertical-align:middle"></a><a href="/{slug}/#ver" data-t="Qué ver|Què veure|Sights"></a><a href="/{slug}/directorio/" data-t="Directorio|Directori|Directory"></a><a href="/{slug}/#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=penedes.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
+<main>{body}</main>
+{FO}<small data-t="{tr('Datos públicos de Google Maps (valoraciones y contacto). Si es tu negocio y algo no es correcto, escríbenos.','Dades públiques de Google Maps (valoracions i contacte). Si és el teu negoci i alguna cosa no és correcta, escriu-nos.','Public data from Google Maps (ratings and contact details). If this is your business and something is wrong, let us know.')}"></small>{FC}
+{SCRIPT}{extra_js}<script src="/lang.js"></script></html>'''
+
+def card(slug, x):
+    return (f'<a class="dcard" href="/{slug}/directorio/{x["slug"]}/" data-s="{x["sec"]}" data-n="{E(x["name"].lower(), quote=True)} {E(" ".join(x["lab"]).lower(), quote=True)}">'
+            f'<span class="r">★ {x["rating"]:.1f}<small>{x["votes"]:,}</small></span><span><b>{E(x["name"])}</b>'
+            f'<small data-t="{T3(x["lab"])}"></small><small class="a">{E(x["addr"])}</small></span></a>')
+
+def desc(x, town):
+    es, ca, en = x['lab']; r = f'{x["rating"]:.1f}'; v = x['votes']
+    sec = x['sec']
+    what = {'comer': ('para comer o tomar algo', 'per menjar o fer un mos', 'to eat or have a drink'),
+            'dormir': ('para alojarse', 'per allotjar-se', 'to stay'),
+            'compras': ('para comprar', 'per comprar', 'for shopping'),
+            'ocio': ('para el tiempo libre', 'per al temps lliure', 'for leisure'),
+            'inmo': ('para comprar o alquilar vivienda', 'per comprar o llogar habitatge', 'to buy or rent a home'),
+            'servicios': ('de servicios', 'de serveis', 'for services'), 'bodegas': ('de bodegas y cavas', 'de cellers i caves', 'for wineries')}[sec]
+    return (f'{x["name"]} es un negocio de {town} ({es.lower()}) situado en {x["addr"]}. Es una de las direcciones mejor valoradas del municipio {what[0]}: tiene una nota media de {r.replace(".", ",")} sobre 5 en Google Maps, con {num(v,0)} opiniones. Los horarios pueden cambiar en festivos y en verano, así que conviene confirmarlos antes de ir.',
+            f'{x["name"]} és un negoci de {town} ({ca.lower()}) situat a {x["addr"]}. És una de les adreces més ben valorades del municipi {what[1]}: té una nota mitjana de {r.replace(".", ",")} sobre 5 a Google Maps, amb {num(v,1)} opinions. Els horaris poden canviar els festius i a l’estiu, així que convé confirmar-los abans d’anar-hi.',
+            f'{x["name"]} is a {en.lower()} in {town}, at {x["addr"]}. It is one of the best-rated places in town {what[2]}, with an average score of {r} out of 5 on Google Maps from {num(v,2)} reviews. Opening hours may change on public holidays and in summer, so it is worth checking before you go.')
+
+def ficha(slug, town, x, items):
+    q = f'https://www.google.com/maps?cid={x["cid"]}'
+    d = 0.003
+    osm = (f'https://www.openstreetmap.org/export/embed.html?bbox={x["lon"]-d:.6f}%2C{x["lat"]-d*.75:.6f}%2C{x["lon"]+d:.6f}%2C{x["lat"]+d*.75:.6f}'
+           f'&amp;layer=mapnik&amp;marker={x["lat"]:.6f}%2C{x["lon"]:.6f}')
+    rel = [y for y in items if y['sec'] == x['sec'] and y is not x][:6]
+    acts = [f'<a class="pill" href="{q}" target="_blank" rel="noopener nofollow">Google Maps ↗</a>']
+    if x['web']: acts.append(f'<a class="pill alt" href="{E(x["web"], quote=True)}" target="_blank" rel="noopener nofollow">Web ↗</a>')
+    if x['tel']: acts.insert(0, f'<a class="pill" href="tel:{E(x["tel"])}"><span data-t="Llamar|Trucar|Call"></span> {phone(x["tel"])}</a>')
+    facts = [f'<div><span class="tag" data-t="Dirección|Adreça|Address"></span><p>{E(x["addr"])}, {E(town)}</p></div>']
+    if x['tel']: facts.append(f'<div><span class="tag" data-t="Teléfono|Telèfon|Phone"></span><p><a href="tel:{E(x["tel"])}">{phone(x["tel"])}</a></p></div>')
+    if x['web']:
+        host = urllib.parse.urlparse(x['web']).netloc.replace('www.', '')
+        facts.append(f'<div><span class="tag">Web</span><p><a href="{E(x["web"], quote=True)}" target="_blank" rel="noopener nofollow">{E(host)}</a></p></div>')
+    facts.append(f'<div><span class="tag" data-t="Valoración en Google|Valoració a Google|Google rating"></span><p>★ {x["rating"]:.1f} / 5 · {x["votes"]:,} <span data-t="opiniones|opinions|reviews"></span></p></div>')
+    sec = SEC[x['sec']]
+    ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', 'name': x['name'], 'address': {'@type': 'PostalAddress', 'streetAddress': x['addr'], 'addressLocality': town, 'addressRegion': 'Barcelona', 'addressCountry': 'ES'},
+          'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lon']}, 'aggregateRating': {'@type': 'AggregateRating', 'ratingValue': x['rating'], 'reviewCount': x['votes']}}
+    if x['tel']: ld['telephone'] = x['tel']
+    if x['web']: ld['url'] = x['web']
+    body = f'''<section class="wrap fic"><nav class="crumbs"><a href="/">Penedès</a> / <a href="/{slug}/">{E(town)}</a> / <a href="/{slug}/directorio/" data-t="Directorio|Directori|Directory"></a> / <a href="/{slug}/directorio/#{x["sec"]}" data-t="{T3(sec)}"></a></nav>
+<div class="fgrid"><article><div class="tag" data-t="{T3(x["lab"])}"></div><h1 class="fh">{E(x["name"])}</h1>
+<p class="stars">★ {x["rating"]:.1f} <small>· {x["votes"]:,} <span data-t="opiniones en Google|opinions a Google|Google reviews"></span></small></p>
+<p class="lead" data-t="{E("|".join(desc(x, town)), quote=True)}"></p><div class="row acts">{"".join(acts)}</div>
+<p class="muted" data-t="Actualizada: {stamp().split("|")[0]}|Actualitzada: {stamp().split("|")[1]}|Updated: {stamp().split("|")[2]}"></p></article>
+<aside class="facts">{"".join(facts)}<iframe title="OpenStreetMap" loading="lazy" src="{osm}"></iframe></aside></div></section>
+<section class="band"><div class="wrap"><h2 data-t="{tr("Más en "+town+": "+sec[0].lower(),"Més a "+town+": "+sec[1].lower(),"More in "+town+": "+sec[2].lower())}"></h2><div class="dgrid">{"".join(card(slug,y) for y in rel)}</div>
+<p><a class="pill alt" href="/{slug}/directorio/" data-t="← Todo el directorio|← Tot el directori|← Full directory"></a></p></div></section>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'''
+    return shell(f'{x["name"]} · {town} · Penedès Sí', desc(x, town)[0][:155], slug, town, body, canon=f'/{slug}/directorio/{x["slug"]}/')
+
+def listing(slug, town, items):
+    counts = {k: sum(1 for x in items if x['sec'] == k) for k, *_ in SECTIONS}
+    chips = [f'<button class="on" data-f="" data-t="Todo · {len(items)}|Tot · {len(items)}|All · {len(items)}"></button>']
+    chips += [f'<button data-f="{k}" id="{k}" data-t="{es} · {counts[k]}|{ca} · {counts[k]}|{en} · {counts[k]}"></button>' for k, es, ca, en in SECTIONS if counts[k]]
+    body = f'''<section class="wrap"><nav class="crumbs"><a href="/">Penedès</a> / <a href="/{slug}/">{E(town)}</a></nav>
+<div class="tag" data-t="{tr(str(len(items))+" negocios","{} negocis".format(len(items)),str(len(items))+" places")}"></div><h1 class="fh" data-t="{tr("Directorio de "+town,"Directori de "+town,town+" directory")}"></h1>
+<p class="lead" data-t="{tr("Restaurantes, alojamientos, tiendas, ocio y servicios de "+town+" con buena valoración en Google Maps. Cada ficha tiene dirección, teléfono, web y mapa.","Restaurants, allotjaments, botigues, lleure i serveis de "+town+" amb bona valoració a Google Maps. Cada fitxa té adreça, telèfon, web i mapa.","Restaurants, places to stay, shops, leisure and services in "+town+" with good Google Maps ratings. Each listing has address, phone, website and map.")}"></p>
+<div class="filters">{"".join(chips)}<input id="q" type="search" data-p="Buscar…|Cerca…|Search…" aria-label="Buscar"></div>
+<div class="dgrid" id="dl">{"".join(card(slug, x) for x in items)}</div><p class="muted" id="none" hidden data-t="Sin resultados.|Cap resultat.|No results."></p></section>'''
+    js = '''<script>
+const cs=[...document.querySelectorAll('#dl .dcard')],bs=[...document.querySelectorAll('.filters button')],q=document.getElementById('q');let f=(location.hash||'#').slice(1)
+function run(){const w=q.value.toLowerCase().trim();let n=0;cs.forEach(c=>{const ok=(!f||c.dataset.s===f)&&(!w||c.dataset.n.includes(w));c.hidden=!ok;n+=ok});bs.forEach(b=>b.classList.toggle('on',b.dataset.f===f));document.getElementById('none').hidden=!!n}
+bs.forEach(b=>b.onclick=()=>{f=b.dataset.f;history.replaceState(0,'',f?'#'+f:location.pathname+location.search);run()});q.oninput=run;run()
+</script>'''
+    return shell(f'Directorio de {town} · Penedès Sí', f'Restaurantes, hoteles, tiendas y servicios de {town} mejor valorados.', slug, town, body, js, canon=f'/{slug}/directorio/')
+
+def build(slug, town, items):
+    base = f'{ROOT}/{slug}/directorio'
+    os.makedirs(base, exist_ok=True)
+    open(f'{base}/index.html', 'w').write(listing(slug, town, items))
+    for x in items:
+        os.makedirs(f'{base}/{x["slug"]}', exist_ok=True)
+        open(f'{base}/{x["slug"]}/index.html', 'w').write(ficha(slug, town, x, items))
+    return len(items)

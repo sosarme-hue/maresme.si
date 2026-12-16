@@ -1,0 +1,80 @@
+{
+"updated": "2026-12-16",
+"events": {
+"vilafranca-del-penedes": [
+{
+"title": "Exposició \"Flors i Viatges. La guerra i les dones de Mercè Rodoreda\"",
+"start": "2026-11-06",
+"end": "2027-01-03",
+"place": "Sala dels Trinitaris",
+"url": "https://www.vilafranca.cat/directori/sala-dels-trinitaris"
+},
+{
+"title": "Mil Nadals a Vilafranca del Penedès",
+"start": "2026-12-11",
+"end": "2027-01-05",
+"place": "Diferents espais",
+"url": "https://agenda.cultura.gencat.cat/"
+},
+{
+"title": "Exposició \"Aquarel·la només Aquarel·la\"",
+"start": "2026-12-17",
+"end": "2027-01-31",
+"place": "Espai Cultural Fòrum Berger Balaguer",
+"url": "https://pinnae.cat/promocio-cultural/espai-cultural-forum-berger/"
+},
+{
+"title": "362a Fira del Gall",
+"start": "2026-12-19",
+"end": "2026-12-20",
+"place": "Parc de Sant Julià",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"gelida": [
+{
+"title": "Cançó d'Amor i de Guerra",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"place": "Unió Casal Gelidenc",
+"url": "https://ucg.cat/"
+}
+],
+"sant-quinti-de-mediona": [
+{
+"title": "Pessebre Vivent de Sant Quintí de Mediona",
+"start": "2026-12-25",
+"end": "2026-12-26",
+"place": "Sant Quinti de Mediona",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"el-vendrell": [
+{
+"title": "\"PAU. La vida de Pau Casals\"",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"place": "Museu Pau Casals",
+"url": "http://www.paucasals.org"
+}
+],
+"calafell": [
+{
+"title": "La Màgia d'Strauss",
+"start": "2027-01-03",
+"end": "2027-01-03",
+"place": "Teatre Auditori Municipal Joan Colet",
+"url": "https://calafell.cat/activitats/agenda/teatre-joan-colet"
+}
+],
+"avinyonet-del-penedes": [
+{
+"title": "49è Pessebre Vivent Parlat de Les Gunyoles",
+"start": "2026-12-20",
+"end": "2027-01-03",
+"place": "Les Gunyoles d’Avinyonet",
+"url": "https://agenda.cultura.gencat.cat/"
+}
+]
+}
+}

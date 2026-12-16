@@ -1,0 +1,134 @@
+{
+ "slug": "sant-sadurni-d-anoia",
+ "name": "Sant Sadurní d'Anoia",
+ "agenda": "sant-sadurni-d-anoia",
+ "hero": "Vineyard of Codorníu 2012.jpg",
+ "intro": {
+  "es": "La capital del cava: decenas de bodegas visitables, cavas modernistas y viñedos con Montserrat al fondo.",
+  "ca": "La capital del cava: desenes de cellers visitables, caves modernistes i vinyes amb Montserrat al fons.",
+  "en": "The capital of cava: dozens of wineries to visit, Modernista cellars and vineyards with Montserrat behind."
+ },
+ "hist": {
+  "es": "Sant Sadurní creció en la Edad Media junto al río Anoia, en el camino entre el Penedès y Barcelona. Durante siglos fue un pueblo agrícola de viña y cereal. Todo cambió en 1872, cuando Josep Raventós elaboró en la finca de Codorníu las primeras botellas de vino espumoso con el método tradicional. Tras la plaga de la filoxera, que arrasó las viñas a finales del siglo XIX, el pueblo se volcó en el cava y se llenó de bodegas con kilómetros de galerías subterráneas. Hoy de aquí sale la mayor parte del cava que se elabora en el mundo, y cada otoño la feria Cavatast llena las calles de catas.",
+  "ca": "Sant Sadurní va créixer a l'edat mitjana a la vora de l'Anoia, al camí entre el Penedès i Barcelona. Durant segles va ser un poble agrícola de vinya i cereal. Tot va canviar el 1872, quan Josep Raventós va elaborar a la finca de Codorníu les primeres ampolles de vi escumós amb el mètode tradicional. Després de la plaga de la fil·loxera, que va arrasar les vinyes a finals del segle XIX, el poble es va abocar al cava i es va omplir de cellers amb quilòmetres de galeries subterrànies. Avui d'aquí surt la major part del cava que s'elabora al món, i cada tardor la fira Cavatast omple els carrers de tastos.",
+  "en": "Sant Sadurní grew in the Middle Ages by the River Anoia, on the road between the Penedès and Barcelona. For centuries it was a farming village of vines and cereals. Everything changed in 1872, when Josep Raventós made the first bottles of sparkling wine by the traditional method on the Codorníu estate. After the phylloxera plague wiped out the vineyards in the late 19th century, the town turned to cava and filled up with wineries with kilometres of underground galleries. Today most of the world's cava comes from here, and every autumn the Cavatast fair fills the streets with tastings."
+ },
+ "sights": [
+  {
+   "key": "codorniu",
+   "img": "Codorniu new.jpg",
+   "name": {
+    "es": "Caves Codorníu",
+    "ca": "Caves Codorníu",
+    "en": "Codorníu cellars"
+   },
+   "d": {
+    "es": "Bodega modernista de Josep Puig i Cadafalch, monumento histórico, con visita a las cavas subterráneas.",
+    "ca": "Celler modernista de Josep Puig i Cadafalch, monument històric, amb visita a les caves subterrànies.",
+    "en": "Modernista winery by Josep Puig i Cadafalch, a listed monument, with tours of its underground cellars."
+   }
+  },
+  {
+   "key": "cancodorniu",
+   "img": "Can Codorniu - P1040443.jpg",
+   "name": {
+    "es": "Finca de Can Codorníu",
+    "ca": "Finca de Can Codorníu",
+    "en": "Can Codorníu estate"
+   },
+   "d": {
+    "es": "La masía y los jardines de la familia Raventós, rodeados de viñedos.",
+    "ca": "La masia i els jardins de la família Raventós, envoltats de vinyes.",
+    "en": "The Raventós family farmhouse and gardens, surrounded by vineyards."
+   }
+  },
+  {
+   "key": "freixenet",
+   "img": "Sant Sadurní d'Anoia - Freixenet 01.jpg",
+   "name": {
+    "es": "Caves Freixenet",
+    "ca": "Caves Freixenet",
+    "en": "Freixenet cellars"
+   },
+   "d": {
+    "es": "Las bodegas fundadas en 1914 junto a la estación, con Montserrat en el horizonte.",
+    "ca": "Els cellers fundats el 1914 al costat de l’estació, amb Montserrat a l’horitzó.",
+    "en": "The cellars founded in 1914 beside the station, with Montserrat on the horizon."
+   }
+  },
+  {
+   "key": "freixenetporta",
+   "img": "Freixenet caves porta.JPG",
+   "name": {
+    "es": "Edificio histórico de Freixenet",
+    "ca": "Edifici històric de Freixenet",
+    "en": "Historic Freixenet building"
+   },
+   "d": {
+    "es": "La fachada de cerámica de la casa del cava más conocida, punto de partida de sus visitas.",
+    "ca": "La façana de ceràmica de la casa de cava més coneguda, punt de partida de les visites.",
+    "en": "The tiled façade of the best-known cava house, where its tours begin."
+   }
+  },
+  {
+   "key": "cava",
+   "img": "Codorníu wine cellar 2012.jpg",
+   "name": {
+    "es": "Galerías de cava",
+    "ca": "Galeries de cava",
+    "en": "Cava galleries"
+   },
+   "d": {
+    "es": "Bajo el pueblo corren kilómetros de cavas donde las botellas reposan durante años.",
+    "ca": "Sota el poble corren quilòmetres de caves on les ampolles reposen durant anys.",
+    "en": "Kilometres of cellars run beneath the town, where bottles rest for years."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "Sant Sadurní Església.JPG",
+   "name": {
+    "es": "Iglesia de Sant Sadurní",
+    "ca": "Església de Sant Sadurní",
+    "en": "Church of Sant Sadurní"
+   },
+   "d": {
+    "es": "La parroquia que da nombre al pueblo, en el centro histórico.",
+    "ca": "La parròquia que dona nom al poble, al nucli antic.",
+    "en": "The parish church that gives the town its name, in the old centre."
+   }
+  },
+  {
+   "key": "ateneu",
+   "img": "207 L'Ateneu, c. Josep Rovira 14 (Sant Sadurní d'Anoia).jpg",
+   "name": {
+    "es": "L'Ateneu",
+    "ca": "L'Ateneu",
+    "en": "L'Ateneu"
+   },
+   "d": {
+    "es": "Edificio de principios del siglo XX en la calle de Josep Rovira, con teatro y café.",
+    "ca": "Edifici de principis del segle XX al carrer de Josep Rovira, amb teatre i cafè.",
+    "en": "Early 20th-century building on Carrer de Josep Rovira, with a theatre and café."
+   }
+  },
+  {
+   "key": "pont",
+   "img": "Pont de Sant Sadurní d'Anoia - P1060511.jpg",
+   "name": {
+    "es": "Puente sobre el Anoia",
+    "ca": "Pont sobre l’Anoia",
+    "en": "Bridge over the Anoia"
+   },
+   "d": {
+    "es": "El puente de arcos que une el pueblo con la orilla del río y los caminos entre viñas.",
+    "ca": "El pont d’arcs que uneix el poble amb la riba del riu i els camins entre vinyes.",
+    "en": "The arched bridge linking the town to the riverbank and the paths among the vines."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

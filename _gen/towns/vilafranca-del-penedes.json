@@ -1,0 +1,45 @@
+{
+ "slug": "vilafranca-del-penedes",
+ "name": "Vilafranca del Penedès",
+ "agenda": "vilafranca-del-penedes",
+ "hero": "5 de 9 dels Castellers de Vilafranca a la Diada de les Neus 2026 27.jpg",
+ "ext": {
+  "url": "https://vilafranca.si/?origen=penedes.si",
+  "label": "vilafranca.si",
+  "d": {
+   "es": "Qué ver, agenda, castells, bodegas, restaurantes, hoteles y el directorio completo de negocios están en vilafranca.si, la guía de la ciudad.",
+   "ca": "Què veure, agenda, castells, cellers, restaurants, hotels i el directori complet de negocis són a vilafranca.si, la guia de la ciutat.",
+   "en": "Sights, events, human towers, wineries, restaurants, hotels and the full business directory are on vilafranca.si, the town guide."
+  }
+ },
+ "intro": {
+  "es": "Capital del Alt Penedès y del vino: castells, una basílica gótica, el VINSEUM y un casco antiguo lleno de vida.",
+  "ca": "Capital de l'Alt Penedès i del vi: castells, una basílica gòtica, el VINSEUM i un nucli antic ple de vida.",
+  "en": "Capital of the Alt Penedès and of its wine: human towers, a Gothic basilica, the VINSEUM and a lively old town."
+ },
+ "hist": {
+  "es": "Vilafranca nació en el siglo XII en el llano del Penedès, junto al trazado de la antigua Via Augusta, y recibió su nombre de las franquicias que le concedieron los condes de Barcelona para atraer pobladores, muchos de ellos llegados de Olèrdola. Pronto tuvo mercado y ferias, y en la Edad Media fue villa real y cabeza de la vegueria del Penedès. El rey Pere III el Gran murió aquí en 1285, en el palacio que hoy acoge el VINSEUM. Con la expansión del viñedo y del ferrocarril en el siglo XIX se convirtió en el centro del comercio del vino de la comarca, papel que mantiene como capital del Alt Penedès. Es también una de las cunas de los castells: los Castellers de Vilafranca están entre las collas más laureadas.",
+  "ca": "Vilafranca va néixer al segle XII a la plana del Penedès, al costat del traçat de l'antiga Via Augusta, i va rebre el nom de les franqueses que li van concedir els comtes de Barcelona per atreure pobladors, molts d'ells arribats d'Olèrdola. Aviat va tenir mercat i fires, i a l'edat mitjana va ser vila reial i cap de la vegueria del Penedès. El rei Pere III el Gran hi va morir el 1285, al palau que avui acull el VINSEUM. Amb l'expansió de la vinya i del ferrocarril al segle XIX es va convertir en el centre del comerç del vi de la comarca, paper que manté com a capital de l'Alt Penedès. És també un dels bressols dels castells: els Castellers de Vilafranca són entre les colles més llorejades.",
+  "en": "Vilafranca was born in the 12th century on the Penedès plain, beside the old Via Augusta, and took its name from the privileges ('franchises') granted by the Counts of Barcelona to attract settlers, many of them from Olèrdola. It soon had a market and fairs, and in the Middle Ages it was a royal town and seat of the Penedès vegueria. King Peter III the Great died here in 1285, in the palace that now houses the VINSEUM. With the spread of vineyards and the railway in the 19th century it became the hub of the region's wine trade, a role it keeps as capital of the Alt Penedès. It is also one of the cradles of human towers: the Castellers de Vilafranca are among the most successful teams."
+ },
+ "sights": [
+  {
+   "key": "placajaume",
+   "img": "43 Plaça de Jaume I (Vilafranca del Penedès), amb el Palau Baltà i la basílica de Santa Maria.jpg",
+   "name": {
+    "es": "Plaza de Jaume I y basílica de Santa Maria",
+    "ca": "Plaça de Jaume I i basílica de Santa Maria",
+    "en": "Plaça de Jaume I and the Basilica of Santa Maria"
+   },
+   "d": {
+    "es": "",
+    "ca": "",
+    "en": ""
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}
