@@ -1,0 +1,1556 @@
+{
+ "calella": {
+  "abs": "Calella",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Enric Noguera Martorell",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Jaume, 87",
+    "cp": "08370",
+    "tel": "937694754"
+   },
+   {
+    "n": "Farmàcia Andres Diaz Medina",
+    "t": "Farmàcia",
+    "a": "Carrer Esglesia, 360",
+    "cp": "08370",
+    "tel": "937662093"
+   },
+   {
+    "n": "Farmàcia Ana De Los Ángeles Martínez López i Luis Torró Montell",
+    "t": "Farmàcia",
+    "a": "Carrer Bruguera, 226",
+    "cp": "08370",
+    "tel": "937691170"
+   },
+   {
+    "n": "Farmàcia Agusti Noe Nadal",
+    "t": "Farmàcia",
+    "a": "Carrer Esglesia, 116",
+    "cp": "08370",
+    "tel": "937690791"
+   },
+   {
+    "n": "Farmàcia Laura Gambín Ávila i Eduard Ciurana Carbonés",
+    "t": "Farmàcia",
+    "a": "Carrer Balmes, 155",
+    "cp": "08370",
+    "tel": "937661498"
+   },
+   {
+    "n": "Farmàcia Joan Vivas Ballabriga",
+    "t": "Farmàcia",
+    "a": "Carrer Jovara, 11",
+    "cp": "08370",
+    "tel": "937691046"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Calella",
+    "a": "Carrer de Sant Jaume, 209",
+    "tel": "937665950"
+   }
+  ]
+ },
+ "sant-andreu-de-llavaneres": {
+  "abs": "Sant Andreu de Llavaneres",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Maria Angels De Regas Guañabens",
+    "t": "Farmàcia",
+    "a": "Avinguda Sant Andreu, 68",
+    "cp": "08392",
+    "tel": "937929493"
+   },
+   {
+    "n": "Farmàcia Roger Argelaga Prat",
+    "t": "Farmàcia",
+    "a": "Carrer Pintors Masriera, 14",
+    "cp": "08392",
+    "tel": "935972264"
+   },
+   {
+    "n": "Farmàcia Montserrat Herrero Asensio i Juan José Dorado Betés",
+    "t": "Farmàcia",
+    "a": "Carrer Alzina, 38",
+    "cp": "08392",
+    "tel": "937929688"
+   },
+   {
+    "n": "Farmàcia Laura Pigrau Razzauti",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Pere, 20",
+    "cp": "08392",
+    "tel": "937952847"
+   },
+   {
+    "n": "Farmàcia Joan Antoni Rodriguez Vargas",
+    "t": "Farmàcia",
+    "a": "Carrer Closens, 36",
+    "cp": "08392",
+    "tel": "937926199"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Sant Andreu de Llavaneres - Manoli Marco",
+    "a": "Passeig Jaume Brutau, 2",
+    "tel": "937928707"
+   }
+  ]
+ },
+ "sant-pol-de-mar": {
+  "abs": "Canet de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Cristina León Causín",
+    "t": "Farmàcia",
+    "a": "Carrer Nou, 37",
+    "cp": "08395",
+    "tel": "937600508"
+   },
+   {
+    "n": "Farmàcia Esther Alegre Ribalta",
+    "t": "Farmàcia",
+    "a": "Carrer Pau Simon, 30-32",
+    "cp": "08395",
+    "tel": "937601241"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Sant Pol de Mar",
+    "a": "Carrer de Santa Clara, 1",
+    "tel": "937604818"
+   }
+  ]
+ },
+ "tordera": {
+  "abs": "Tordera",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Marta Marcoval Marti",
+    "t": "Farmàcia",
+    "a": "Plaça de L'esglesia, 8",
+    "cp": "08490",
+    "tel": "937640992"
+   },
+   {
+    "n": "Farmàcia Pep Pérez Martra",
+    "t": "Farmàcia",
+    "a": "Carrer Emili Vendrell, 6",
+    "cp": "08490",
+    "tel": "937640455"
+   },
+   {
+    "n": "Farmàcia Ma Josep De Tiburcio Ribot",
+    "t": "Farmàcia",
+    "a": "Carrer Romero de Torres, 3-5",
+    "cp": "08490",
+    "tel": "937642141"
+   },
+   {
+    "n": "Farmàcia Eva Lucea Sureda",
+    "t": "Farmàcia",
+    "a": "Carrer Amadeu Vives, 20",
+    "cp": "08490",
+    "tel": "937650875"
+   },
+   {
+    "n": "Farmàcia Pere Vendrell Matute",
+    "t": "Farmàcia",
+    "a": "Cami Ral, 84 BIS",
+    "cp": "08490",
+    "tel": "937640655"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Tordera",
+    "a": "Carrer del Doctor Carreras, 29",
+    "tel": "937642790"
+   }
+  ]
+ },
+ "cabrils": {
+  "abs": "Vilassar de Dalt",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Carles De Mena Obiols",
+    "t": "Farmàcia",
+    "a": "Carrer Emilia Carles, 3",
+    "cp": "08348",
+    "tel": "937509377"
+   },
+   {
+    "n": "Farmàcia Maria Engracia Soldevila Selvas",
+    "t": "Farmàcia",
+    "a": "Avinguda Santa Elena, 32-34",
+    "cp": "08348",
+    "tel": "937530053"
+   }
+  ],
+  "cap": []
+ },
+ "santa-susanna": {
+  "abs": "Pineda de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Anna Genova Rojo",
+    "t": "Farmàcia",
+    "a": "Avinguda Del Mar, S/N",
+    "cp": "08398",
+    "tel": "937634093"
+   },
+   {
+    "n": "Farmaciola Nucli Antic De Santa Susanna",
+    "t": "Farmaciola",
+    "a": "Carrer Jaume i, 14",
+    "cp": "08398",
+    "tel": "937679101"
+   }
+  ],
+  "cap": []
+ },
+ "mataro": {
+  "abs": null,
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Marta Martínez Ortega",
+    "t": "Farmàcia",
+    "a": "Avinguda Gatassa, 71",
+    "cp": "08303",
+    "tel": "937984955"
+   },
+   {
+    "n": "Farmàcia Maria Luz Cos Alfonso",
+    "t": "Farmàcia",
+    "a": "Avinguda America, 33",
+    "cp": "08304",
+    "tel": "937903104"
+   },
+   {
+    "n": "Farmàcia Rosa M De La Peña Villalain",
+    "t": "Farmàcia",
+    "a": "Carrer Rambla, 16",
+    "cp": "08302",
+    "tel": "937902024"
+   },
+   {
+    "n": "Farmàcia Fidencia Gamisans Linares",
+    "t": "Farmàcia",
+    "a": "Ronda Alfons x el Savi, 81",
+    "cp": "08304",
+    "tel": "933394355"
+   },
+   {
+    "n": "Farmàcia M.Rosa Ruiz-Carrillo Fite",
+    "t": "Farmàcia",
+    "a": "Ronda Roca Blanca, 1",
+    "cp": "08303",
+    "tel": "937985969"
+   },
+   {
+    "n": "Farmàcia Pol Farre Altarriba",
+    "t": "Farmàcia",
+    "a": "Carrer D'esteve Albert, 43",
+    "cp": "08304",
+    "tel": "936386562"
+   },
+   {
+    "n": "Farmàcia Ramon Spa Carvajal",
+    "t": "Farmàcia",
+    "a": "Plaça Santa Maria, 3",
+    "cp": "08301",
+    "tel": "937901043"
+   },
+   {
+    "n": "Farmàcia Adolf Ruiz Carrillo Fite",
+    "t": "Farmàcia",
+    "a": "Carrer Francisco Herrera, 21",
+    "cp": "08301",
+    "tel": "937901517"
+   },
+   {
+    "n": "Farmàcia Aina Picornell Sabaté",
+    "t": "Farmàcia",
+    "a": "Avinguda Jaume Recoder, 62-64",
+    "cp": "08301",
+    "tel": "938072216"
+   },
+   {
+    "n": "Farmàcia Enrique Viayna Figuerola",
+    "t": "Farmàcia",
+    "a": "Ronda Frederic Mistral, 26-28",
+    "cp": "08304",
+    "tel": "937998048"
+   },
+   {
+    "n": "Farmàcia Silvia Vidal Fernandez",
+    "t": "Farmàcia",
+    "a": "Carrer Isern, 1",
+    "cp": "08302",
+    "tel": "937987004"
+   },
+   {
+    "n": "Farmàcia Maria Concepcion Yañez Del Rio",
+    "t": "Farmàcia",
+    "a": "Cami Ral, 113",
+    "cp": "08301",
+    "tel": "937904369"
+   },
+   {
+    "n": "Farmàcia Elisa Barreda Pallares",
+    "t": "Farmàcia",
+    "a": "Carrer Alemanya, 6",
+    "cp": "08303",
+    "tel": "937573421"
+   },
+   {
+    "n": "Farmàcia Carmen Subirana Corona",
+    "t": "Farmàcia",
+    "a": "Passeig Ramon Berenguer Iii, 75",
+    "cp": "08304",
+    "tel": "937579093"
+   },
+   {
+    "n": "Farmàcia M. Pilar Roca Albero",
+    "t": "Farmàcia",
+    "a": "Carrer Nou, 1-3",
+    "cp": "08301",
+    "tel": "937901957"
+   },
+   {
+    "n": "Farmàcia Jordi Corona Colldeforn",
+    "t": "Farmàcia",
+    "a": "Ronda O'donnell, 9-13",
+    "cp": "08303",
+    "tel": "937579293"
+   },
+   {
+    "n": "Farmàcia Anabel Garcia Salmeron",
+    "t": "Farmàcia",
+    "a": "Ronda O'donell, 102",
+    "cp": "08302",
+    "tel": "937980343"
+   },
+   {
+    "n": "Farmàcia Inmaculada Xiqués Romero",
+    "t": "Farmàcia",
+    "a": "Via Europa, 92",
+    "cp": "08304",
+    "tel": "937995540"
+   },
+   {
+    "n": "Farmàcia Maria Clavel Subirana",
+    "t": "Farmàcia",
+    "a": "Carrer Rossello, 43-45",
+    "cp": "08303",
+    "tel": ""
+   },
+   {
+    "n": "Farmàcia Laura López Cano",
+    "t": "Farmàcia",
+    "a": "Carrer Estrasburg (cc Mataró Parc), 5",
+    "cp": "08304",
+    "tel": "937414406"
+   },
+   {
+    "n": "Farmàcia Marta Balagué Angarón",
+    "t": "Farmàcia",
+    "a": "Carrer Juan Sebastian Elcano, 2-4",
+    "cp": "08302",
+    "tel": "937579025"
+   },
+   {
+    "n": "Farmàcia Monica Masjuan Gusi i Merce Masjuan Riera",
+    "t": "Farmàcia",
+    "a": "Ronda Doctor Ferran, 28",
+    "cp": "08304",
+    "tel": "937986915"
+   },
+   {
+    "n": "Farmàcia Montserrat Corona Colldeforn",
+    "t": "Farmàcia",
+    "a": "Ronda President Macia, 1-3",
+    "cp": "08302",
+    "tel": "937411666"
+   },
+   {
+    "n": "Farmàcia Didac Guàrdia Pascual",
+    "t": "Farmàcia",
+    "a": "Ronda President Tarradellas, 34",
+    "cp": "08303",
+    "tel": "935361662"
+   },
+   {
+    "n": "Farmàcia Noemí Nogueras Escorsa",
+    "t": "Farmàcia",
+    "a": "Carrer Almeria, 77",
+    "cp": "08304",
+    "tel": "937985008"
+   },
+   {
+    "n": "Farmàcia M. Angels Via Sosa",
+    "t": "Farmàcia",
+    "a": "Carretera de Mata, 43",
+    "cp": "08304",
+    "tel": "937901828"
+   },
+   {
+    "n": "Farmàcia Judith Mancho Ferreras",
+    "t": "Farmàcia",
+    "a": "Carrer Barcelona, 34",
+    "cp": "08301",
+    "tel": "937901058"
+   },
+   {
+    "n": "Farmàcia Francesc Spa Peradejordi",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Valenti, 43",
+    "cp": "08302",
+    "tel": "937416262"
+   },
+   {
+    "n": "Farmàcia Helena Bertran Barbera",
+    "t": "Farmàcia",
+    "a": "Carrer Gatassa, 10",
+    "cp": "08303",
+    "tel": "937982915"
+   },
+   {
+    "n": "Farmàcia Husni I. Yazbeck Diab",
+    "t": "Farmàcia",
+    "a": "Ronda Roca Blanca, 65-67",
+    "cp": "08303",
+    "tel": "936767683"
+   },
+   {
+    "n": "Farmàcia Melvin Manuel Morales Aguilera",
+    "t": "Farmàcia",
+    "a": "Ronda Alfons x el Savi, 143",
+    "cp": "08304",
+    "tel": "937905418"
+   },
+   {
+    "n": "Farmàcia A.L. Vilardell Garriga",
+    "t": "Farmàcia",
+    "a": "Avinguda Puig i Cadafalch, 256",
+    "cp": "08303",
+    "tel": "937982550"
+   },
+   {
+    "n": "Farmàcia Antonio Parés Martínez",
+    "t": "Farmàcia",
+    "a": "Carrer Blai Parera, 35",
+    "cp": "08304",
+    "tel": "937961721"
+   },
+   {
+    "n": "Farmàcia Mónica Ponce López",
+    "t": "Farmàcia",
+    "a": "Carrer Irlanda, 37",
+    "cp": "08303",
+    "tel": "937984947"
+   },
+   {
+    "n": "Farmàcia Raquel German Castillo",
+    "t": "Farmàcia",
+    "a": "Carrer Creu Roja, 3",
+    "cp": "08304",
+    "tel": "937989646"
+   },
+   {
+    "n": "Farmàcia Montserrat Montaner Picart",
+    "t": "Farmàcia",
+    "a": "Carrer la Riera, 57",
+    "cp": "08302",
+    "tel": "937901030"
+   },
+   {
+    "n": "Farmàcia Juliana Plana Borras",
+    "t": "Farmàcia",
+    "a": "Plaça Cuba, 4",
+    "cp": "08302",
+    "tel": "937985550"
+   },
+   {
+    "n": "Farmàcia Enric Coll Fabres",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Josep, 30",
+    "cp": "08302",
+    "tel": "937904340"
+   },
+   {
+    "n": "Farmàcia Mónica Centeno Ortega",
+    "t": "Farmàcia",
+    "a": "Ronda Alfons x el Savi, 18",
+    "cp": "08304",
+    "tel": "937961491"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Ronda Prim",
+    "a": "Ronda General Prim, 35",
+    "tel": "937415044"
+   },
+   {
+    "n": "CAP Centre",
+    "a": "Camí Ral, 208",
+    "tel": "937555190"
+   },
+   {
+    "n": "CAP Cirera Molins",
+    "a": "Ronda Frederic Mistral, 4",
+    "tel": "937575554"
+   },
+   {
+    "n": "CAP Rocafonda - Palau",
+    "a": "Ronda Rafael Estrany, 24",
+    "tel": "937556207"
+   },
+   {
+    "n": "CAP La Llàntia",
+    "a": "Carrer Mare de Déu de Guadalupe, 2",
+    "tel": "937416969"
+   }
+  ]
+ },
+ "el-masnou": {
+  "abs": "El Masnou - Alella",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Mariona Viayna Aymar",
+    "t": "Farmàcia",
+    "a": "Plaça Ramon i Cajal, 7",
+    "cp": "08320",
+    "tel": "936058638"
+   },
+   {
+    "n": "Farmàcia Emili Riera Serrat",
+    "t": "Farmàcia",
+    "a": "Carrer Josep Llimona, 22",
+    "cp": "08320",
+    "tel": "935550855"
+   },
+   {
+    "n": "Farmàcia Anna Sala De La Concepción",
+    "t": "Farmàcia",
+    "a": "Plaça Nova de Les Dones Del Tèxtil, 6",
+    "cp": "08320",
+    "tel": "937159641"
+   },
+   {
+    "n": "Farmàcia Cristina Viayna Cardona",
+    "t": "Farmàcia",
+    "a": "Avinguda President John f Kennedy, 5",
+    "cp": "08320",
+    "tel": "935553308"
+   },
+   {
+    "n": "Farmàcia M. Josep Cardona Trullas",
+    "t": "Farmàcia",
+    "a": "Passeig Prat de la Riba, 23",
+    "cp": "08320",
+    "tel": "935550403"
+   },
+   {
+    "n": "Farmàcia Georgina Pujol-Busquets Guillen i Mª Rosa Dominguez Jimenez",
+    "t": "Farmàcia",
+    "a": "Carrer Enamorats, 2",
+    "cp": "08320",
+    "tel": "935409852"
+   },
+   {
+    "n": "Farmàcia Núria Bosch Garcia",
+    "t": "Farmàcia",
+    "a": "Carrer Navarra, 68",
+    "cp": "08320",
+    "tel": "935551979"
+   },
+   {
+    "n": "Farmàcia Anna Aymar Terricabras i Isabel Viayna Aymar",
+    "t": "Farmàcia",
+    "a": "Carrer D'almeria, 14",
+    "cp": "08320",
+    "tel": "935550381"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP El Masnou",
+    "a": "Carrer Sant Miquel, 125",
+    "tel": "935557411"
+   },
+   {
+    "n": "CAP Ocata",
+    "a": "Carrer Torrent de Can Gaio, 17",
+    "tel": "935407890"
+   }
+  ]
+ },
+ "tiana": {
+  "abs": "Montgat",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia M. Pilar De Maqua Escandon",
+    "t": "Farmàcia",
+    "a": "Carrer Lola Anglada, 38",
+    "cp": "08391",
+    "tel": "933952706"
+   },
+   {
+    "n": "Farmàcia Lourdes Costa Mena",
+    "t": "Farmàcia",
+    "a": "Passeig de la Vilesa, 8",
+    "cp": "08391",
+    "tel": "934655302"
+   },
+   {
+    "n": "Farmàcia Berta Arroyo Samsó",
+    "t": "Farmàcia",
+    "a": "Carrer Escalfapé, 1 bis",
+    "cp": "08391",
+    "tel": "932321538"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local de Tiana",
+    "a": "Carrer Franci, 7",
+    "tel": "934603900"
+   }
+  ]
+ },
+ "vilassar-de-dalt": {
+  "abs": "Vilassar de Dalt",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Benjamin Sanchez Soler",
+    "t": "Farmàcia",
+    "a": "Avinguda Santa Maria, 2",
+    "cp": "08339",
+    "tel": "937530801"
+   },
+   {
+    "n": "Farmàcia Miriam Martin Pallarés",
+    "t": "Farmàcia",
+    "a": "Carrer Mestra Viladrosa, 14",
+    "cp": "08339",
+    "tel": "937530803"
+   },
+   {
+    "n": "Farmàcia Lluís Bonamusa Oliva",
+    "t": "Farmàcia",
+    "a": "Carrer Murillo, 8",
+    "cp": "08339",
+    "tel": "930382028"
+   },
+   {
+    "n": "Farmàcia Maria Dolors Palacios Palomino",
+    "t": "Farmàcia",
+    "a": "Carrer Mestre Salamero, 3",
+    "cp": "08339",
+    "tel": "93750873"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Vilassar de Dalt",
+    "a": "Plaça de la República, 8",
+    "tel": "937508864"
+   }
+  ]
+ },
+ "orrius": {
+  "abs": "Argentona",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Cristina Ecija Cuberta",
+    "t": "Farmàcia",
+    "a": "Carretera de la Roca, 2",
+    "cp": "08317",
+    "tel": "937560601"
+   }
+  ],
+  "cap": []
+ },
+ "sant-iscle-de-vallalta": {
+  "abs": "Canet de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Carmen Garcia Juncà",
+    "t": "Farmàcia",
+    "a": "Carrer Vint-i-cinc de Juny, S/N",
+    "cp": "08359",
+    "tel": "937938151"
+   }
+  ],
+  "cap": []
+ },
+ "alella": {
+  "abs": "El Masnou - Alella",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Carlota Bernal Piñol",
+    "t": "Farmàcia",
+    "a": "Carretera Masnou a Granollers, 30",
+    "cp": "08328",
+    "tel": "935400383"
+   },
+   {
+    "n": "Farmàcia Ma.Roser Gomez Torrents",
+    "t": "Farmàcia",
+    "a": "Rambla Angel Guimera, 54",
+    "cp": "08328",
+    "tel": "935551608"
+   },
+   {
+    "n": "Farmàcia Josep Ma. Martinez Sole",
+    "t": "Farmàcia",
+    "a": "Carrer Farigola, 12",
+    "cp": "08328",
+    "tel": "935402342"
+   }
+  ],
+  "cap": []
+ },
+ "vilassar-de-mar": {
+  "abs": "Vilassar de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Esther Puche Jove",
+    "t": "Farmàcia",
+    "a": "Plaça Picasso (pl. Del Mercat), 11",
+    "cp": "08340",
+    "tel": "937591585"
+   },
+   {
+    "n": "Farmàcia Joan Altirriba Pertegaz",
+    "t": "Farmàcia",
+    "a": "Carrer Santa Maria, 93",
+    "cp": "08340",
+    "tel": "937595958"
+   },
+   {
+    "n": "Farmàcia D Jover- Santiña i P Jover-Santiña",
+    "t": "Farmàcia",
+    "a": "Carrer Montserrat, 1",
+    "cp": "08340",
+    "tel": "937590939"
+   },
+   {
+    "n": "Farmàcia Marta Mollfulleda San Julian",
+    "t": "Farmàcia",
+    "a": "Carrer Manel Roca, 96",
+    "cp": "08340",
+    "tel": "937502065"
+   },
+   {
+    "n": "Farmàcia Montserrat Mirats Marsiñach",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Jaume, 27",
+    "cp": "08340",
+    "tel": ""
+   },
+   {
+    "n": "Farmàcia Angela Maria Azkoitia Latorre",
+    "t": "Farmàcia",
+    "a": "Ronda Vilassar, 2",
+    "cp": "08340",
+    "tel": "937500569"
+   },
+   {
+    "n": "Farmàcia Roca Mir i Crespo Roca",
+    "t": "Farmàcia",
+    "a": "Avinguda Montevideo, 154-156",
+    "cp": "08340",
+    "tel": "937593993"
+   },
+   {
+    "n": "Farmàcia Joan Altirriba Gutierrez",
+    "t": "Farmàcia",
+    "a": "Avinguda Arquitecte Eduard Ferres, 136-138",
+    "cp": "08340",
+    "tel": "937506953"
+   },
+   {
+    "n": "Farmàcia Jordi Casasús Duran",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Josep, 85",
+    "cp": "08340",
+    "tel": "937590941"
+   }
+  ],
+  "cap": []
+ },
+ "montgat": {
+  "abs": "Montgat",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Marta Espinas Janer",
+    "t": "Farmàcia",
+    "a": "Cami Ral, 5",
+    "cp": "08390",
+    "tel": "933895249"
+   },
+   {
+    "n": "Farmàcia Pere Brufau Tudela",
+    "t": "Farmàcia",
+    "a": "Cami Vell de Tiana, 56",
+    "cp": "08390",
+    "tel": "934690886"
+   },
+   {
+    "n": "Farmàcia Sandra Pasarisa Dobon",
+    "t": "Farmàcia",
+    "a": "Plaça de la Mare, S/N",
+    "cp": "08390",
+    "tel": "932546740"
+   },
+   {
+    "n": "Farmàcia Maria Eugenia Medrano Touris",
+    "t": "Farmàcia",
+    "a": "Rambla Del Turo, 10",
+    "cp": "08390",
+    "tel": "933890045"
+   },
+   {
+    "n": "Farmàcia Manuel Cirici Gasch",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Jordi, 10",
+    "cp": "08390",
+    "tel": "934691187"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Montgat - Dr. Jardí",
+    "a": "Carrer Sant Antoni Maria Claret, s/n",
+    "tel": "934694930"
+   }
+  ]
+ },
+ "malgrat-de-mar": {
+  "abs": "Malgrat de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Sandra Muñoz Garcia",
+    "t": "Farmàcia",
+    "a": "Carrer Escoles, 31-33",
+    "cp": "08380",
+    "tel": "937612531"
+   },
+   {
+    "n": "Farmàcia Marina Flequé Bernadó",
+    "t": "Farmàcia",
+    "a": "Passatge Maria Aurelia Capmany, 1-3",
+    "cp": "08380",
+    "tel": "937613193"
+   },
+   {
+    "n": "Farmàcia S Viladevall Masens i N Viladevall Garriga",
+    "t": "Farmàcia",
+    "a": "Carrer Carme, 28",
+    "cp": "08380",
+    "tel": "937610146"
+   },
+   {
+    "n": "Farmàcia Pere Buñol Tordera",
+    "t": "Farmàcia",
+    "a": "Carrer Mar, 80",
+    "cp": "08380",
+    "tel": "937654021"
+   },
+   {
+    "n": "Farmàcia Oscar Llanso Sanchez",
+    "t": "Farmàcia",
+    "a": "Carrer Ponent, 8",
+    "cp": "08380",
+    "tel": "937611904"
+   },
+   {
+    "n": "Farmàcia Carlos Von Carstenn-Lichterfelde Menendez",
+    "t": "Farmàcia",
+    "a": "Avinguda Bon Pastor, 34",
+    "cp": "08380",
+    "tel": "937612823"
+   },
+   {
+    "n": "Farmàcia Enric Torruella Casellas",
+    "t": "Farmàcia",
+    "a": "Carrer Girona, 32",
+    "cp": "08380",
+    "tel": "937610987"
+   },
+   {
+    "n": "Farmàcia Yanira Diaz Torres",
+    "t": "Farmàcia",
+    "a": "Avinguda Tarragona, 31",
+    "cp": "08380",
+    "tel": "937611049"
+   },
+   {
+    "n": "Farmàcia M Victoria Arniges Gomez",
+    "t": "Farmàcia",
+    "a": "Avinguda Mediterrania, 3",
+    "cp": "08380",
+    "tel": "937654479"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Dr. Josep Torné",
+    "a": "Avinguda de la Costa Brava, s/n",
+    "tel": "937619500"
+   }
+  ]
+ },
+ "arenys-de-mar": {
+  "abs": "Arenys de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Maria Teresa Torrent Trabal",
+    "t": "Farmàcia",
+    "a": "Riera Pare Fita, 28",
+    "cp": "08350",
+    "tel": "937925877"
+   },
+   {
+    "n": "Farmàcia Eva Roca Solà",
+    "t": "Farmàcia",
+    "a": "Carrer D'avall, 18",
+    "cp": "08350",
+    "tel": "937921471"
+   },
+   {
+    "n": "Farmàcia Dolça Rigola Garrofe",
+    "t": "Farmàcia",
+    "a": "Plaça Esglesia, 3",
+    "cp": "08350",
+    "tel": "937920237"
+   },
+   {
+    "n": "Farmàcia Maria Abril Garcia",
+    "t": "Farmàcia",
+    "a": "Riera Bisbe Pol, 72",
+    "cp": "08350",
+    "tel": "937923301"
+   },
+   {
+    "n": "Farmàcia Javier Pavía Pardo",
+    "t": "Farmàcia",
+    "a": "Riera Pare Fita, 75",
+    "cp": "08350",
+    "tel": "937921446"
+   },
+   {
+    "n": "Farmàcia Immaculada Busquets Albert",
+    "t": "Farmàcia",
+    "a": "Avinguda Pau Costa, 39",
+    "cp": "08350",
+    "tel": "938536191"
+   },
+   {
+    "n": "Farmàcia Marta Ballester Diez",
+    "t": "Farmàcia",
+    "a": "Carrer Riera Pare Fita, 109",
+    "cp": "08350",
+    "tel": "937924055"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Arenys de Mar",
+    "a": "Avinguda d'Auterive, s/n",
+    "tel": "937958074"
+   }
+  ]
+ },
+ "cabrera-de-mar": {
+  "abs": "Vilassar de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Magdalena Arribas Nicolau",
+    "t": "Farmàcia",
+    "a": "Carrer Pla Del Moli, 20",
+    "cp": "08349",
+    "tel": "937500105"
+   },
+   {
+    "n": "Farmàcia Pilar Cortada Manchado",
+    "t": "Farmàcia",
+    "a": "Cami Del Mig, 114",
+    "cp": "08349",
+    "tel": "937377061"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Nucli Urbà",
+    "a": "Plaça Can Pau Ferrer, 1",
+    "tel": "937540442"
+   }
+  ]
+ },
+ "palafolls": {
+  "abs": "Malgrat de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmaciola Palafolls",
+    "t": "Farmaciola",
+    "a": "Carrer Sant Josep, 20",
+    "cp": "08389",
+    "tel": "937657719"
+   },
+   {
+    "n": "Farmàcia Maria Dolores Polo Trasancos",
+    "t": "Farmàcia",
+    "a": "Carrer Ovidi Montllor, 3",
+    "cp": "08389",
+    "tel": "937666383"
+   },
+   {
+    "n": "Farmàcia Aleix Freixa Ferrer",
+    "t": "Farmàcia",
+    "a": "Carrer Major, 13",
+    "cp": "08389",
+    "tel": "937620179"
+   },
+   {
+    "n": "Farmàcia Celia Gomez De La Peña",
+    "t": "Farmàcia",
+    "a": "Carrer Can Crosas, 26",
+    "cp": "08389",
+    "tel": "938589120"
+   },
+   {
+    "n": "Farmàcia Maria Solé Rota",
+    "t": "Farmàcia",
+    "a": "Avinguda Pau Casals, 13",
+    "cp": "08389",
+    "tel": "937620979"
+   }
+  ],
+  "cap": []
+ },
+ "dosrius": {
+  "abs": "Argentona",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmaciola Canyamars",
+    "t": "Farmaciola",
+    "a": "Carrer Major, 24",
+    "cp": "08319",
+    "tel": "937955118"
+   },
+   {
+    "n": "Farmàcia Marina Martinez Benito",
+    "t": "Farmàcia",
+    "a": "Carrer Pau Casals, 3",
+    "cp": "08319",
+    "tel": "937918221"
+   },
+   {
+    "n": "Farmàcia Héctor Luis De Almenara De La Peña",
+    "t": "Farmàcia",
+    "a": "Carrer Mossen Jacint Verdaguer, 24",
+    "cp": "08319",
+    "tel": "937919507"
+   },
+   {
+    "n": "Farmaciola Can Massuet El Far",
+    "t": "Farmaciola",
+    "a": "Avinguda Del Far, 10",
+    "cp": "08319",
+    "tel": "937916210"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Canyamars",
+    "a": "Carrer Major, 7, Canyamars",
+    "tel": "937955224"
+   }
+  ]
+ },
+ "canet-de-mar": {
+  "abs": "Canet de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Elisabeth Viejo Grau",
+    "t": "Farmàcia",
+    "a": "Ronda Doctor Angles, 66",
+    "cp": "08360",
+    "tel": "937942116"
+   },
+   {
+    "n": "Farmàcia Maria Olivas Domènech",
+    "t": "Farmàcia",
+    "a": "Plaça Busquets, 5",
+    "cp": "08360",
+    "tel": "938082080"
+   },
+   {
+    "n": "Farmàcia Hernan Fajardo Frediani",
+    "t": "Farmàcia",
+    "a": "Avinguda Maresme, 12",
+    "cp": "08360",
+    "tel": "937954777"
+   },
+   {
+    "n": "Farmàcia Emilio Martinez Alvarez",
+    "t": "Farmàcia",
+    "a": "Carrer Clausell, 7",
+    "cp": "08360",
+    "tel": "937940045"
+   },
+   {
+    "n": "Farmàcia Rosa Llistar Llambi",
+    "t": "Farmàcia",
+    "a": "Riera Gavarra, 61-63",
+    "cp": "08360",
+    "tel": "937954293"
+   },
+   {
+    "n": "Farmàcia Maria Salvat Jaumà",
+    "t": "Farmàcia",
+    "a": "Carrer Vall, 6",
+    "cp": "08360",
+    "tel": "937956345"
+   },
+   {
+    "n": "Farmàcia Jordi Gutiérrez Bofarull",
+    "t": "Farmàcia",
+    "a": "Riera Buscarons, 55",
+    "cp": "08360",
+    "tel": "937940547"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Canet de Mar",
+    "a": "Plaça de la Universitat, 1",
+    "tel": "937956676"
+   }
+  ]
+ },
+ "caldes-d-estrac": {
+  "abs": "Sant Andreu de Llavaneres",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Eva Ruiz Torrado",
+    "t": "Farmàcia",
+    "a": "Carrer la Riera, 20",
+    "cp": "08393",
+    "tel": "937910421"
+   }
+  ],
+  "cap": []
+ },
+ "teia": {
+  "abs": "Ocata - Teià",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Cristina Muñoz Jiménez",
+    "t": "Farmàcia",
+    "a": "Passeig de la Riera, 130",
+    "cp": "08329",
+    "tel": "935553518"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Teià",
+    "a": "Plaça Catalunya, 3",
+    "tel": "935407977"
+   }
+  ]
+ },
+ "pineda-de-mar": {
+  "abs": "Pineda de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Ana Torrent-Ferrer Calbetó",
+    "t": "Farmàcia",
+    "a": "Carrer Dr. Josep Maria Bartomeu, 2",
+    "cp": "08397",
+    "tel": "937622538"
+   },
+   {
+    "n": "Farmàcia Pere Francitorra Ferrer",
+    "t": "Farmàcia",
+    "a": "Avinguda Mare de Deu de Montserrat, 61",
+    "cp": "08397",
+    "tel": "937624655"
+   },
+   {
+    "n": "Farmàcia Elisabeth Reyes Rodriguez",
+    "t": "Farmàcia",
+    "a": "Carrer Tribala, 89B",
+    "cp": "08397",
+    "tel": "930245457"
+   },
+   {
+    "n": "Farmàcia Cesáreo Areales Badia",
+    "t": "Farmàcia",
+    "a": "Carrer Barcelona, 26",
+    "cp": "08397",
+    "tel": "937629329"
+   },
+   {
+    "n": "Farmàcia Patricia Morales Pinto",
+    "t": "Farmàcia",
+    "a": "Avinguda Del Mediterrani, 95",
+    "cp": "08397",
+    "tel": "937692777"
+   },
+   {
+    "n": "Farmàcia Francesca Costa Perich",
+    "t": "Farmàcia",
+    "a": "Carrer Del Mar, 14-A",
+    "cp": "08397",
+    "tel": "937623187"
+   },
+   {
+    "n": "Farmàcia Águeda Areales Badía",
+    "t": "Farmàcia",
+    "a": "Carrer Santiago Rusiñol, 93",
+    "cp": "08397",
+    "tel": "937626979"
+   },
+   {
+    "n": "Farmàcia Jaume Pombo Costa",
+    "t": "Farmàcia",
+    "a": "Carrer Santiago Rossinyol, 58",
+    "cp": "08397",
+    "tel": "937626905"
+   },
+   {
+    "n": "Farmàcia Joaquim Mir Soler",
+    "t": "Farmàcia",
+    "a": "Avinguda Hispanitat, 27",
+    "cp": "08397",
+    "tel": "937691894"
+   },
+   {
+    "n": "Farmàcia Sara Jordan Collet",
+    "t": "Farmàcia",
+    "a": "Carrer la Noguera, 1",
+    "cp": "08397",
+    "tel": "937672205"
+   },
+   {
+    "n": "Farmàcia Ignasi Vivas Ballabriga",
+    "t": "Farmàcia",
+    "a": "Carrer Doctor Josep ma Bertomeu, 41",
+    "cp": "08397",
+    "tel": "937623897"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Pepita Bonet Salvadó",
+    "a": "Carrer Tribala, 11-13",
+    "tel": "937671647"
+   },
+   {
+    "n": "Consultori Local de Poblenou",
+    "a": "Carrer de l'Empordà, 3",
+    "tel": "937663032"
+   }
+  ]
+ },
+ "premia-de-dalt": {
+  "abs": "Premià de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Meritxell Galceran Garcia",
+    "t": "Farmàcia",
+    "a": "Carretera D'enllaç, 46, LC 2",
+    "cp": "08338",
+    "tel": "937513290"
+   },
+   {
+    "n": "Farmàcia Fermin Rodriguez Fatou",
+    "t": "Farmàcia",
+    "a": "Avinguda Tarragona, 10 BIS",
+    "cp": "08338",
+    "tel": "937510119"
+   },
+   {
+    "n": "Farmàcia Lorena Lourdes Gil Manich",
+    "t": "Farmàcia",
+    "a": "Carrer Cami Del Mig, 59",
+    "cp": "08338",
+    "tel": "613074732"
+   }
+  ],
+  "cap": []
+ },
+ "argentona": {
+  "abs": "Argentona",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Ignacio O'Callaghan Duch",
+    "t": "Farmàcia",
+    "a": "Carretera de Vilassar, 12",
+    "cp": "08310",
+    "tel": "937561685"
+   },
+   {
+    "n": "Farmàcia Carla Jordan Collet",
+    "t": "Farmàcia",
+    "a": "Passatge de Les Escoles, 4",
+    "cp": "08310",
+    "tel": "623982674"
+   },
+   {
+    "n": "Farmàcia M Nuria Guillen Vidal",
+    "t": "Farmàcia",
+    "a": "Carrer Gran, 22",
+    "cp": "08310",
+    "tel": "937971262"
+   },
+   {
+    "n": "Farmàcia Anna Cortada Sindreu",
+    "t": "Farmàcia",
+    "a": "Carrer Barcelona, 26",
+    "cp": "08310",
+    "tel": "937971400"
+   },
+   {
+    "n": "Farmàcia Airy Sindreu Torrent",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Miquel, 7",
+    "cp": "08310",
+    "tel": "937570501"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Argentona",
+    "a": "Carrer Joan Fuster i Ortells, 1",
+    "tel": "937561092"
+   },
+   {
+    "n": "Consultori Sant Miquel del Cros",
+    "a": "Avinguda del Mediterrani, 29",
+    "tel": "937574990"
+   }
+  ]
+ },
+ "premia-de-mar": {
+  "abs": "Premià de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Lara González Martínez",
+    "t": "Farmàcia",
+    "a": "Carrer Rafael de Casanova, 4",
+    "cp": "08330",
+    "tel": "932726565"
+   },
+   {
+    "n": "Farmàcia Adrià Alins López",
+    "t": "Farmàcia",
+    "a": "Gran Via Lluis Companys, 136",
+    "cp": "08330",
+    "tel": "937515800"
+   },
+   {
+    "n": "Farmàcia Claudia Fontrodona Duran",
+    "t": "Farmàcia",
+    "a": "Carrer Gibraltar ( Accés Riera de Premia, 16), 2-4",
+    "cp": "08330",
+    "tel": "935310842"
+   },
+   {
+    "n": "Farmàcia Juan Rodriguez Braun",
+    "t": "Farmàcia",
+    "a": "Carrer Mallorca, 18",
+    "cp": "08330",
+    "tel": "937511874"
+   },
+   {
+    "n": "Farmàcia Helena Pumarola Peraire",
+    "t": "Farmàcia",
+    "a": "Carrer Joan Prim, 84",
+    "cp": "08330",
+    "tel": "938548200"
+   },
+   {
+    "n": "Farmàcia Luis Rosselló Rodón",
+    "t": "Farmàcia",
+    "a": "Carrer Romà Piera i Arcal, 1",
+    "cp": "08330",
+    "tel": ""
+   },
+   {
+    "n": "Farmàcia Lina María Moragues García",
+    "t": "Farmàcia",
+    "a": "Gran Via Lluis Companys, 62",
+    "cp": "08330",
+    "tel": "937525400"
+   },
+   {
+    "n": "Farmàcia Gloria Barniol Comellas",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Antoni, 4",
+    "cp": "08330",
+    "tel": "937510444"
+   },
+   {
+    "n": "Farmàcia Maria Gol Viayna",
+    "t": "Farmàcia",
+    "a": "Gran Via Lluis Companys, 195-A",
+    "cp": "08330",
+    "tel": "937515898"
+   },
+   {
+    "n": "Farmàcia Montserrat Umbert Costa",
+    "t": "Farmàcia",
+    "a": "Carrer de la Plaça, 94",
+    "cp": "08330",
+    "tel": "937515194"
+   },
+   {
+    "n": "Farmàcia Alicia Buenache Blanco i Laura Diaz Buenache",
+    "t": "Farmàcia",
+    "a": "Carrer Gran Via de Lluis Companys, 241",
+    "cp": "08330",
+    "tel": "937520488"
+   },
+   {
+    "n": "Farmàcia Martí Eduard Genís Vilaplana",
+    "t": "Farmàcia",
+    "a": "Carrer Enric Granados, 99",
+    "cp": "08330",
+    "tel": "935956980"
+   }
+  ],
+  "cap": []
+ },
+ "sant-cebria-de-vallalta": {
+  "abs": "Canet de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Merce Torrent Colomer",
+    "t": "Farmàcia",
+    "a": "Carrer Esplanada, 2",
+    "cp": "08396",
+    "tel": "937630075"
+   }
+  ],
+  "cap": []
+ },
+ "arenys-de-munt": {
+  "abs": "Arenys de Mar",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Yolanda Sánchez Boix Estrella",
+    "t": "Farmàcia",
+    "a": "Rambla Riera i Penya, 37",
+    "cp": "08358",
+    "tel": "932325796"
+   },
+   {
+    "n": "Farmàcia Rosario Pizarro Miaja",
+    "t": "Farmàcia",
+    "a": "Carrer Can Sala de Baix, 22",
+    "cp": "08358",
+    "tel": ""
+   },
+   {
+    "n": "Farmàcia Mireia Mias Navarro",
+    "t": "Farmàcia",
+    "a": "Rambla Sant Marti, 48",
+    "cp": "08358",
+    "tel": "937938201"
+   },
+   {
+    "n": "Farmàcia Montserrat Perez Cardelus",
+    "t": "Farmàcia",
+    "a": "Rambla Francesc Macià, 84-86",
+    "cp": "08358",
+    "tel": "937950084"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Arenys de Munt",
+    "a": "Avinguda del Remei",
+    "tel": "937950241"
+   }
+  ]
+ },
+ "sant-vicenc-de-montalt": {
+  "abs": "Sant Andreu de Llavaneres",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia M. Carmen Aymà Solà",
+    "t": "Farmàcia",
+    "a": "Carrer de la Riera de Torrentbo, 1",
+    "cp": "08394",
+    "tel": "930377537"
+   },
+   {
+    "n": "Farmàcia Eva. Gil Tudela",
+    "t": "Farmàcia",
+    "a": "Carrer Ginesta, 61-63",
+    "cp": "08394",
+    "tel": "937915102"
+   },
+   {
+    "n": "Farmàcia Sara Planas Aymà",
+    "t": "Farmàcia",
+    "a": "Carrer Costa Brava, 88",
+    "cp": "08394",
+    "tel": "937913125"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Sant Vicenç de Montalt",
+    "a": "Avinguda Mare de Déu de Montserrat, 2",
+    "tel": "937911109"
+   },
+   {
+    "n": "Consultori Local Montaltparc",
+    "a": "Carrer del Mediterrani, 4",
+    "tel": "937912900"
+   }
+  ]
+ }
+}
