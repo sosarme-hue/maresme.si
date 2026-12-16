@@ -1,0 +1,78 @@
+{
+ "slug": "puigdalber",
+ "name": "Puigdàlber",
+ "agenda": "puigdalber",
+ "hero": "Puigdalber.jpg",
+ "intro": {
+  "es": "Uno de los municipios más pequeños de Cataluña: una plaza con iglesia, un puñado de calles y viñedos hasta donde alcanza la vista.",
+  "ca": "Un dels municipis més petits de Catalunya: una plaça amb església, un grapat de carrers i vinyes fins on arriba la vista.",
+  "en": "One of the smallest municipalities in Catalonia: a square with a church, a handful of streets and vineyards as far as the eye can see."
+ },
+ "hist": {
+  "es": "Puigdàlber ocupa un pequeño cerro en el centro del Alt Penedès, entre el Pla del Penedès y Vilafranca. Su término, de apenas medio kilómetro cuadrado, es uno de los más reducidos de Cataluña. El pueblo creció alrededor de su iglesia y de unas pocas masías dedicadas a la viña, y sigue rodeado de cepas y de bodegas familiares como las de la finca del Gorner, que se pueden visitar.",
+  "ca": "Puigdàlber ocupa un petit turó al centre de l’Alt Penedès, entre el Pla del Penedès i Vilafranca. El seu terme, de tot just mig quilòmetre quadrat, és un dels més petits de Catalunya. El poble va créixer al voltant de l’església i d’unes poques masies dedicades a la vinya, i continua envoltat de ceps i de cellers familiars com els de la finca del Gorner, que es poden visitar.",
+  "en": "Puigdàlber sits on a small hill in the centre of the Alt Penedès, between El Pla del Penedès and Vilafranca. At barely half a square kilometre, it is one of the smallest municipalities in Catalonia. The village grew around its church and a few wine farms, and it is still surrounded by vines and family wineries such as those on the Gorner estate, which welcome visitors."
+ },
+ "sights": [
+  {
+   "key": "vinyes",
+   "img": "Al fons el Pla del Penedès i Puigdàlber - P1150860.jpg",
+   "name": {
+    "es": "Viñedos",
+    "ca": "Vinyes",
+    "en": "Vineyards"
+   },
+   "d": {
+    "es": "Cepas en todas direcciones: el paisaje que rodea el pueblo.",
+    "ca": "Ceps en totes direccions: el paisatge que envolta el poble.",
+    "en": "Vines in every direction: the landscape around the village."
+   }
+  },
+  {
+   "key": "bellavista",
+   "img": "Bellavista (Puigdàlber) - P1150956.jpg",
+   "name": {
+    "es": "Bellavista",
+    "ca": "Bellavista",
+    "en": "Bellavista"
+   },
+   "d": {
+    "es": "Casas y masías blancas asomadas a los viñedos.",
+    "ca": "Cases i masies blanques abocades a les vinyes.",
+    "en": "White houses and farmhouses looking out over the vineyards."
+   }
+  },
+  {
+   "key": "poble",
+   "img": "Masia Montserrat (el Pla del Penedès) amb Puidgàlber al fons - P1150862.jpg",
+   "name": {
+    "es": "Vista del pueblo",
+    "ca": "Vista del poble",
+    "en": "View of the village"
+   },
+   "d": {
+    "es": "Puigdàlber sobre su cerro, visto entre las viñas del Pla.",
+    "ca": "Puigdàlber sobre el seu turó, vist entre les vinyes del Pla.",
+    "en": "Puigdàlber on its hill, seen through the vines of El Pla."
+   }
+  },
+  {
+   "key": "gorner",
+   "img": "Vinyes entre la Barberana i els Botins amb el Gorner al fons - P1090902.jpg",
+   "name": {
+    "es": "Finca del Gorner",
+    "ca": "Finca del Gorner",
+    "en": "Gorner estate"
+   },
+   "d": {
+    "es": "Viñas recién podadas camino de una de las bodegas del municipio.",
+    "ca": "Vinyes acabades d’esporgar camí d’un dels cellers del municipi.",
+    "en": "Freshly pruned vines on the way to one of the local wineries."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

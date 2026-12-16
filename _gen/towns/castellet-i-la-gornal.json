@@ -1,0 +1,50 @@
+{
+ "slug": "castellet-i-la-gornal",
+ "name": "Castellet i la Gornal",
+ "agenda": "castellet-i-la-gornal",
+ "hero": "Castellet - 52126390944.jpg",
+ "intro": {
+  "es": "Un castillo milenario asomado al pantano de Foix, un parque natural para caminar y pueblos pequeños entre viñas.",
+  "ca": "Un castell mil·lenari abocat al pantà de Foix, un parc natural per caminar i pobles petits entre vinyes.",
+  "en": "A thousand-year-old castle above the Foix reservoir, a nature park for walking and small villages among vines."
+ },
+ "hist": {
+  "es": "Castellet i la Gornal reúne varios núcleos, como La Gornal, Castellet, Clariana, Les Masuques o Sant Marçal, en el extremo sur del Alt Penedès, ya cerca del mar. Su símbolo es el castillo de Castellet, documentado en el siglo X sobre un risco junto al río Foix. En el siglo XX se construyó la presa que formó el pantano de Foix, y su entorno es hoy el Parc del Foix, un espacio natural con senderos entre pinares, el embalse y los restos de antiguos hornos de cal y cemento.",
+  "ca": "Castellet i la Gornal aplega diversos nuclis, com la Gornal, Castellet, Clariana, les Masuques o Sant Marçal, a l’extrem sud de l’Alt Penedès, ja a prop del mar. El seu símbol és el castell de Castellet, documentat al segle X sobre un cingle vora el riu Foix. Al segle XX s’hi va construir la presa que va formar el pantà de Foix, i el seu entorn és avui el Parc del Foix, un espai natural amb senders entre pinedes, l’embassament i les restes d’antics forns de calç i ciment.",
+  "en": "Castellet i la Gornal brings together several villages, such as La Gornal, Castellet, Clariana, Les Masuques and Sant Marçal, at the southern tip of the Alt Penedès, close to the sea. Its emblem is Castellet Castle, recorded in the 10th century on a crag above the river Foix. In the 20th century a dam created the Foix reservoir, and its surroundings are now the Parc del Foix, a nature area with paths through pine woods, the lake and the remains of old lime and cement kilns."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Castell de Castellet (Castellet i la Gornal) - 13.jpg",
+   "name": {
+    "es": "Castillo de Castellet",
+    "ca": "Castell de Castellet",
+    "en": "Castellet Castle"
+   },
+   "d": {
+    "es": "Fortaleza del siglo X sobre el río Foix, restaurada y con vistas al embalse.",
+    "ca": "Fortalesa del segle X sobre el riu Foix, restaurada i amb vistes a l’embassament.",
+    "en": "A 10th-century fortress above the river Foix, restored and overlooking the reservoir."
+   }
+  },
+  {
+   "key": "panta",
+   "img": "009 El pantà de Foix des de Castellet.jpg",
+   "name": {
+    "es": "Pantano de Foix",
+    "ca": "Pantà de Foix",
+    "en": "Foix reservoir"
+   },
+   "d": {
+    "es": "El embalse visto desde Castellet, entre pinares y riscos.",
+    "ca": "L’embassament vist des de Castellet, entre pinedes i cingles.",
+    "en": "The reservoir seen from Castellet, among pines and crags."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

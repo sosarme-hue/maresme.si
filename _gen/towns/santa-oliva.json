@@ -1,0 +1,36 @@
+{
+ "slug": "santa-oliva",
+ "name": "Santa Oliva",
+ "agenda": "santa-oliva",
+ "hero": "Molí Alt (Santa Oliva).jpg",
+ "intro": {
+  "es": "Un pueblo entre el Vendrell y el interior, con un antiguo molino, casas modernistas y torres entre campos.",
+  "ca": "Un poble entre el Vendrell i l’interior, amb un antic molí, cases modernistes i torres entre camps.",
+  "en": "A village between El Vendrell and the interior, with an old mill, Modernista houses and towers among fields."
+ },
+ "hist": {
+  "es": "Santa Oliva se encuentra muy cerca del Vendrell, en el camino hacia el interior del Baix Penedès. El pueblo creció alrededor de la iglesia de Santa Maria y conserva casas de principios del siglo XX, como la Casa Larrienaga, y torres rurales como la Torre d’en Serra. El Molí Alt recuerda los antiguos molinos que aprovechaban el agua de la zona. Hoy combina el núcleo tradicional con polígonos y urbanizaciones.",
+  "ca": "Santa Oliva és molt a prop del Vendrell, en el camí cap a l’interior del Baix Penedès. El poble va créixer al voltant de l’església de Santa Maria i conserva cases de principis del segle XX, com la Casa Larrienaga, i torres rurals com la Torre d’en Serra. El Molí Alt recorda els antics molins que aprofitaven l’aigua de la zona. Avui combina el nucli tradicional amb polígons i urbanitzacions.",
+  "en": "Santa Oliva lies very close to El Vendrell, on the way into the inland Baix Penedès. The village grew around the church of Santa Maria and keeps early-20th-century houses such as Casa Larrienaga, and country towers like the Torre d’en Serra. The Molí Alt recalls the old mills that used the area’s water. Today it combines the traditional centre with business parks and housing."
+ },
+ "sights": [
+  {
+   "key": "larrienaga",
+   "img": "046 Casa Larrienaga, av. Santa Oliva 20-22 (Santa Oliva).jpg",
+   "name": {
+    "es": "Casa Larrienaga",
+    "ca": "Casa Larrienaga",
+    "en": "Casa Larrienaga"
+   },
+   "d": {
+    "es": "Una de las casas de principios del siglo XX del pueblo.",
+    "ca": "Una de les cases de principis del segle XX del poble.",
+    "en": "One of the village’s early-20th-century houses."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

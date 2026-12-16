@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Cases porticades de la plaça de la Vila (l'Arboç).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cases_porticades_de_la_pla%C3%A7a_de_la_Vila_(l%27Arbo%C3%A7).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Martinge636"
+ },
+ "giralda": {
+  "file": "La Giralda de L'Arboç.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Giralda_de_L%27Arbo%C3%A7.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Sergi Esteve (Sel_commons)"
+ },
+ "carrer": {
+  "file": "39 Carrer Major, al fons la Rectoria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:39_Carrer_Major,_al_fons_la_Rectoria.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "hospital": {
+  "file": "Hospital de sant antoni de l'arboc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hospital_de_sant_antoni_de_l%27arboc.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Medol"
+ },
+ "papiol": {
+  "file": "Torre del Papiol, l'Arboç.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_del_Papiol,_l%27Arbo%C3%A7.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ }
+}

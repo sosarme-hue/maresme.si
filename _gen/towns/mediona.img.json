@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Castillo de Mediona (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Mediona_(2).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "El Mono Español"
+ },
+ "castell": {
+  "file": "Castell de Mediona - 10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Mediona_-_10.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "esglesia": {
+  "file": "Església castell de Mediona, el Penedes, Barcelona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_castell_de_Mediona,_el_Penedes,_Barcelona.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela LLop"
+ },
+ "portada": {
+  "file": "Castell de Mediona - 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Mediona_-_3.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "foix": {
+  "file": "Capçaleres del Foix - 7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cap%C3%A7aleres_del_Foix_-_7.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ }
+}

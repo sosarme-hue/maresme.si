@@ -1,0 +1,78 @@
+{
+ "slug": "la-bisbal-del-penedes",
+ "name": "la Bisbal del Penedès",
+ "agenda": "la-bisbal-del-penedes",
+ "hero": "Santa Maria de la Bisbal del Penedès P1190929.jpg",
+ "intro": {
+  "es": "Un castillo, torres de defensa y la sierra del Montmell sobre un mar de viñas en el interior del Baix Penedès.",
+  "ca": "Un castell, torres de defensa i la serra del Montmell sobre un mar de vinyes a l’interior del Baix Penedès.",
+  "en": "A castle, watchtowers and the Montmell hills above a sea of vines in the inland Baix Penedès."
+ },
+ "hist": {
+  "es": "La Bisbal del Penedès debe su nombre a los obispos de Barcelona, que fueron señores del lugar en la Edad Media y levantaron su castillo. Su término, uno de los más extensos del Baix Penedès, sube desde los viñedos del llano hasta la sierra del Montmell, con cimas como el Puig Francàs. Por todo él se reparten torres de defensa como la de Santa Cristina o la de l’Ortigós, masías y urbanizaciones. Es un municipio vitícola, con bodegas que trabajan variedades autóctonas.",
+  "ca": "La Bisbal del Penedès deu el nom als bisbes de Barcelona, que en van ser senyors a l’edat mitjana i hi van aixecar el castell. El seu terme, un dels més extensos del Baix Penedès, puja des de les vinyes de la plana fins a la serra del Montmell, amb cims com el Puig Francàs. Per tot el terme hi ha torres de defensa com la de Santa Cristina o la de l’Ortigós, masies i urbanitzacions. És un municipi vitícola, amb cellers que treballen varietats autòctones.",
+  "en": "La Bisbal del Penedès owes its name to the bishops of Barcelona, who were its lords in the Middle Ages and built its castle. Its territory, one of the largest in the Baix Penedès, rises from the vineyards of the plain to the Montmell hills, with peaks such as Puig Francàs. Watchtowers like those of Santa Cristina and l’Ortigós, farmhouses and housing estates are spread across it. It is a wine municipality, with wineries working native grape varieties."
+ },
+ "sights": [
+  {
+   "key": "santacristina",
+   "img": "Torre Forta de Santa Cristina (La Bisbal del Penedès).jpg",
+   "name": {
+    "es": "Torre de Santa Cristina",
+    "ca": "Torre de Santa Cristina",
+    "en": "Santa Cristina tower"
+   },
+   "d": {
+    "es": "Una torre fuerte medieval entre viñedos.",
+    "ca": "Una torre forta medieval entre vinyes.",
+    "en": "A medieval fortified tower among vineyards."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "Santa Maria de la Bisbal del Penedès P1190929.jpg",
+   "name": {
+    "es": "Santa Maria de la Bisbal",
+    "ca": "Santa Maria de la Bisbal",
+    "en": "Santa Maria de la Bisbal"
+   },
+   "d": {
+    "es": "La iglesia parroquial domina el núcleo antiguo.",
+    "ca": "L’església parroquial domina el nucli antic.",
+    "en": "The parish church dominates the old centre."
+   }
+  },
+  {
+   "key": "puigfrancas",
+   "img": "La Bisbal del Penedès P1190741.JPG",
+   "name": {
+    "es": "Puig Francàs",
+    "ca": "Puig Francàs",
+    "en": "Puig Francàs"
+   },
+   "d": {
+    "es": "Una de las cimas de la sierra del Montmell, con vistas al mar y al Penedès.",
+    "ca": "Un dels cims de la serra del Montmell, amb vistes al mar i al Penedès.",
+    "en": "One of the peaks of the Montmell range, with views of the sea and the Penedès."
+   }
+  },
+  {
+   "key": "priorat",
+   "img": "El Priorat de la Bisbal P1250360.jpg",
+   "name": {
+    "es": "El Priorat",
+    "ca": "El Priorat",
+    "en": "El Priorat"
+   },
+   "d": {
+    "es": "Uno de los núcleos del término, entre campos y bosque.",
+    "ca": "Un dels nuclis del terme, entre camps i bosc.",
+    "en": "One of the hamlets, among fields and woods."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

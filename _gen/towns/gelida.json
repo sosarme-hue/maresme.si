@@ -1,0 +1,78 @@
+{
+ "slug": "gelida",
+ "name": "Gelida",
+ "agenda": "gelida",
+ "hero": "Castell de Gelida - 6.jpg",
+ "intro": {
+  "es": "Un castillo milenario asomado al valle del Llobregat, un funicular centenario y masías del siglo XV entre viñas y bosque.",
+  "ca": "Un castell mil·lenari sobre la vall del Llobregat, un funicular centenari i masies del segle XV entre vinyes i bosc.",
+  "en": "A thousand-year-old castle above the Llobregat valley, a century-old funicular and 15th-century farmhouses among vines and woods."
+ },
+ "hist": {
+  "es": "Gelida creció a los pies de su castillo, documentado en el siglo X como una de las fortalezas de la frontera del condado de Barcelona frente a al-Ándalus. Junto a él se levantó la iglesia románica de Sant Pere del Castell. Con los siglos el pueblo bajó a la ladera y vivió de la viña y, desde el siglo XIX, también de la industria papelera y del ferrocarril. En 1924 se inauguró su funicular, que une la estación con el centro del pueblo y sigue funcionando hoy.",
+  "ca": "Gelida va créixer als peus del seu castell, documentat al segle X com una de les fortaleses de la frontera del comtat de Barcelona davant d’al-Àndalus. Al costat s’hi va aixecar l’església romànica de Sant Pere del Castell. Amb els segles el poble va baixar al vessant i va viure de la vinya i, des del segle XIX, també de la indústria paperera i del ferrocarril. El 1924 s’hi va inaugurar el funicular, que uneix l’estació amb el centre del poble i encara funciona.",
+  "en": "Gelida grew up at the foot of its castle, recorded in the 10th century as one of the frontier fortresses of the County of Barcelona facing al-Andalus. The Romanesque church of Sant Pere del Castell was built beside it. Over the centuries the village moved down the hillside and lived from vines and, from the 19th century, from paper mills and the railway. In 1924 its funicular opened, linking the station with the town centre, and it still runs today."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Castell de Gelida - 7.jpg",
+   "name": {
+    "es": "Castillo de Gelida",
+    "ca": "Castell de Gelida",
+    "en": "Gelida Castle"
+   },
+   "d": {
+    "es": "Murallas y torre circular de una fortaleza del siglo X, con vistas sobre el Llobregat y Montserrat.",
+    "ca": "Muralles i torre circular d’una fortalesa del segle X, amb vistes sobre el Llobregat i Montserrat.",
+    "en": "Walls and a round tower from a 10th-century fortress, with views over the Llobregat and Montserrat."
+   }
+  },
+  {
+   "key": "santpere",
+   "img": "Església de Sant Pere del Castell (Gelida) - 4.jpg",
+   "name": {
+    "es": "Sant Pere del Castell",
+    "ca": "Sant Pere del Castell",
+    "en": "Sant Pere del Castell"
+   },
+   "d": {
+    "es": "Iglesia románica dentro del recinto del castillo, con su campanario octogonal.",
+    "ca": "Església romànica dins del recinte del castell, amb el campanar octogonal.",
+    "en": "Romanesque church inside the castle walls, with its octagonal bell tower."
+   }
+  },
+  {
+   "key": "conjunt",
+   "img": "56 Castell de Gelida i església de Sant Pere del Castell.JPG",
+   "name": {
+    "es": "El conjunto al atardecer",
+    "ca": "El conjunt al capvespre",
+    "en": "The castle at dusk"
+   },
+   "d": {
+    "es": "Castillo e iglesia sobre el pinar, una de las siluetas más reconocibles del Alt Penedès.",
+    "ca": "Castell i església sobre la pineda, una de les siluetes més reconeixibles de l’Alt Penedès.",
+    "en": "Castle and church above the pines, one of the best-known skylines in the Alt Penedès."
+   }
+  },
+  {
+   "key": "poble",
+   "img": "Castell de Gelida 1.JPG",
+   "name": {
+    "es": "Paseo por el castillo",
+    "ca": "Passeig pel castell",
+    "en": "A walk round the castle"
+   },
+   "d": {
+    "es": "Desde los muros se domina el pueblo y la llanura de viñedos que baja hacia Sant Sadurní.",
+    "ca": "Des dels murs es domina el poble i la plana de vinyes que baixa cap a Sant Sadurní.",
+    "en": "From the walls you overlook the town and the vineyards stretching towards Sant Sadurní."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

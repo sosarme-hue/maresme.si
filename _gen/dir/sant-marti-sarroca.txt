@@ -1,0 +1,13 @@
+Cal Diari|Mediterranean restaurant|Carrer de les Cases Noves, 33|+34685827810||4.1|425|41.384407|1.6086635|619273310988682923
+Cal Lluís 1887|Tavern|Carrer de la Font, 34|+34938991001|https://mirestaurante.app/cal-lluis-1887|4.5|346|41.3853115|1.6106724|9913961740149902483
+Restaurant Cal Agustí|Mediterranean restaurant|Av. del Castell, 90|+34938991203||4.6|242|41.3807789|1.6113785|8123548269196999494
+Familia Torres - Masía Mas Rabell|Restaurant|Els Hostalets|+34938177330|https://www.torres.es/mas-rabell|4.7|204|41.3758333|1.6294444|14471853884608481648
+Carbó i Llenya Sarroca|Grill|Carretera BP-2121, 93|+34722320128||4.1|140|41.3868012|1.6097723|5863085970998994
+Cal Manescal Hostal|Hotel|Carrer de Ferran Muñoz Gascó, 6|+34685827810||4.1|135|41.3841557|1.6110722|2805006444202202287
+Lidia's Rural House|Cottage|Sant Martí Sarroca|+34677669673|http://www.lidiasruralhouse.com/|4.9|112|41.3660639|1.6258584|4266782032886733334
+Masia Romagosa Torné|Winery|Barri Serra de Baix, 24|+34938991353|http://www.romagosatorne.com/|4.5|77|41.381634|1.6283841|12861549200346157961
+Vins Rovira|Winery|Av. de Josep Anselm Clavé, 112|+34938991435||4.4|60|41.3868458|1.6097032|14587384787782223893
+Colet Celler, Hisenda Romaní|Winery|Barri Romaní|+34938170809|http://www.colet.cat/|4.8|49|41.3660143|1.6286426|1534541743632711925
+Celler Mas Bertran|Winery|Carretera BP-2121, km 7,5|+34938990859|http://masbertran.com/|4.6|43|41.3839934|1.6286212|8666299136105811447
+Can Vallès|Winery|Barri de les Cantarelles, 1|+34938991483|https://canvalles.com/|4.7|19|41.3800272|1.5907262|11570777293978898395
+Martí Grau Viticultors|Winery|Barri La Bleda, Masia Cal Xic Andreu|+34670567168|http://www.martigrau.net/|4.9|83|41.33858|1.657916|2726582097740913921

@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Castell de Sant Quintí 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Quint%C3%AD_2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Galazan"
+ },
+ "placa": {
+  "file": "Sant Quintí de Mediona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Quint%C3%AD_de_Mediona.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Àngela Llop"
+ },
+ "castell": {
+  "file": "Castell de Sant Quintí 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Quint%C3%AD_1.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Galazan"
+ },
+ "ou": {
+  "file": "Corpus, L'Ou com balla, Sant Quinti de Mediona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Corpus,_L%27Ou_com_balla,_Sant_Quinti_de_Mediona.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "carrer": {
+  "file": "Sant Quintí de Mediona estiu 2024 36.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Quint%C3%AD_de_Mediona_estiu_2024_36.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "19Tarrestnom65"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Castell de Gelida - 6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Gelida_-_6.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "castell": {
+  "file": "Castell de Gelida - 7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Gelida_-_7.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "santpere": {
+  "file": "Església de Sant Pere del Castell (Gelida) - 4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Pere_del_Castell_(Gelida)_-_4.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "conjunt": {
+  "file": "56 Castell de Gelida i església de Sant Pere del Castell.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:56_Castell_de_Gelida_i_esgl%C3%A9sia_de_Sant_Pere_del_Castell.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "poble": {
+  "file": "Castell de Gelida 1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Gelida_1.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "DagafeSQV"
+ }
+}

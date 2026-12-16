@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Santa Maria de la Bisbal del Penedès P1190929.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_de_la_Bisbal_del_Pened%C3%A8s_P1190929.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "pere prlpz"
+ },
+ "santacristina": {
+  "file": "Torre Forta de Santa Cristina (La Bisbal del Penedès).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_Forta_de_Santa_Cristina_(La_Bisbal_del_Pened%C3%A8s).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Mafricadsp"
+ },
+ "esglesia": {
+  "file": "Santa Maria de la Bisbal del Penedès P1190929.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_de_la_Bisbal_del_Pened%C3%A8s_P1190929.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "pere prlpz"
+ },
+ "puigfrancas": {
+  "file": "La Bisbal del Penedès P1190741.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Bisbal_del_Pened%C3%A8s_P1190741.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Pere López"
+ },
+ "priorat": {
+  "file": "El Priorat de la Bisbal P1250360.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Priorat_de_la_Bisbal_P1250360.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "pere prlpz"
+ }
+}

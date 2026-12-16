@@ -1,0 +1,78 @@
+{
+ "slug": "mediona",
+ "name": "Mediona",
+ "agenda": "mediona",
+ "hero": "Castillo de Mediona (2).jpg",
+ "intro": {
+  "es": "Las ruinas de un gran castillo sobre el nacimiento del río Foix, fuentes y bosques en el extremo norte del Penedès.",
+  "ca": "Les ruïnes d’un gran castell sobre el naixement del riu Foix, fonts i boscos a l’extrem nord del Penedès.",
+  "en": "The ruins of a great castle above the source of the river Foix, springs and woods at the northern edge of the Penedès."
+ },
+ "hist": {
+  "es": "El castillo de Mediona, documentado en el siglo X, fue una de las fortalezas más extensas de la frontera del Penedès. De él quedan murallas, una torre y la iglesia de Santa Maria, con portada románica. El municipio, con capital en Sant Joan de Mediona, reúne también Sant Pere Sacarrera, Sant Elies y La Font del Bosc. Aquí nace el río Foix, entre fuentes y barrancos que se recorren por senderos, y las viñas de altura de Mediona dan cavas de larga crianza con mucha personalidad.",
+  "ca": "El castell de Mediona, documentat al segle X, va ser una de les fortaleses més extenses de la frontera del Penedès. En queden muralles, una torre i l’església de Santa Maria, amb portada romànica. El municipi, amb capital a Sant Joan de Mediona, aplega també Sant Pere Sacarrera, Sant Elies i la Font del Bosc. Aquí neix el riu Foix, entre fonts i barrancs que es recorren per senders, i les vinyes d’altura de Mediona donen caves de llarga criança amb molta personalitat.",
+  "en": "Mediona Castle, recorded in the 10th century, was one of the largest fortresses on the Penedès frontier. Walls, a tower and the church of Santa Maria, with a Romanesque doorway, survive. The municipality, centred on Sant Joan de Mediona, also includes Sant Pere Sacarrera, Sant Elies and La Font del Bosc. The river Foix rises here among springs and ravines crossed by footpaths, and Mediona’s high vineyards give long-aged cavas full of character."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Castell de Mediona - 10.jpg",
+   "name": {
+    "es": "Torre del castillo",
+    "ca": "Torre del castell",
+    "en": "Castle tower"
+   },
+   "d": {
+    "es": "La gran torre de la fortaleza sobre la roca, visible desde todo el valle.",
+    "ca": "La gran torre de la fortalesa sobre la roca, visible des de tota la vall.",
+    "en": "The great tower of the fortress on the rock, visible across the valley."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "Església castell de Mediona, el Penedes, Barcelona.jpg",
+   "name": {
+    "es": "Santa Maria de Mediona",
+    "ca": "Santa Maria de Mediona",
+    "en": "Santa Maria de Mediona"
+   },
+   "d": {
+    "es": "La iglesia del castillo, con su galería y su portada románica.",
+    "ca": "L’església del castell, amb la galeria i la portada romànica.",
+    "en": "The castle church, with its gallery and Romanesque doorway."
+   }
+  },
+  {
+   "key": "portada",
+   "img": "Castell de Mediona - 3.jpg",
+   "name": {
+    "es": "Portada románica",
+    "ca": "Portada romànica",
+    "en": "Romanesque doorway"
+   },
+   "d": {
+    "es": "Arquivoltas de piedra que han resistido casi mil años.",
+    "ca": "Arquivoltes de pedra que han resistit gairebé mil anys.",
+    "en": "Stone archivolts that have stood for almost a thousand years."
+   }
+  },
+  {
+   "key": "foix",
+   "img": "Capçaleres del Foix - 7.jpg",
+   "name": {
+    "es": "Capçaleres del Foix",
+    "ca": "Capçaleres del Foix",
+    "en": "Headwaters of the Foix"
+   },
+   "d": {
+    "es": "Barrancos y bosques donde nace el río, con rutas a pie entre fuentes.",
+    "ca": "Barrancs i boscos on neix el riu, amb rutes a peu entre fonts.",
+    "en": "Ravines and woods where the river rises, with walking routes between springs."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

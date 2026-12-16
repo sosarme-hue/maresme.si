@@ -1,0 +1,64 @@
+{
+ "slug": "sant-llorenc-d-hortons",
+ "name": "Sant Llorenç d'Hortons",
+ "agenda": "sant-llorenc-d-hortons",
+ "hero": "Montserrat i Sant Llorenç d'Hortons - P1040498.jpg",
+ "intro": {
+  "es": "Un pueblo tranquilo entre viñas y bosque, con la mejor postal de Montserrat de todo el Penedès.",
+  "ca": "Un poble tranquil entre vinyes i bosc, amb la millor postal de Montserrat de tot el Penedès.",
+  "en": "A quiet village among vines and woodland, with the finest view of Montserrat in the Penedès."
+ },
+ "hist": {
+  "es": "Sant Llorenç d’Hortons es el municipio más al norte del Alt Penedès, en el límite con el Baix Llobregat y la Anoia. Su nombre aparece en documentos del siglo X y el pueblo creció alrededor de la iglesia de Sant Llorenç y de grandes masías como Can Canyes, hoy convertida en hotel rural. Durante siglos vivió de la viña y el cereal, y en las últimas décadas ha sumado urbanizaciones entre pinares, sin perder su paisaje de cultivos con la silueta de Montserrat siempre en el horizonte.",
+  "ca": "Sant Llorenç d’Hortons és el municipi més al nord de l’Alt Penedès, al límit amb el Baix Llobregat i l’Anoia. El seu nom apareix en documents del segle X i el poble va créixer al voltant de l’església de Sant Llorenç i de grans masies com Can Canyes, avui convertida en hotel rural. Durant segles va viure de la vinya i el cereal, i en les últimes dècades hi ha sumat urbanitzacions entre pinedes, sense perdre el paisatge de conreus amb la silueta de Montserrat sempre a l’horitzó.",
+  "en": "Sant Llorenç d’Hortons is the northernmost municipality of the Alt Penedès, on the border with the Baix Llobregat and Anoia. Its name appears in 10th-century documents, and the village grew around the church of Sant Llorenç and large farmhouses such as Can Canyes, now a rural hotel. For centuries it lived from vines and cereals, and in recent decades it has added housing among the pines, while keeping its farmland with the outline of Montserrat always on the horizon."
+ },
+ "sights": [
+  {
+   "key": "montserrat",
+   "img": "Montserrat i Sant Llorenç d'Hortons - P1040499.jpg",
+   "name": {
+    "es": "Vistas a Montserrat",
+    "ca": "Vistes a Montserrat",
+    "en": "Views of Montserrat"
+   },
+   "d": {
+    "es": "Las agujas de la montaña sagrada se levantan detrás del pueblo.",
+    "ca": "Les agulles de la muntanya sagrada s’aixequen darrere del poble.",
+    "en": "The peaks of the holy mountain rise behind the village."
+   }
+  },
+  {
+   "key": "paisatge",
+   "img": "Una casa de la Vinya del Pollastre, Sant Llorenç d'Hortons i Can Canyes - P1150215.jpg",
+   "name": {
+    "es": "Viñas y campos",
+    "ca": "Vinyes i camps",
+    "en": "Vines and fields"
+   },
+   "d": {
+    "es": "Lomas de cultivo y bosque entre Sant Llorenç y Can Canyes.",
+    "ca": "Serrats de conreu i bosc entre Sant Llorenç i Can Canyes.",
+    "en": "Rolling farmland and woods between Sant Llorenç and Can Canyes."
+   }
+  },
+  {
+   "key": "poble",
+   "img": "Sant Llorenç d'Hortons estiu 2024 25.jpg",
+   "name": {
+    "es": "El pueblo",
+    "ca": "El poble",
+    "en": "The village"
+   },
+   "d": {
+    "es": "Casas tradicionales en las calles del núcleo antiguo.",
+    "ca": "Cases tradicionals als carrers del nucli antic.",
+    "en": "Traditional houses in the streets of the old centre."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Puigdalber.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puigdalber.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Araceli Merino"
+ },
+ "vinyes": {
+  "file": "Al fons el Pla del Penedès i Puigdàlber - P1150860.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Al_fons_el_Pla_del_Pened%C3%A8s_i_Puigd%C3%A0lber_-_P1150860.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "bellavista": {
+  "file": "Bellavista (Puigdàlber) - P1150956.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bellavista_(Puigd%C3%A0lber)_-_P1150956.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "poble": {
+  "file": "Masia Montserrat (el Pla del Penedès) amb Puidgàlber al fons - P1150862.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Masia_Montserrat_(el_Pla_del_Pened%C3%A8s)_amb_Puidg%C3%A0lber_al_fons_-_P1150862.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "gorner": {
+  "file": "Vinyes entre la Barberana i els Botins amb el Gorner al fons - P1090902.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vinyes_entre_la_Barberana_i_els_Botins_amb_el_Gorner_al_fons_-_P1090902.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ }
+}

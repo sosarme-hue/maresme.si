@@ -241,5 +241,275 @@
     "Check opening times for the Vil·la Casals and the Iberian Citadel before you go."
    ]
   }
+ },
+ {
+  "slug": "castillos-de-frontera",
+  "color": "#a33348",
+  "cover": "img/sant-marti-sarroca/conjunt.jpg",
+  "stops": [
+   [
+    "olerdola",
+    [
+     "santmiquel",
+     "cisterna",
+     "necropolis"
+    ]
+   ],
+   [
+    "santa-margarida-i-els-monjos",
+    [
+     "penyafort"
+    ]
+   ],
+   [
+    "sant-marti-sarroca",
+    [
+     "castell",
+     "conjunt",
+     "museu"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Castillos de frontera",
+   "ca": "Castells de frontera",
+   "en": "Frontier castles"
+  },
+  "sub": {
+   "es": "De la ciudad fortificada de Olèrdola al castillo de Sant Martí Sarroca, pasando por Penyafort",
+   "ca": "De la ciutat fortificada d’Olèrdola al castell de Sant Martí Sarroca, passant per Penyafort",
+   "en": "From the fortified town of Olèrdola to Sant Martí Sarroca castle, by way of Penyafort"
+  },
+  "intro": {
+   "es": [
+    "Hace mil años el Penedès era tierra de frontera entre el condado de Barcelona y al-Ándalus, y lo vigilaban decenas de castillos. Esta escapada recorre tres de los más interesantes.",
+    "Empieza en Olèrdola, una montaña habitada desde la Edad del Bronce, con murallas romanas y una iglesia prerrománica. Después, el castillo-convento de Penyafort, en Santa Margarida i els Monjos, y para acabar el castillo de Sant Martí Sarroca, con su iglesia románica y su museo, rodeado de viñas."
+   ],
+   "ca": [
+    "Fa mil anys el Penedès era terra de frontera entre el comtat de Barcelona i al-Àndalus, i el vigilaven desenes de castells. Aquesta escapada en recorre tres dels més interessants.",
+    "Comença a Olèrdola, una muntanya habitada des de l’edat del bronze, amb muralles romanes i una església preromànica. Després, el castell-convent de Penyafort, a Santa Margarida i els Monjos, i per acabar el castell de Sant Martí Sarroca, amb l’església romànica i el museu, envoltat de vinyes."
+   ],
+   "en": [
+    "A thousand years ago the Penedès was a frontier between the County of Barcelona and al-Andalus, watched over by dozens of castles. This day out visits three of the most interesting.",
+    "Start at Olèrdola, a hill lived on since the Bronze Age, with Roman walls and a pre-Romanesque church. Then comes the castle-convent of Penyafort in Santa Margarida i els Monjos, and finally Sant Martí Sarroca castle, with its Romanesque church and museum, surrounded by vines."
+   ]
+  },
+  "notes": {
+   "olerdola": {
+    "es": "Dedica al menos una hora y media al recinto: el itinerario señalizado pasa por la muralla, la cisterna, la iglesia y la necrópolis.",
+    "ca": "Dedica almenys una hora i mitja al recinte: l’itinerari senyalitzat passa per la muralla, la cisterna, l’església i la necròpolis.",
+    "en": "Allow at least an hour and a half for the site: the marked route takes in the wall, cistern, church and necropolis."
+   },
+   "santa-margarida-i-els-monjos": {
+    "es": "Penyafort está junto a la carretera de Vilafranca a El Vendrell; consulta los días de visita antes de ir.",
+    "ca": "Penyafort és al costat de la carretera de Vilafranca al Vendrell; consulta els dies de visita abans d’anar-hi.",
+    "en": "Penyafort stands by the Vilafranca to El Vendrell road; check visiting days before you go."
+   },
+   "sant-marti-sarroca": {
+    "es": "Sube al castillo a última hora de la tarde: la luz sobre las viñas del valle del Foix es la mejor del día.",
+    "ca": "Puja al castell a darrera hora de la tarda: la llum sobre les vinyes de la vall del Foix és la millor del dia.",
+    "en": "Go up to the castle late in the afternoon: the light over the Foix valley vineyards is at its best."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo; unos 25 km en coche entre las tres paradas.",
+    "Cómo llegar: lo más práctico es el coche; Vilafranca del Penedès, con tren R4, queda a 10 minutos de Olèrdola.",
+    "Mejor época: primavera y otoño, con temperaturas suaves y las viñas en color.",
+    "Comprueba los horarios de visita de cada castillo antes de salir."
+   ],
+   "ca": [
+    "Durada: un dia sencer; uns 25 km en cotxe entre les tres parades.",
+    "Com arribar-hi: el més pràctic és el cotxe; Vilafranca del Penedès, amb tren R4, és a 10 minuts d’Olèrdola.",
+    "Millor època: primavera i tardor, amb temperatures suaus i les vinyes amb color.",
+    "Comprova els horaris de visita de cada castell abans de sortir."
+   ],
+   "en": [
+    "Time: a full day; about 25 km by car between the three stops.",
+    "Getting there: a car is easiest; Vilafranca del Penedès, on the R4 line, is 10 minutes from Olèrdola.",
+    "Best time: spring and autumn, with mild weather and colourful vines.",
+    "Check each castle’s opening hours before setting off."
+   ]
+  }
+ },
+ {
+  "slug": "valle-alto-del-foix",
+  "color": "#3f7f8c",
+  "cover": "img/mediona/castell.jpg",
+  "stops": [
+   [
+    "mediona",
+    [
+     "castell",
+     "esglesia",
+     "foix"
+    ]
+   ],
+   [
+    "sant-quinti-de-mediona",
+    [
+     "placa",
+     "castell"
+    ]
+   ],
+   [
+    "torrelles-de-foix",
+    [
+     "castell",
+     "masflorit"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "El valle alto del Foix",
+   "ca": "La vall alta del Foix",
+   "en": "The upper Foix valley"
+  },
+  "sub": {
+   "es": "Castillos, fuentes y viñas de altura donde nace el río Foix",
+   "ca": "Castells, fonts i vinyes d’altura on neix el riu Foix",
+   "en": "Castles, springs and high vineyards where the river Foix rises"
+  },
+  "intro": {
+   "es": [
+    "El rincón más verde del Alt Penedès. El río Foix nace en Mediona, bajo las ruinas de uno de los castillos más grandes de la comarca, y baja entre bosques, fuentes y viñedos de altura.",
+    "La ruta sigue el valle aguas abajo: de Mediona a Sant Quintí, con sus plazas porticadas y las Fonts de les Deus, y de allí a Torrelles de Foix, donde el castillo que dio nombre al río vigila las masías y las viñas."
+   ],
+   "ca": [
+    "El racó més verd de l’Alt Penedès. El riu Foix neix a Mediona, sota les ruïnes d’un dels castells més grans de la comarca, i baixa entre boscos, fonts i vinyes d’altura.",
+    "La ruta segueix la vall aigües avall: de Mediona a Sant Quintí, amb les places porxades i les Fonts de les Deus, i d’allà a Torrelles de Foix, on el castell que va donar nom al riu vigila les masies i les vinyes."
+   ],
+   "en": [
+    "The greenest corner of the Alt Penedès. The river Foix rises in Mediona, below the ruins of one of the largest castles in the area, and flows down through woods, springs and high vineyards.",
+    "The route follows the valley downstream: from Mediona to Sant Quintí, with its arcaded squares and the Fonts de les Deus, and on to Torrelles de Foix, where the castle that named the river looks over farmhouses and vines."
+   ]
+  },
+  "notes": {
+   "mediona": {
+    "es": "Desde Sant Joan de Mediona, un sendero corto sube al castillo y otro baja a las fuentes del Foix.",
+    "ca": "Des de Sant Joan de Mediona, un sender curt puja al castell i un altre baixa a les fonts del Foix.",
+    "en": "From Sant Joan de Mediona a short path climbs to the castle and another drops to the Foix springs."
+   },
+   "sant-quinti-de-mediona": {
+    "es": "Para a comer en el pueblo y da un paseo hasta las Fonts de les Deus, a pocos minutos.",
+    "ca": "Para a dinar al poble i fes un passeig fins a les Fonts de les Deus, a pocs minuts.",
+    "en": "Stop for lunch in the village and walk to the Fonts de les Deus, a few minutes away."
+   },
+   "torrelles-de-foix": {
+    "es": "El castillo de Foix queda en un cerro a las afueras; sube a pie o en coche por el camino señalizado.",
+    "ca": "El castell de Foix és en un turó als afores; puja-hi a peu o en cotxe pel camí senyalitzat.",
+    "en": "Foix Castle stands on a hill outside the village; walk or drive up the signed track."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo; unos 20 km en coche y paseos cortos a pie.",
+    "Cómo llegar: en coche desde Vilafranca (30 minutos) o desde Sant Sadurní por Sant Pere de Riudebitlles.",
+    "Mejor época: primavera, cuando bajan las fuentes, y otoño, con las viñas rojas.",
+    "Lleva calzado cómodo: los accesos a los castillos son caminos de tierra."
+   ],
+   "ca": [
+    "Durada: un dia sencer; uns 20 km en cotxe i passejades curtes a peu.",
+    "Com arribar-hi: en cotxe des de Vilafranca (30 minuts) o des de Sant Sadurní per Sant Pere de Riudebitlles.",
+    "Millor època: primavera, quan rajen les fonts, i tardor, amb les vinyes vermelles.",
+    "Porta calçat còmode: els accessos als castells són camins de terra."
+   ],
+   "en": [
+    "Time: a full day; about 20 km by car plus short walks.",
+    "Getting there: by car from Vilafranca (30 minutes) or from Sant Sadurní via Sant Pere de Riudebitlles.",
+    "Best time: spring, when the springs run, and autumn, with red vines.",
+    "Wear comfortable shoes: the castle approaches are dirt tracks."
+   ]
+  }
+ },
+ {
+  "slug": "montserrat-entre-vinas",
+  "color": "#7a5c9e",
+  "cover": "img/torrelavit/creu.jpg",
+  "stops": [
+   [
+    "gelida",
+    [
+     "castell",
+     "conjunt"
+    ]
+   ],
+   [
+    "sant-llorenc-d-hortons",
+    [
+     "montserrat",
+     "paisatge"
+    ]
+   ],
+   [
+    "torrelavit",
+    [
+     "creu",
+     "segura",
+     "rectoria"
+    ]
+   ]
+  ],
+  "title": {
+   "es": "Montserrat entre viñas",
+   "ca": "Montserrat entre vinyes",
+   "en": "Montserrat among the vines"
+  },
+  "sub": {
+   "es": "Del castillo de Gelida a la cruz de Lavit, con la montaña sagrada siempre a la vista",
+   "ca": "Del castell de Gelida a la creu de Lavit, amb la muntanya sagrada sempre a la vista",
+   "en": "From Gelida castle to the Lavit cross, with the holy mountain always in sight"
+  },
+  "intro": {
+   "es": [
+    "El norte del Alt Penedès tiene una postal que no falla: viñedos en primer plano y las agujas de Montserrat al fondo. Esta escapada busca los mejores miradores.",
+    "Empieza en el castillo de Gelida, sobre el valle del Llobregat; sigue por los campos de Sant Llorenç d’Hortons y termina en Torrelavit, con la iglesia románica de Lavit, su cruz de término y algunas de las cavas más conocidas del Penedès."
+   ],
+   "ca": [
+    "El nord de l’Alt Penedès té una postal que no falla: vinyes en primer pla i les agulles de Montserrat al fons. Aquesta escapada busca els millors miradors.",
+    "Comença al castell de Gelida, sobre la vall del Llobregat; segueix pels camps de Sant Llorenç d’Hortons i acaba a Torrelavit, amb l’església romànica de Lavit, la creu de terme i algunes de les caves més conegudes del Penedès."
+   ],
+   "en": [
+    "The north of the Alt Penedès has a never-fail view: vineyards in front and the peaks of Montserrat behind. This day out seeks out the best viewpoints.",
+    "Start at Gelida castle above the Llobregat valley, continue through the fields of Sant Llorenç d’Hortons and finish in Torrelavit, with Lavit’s Romanesque church, its wayside cross and some of the best-known cava houses in the Penedès."
+   ]
+  },
+  "notes": {
+   "gelida": {
+    "es": "Puedes llegar en tren R4 a Gelida y subir al centro en el funicular, que funciona desde 1924.",
+    "ca": "Pots arribar en tren R4 a Gelida i pujar al centre amb el funicular, que funciona des del 1924.",
+    "en": "You can arrive by R4 train at Gelida and ride the funicular, running since 1924, up to the centre."
+   },
+   "sant-llorenc-d-hortons": {
+    "es": "Los caminos agrícolas alrededor del pueblo son ideales para un paseo corto con Montserrat delante.",
+    "ca": "Els camins agrícoles al voltant del poble són ideals per a un passeig curt amb Montserrat al davant.",
+    "en": "The farm tracks around the village are ideal for a short walk with Montserrat ahead."
+   },
+   "torrelavit": {
+    "es": "Reserva una visita en Segura Viudas, Jean Leon o Caves Nadal y termina el día en la Creu de Lavit al atardecer.",
+    "ca": "Reserva una visita a Segura Viudas, Jean Leon o Caves Nadal i acaba el dia a la Creu de Lavit al capvespre.",
+    "en": "Book a tour at Segura Viudas, Jean Leon or Caves Nadal and end the day at the Creu de Lavit at sunset."
+   }
+  },
+  "tips": {
+   "es": [
+    "Duración: un día completo; unos 25 km en coche.",
+    "Cómo llegar: Gelida y Sant Sadurní tienen estación de Rodalies en la línea R4; el resto de paradas, mejor en coche.",
+    "Mejor época: todo el año; los días claros de invierno Montserrat se ve más nítida.",
+    "Las bodegas suelen pedir reserva previa, sobre todo en fin de semana."
+   ],
+   "ca": [
+    "Durada: un dia sencer; uns 25 km en cotxe.",
+    "Com arribar-hi: Gelida i Sant Sadurní tenen estació de Rodalies a la línia R4; la resta de parades, millor en cotxe.",
+    "Millor època: tot l’any; els dies clars d’hivern Montserrat es veu més nítida.",
+    "Els cellers solen demanar reserva prèvia, sobretot el cap de setmana."
+   ],
+   "en": [
+    "Time: a full day; about 25 km by car.",
+    "Getting there: Gelida and Sant Sadurní have Rodalies stations on the R4 line; the other stops are easier by car.",
+    "Best time: all year; clear winter days give the sharpest views of Montserrat.",
+    "Wineries usually require booking, especially at weekends."
+   ]
+  }
  }
 ]

@@ -1,0 +1,78 @@
+{
+ "slug": "les-cabanyes",
+ "name": "les Cabanyes",
+ "agenda": "les-cabanyes",
+ "hero": "WLM14ES - Capella romànica de Sant Valentí, Les Cabanyes - MARIA ROSA FERRE.jpg",
+ "intro": {
+  "es": "Una capilla románica entre viñas, dos cerros con vistas sobre Vilafranca y un pueblo pequeño de tradición vinícola.",
+  "ca": "Una capella romànica entre vinyes, dos turons amb vistes sobre Vilafranca i un poble petit de tradició vinícola.",
+  "en": "A Romanesque chapel among vines, two hills looking over Vilafranca and a small village with a winemaking tradition."
+ },
+ "hist": {
+  "es": "Les Cabanyes es uno de los municipios más pequeños del Alt Penedès, a un paso de Vilafranca. Su joya es la capilla románica de Sant Valentí, del siglo XII, aislada entre viñedos junto a la masía de Cal Florit. El pueblo creció a lo largo del camino hacia Vilafranca y vivió siempre de la viña, como recuerda el edificio de su antigua cooperativa vinícola. Al sur se levantan los cerros de Sant Pau y Sant Jaume, con vistas sobre todo el llano del Penedès.",
+  "ca": "Les Cabanyes és un dels municipis més petits de l’Alt Penedès, a tocar de Vilafranca. La seva joia és la capella romànica de Sant Valentí, del segle XII, aïllada entre vinyes al costat de la masia de Cal Florit. El poble va créixer al llarg del camí cap a Vilafranca i sempre va viure de la vinya, com recorda l’edifici de l’antic celler cooperatiu. Al sud s’aixequen els turons de Sant Pau i Sant Jaume, amb vistes sobre tota la plana del Penedès.",
+  "en": "Les Cabanyes is one of the smallest municipalities in the Alt Penedès, right next to Vilafranca. Its gem is the 12th-century Romanesque chapel of Sant Valentí, standing alone among vineyards beside the Cal Florit farmhouse. The village grew along the road to Vilafranca and has always lived from vines, as its old wine cooperative building recalls. To the south rise the hills of Sant Pau and Sant Jaume, with views over the whole Penedès plain."
+ },
+ "sights": [
+  {
+   "key": "santvalenti",
+   "img": "Sant Valentí de les Cabanyes, el Penedes.jpg",
+   "name": {
+    "es": "Sant Valentí",
+    "ca": "Sant Valentí",
+    "en": "Sant Valentí"
+   },
+   "d": {
+    "es": "Capilla románica del siglo XII rodeada de cepas.",
+    "ca": "Capella romànica del segle XII envoltada de ceps.",
+    "en": "A 12th-century Romanesque chapel surrounded by vines."
+   }
+  },
+  {
+   "key": "celler",
+   "img": "Celler Cooperatiu de les Cabanyes - 1.jpg",
+   "name": {
+    "es": "Antigua cooperativa vinícola",
+    "ca": "Antic celler cooperatiu",
+    "en": "Old wine cooperative"
+   },
+   "d": {
+    "es": "El edificio donde los payeses llevaban la uva, testigo del pasado del pueblo.",
+    "ca": "L’edifici on els pagesos portaven el raïm, testimoni del passat del poble.",
+    "en": "The building where farmers brought their grapes, a reminder of the village’s past."
+   }
+  },
+  {
+   "key": "turons",
+   "img": "Turó de Sant Pau i turó de Sant Jaume - P1110207.jpg",
+   "name": {
+    "es": "Turons de Sant Pau i Sant Jaume",
+    "ca": "Turons de Sant Pau i Sant Jaume",
+    "en": "Sant Pau and Sant Jaume hills"
+   },
+   "d": {
+    "es": "Dos cerros con miradores sobre el llano y Vilafranca.",
+    "ca": "Dos turons amb miradors sobre la plana i Vilafranca.",
+    "en": "Two hills with viewpoints over the plain and Vilafranca."
+   }
+  },
+  {
+   "key": "creu",
+   "img": "Plaça de la creu de terme de les Cabanyes - 20250302 122558.jpg",
+   "name": {
+    "es": "Plaza de la cruz de término",
+    "ca": "Plaça de la creu de terme",
+    "en": "Wayside cross square"
+   },
+   "d": {
+    "es": "El corazón del pueblo, con su cruz de piedra.",
+    "ca": "El cor del poble, amb la creu de pedra.",
+    "en": "The heart of the village, with its stone cross."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

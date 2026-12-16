@@ -1,0 +1,6 @@
+Bar Restaurant La Cumprativa|Restaurant|C. Francesc Macià, 27|+34722196966|https://www.instagram.com/lacumprativarestaurant/|4.1|663|41.284166|1.550519|11698993675724830366
+El Gastro by Mari Bornes|Restaurant|Rbla. de la Marinada, 33|+34665151885||4.4|271|41.2815004|1.5516059|13073424978065281309
+Mesón Don Pepe|Restaurant|C. Barcelona, 5|+34977698481||4.0|214|41.2873268|1.5567946|6537897070264476123
+La Nau del Vi|Wine bar|C. Llevant, 2|+34877918910||4.7|176|41.2808727|1.5501478|10368027741068253292
+Agrícola de Llorenç del Penedès|Winery|C. Pompeu Fabra, 3|+34977677022|https://agricolallorenc.cat/|4.4|52|41.2837262|1.5526136|5812488340824667734
+Vins L'Apical|Winery|Llorenç del Penedès|+34660172776|http://www.vinslapical.com/|5.0|4|41.2760774|1.5332627|5225726712351864550

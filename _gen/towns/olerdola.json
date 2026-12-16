@@ -1,0 +1,78 @@
+{
+ "slug": "olerdola",
+ "name": "Olèrdola",
+ "agenda": "olerdola",
+ "hero": "Sant Miquel d'Olèrdola - Olèrdola - 2010.jpg",
+ "intro": {
+  "es": "Una montaña habitada desde hace 4.000 años: murallas íberas y romanas, una iglesia prerrománica y viñedos a sus pies.",
+  "ca": "Una muntanya habitada des de fa 4.000 anys: muralles iberes i romanes, una església preromànica i vinyes als seus peus.",
+  "en": "A hill lived on for 4,000 years: Iberian and Roman walls, a pre-Romanesque church and vineyards at its feet."
+ },
+ "hist": {
+  "es": "El conjunto monumental de Olèrdola, en lo alto de un cerro del macizo del Garraf, es uno de los yacimientos más importantes de Cataluña. Hubo poblado en la Edad del Bronce, oppidum íbero y fortificación romana, de la que se conservan la muralla y una gran cisterna excavada en la roca. En el siglo X se convirtió en la ciudad fortificada que controlaba el Penedès, con la iglesia de Sant Miquel y una necrópolis de tumbas antropomorfas. Cuando la frontera avanzó hacia el sur, sus habitantes bajaron al llano y fundaron Vilafranca. Hoy es una sede del Museu d’Arqueologia de Catalunya y su término incluye Sant Miquel d’Olèrdola, Moja y Viladellops.",
+  "ca": "El conjunt monumental d’Olèrdola, dalt d’un turó del massís del Garraf, és un dels jaciments més importants de Catalunya. Hi va haver poblat a l’edat del bronze, oppidum ibèric i fortificació romana, de la qual es conserven la muralla i una gran cisterna excavada a la roca. Al segle X es va convertir en la ciutat fortificada que controlava el Penedès, amb l’església de Sant Miquel i una necròpolis de tombes antropomorfes. Quan la frontera va avançar cap al sud, els seus habitants van baixar a la plana i van fundar Vilafranca. Avui és una seu del Museu d’Arqueologia de Catalunya i el seu terme inclou Sant Miquel d’Olèrdola, Moja i Viladellops.",
+  "en": "The Olèrdola monumental site, on a hilltop of the Garraf massif, is one of the most important archaeological sites in Catalonia. It was a Bronze Age settlement, an Iberian oppidum and a Roman fort, whose wall and a large rock-cut cistern survive. In the 10th century it became the fortified town that controlled the Penedès, with the church of Sant Miquel and a necropolis of body-shaped tombs. When the frontier moved south, its people went down to the plain and founded Vilafranca. Today it is part of the Archaeology Museum of Catalonia, and the municipality also includes Sant Miquel d’Olèrdola, Moja and Viladellops."
+ },
+ "sights": [
+  {
+   "key": "santmiquel",
+   "img": "Iglesia de sant miquel d'olerdola-2014 (14).JPG",
+   "name": {
+    "es": "Iglesia de Sant Miquel",
+    "ca": "Església de Sant Miquel",
+    "en": "Church of Sant Miquel"
+   },
+   "d": {
+    "es": "Templo prerrománico y románico en lo alto del cerro, el corazón de la antigua ciudad.",
+    "ca": "Temple preromànic i romànic dalt del turó, el cor de l’antiga ciutat.",
+    "en": "Pre-Romanesque and Romanesque church on the hilltop, at the heart of the old town."
+   }
+  },
+  {
+   "key": "cisterna",
+   "img": "12 Jaciment d'Olèrdola, cisterna romana i feixes, amb Sant Miquel al fons.JPG",
+   "name": {
+    "es": "Cisterna romana",
+    "ca": "Cisterna romana",
+    "en": "Roman cistern"
+   },
+   "d": {
+    "es": "Excavada en la roca para guardar el agua de la fortaleza, con Sant Miquel al fondo.",
+    "ca": "Excavada a la roca per guardar l’aigua de la fortalesa, amb Sant Miquel al fons.",
+    "en": "Cut into the rock to store the fortress water, with Sant Miquel behind."
+   }
+  },
+  {
+   "key": "necropolis",
+   "img": "39 Necròpolis de Sant Miquel d'Olèrdola, tombes antropomorfes.JPG",
+   "name": {
+    "es": "Necrópolis medieval",
+    "ca": "Necròpolis medieval",
+    "en": "Medieval necropolis"
+   },
+   "d": {
+    "es": "Tumbas con forma de cuerpo humano talladas en la roca hace más de mil años.",
+    "ca": "Tombes amb forma de cos humà tallades a la roca fa més de mil anys.",
+    "en": "Body-shaped tombs carved into the rock more than a thousand years ago."
+   }
+  },
+  {
+   "key": "poble",
+   "img": "Església parroquial de Sant Miquel d'Olèrdola - 6.jpg",
+   "name": {
+    "es": "Sant Miquel d’Olèrdola",
+    "ca": "Sant Miquel d’Olèrdola",
+    "en": "Sant Miquel d’Olèrdola"
+   },
+   "d": {
+    "es": "El pueblo entre viñedos, con la montaña del conjunto monumental detrás.",
+    "ca": "El poble entre vinyes, amb la muntanya del conjunt monumental al darrere.",
+    "en": "The village among vineyards, with the monumental hill behind it."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

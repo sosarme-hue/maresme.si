@@ -1,0 +1,78 @@
+{
+ "slug": "sant-quinti-de-mediona",
+ "name": "Sant Quintí de Mediona",
+ "agenda": "sant-quinti-de-mediona",
+ "hero": "Castell de Sant Quintí 2.jpg",
+ "intro": {
+  "es": "Un pueblo de plazas porticadas y fuentes en el alto valle del Foix, con su castillo y el famoso ou com balla.",
+  "ca": "Un poble de places porxades i fonts a l’alta vall del Foix, amb el seu castell i el famós ou com balla.",
+  "en": "A village of arcaded squares and springs in the upper Foix valley, with its castle and the famous dancing egg."
+ },
+ "hist": {
+  "es": "Sant Quintí de Mediona nació alrededor de un castillo medieval, en el alto valle del Foix, muy ligado históricamente a Mediona. El núcleo antiguo conserva callejones con portales, la plaza de los Bastoners y patios porticados. En las afueras brotan las Fonts de les Deus, uno de los parajes más visitados de la zona, entre bosques de ribera junto al Foix. Durante el Corpus, el pueblo decora sus fuentes con flores para el tradicional ou com balla.",
+  "ca": "Sant Quintí de Mediona va néixer al voltant d’un castell medieval, a l’alta vall del Foix, molt lligat històricament a Mediona. El nucli antic conserva carrerons amb portals, la plaça dels Bastoners i patis porxats. Als afores brollen les Fonts de les Deus, un dels paratges més visitats de la zona, entre boscos de ribera vora el Foix. Per Corpus, el poble guarneix les fonts amb flors per al tradicional ou com balla.",
+  "en": "Sant Quintí de Mediona grew around a medieval castle in the upper Foix valley, historically closely tied to Mediona. The old centre keeps alleys with gateways, the Plaça dels Bastoners and arcaded courtyards. On the outskirts are the Fonts de les Deus springs, one of the most visited beauty spots in the area, among riverside woods by the Foix. At Corpus Christi the village decorates its fountains with flowers for the traditional dancing egg."
+ },
+ "sights": [
+  {
+   "key": "placa",
+   "img": "Sant Quintí de Mediona.jpg",
+   "name": {
+    "es": "Plaza porticada",
+    "ca": "Plaça porxada",
+    "en": "Arcaded square"
+   },
+   "d": {
+    "es": "Una fuente entre arcadas y naranjos en el corazón del pueblo.",
+    "ca": "Una font entre arcades i tarongers al cor del poble.",
+    "en": "A fountain among arcades and orange trees in the heart of the village."
+   }
+  },
+  {
+   "key": "castell",
+   "img": "Castell de Sant Quintí 1.jpg",
+   "name": {
+    "es": "Castillo de Sant Quintí",
+    "ca": "Castell de Sant Quintí",
+    "en": "Sant Quintí Castle"
+   },
+   "d": {
+    "es": "Los muros medievales que dieron origen al pueblo, entre pinos.",
+    "ca": "Els murs medievals que van donar origen al poble, entre pins.",
+    "en": "The medieval walls the village grew from, among pines."
+   }
+  },
+  {
+   "key": "ou",
+   "img": "Corpus, L'Ou com balla, Sant Quinti de Mediona.jpg",
+   "name": {
+    "es": "L’ou com balla",
+    "ca": "L’ou com balla",
+    "en": "The dancing egg"
+   },
+   "d": {
+    "es": "En Corpus, un huevo baila sobre el chorro de una fuente adornada con flores.",
+    "ca": "Per Corpus, un ou balla sobre el raig d’una font guarnida amb flors.",
+    "en": "At Corpus Christi an egg dances on the jet of a flower-decked fountain."
+   }
+  },
+  {
+   "key": "carrer",
+   "img": "Sant Quintí de Mediona estiu 2024 36.jpg",
+   "name": {
+    "es": "Calles del núcleo antiguo",
+    "ca": "Carrers del nucli antic",
+    "en": "Old-town streets"
+   },
+   "d": {
+    "es": "Portales y pasajes cubiertos para pasear sin prisa.",
+    "ca": "Portals i passatges coberts per passejar sense pressa.",
+    "en": "Gateways and covered passages for an unhurried stroll."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

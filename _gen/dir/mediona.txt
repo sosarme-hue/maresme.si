@@ -1,0 +1,8 @@
+Restaurant Cal Maristany|Restaurant|Avinguda Maristany, Urb. Font del Bosc|+34938178380|http://www.calmaristany.com/|4.2|749|41.4929131|1.6545395|10313145250771960149
+Les 3 Pedres|Restaurant|Carrer de les Escoles, 34, Sant Joan de Mediona|+34938985241||4.0|499|41.4779606|1.6134372|618509362031965315
+Casal Medionenc|Restaurant|Carrer de les Escoles, 10, Sant Joan de Mediona|+34607874717||4.1|254|41.4777322|1.6125664|8395495895184270585
+Mas Rodó Vitivinícola|Winery|Ctra. Sant Pere Sacarrera a Sant Joan de Mediona, km 2|+34932385780|http://www.masrodo.com/|4.9|105|41.4852476|1.6363996|7272440688841730523
+Casa rural Cal Farriol|Cottage|Carrer d'en Florenci Gustems, 18, Sant Joan de Mediona|+34699737693|http://www.calfarriol.com/|4.9|85|41.478297|1.6122745|8569120390380940439
+Finca Brugas - Heretat Lluch|Winery|Ctra. C-244, km 18|+34679758329||4.2|54|41.476347|1.661347|12851229897523953235
+Mas Xipres|Bed & breakfast|Carrer de l'Escola, s/n, Sant Pere Sacarrera|+34938178784|http://www.masxipres.com/|4.8|34|41.4892355|1.6508091|1397338513142916751
+Celler Can Vich|Winery|Carrer dels Pins, 22, Sant Joan de Mediona|+34646379850|http://www.cellercanvich.cat/|4.7|17|41.47666|1.61081|2068963624490073425

@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Turons de Pacs del Penedès - 4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Turons_de_Pacs_del_Pened%C3%A8s_-_4.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "santgenis": {
+  "file": "Sant Genís de Pacs, del Penedes, Barcelona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Gen%C3%ADs_de_Pacs,_del_Penedes,_Barcelona.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "torre": {
+  "file": "Torre Cercós - P1110492.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_Cerc%C3%B3s_-_P1110492.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "placavalls": {
+  "file": "El Pla de Cavalls - Pacs del Penedès - P1110277.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Pla_de_Cavalls_-_Pacs_del_Pened%C3%A8s_-_P1110277.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "poble": {
+  "file": "Pacs del Penedès (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pacs_del_Pened%C3%A8s_(1).jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Pere prlpz"
+ }
+}

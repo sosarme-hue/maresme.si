@@ -1,0 +1,78 @@
+{
+ "slug": "santa-fe-del-penedes",
+ "name": "Santa Fe del Penedès",
+ "agenda": "santa-fe-del-penedes",
+ "hero": "La Barberana - P1090888.jpg",
+ "intro": {
+  "es": "Uno de los municipios más pequeños del Penedès: masías, viñas y pequeños elaboradores de vino y cava.",
+  "ca": "Un dels municipis més petits del Penedès: masies, vinyes i petits elaboradors de vi i cava.",
+  "en": "One of the smallest municipalities in the Penedès: farmhouses, vines and small wine and cava makers."
+ },
+ "hist": {
+  "es": "Santa Fe del Penedès, entre la Granada y Vilafranca, es uno de los municipios más pequeños de la comarca, tanto en superficie como en población. Lo forman un núcleo de pocas calles y masías como els Botins, la Barberana o Mas Messeguer, repartidas entre viñedos. Aquí la vida gira alrededor de la viña, y varios viticultores y elaboradores artesanos abren sus bodegas para catas y visitas.",
+  "ca": "Santa Fe del Penedès, entre la Granada i Vilafranca, és un dels municipis més petits de la comarca, tant en superfície com en població. El formen un nucli de pocs carrers i masies com els Botins, la Barberana o Mas Messeguer, repartides entre vinyes. Aquí la vida gira al voltant de la vinya, i diversos viticultors i elaboradors artesans obren els cellers per a tastos i visites.",
+  "en": "Santa Fe del Penedès, between la Granada and Vilafranca, is one of the smallest municipalities in the area in both size and population. It is made up of a village of a few streets and farmhouses such as els Botins, la Barberana and Mas Messeguer, spread among vineyards. Life here revolves around the vine, and several growers and craft producers open their cellars for tastings and visits."
+ },
+ "sights": [
+  {
+   "key": "botins",
+   "img": "Masia els Botins - P1090922.jpg",
+   "name": {
+    "es": "Masia els Botins",
+    "ca": "Masia els Botins",
+    "en": "Els Botins farmhouse"
+   },
+   "d": {
+    "es": "Una masía rodeada de viñas, en uno de los barrios del término.",
+    "ca": "Una masia envoltada de vinyes, en un dels barris del terme.",
+    "en": "A farmhouse surrounded by vines, in one of the hamlets."
+   }
+  },
+  {
+   "key": "messeguer",
+   "img": "Mas Messeguer - P1090925.jpg",
+   "name": {
+    "es": "Mas Messeguer",
+    "ca": "Mas Messeguer",
+    "en": "Mas Messeguer"
+   },
+   "d": {
+    "es": "Casa de campo tradicional entre los cultivos.",
+    "ca": "Casa de camp tradicional entre els conreus.",
+    "en": "A traditional country house among the crops."
+   }
+  },
+  {
+   "key": "japona",
+   "img": "Can Japona - P1090916.jpg",
+   "name": {
+    "es": "Can Japona",
+    "ca": "Can Japona",
+    "en": "Can Japona"
+   },
+   "d": {
+    "es": "Otra de las masías que dibujan el paisaje vitícola de Santa Fe.",
+    "ca": "Una altra de les masies que dibuixen el paisatge vitícola de Santa Fe.",
+    "en": "Another of the farmhouses shaping Santa Fe’s wine landscape."
+   }
+  },
+  {
+   "key": "poble",
+   "img": "20250927 Santa Fe del Penedès.jpg",
+   "name": {
+    "es": "El pueblo",
+    "ca": "El poble",
+    "en": "The village"
+   },
+   "d": {
+    "es": "Pocas calles y mucha calma, a cinco minutos de Vilafranca.",
+    "ca": "Pocs carrers i molta calma, a cinc minuts de Vilafranca.",
+    "en": "A few streets and plenty of calm, five minutes from Vilafranca."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

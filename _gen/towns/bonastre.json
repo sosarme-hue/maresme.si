@@ -1,0 +1,78 @@
+{
+ "slug": "bonastre",
+ "name": "Bonastre",
+ "agenda": "bonastre",
+ "hero": "24 Vinyes del Mallol, amb el turó al fons (Bonastre).jpg",
+ "intro": {
+  "es": "Un pueblo pequeño al pie de su macizo, con viñas, fuentes y senderos hacia la Mola y el Puig Barbolí.",
+  "ca": "Un poble petit al peu del seu massís, amb vinyes, fonts i senders cap a la Mola i el Puig Barbolí.",
+  "en": "A small village at the foot of its massif, with vines, springs and trails up la Mola and Puig Barbolí."
+ },
+ "hist": {
+  "es": "Bonastre se encuentra en el extremo occidental del Baix Penedès, ya en el límite con el Tarragonès, al pie del macizo que lleva su nombre. Es un pueblo pequeño, de calles tranquilas, rodeado de viñedos como los del Mallol y de bosques de pino y encina. Los caminos llevan a fuentes como la de Santa Magdalena y a cimas como la Mola o el Puig Barbolí, con vistas sobre el mar y el interior.",
+  "ca": "Bonastre és a l’extrem occidental del Baix Penedès, ja al límit amb el Tarragonès, al peu del massís que porta el seu nom. És un poble petit, de carrers tranquils, envoltat de vinyes com les del Mallol i de boscos de pi i alzina. Els camins porten a fonts com la de Santa Magdalena i a cims com la Mola o el Puig Barbolí, amb vistes sobre el mar i l’interior.",
+  "en": "Bonastre lies at the western edge of the Baix Penedès, on the border with the Tarragonès, at the foot of the massif that bears its name. It is a small village of quiet streets, surrounded by vineyards such as those of el Mallol and by pine and holm-oak woods. Paths lead to springs such as Santa Magdalena and to peaks like la Mola and Puig Barbolí, with views of the sea and inland."
+ },
+ "sights": [
+  {
+   "key": "barboli",
+   "img": "Puig Barbolí vist des de Bonastre.jpg",
+   "name": {
+    "es": "Puig Barbolí",
+    "ca": "Puig Barbolí",
+    "en": "Puig Barbolí"
+   },
+   "d": {
+    "es": "La cima que vigila el pueblo, meta de excursiones.",
+    "ca": "El cim que vigila el poble, destí d’excursions.",
+    "en": "The peak watching over the village, a hiking goal."
+   }
+  },
+  {
+   "key": "mola",
+   "img": "La Mola (Bonastre).jpg",
+   "name": {
+    "es": "La Mola",
+    "ca": "La Mola",
+    "en": "La Mola"
+   },
+   "d": {
+    "es": "Una montaña de perfil plano con vistas sobre el Baix Penedès.",
+    "ca": "Una muntanya de perfil pla amb vistes sobre el Baix Penedès.",
+    "en": "A flat-topped hill with views over the Baix Penedès."
+   }
+  },
+  {
+   "key": "font",
+   "img": "Font de Santa Magdalena, Bonastre.jpg",
+   "name": {
+    "es": "Font de Santa Magdalena",
+    "ca": "Font de Santa Magdalena",
+    "en": "Santa Magdalena spring"
+   },
+   "d": {
+    "es": "Una fuente entre árboles, buen lugar para una parada.",
+    "ca": "Una font entre arbres, bon lloc per fer una parada.",
+    "en": "A spring among trees, a good place to stop."
+   }
+  },
+  {
+   "key": "setro",
+   "img": "Cal Setró (Bonastre).jpg",
+   "name": {
+    "es": "Cal Setró",
+    "ca": "Cal Setró",
+    "en": "Cal Setró"
+   },
+   "d": {
+    "es": "Una casa del núcleo antiguo de Bonastre.",
+    "ca": "Una casa del nucli antic de Bonastre.",
+    "en": "A house in Bonastre’s old centre."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

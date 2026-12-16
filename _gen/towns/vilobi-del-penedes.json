@@ -1,0 +1,78 @@
+{
+ "slug": "vilobi-del-penedes",
+ "name": "Vilobí del Penedès",
+ "agenda": "vilobi-del-penedes",
+ "hero": "La Torre (Vilobí del Penedès) - P1160037.jpg",
+ "intro": {
+  "es": "Viñedos, masías fortificadas y los Pèlags, unas lagunas de aguas turquesa nacidas de antiguas canteras de arcilla.",
+  "ca": "Vinyes, masies fortificades i els Pèlags, unes llacunes d’aigües turqueses nascudes d’antigues pedreres d’argila.",
+  "en": "Vineyards, fortified farmhouses and the Pèlags, turquoise pools born from old clay pits."
+ },
+ "hist": {
+  "es": "Vilobí del Penedès se documenta en el siglo X y creció en torno a su iglesia y a masías como La Torre o Vallformosa, en pleno llano vitícola entre Vilafranca y Sant Martí Sarroca. Su término reúne pequeños núcleos y masías como Bellver o Cal Descregut. En el siglo XX la extracción de arcilla para las fábricas de tejas y ladrillos dejó grandes agujeros que el agua acabó llenando: son los Pèlags, hoy un paraje natural con lagunas de color turquesa rodeadas de viñas.",
+  "ca": "Vilobí del Penedès es documenta al segle X i va créixer al voltant de la seva església i de masies com La Torre o Vallformosa, en plena plana vitícola entre Vilafranca i Sant Martí Sarroca. El terme aplega petits nuclis i masies com Bellver o Cal Descregut. Al segle XX l’extracció d’argila per a les bòbiles va deixar grans forats que l’aigua va acabar omplint: són els Pèlags, avui un paratge natural amb llacunes de color turquesa envoltades de vinyes.",
+  "en": "Vilobí del Penedès is recorded in the 10th century and grew around its church and farmhouses such as La Torre and Vallformosa, on the wine plain between Vilafranca and Sant Martí Sarroca. The municipality includes small hamlets and farmhouses such as Bellver and Cal Descregut. In the 20th century, clay digging for tile and brick works left large pits that filled with water: these are the Pèlags, now a natural area of turquoise pools surrounded by vines."
+ },
+ "sights": [
+  {
+   "key": "pelags",
+   "img": "20250330 Pèlag D (Vilobí del Penedès) 2.jpg",
+   "name": {
+    "es": "Els Pèlags",
+    "ca": "Els Pèlags",
+    "en": "The Pèlags"
+   },
+   "d": {
+    "es": "Lagunas turquesa entre paredes de arcilla, a un paseo del pueblo.",
+    "ca": "Llacunes turqueses entre parets d’argila, a un passeig del poble.",
+    "en": "Turquoise pools between clay walls, a short walk from the village."
+   }
+  },
+  {
+   "key": "pelag2",
+   "img": "20250330 Pèlag C (Vilobí del Penedès).jpg",
+   "name": {
+    "es": "Ruta de los Pèlags",
+    "ca": "Ruta dels Pèlags",
+    "en": "Pèlags trail"
+   },
+   "d": {
+    "es": "Un itinerario señalizado enlaza las lagunas entre pinos y viñas.",
+    "ca": "Un itinerari senyalitzat enllaça les llacunes entre pins i vinyes.",
+    "en": "A waymarked trail links the pools through pines and vines."
+   }
+  },
+  {
+   "key": "torre",
+   "img": "La Torre (Vilobí del Penedès) - P1160021.jpg",
+   "name": {
+    "es": "La Torre",
+    "ca": "La Torre",
+    "en": "La Torre"
+   },
+   "d": {
+    "es": "Masía fortificada que domina los viñedos, uno de los núcleos históricos del término.",
+    "ca": "Masia fortificada que domina les vinyes, un dels nuclis històrics del terme.",
+    "en": "A fortified farmhouse overlooking the vineyards, one of the historic hamlets."
+   }
+  },
+  {
+   "key": "vinyes",
+   "img": "La Torre (Vilobí del Penedès) - P1150859.jpg",
+   "name": {
+    "es": "Entre viñas",
+    "ca": "Entre vinyes",
+    "en": "Among the vines"
+   },
+   "d": {
+    "es": "Masías y pinos en el paisaje vitícola entre Vilobí y Sant Martí Sarroca.",
+    "ca": "Masies i pins al paisatge vitícola entre Vilobí i Sant Martí Sarroca.",
+    "en": "Farmhouses and pines in the wine landscape between Vilobí and Sant Martí Sarroca."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

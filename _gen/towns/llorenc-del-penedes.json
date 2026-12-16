@@ -1,0 +1,78 @@
+{
+ "slug": "llorenc-del-penedes",
+ "name": "Llorenç del Penedès",
+ "agenda": "llorenc-del-penedes",
+ "hero": "Celler cooperatiu (Llorenç del Penedès) - 1.jpg",
+ "intro": {
+  "es": "Un castillo, una ermita entre viñas y el jardín que dejó el músico Oriol Martorell en un pueblo vinícola del Baix Penedès.",
+  "ca": "Un castell, una ermita entre vinyes i el jardí que va deixar el músic Oriol Martorell en un poble vinícola del Baix Penedès.",
+  "en": "A castle, a chapel among vines and the garden left by musician Oriol Martorell in a Baix Penedès wine village."
+ },
+ "hist": {
+  "es": "Llorenç del Penedès creció alrededor de su castillo medieval y de la iglesia de Sant Llorenç, en el centro del Baix Penedès. Fue siempre un pueblo de viña, con una cooperativa que aún recuerda la importancia del vino. En las afueras, la ermita de l’Estrella y su masía son un buen destino para pasear entre cepas, y en el pueblo se conserva el jardín vinculado al músico y pedagogo Oriol Martorell.",
+  "ca": "Llorenç del Penedès va créixer al voltant del castell medieval i de l’església de Sant Llorenç, al centre del Baix Penedès. Sempre va ser un poble de vinya, amb un celler cooperatiu que encara recorda la importància del vi. Als afores, l’ermita de l’Estrella i la seva masia són un bon destí per passejar entre ceps, i al poble es conserva el jardí vinculat al músic i pedagog Oriol Martorell.",
+  "en": "Llorenç del Penedès grew around its medieval castle and the church of Sant Llorenç, in the centre of the Baix Penedès. It has always been a wine village, with a cooperative that still recalls the importance of wine. On the outskirts, the Estrella chapel and farmhouse make a good walk among the vines, and the village keeps the garden linked to musician and teacher Oriol Martorell."
+ },
+ "sights": [
+  {
+   "key": "estrella",
+   "img": "Ermita de l'Estrella (Llorenç del Penedès) - 2.jpg",
+   "name": {
+    "es": "Ermita de l’Estrella",
+    "ca": "Ermita de l’Estrella",
+    "en": "Estrella chapel"
+   },
+   "d": {
+    "es": "Una ermita entre viñas, a un paseo del pueblo.",
+    "ca": "Una ermita entre vinyes, a un passeig del poble.",
+    "en": "A chapel among vines, a short walk from the village."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "Esglesia Llorenç del Penedès.jpg",
+   "name": {
+    "es": "Iglesia de Sant Llorenç",
+    "ca": "Església de Sant Llorenç",
+    "en": "Church of Sant Llorenç"
+   },
+   "d": {
+    "es": "La iglesia parroquial, junto al castillo.",
+    "ca": "L’església parroquial, al costat del castell.",
+    "en": "The parish church, beside the castle."
+   }
+  },
+  {
+   "key": "celler",
+   "img": "Celler cooperatiu (Llorenç del Penedès) - 1.jpg",
+   "name": {
+    "es": "Cooperativa vinícola",
+    "ca": "Celler cooperatiu",
+    "en": "Wine cooperative"
+   },
+   "d": {
+    "es": "El edificio donde los payeses llevaban la uva.",
+    "ca": "L’edifici on els pagesos portaven el raïm.",
+    "en": "The building where farmers brought their grapes."
+   }
+  },
+  {
+   "key": "jardi",
+   "img": "Jardí d'Oriol Martorell 06.jpg",
+   "name": {
+    "es": "Jardín de Oriol Martorell",
+    "ca": "Jardí d’Oriol Martorell",
+    "en": "Oriol Martorell garden"
+   },
+   "d": {
+    "es": "Un rincón verde ligado a la memoria del músico.",
+    "ca": "Un racó verd lligat a la memòria del músic.",
+    "en": "A green corner linked to the musician’s memory."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

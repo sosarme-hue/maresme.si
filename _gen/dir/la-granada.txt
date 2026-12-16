@@ -1,0 +1,8 @@
+Cellers Maset|Winery|Carretera C-15, km 19|+34900200250|http://www.maset.com/|4.3|453|41.3799348|1.7131821|11344496716675334011
+Restaurant Sumoll|Catalonian restaurant|Masia Gustems, Ctra. de Sant Sadurní a Vilafranca, km 8|+34938975089|http://www.sumoll.com/|4.4|2480|41.3742484|1.7265514|6730042773254035931
+Tràfec|Bar|Carrer de Pau Casals, 10|+34931036340||4.4|330|41.3727971|1.7223485|4670052524228290476
+La Bòbila|Bar|Carrer de l'Estació, 33|+34931312702||4.2|257|41.3764335|1.7199545|15456345176102757386
+Celler Cooperatiu de la Granada|Winery|Carrer de l'Estació, 59|+34938974201|https://cellerlagranada.com/|4.5|110|41.3754253|1.7208607|5557187521217708753
+Caves Miquel Pons|Winery|Carrer Baix Llobregat, 5|+34938974541|http://www.cavamiquelpons.com/|4.8|71|41.3718894|1.7254295|15729146095474674278
+C.A.P. Colomé|Winery|El Mas, 11|+34938974251|http://www.capcolome.com/|4.6|61|41.3777377|1.7272781|16479137498127027199
+Ferré i Catasús|Winery|Ctra. Sant Sadurní, km 8|+34938974558|http://www.ferreicatasus.com/|4.3|51|41.3741712|1.7266286|15093646657389904516

@@ -1,0 +1,78 @@
+{
+ "slug": "olesa-de-bonesvalls",
+ "name": "Olesa de Bonesvalls",
+ "agenda": "olesa-de-bonesvalls",
+ "hero": "Muntanyes de l'Ordal - 8.jpg",
+ "intro": {
+  "es": "Un pueblo entre el Garraf y las montañas de l’Ordal, con un antiguo hospital de peregrinos y senderos por el parque natural.",
+  "ca": "Un poble entre el Garraf i les muntanyes de l’Ordal, amb un antic hospital de pelegrins i senders pel parc natural.",
+  "en": "A village between the Garraf and the Ordal hills, with an old pilgrims’ hospital and trails through the nature park."
+ },
+ "hist": {
+  "es": "Olesa de Bonesvalls ocupa un valle en el extremo oriental del Alt Penedès, entre el macizo del Garraf y las montañas de l’Ordal. Por aquí pasaba el antiguo camino de Barcelona a Tarragona, y en la Edad Media se fundó un hospital para acoger a viajeros y peregrinos, cuyo edificio aún se conserva junto a la calle de Santa Marta. Parte de su término forma parte del Parc del Garraf, con cimas, barrancos y antiguos hornos de cal, y en sus campos se cultiva la viña.",
+  "ca": "Olesa de Bonesvalls ocupa una vall a l’extrem oriental de l’Alt Penedès, entre el massís del Garraf i les muntanyes de l’Ordal. Per aquí passava l’antic camí de Barcelona a Tarragona, i a l’edat mitjana s’hi va fundar un hospital per acollir viatgers i pelegrins, l’edifici del qual encara es conserva al carrer de Santa Marta. Part del terme forma part del Parc del Garraf, amb cims, barrancs i antics forns de calç, i als camps s’hi conrea la vinya.",
+  "en": "Olesa de Bonesvalls lies in a valley at the eastern edge of the Alt Penedès, between the Garraf massif and the Ordal hills. The old road from Barcelona to Tarragona passed this way, and in the Middle Ages a hospital was founded to shelter travellers and pilgrims; its building still stands on Carrer de Santa Marta. Part of the municipality lies within the Garraf Nature Park, with peaks, ravines and old lime kilns, while vines grow in its fields."
+ },
+ "sights": [
+  {
+   "key": "hospital",
+   "img": "Antic Hospital de Cervelló (Olesa de Bonesvalls) - 1.jpg",
+   "name": {
+    "es": "Antiguo Hospital de Cervelló",
+    "ca": "Antic Hospital de Cervelló",
+    "en": "Old Cervelló Hospital"
+   },
+   "d": {
+    "es": "El edificio medieval que acogía a viajeros en el camino de Barcelona a Tarragona.",
+    "ca": "L’edifici medieval que acollia viatgers al camí de Barcelona a Tarragona.",
+    "en": "The medieval building that sheltered travellers on the Barcelona–Tarragona road."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "Església parroquial de Sant Joan Baptista (Olesa de Bonesvalls) - 1.jpg",
+   "name": {
+    "es": "Sant Joan Baptista",
+    "ca": "Sant Joan Baptista",
+    "en": "Sant Joan Baptista"
+   },
+   "d": {
+    "es": "La iglesia parroquial, en el centro del pueblo.",
+    "ca": "L’església parroquial, al centre del poble.",
+    "en": "The parish church, in the village centre."
+   }
+  },
+  {
+   "key": "garraf",
+   "img": "Turó del Fanxó i Puig del Cérvol.jpg",
+   "name": {
+    "es": "Parc del Garraf",
+    "ca": "Parc del Garraf",
+    "en": "Garraf Nature Park"
+   },
+   "d": {
+    "es": "Cimas de roca caliza y matorral mediterráneo para caminar.",
+    "ca": "Cims de roca calcària i brolla mediterrània per caminar.",
+    "en": "Limestone peaks and Mediterranean scrub for walking."
+   }
+  },
+  {
+   "key": "forn",
+   "img": "Forn de calç d'en Ràfols, Olesa de Bonesvalls.jpg",
+   "name": {
+    "es": "Horno de cal d’en Ràfols",
+    "ca": "Forn de calç d’en Ràfols",
+    "en": "Ràfols lime kiln"
+   },
+   "d": {
+    "es": "Testimonio de un oficio antiguo de estas montañas.",
+    "ca": "Testimoni d’un ofici antic d’aquestes muntanyes.",
+    "en": "A reminder of an old trade in these hills."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

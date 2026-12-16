@@ -1,0 +1,64 @@
+{
+ "slug": "el-pla-del-penedes",
+ "name": "el Pla del Penedès",
+ "agenda": "el-pla-del-penedes",
+ "hero": "El Pla del Penedès - P1150861.jpg",
+ "intro": {
+  "es": "Un pueblo de llano entre viñas, con Montserrat al fondo, cavas familiares y uno de los desayunos de tenedor más famosos de la comarca.",
+  "ca": "Un poble de plana entre vinyes, amb Montserrat al fons, caves familiars i un dels esmorzars de forquilla més famosos de la comarca.",
+  "en": "A village on the plain among vines, with Montserrat behind, family cava cellars and one of the most famous hearty breakfasts in the area."
+ },
+ "hist": {
+  "es": "El Pla del Penedès se extiende por la llanura central del Alt Penedès, entre Sant Sadurní y Vilafranca, y su nombre lo dice todo: un terreno abierto y fértil donde la viña lo ocupa casi todo. El pueblo creció alrededor de su iglesia y de barrios de masías como Bonavista, Les Parellades o El Pujolet. Desde el siglo XIX la mayoría de familias se dedicó a la uva y al cava, y hoy varias bodegas familiares abren sus puertas a quien quiera conocerlas.",
+  "ca": "El Pla del Penedès s’estén per la plana central de l’Alt Penedès, entre Sant Sadurní i Vilafranca, i el seu nom ho diu tot: un terreny obert i fèrtil on la vinya ho ocupa gairebé tot. El poble va créixer al voltant de l’església i de barris de masies com Bonavista, les Parellades o el Pujolet. Des del segle XIX la majoria de famílies es va dedicar al raïm i al cava, i avui diversos cellers familiars obren les portes a qui els vulgui conèixer.",
+  "en": "El Pla del Penedès spreads across the central plain of the Alt Penedès, between Sant Sadurní and Vilafranca, and its name says it all: open, fertile land almost entirely covered in vines. The village grew around its church and farmhouse quarters such as Bonavista, Les Parellades and El Pujolet. Since the 19th century most families have worked with grapes and cava, and today several family wineries welcome visitors."
+ },
+ "sights": [
+  {
+   "key": "ajuntament",
+   "img": "El-Pla-del-Penedes.jpg",
+   "name": {
+    "es": "Plaza del Ayuntamiento",
+    "ca": "Plaça de l’Ajuntament",
+    "en": "Town hall square"
+   },
+   "d": {
+    "es": "El centro del pueblo, con la casa consistorial.",
+    "ca": "El centre del poble, amb la casa consistorial.",
+    "en": "The village centre, with the town hall."
+   }
+  },
+  {
+   "key": "poble",
+   "img": "El Pla del Penedès - P1150799.jpg",
+   "name": {
+    "es": "El pueblo entre viñas",
+    "ca": "El poble entre vinyes",
+    "en": "The village among vines"
+   },
+   "d": {
+    "es": "Casas blancas en medio del llano, con las sierras al fondo.",
+    "ca": "Cases blanques enmig de la plana, amb les serres al fons.",
+    "en": "White houses in the middle of the plain, with the hills behind."
+   }
+  },
+  {
+   "key": "parellades",
+   "img": "Les Parellades (el Pla del Penedès) - P1150785 (cropped).jpg",
+   "name": {
+    "es": "Les Parellades",
+    "ca": "Les Parellades",
+    "en": "Les Parellades"
+   },
+   "d": {
+    "es": "Uno de los barrios de masías que salpican los viñedos del municipio.",
+    "ca": "Un dels barris de masies que esquitxen les vinyes del municipi.",
+    "en": "One of the farmhouse hamlets dotted among the vineyards."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

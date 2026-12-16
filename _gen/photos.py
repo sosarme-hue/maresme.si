@@ -9,12 +9,12 @@ meta={}
 want=[('hero',T['hero'])]+[(s['key'],s['img']) for s in T['sights']]
 for key,f in want:
     f=f.replace('File:','')
-    d=get('https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1920&titles='+urllib.parse.quote('File:'+f))
+    d=get('https://ca.wikipedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=1920&titles='+urllib.parse.quote('File:'+f))
     p=list(d['query']['pages'].values())[0]; ii=p['imageinfo'][0]; em=ii.get('extmetadata',{})
     if ii['width']<(1600 if key=='hero' else 1000): sys.exit(f'{f}: solo {ii["width"]} px, elige otra')
     if ii['width']<=1920:
         sw=1280 if ii['width']>1280 else 960
-        d=get('https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url&iiurlwidth=%d&titles=%s'%(sw,urllib.parse.quote('File:'+f)))
+        d=get('https://ca.wikipedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url&iiurlwidth=%d&titles=%s'%(sw,urllib.parse.quote('File:'+f)))
         ii['thumburl']=list(d['query']['pages'].values())[0]['imageinfo'][0]['thumburl']
     art=re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>','',em.get('Artist',{}).get('value','')))).strip()[:80]
     meta[key]=dict(file=f,page=ii['descriptionurl'],lic=em.get('LicenseShortName',{}).get('value',''),artist=art)

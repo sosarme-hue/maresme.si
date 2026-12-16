@@ -1,0 +1,5 @@
+Braseria La Mossegada|Grill|Av. del Rei Pere I, 18|+34977671803||4.0|825|41.2640404|1.5989582|5148932973909822139
+Agrobotiga Agro-Tast l'Arboç|Catalonian restaurant|Ctra. de l'Arboç a Banyeres, km 3,8|+34654783330|http://www.cevipe.cat/|4.2|724|41.2727932|1.5947963|7425812102762007355
+Hotel Don Pelayo|Hotel|Avinguda Mossèn Jacint Verdaguer, 58-62|+34977167081|https://www.donpelayohotel.com/|4.5|467|41.2667979|1.6051264|15042943995790423344
+Coffee&Drive|Restaurant|Rambla Josep Gener, 16|+34877911890||4.8|291|41.266037|1.6018517|9803395192233006446
+El Pati Gastrobar|Restaurant|Carrer de l'Hospital, 13|+34722192768||4.4|232|41.2672268|1.6012847|16900731484093695864

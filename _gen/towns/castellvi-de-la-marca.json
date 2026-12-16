@@ -1,0 +1,78 @@
+{
+ "slug": "castellvi-de-la-marca",
+ "name": "Castellví de la Marca",
+ "agenda": "castellvi-de-la-marca",
+ "hero": "Castellvell de la Marca (Castellví de la Marca) - 2.jpg",
+ "intro": {
+  "es": "Las ruinas del castillo de la Marca sobre un cerro, iglesias románicas y torres de defensa entre viñas, cavas y masías.",
+  "ca": "Les ruïnes del castell de la Marca dalt d’un turó, esglésies romàniques i torres de defensa entre vinyes, caves i masies.",
+  "en": "The ruins of the Marca castle on a hilltop, Romanesque churches and watchtowers among vines, cava cellars and farmhouses."
+ },
+ "hist": {
+  "es": "Castellví de la Marca toma su nombre del castillo que, desde el siglo X, vigilaba la «marca» o frontera del condado de Barcelona; hoy sus restos, conocidos como el Castellot, coronan un cerro con vistas a todo el Penedès. El municipio es un conjunto de núcleos dispersos, como La Múnia, Les Cases Noves de la Riera o Sant Marçal, con iglesias, torres de defensa y grandes masías. La viña lo ocupa casi todo y varias bodegas familiares elaboran cavas y vinos ecológicos.",
+  "ca": "Castellví de la Marca pren el nom del castell que, des del segle X, vigilava la «marca» o frontera del comtat de Barcelona; avui les seves restes, conegudes com el Castellot, coronen un turó amb vistes a tot el Penedès. El municipi és un conjunt de nuclis dispersos, com la Múnia, les Cases Noves de la Riera o Sant Marçal, amb esglésies, torres de defensa i grans masies. La vinya ho ocupa gairebé tot i diversos cellers familiars elaboren caves i vins ecològics.",
+  "en": "Castellví de la Marca takes its name from the castle that, from the 10th century, guarded the “march” or frontier of the County of Barcelona; its ruins, known as the Castellot, crown a hill looking over the whole Penedès. The municipality is a set of scattered villages, such as La Múnia, Les Cases Noves de la Riera and Sant Marçal, with churches, watchtowers and large farmhouses. Vines cover almost everything, and several family wineries make organic cavas and wines."
+ },
+ "sights": [
+  {
+   "key": "santsadurni",
+   "img": "Església parroquial de Sant Sadurní (Castellví de la Marca) - 2.jpg",
+   "name": {
+    "es": "Sant Sadurní",
+    "ca": "Sant Sadurní",
+    "en": "Sant Sadurní"
+   },
+   "d": {
+    "es": "La iglesia parroquial, en el núcleo que da nombre al municipio.",
+    "ca": "L’església parroquial, al nucli que dona nom al municipi.",
+    "en": "The parish church, in the village that gives the municipality its name."
+   }
+  },
+  {
+   "key": "munia",
+   "img": "Església de Santa Maria de la Múnia (Castellví de la Marca) - 1.jpg",
+   "name": {
+    "es": "Santa Maria de la Múnia",
+    "ca": "Santa Maria de la Múnia",
+    "en": "Santa Maria de la Múnia"
+   },
+   "d": {
+    "es": "La iglesia del núcleo más poblado del término, entre viñedos.",
+    "ca": "L’església del nucli més poblat del terme, entre vinyes.",
+    "en": "The church of the largest village, among vineyards."
+   }
+  },
+  {
+   "key": "torreta",
+   "img": "Torre de la Torreta (Castellví de la Marca) - 2.jpg",
+   "name": {
+    "es": "Torre de la Torreta",
+    "ca": "Torre de la Torreta",
+    "en": "Torreta tower"
+   },
+   "d": {
+    "es": "Una de las torres de defensa que salpican el término.",
+    "ca": "Una de les torres de defensa que esquitxen el terme.",
+    "en": "One of the watchtowers dotted across the municipality."
+   }
+  },
+  {
+   "key": "vinyet",
+   "img": "Capella de la Verge del Vinyet (Castellví de la Marca) - 2.jpg",
+   "name": {
+    "es": "Capilla del Vinyet",
+    "ca": "Capella del Vinyet",
+    "en": "Vinyet chapel"
+   },
+   "d": {
+    "es": "Una pequeña capilla rural rodeada de campos.",
+    "ca": "Una petita capella rural envoltada de camps.",
+    "en": "A small country chapel surrounded by fields."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

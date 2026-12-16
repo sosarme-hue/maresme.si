@@ -1,0 +1,26 @@
+{
+ "hero": {
+  "file": "077 Sindicat Agrícola, c. Major 42-44 (Masllorenç).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:077_Sindicat_Agr%C3%ADcola,_c._Major_42-44_(Maslloren%C3%A7).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "sindicat": {
+  "file": "077 Sindicat Agrícola, c. Major 42-44 (Masllorenç).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:077_Sindicat_Agr%C3%ADcola,_c._Major_42-44_(Maslloren%C3%A7).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Enric"
+ },
+ "calvives": {
+  "file": "20251019 Cal Vives (Masllorenç) 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20251019_Cal_Vives_(Maslloren%C3%A7)_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Masquer11"
+ },
+ "pedrera": {
+  "file": "20241230 La Pedrera (Masllorenç).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20241230_La_Pedrera_(Maslloren%C3%A7).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Masquer11"
+ }
+}

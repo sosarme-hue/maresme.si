@@ -1,0 +1,12 @@
+Restaurant Can Panyella|Catalonian restaurant|Camí Can Valls, 10|+34937792305|https://www.canpanyella.cat/|4.1|934|41.4462245|1.865355|9382756122220868864
+La Gralla|Bar|Plaça de l'Església, 7|+34635635056||4.5|447|41.4397869|1.8650492|977398022781224812
+Gínjol|Restaurant|Carrer Vicenç Perelló, 9|+34937790506||4.6|392|41.440291|1.8661355|5035607467688788278
+L'Encís Restaurant|Mediterranean restaurant|C-243b, km 7,5|+34633047265||4.4|363|41.44478|1.8749092|18059746639967310799
+Hotel Can Panyella|Hotel|Camí Can Valls, s/n|+34937792145|https://www.canpanyella.cat/|4.4|351|41.4459995|1.8653679|9156178401509767244
+El Recó|Restaurant|Plaça de la Vila, 5|+34936258628||4.2|328|41.440689|1.8635341|11221888867735947551
+Graelles Can Torrents|Barbecue restaurant|Carretera C-243b|+34650095025||4.2|325|41.4329924|1.8654466|7329630804314656110
+Torelló Viticultors|Winery|C-243b, km 13,5|+34938910793|https://www.torello.com/|4.7|157|41.4234489|1.839965|12720709225693152234
+L'Habitual de Casa Sabor|Catalonian restaurant|Pol. Ind. La Gelidense, C. Sant Lluís Cusó, 5C|+34932546499|http://casasabor.es/|4.7|154|41.4485858|1.8636967|14556180898579826084
+Calalola|Restaurant|Av. Europa, 17-19|+34937792385||4.3|139|41.439744|1.861557|13912555763461688143
+Can Pasqual|Winery|Ctra. Sant Llorenç d'Hortons, km 1,6|+34937790157|https://canpasqual.com/|4.3|110|41.445689|1.8586183|14041684581746187658
+Ca la Petit|Restaurant|Pol. Ind. La Gelidense|+34932502593||4.3|91|41.4485616|1.8637912|10792046489857126110

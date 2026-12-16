@@ -1,0 +1,64 @@
+{
+ "slug": "bellvei",
+ "name": "Bellvei",
+ "agenda": "bellvei",
+ "hero": "Castell de la Muga, Bellvei.jpg",
+ "intro": {
+  "es": "Un pueblo tranquilo del Baix Penedès, entre el mar y las viñas, con una torre de defensa y masías fortificadas.",
+  "ca": "Un poble tranquil del Baix Penedès, entre el mar i les vinyes, amb una torre de defensa i masies fortificades.",
+  "en": "A quiet Baix Penedès village between sea and vines, with a watchtower and fortified farmhouses."
+ },
+ "hist": {
+  "es": "Bellvei se encuentra entre el Vendrell y l’Arboç, a pocos kilómetros de la costa. El pueblo creció alrededor de su torre de defensa, hoy integrada en la casa de Cal Roig, construida para protegerse de los ataques que llegaban del mar. En su término hay masías fortificadas como el Mas de la Muga, con aspecto de castillo, y antiguas norias que regaban los huertos. Hoy combina el núcleo antiguo con barrios residenciales y campos de viña.",
+  "ca": "Bellvei és entre el Vendrell i l’Arboç, a pocs quilòmetres de la costa. El poble va créixer al voltant de la torre de defensa, avui integrada a la casa de Cal Roig, construïda per protegir-se dels atacs que arribaven del mar. Al terme hi ha masies fortificades com el Mas de la Muga, amb aspecte de castell, i antigues sínies que regaven els horts. Avui combina el nucli antic amb barris residencials i camps de vinya.",
+  "en": "Bellvei lies between El Vendrell and L’Arboç, a few kilometres from the coast. The village grew around its watchtower, now part of the Cal Roig house, built for protection against attacks from the sea. The municipality has fortified farmhouses such as the castle-like Mas de la Muga, and old water wheels that irrigated the gardens. Today it combines the old centre with residential areas and vineyards."
+ },
+ "sights": [
+  {
+   "key": "torre",
+   "img": "Cal Roig (Bellvei) - 1.jpg",
+   "name": {
+    "es": "Torre de Bellvei",
+    "ca": "Torre de Bellvei",
+    "en": "Bellvei tower"
+   },
+   "d": {
+    "es": "La torre de defensa que dio origen al pueblo, en Cal Roig.",
+    "ca": "La torre de defensa que va donar origen al poble, a Cal Roig.",
+    "en": "The watchtower the village grew from, at Cal Roig."
+   }
+  },
+  {
+   "key": "sinia",
+   "img": "La Sínia (Bellvei) - 1.jpg",
+   "name": {
+    "es": "La Sínia",
+    "ca": "La Sínia",
+    "en": "The water wheel"
+   },
+   "d": {
+    "es": "Una antigua noria, recuerdo de los huertos que rodeaban el pueblo.",
+    "ca": "Una antiga sínia, record dels horts que envoltaven el poble.",
+    "en": "An old water wheel, a reminder of the gardens around the village."
+   }
+  },
+  {
+   "key": "rectoral",
+   "img": "Casa Rectoral (Bellvei) - 2.jpg",
+   "name": {
+    "es": "Casa Rectoral",
+    "ca": "Casa Rectoral",
+    "en": "Rectory"
+   },
+   "d": {
+    "es": "La casa del párroco, en el núcleo antiguo.",
+    "ca": "La casa del rector, al nucli antic.",
+    "en": "The rectory, in the old centre."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

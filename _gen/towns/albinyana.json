@@ -1,0 +1,64 @@
+{
+ "slug": "albinyana",
+ "name": "Albinyana",
+ "agenda": "albinyana",
+ "hero": "L'església Sant Bartomeu d'Albinyana.JPG",
+ "intro": {
+  "es": "Un pueblo de colinas entre viñas y pinares, con vistas sobre todo el Baix Penedès y el parque acuático más conocido de la comarca.",
+  "ca": "Un poble de turons entre vinyes i pinedes, amb vistes sobre tot el Baix Penedès i el parc aquàtic més conegut de la comarca.",
+  "en": "A hill village among vines and pine woods, with views over the whole Baix Penedès and the area’s best-known water park."
+ },
+ "hist": {
+  "es": "Albinyana se asienta en las primeras colinas del interior del Baix Penedès, a pocos kilómetros del Vendrell. El núcleo antiguo creció alrededor de la iglesia de Sant Bartomeu y de los restos de su castillo, y el término incluye otros núcleos como Les Peces y urbanizaciones entre pinares. Desde la ermita de Sant Antoni y las sierras de la Papiola se ve el llano hasta el mar. Es tierra de viña y algarrobo, y también la sede del parque acuático Aqualeón.",
+  "ca": "Albinyana s’assenta als primers turons de l’interior del Baix Penedès, a pocs quilòmetres del Vendrell. El nucli antic va créixer al voltant de l’església de Sant Bartomeu i de les restes del castell, i el terme inclou altres nuclis com les Peces i urbanitzacions entre pinedes. Des de l’ermita de Sant Antoni i les serres de la Papiola es veu la plana fins al mar. És terra de vinya i garrofer, i també la seu del parc aquàtic Aqualeón.",
+  "en": "Albinyana sits on the first hills of the inland Baix Penedès, a few kilometres from El Vendrell. The old village grew around the church of Sant Bartomeu and the remains of its castle, and the municipality also includes Les Peces and housing among pine woods. From the Sant Antoni chapel and the Papiola hills you can see across the plain to the sea. It is vine and carob country, and also home to the Aqualeón water park."
+ },
+ "sights": [
+  {
+   "key": "santbartomeu",
+   "img": "L'església Sant Bartomeu d'Albinyana.JPG",
+   "name": {
+    "es": "Sant Bartomeu",
+    "ca": "Sant Bartomeu",
+    "en": "Sant Bartomeu"
+   },
+   "d": {
+    "es": "La iglesia parroquial en lo alto del núcleo antiguo.",
+    "ca": "L’església parroquial dalt del nucli antic.",
+    "en": "The parish church at the top of the old village."
+   }
+  },
+  {
+   "key": "ermita",
+   "img": "Albinyana - Ermita de Sant Antoni.jpg",
+   "name": {
+    "es": "Ermita de Sant Antoni",
+    "ca": "Ermita de Sant Antoni",
+    "en": "Sant Antoni chapel"
+   },
+   "d": {
+    "es": "Una ermita en un cerro con vistas sobre el llano.",
+    "ca": "Una ermita dalt d’un turó amb vistes sobre la plana.",
+    "en": "A hilltop chapel with views over the plain."
+   }
+  },
+  {
+   "key": "calpau",
+   "img": "Cal Pau Magí, Albinyana.jpg",
+   "name": {
+    "es": "Cal Pau Magí",
+    "ca": "Cal Pau Magí",
+    "en": "Cal Pau Magí"
+   },
+   "d": {
+    "es": "Una casa tradicional entre los campos del término.",
+    "ca": "Una casa tradicional entre els camps del terme.",
+    "en": "A traditional house among the fields."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

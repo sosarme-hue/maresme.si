@@ -1,0 +1,64 @@
+{
+ "slug": "la-granada",
+ "name": "la Granada",
+ "agenda": "la-granada",
+ "hero": "La Granada del Penedès, Barcelona - 52358904446.jpg",
+ "intro": {
+  "es": "Un pueblo de viña entre Vilafranca y Sant Sadurní, con estación de tren, cavas familiares y una masía modernista convertida en restaurante.",
+  "ca": "Un poble de vinya entre Vilafranca i Sant Sadurní, amb estació de tren, caves familiars i una masia modernista convertida en restaurant.",
+  "en": "A wine village between Vilafranca and Sant Sadurní, with a railway station, family cava cellars and a Modernista farmhouse turned restaurant."
+ },
+ "hist": {
+  "es": "La Granada creció alrededor de la iglesia de Sant Cristòfol, en pleno llano vitícola del Alt Penedès. La llegada del ferrocarril en el siglo XIX, con estación propia en la línea de Barcelona a Vilafranca, impulsó el comercio del vino, y aún hoy el pueblo conserva su cooperativa y varias bodegas familiares de cava. En las afueras, la masía modernista de Gustems acoge la bodega Ferré i Catasús y el restaurante Sumoll, uno de los más valorados de la comarca.",
+  "ca": "La Granada va créixer al voltant de l’església de Sant Cristòfol, en plena plana vitícola de l’Alt Penedès. L’arribada del ferrocarril al segle XIX, amb estació pròpia a la línia de Barcelona a Vilafranca, va impulsar el comerç del vi, i encara avui el poble conserva el celler cooperatiu i diverses caves familiars. Als afores, la masia modernista de Gustems acull el celler Ferré i Catasús i el restaurant Sumoll, un dels més ben valorats de la comarca.",
+  "en": "La Granada grew up around the church of Sant Cristòfol, in the heart of the Alt Penedès wine plain. The railway arrived in the 19th century, with its own station on the Barcelona–Vilafranca line, boosting the wine trade, and the village still has its cooperative and several family cava cellars. On the outskirts, the Modernista Gustems farmhouse houses the Ferré i Catasús winery and Sumoll restaurant, one of the best rated in the area."
+ },
+ "sights": [
+  {
+   "key": "carrerada",
+   "img": "La Carrerada, vinyes, la Granada, Alt Penedes (26640641273).jpg",
+   "name": {
+    "es": "Viñas de la Carrerada",
+    "ca": "Vinyes de la Carrerada",
+    "en": "Carrerada vineyards"
+   },
+   "d": {
+    "es": "El antiguo camino ganadero, hoy entre viñedos, para pasear o pedalear.",
+    "ca": "L’antic camí ramader, avui entre vinyes, per passejar o pedalar.",
+    "en": "The old drove road, now among vineyards, for walking or cycling."
+   }
+  },
+  {
+   "key": "campanar",
+   "img": "La Granada - Granges Cabestany i campanar de Sant Cristòfol - P1090932.jpg",
+   "name": {
+    "es": "Campanario de Sant Cristòfol",
+    "ca": "Campanar de Sant Cristòfol",
+    "en": "Sant Cristòfol bell tower"
+   },
+   "d": {
+    "es": "La torre de la iglesia asoma sobre los tejados y las granjas del pueblo.",
+    "ca": "La torre de l’església treu el cap sobre les teulades i les granges del poble.",
+    "en": "The church tower rises above the roofs and farm buildings."
+   }
+  },
+  {
+   "key": "placa",
+   "img": "La Granada - plaça de l'Església - 20240329 125847.jpg",
+   "name": {
+    "es": "Plaza de la Iglesia",
+    "ca": "Plaça de l’Església",
+    "en": "Church square"
+   },
+   "d": {
+    "es": "El centro del pueblo, con su pasaje cubierto junto a la iglesia.",
+    "ca": "El centre del poble, amb el pas cobert al costat de l’església.",
+    "en": "The village centre, with its covered passage beside the church."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

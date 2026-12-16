@@ -1,0 +1,6 @@
+Hotel Boutique Bolet Casa Modernista|Hotel|Carretera BV-2117, km 15|+34633774738|http://www.boletcasamodernista.com/|5.0|125|41.3143259|1.6002021|1052844100911780958
+Caves Bolet|Winery|Finca Mas Lluet, s/n|+34633774738|https://www.cavasbolet.com/es/|4.7|104|41.3139503|1.6006537|7305788789108274008
+Jovani Vins|Winery|La Conillera Gran, 1|+34938919735|https://cavajovani.com/|4.9|83|41.3516965|1.6166577|13894397772894367432
+Cava Vila Morgades - Cal Vila|Winery|Carretera BV-2128, km 2,5|+34627111014|http://vilamorgades.es/|5.0|79|41.3424709|1.6245058|859704580887304611
+Cavas Mont Marçal|Winery|Carrer Maset dels Cosins, 58|+34938918281|https://www.mont-marcal.com/|4.5|46|41.31503|1.60021|16513805252849656450
+Terra de Marca|Winery|Carrer del Mediterrani, 16, La Múnia|+34688225217|http://terrademarca.com/|5.0|11|41.325465|1.617716|1668512433454654141

@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Castell de Sant Martí Sarroca - 29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Mart%C3%AD_Sarroca_-_29.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "castell": {
+  "file": "Castell de Sant Martí Sarroca - 28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Mart%C3%AD_Sarroca_-_28.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "conjunt": {
+  "file": "Castell de Sant Martí Sarroca, Alt Penedès (38485946350).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Mart%C3%AD_Sarroca,_Alt_Pened%C3%A8s_(38485946350).jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop from Spain"
+ },
+ "finestres": {
+  "file": "Castell de Sant Martí Sarroca, Alt Penedès, Barcelona. (38460711350).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Mart%C3%AD_Sarroca,_Alt_Pened%C3%A8s,_Barcelona._(38460711350).jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop from Spain"
+ },
+ "museu": {
+  "file": "Castillo de Sant Martí Sarroca-Cataluña (17).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Sant_Mart%C3%AD_Sarroca-Catalu%C3%B1a_(17).jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Alberto-g-rovi"
+ }
+}

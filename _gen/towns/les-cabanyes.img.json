@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "WLM14ES - Capella romànica de Sant Valentí, Les Cabanyes - MARIA ROSA FERRE.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Capella_rom%C3%A0nica_de_Sant_Valent%C3%AD,_Les_Cabanyes_-_MARIA_ROSA_FERRE.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "MARIA ROSA FERRE ✿ from Vilafranca del penedes, Catalunya"
+ },
+ "santvalenti": {
+  "file": "Sant Valentí de les Cabanyes, el Penedes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Valent%C3%AD_de_les_Cabanyes,_el_Penedes.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "celler": {
+  "file": "Celler Cooperatiu de les Cabanyes - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Celler_Cooperatiu_de_les_Cabanyes_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "turons": {
+  "file": "Turó de Sant Pau i turó de Sant Jaume - P1110207.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_de_Sant_Pau_i_tur%C3%B3_de_Sant_Jaume_-_P1110207.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "creu": {
+  "file": "Plaça de la creu de terme de les Cabanyes - 20250302 122558.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_de_la_creu_de_terme_de_les_Cabanyes_-_20250302_122558.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ }
+}

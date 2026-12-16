@@ -1,0 +1,78 @@
+{
+ "slug": "pontons",
+ "name": "Pontons",
+ "agenda": "pontons",
+ "hero": "Vinyes de Tardor, Pontons, Alt Penedès - 51621982488.jpg",
+ "intro": {
+  "es": "Viñas de montaña, rebaños trashumantes y masías dispersas en el rincón más alto y tranquilo del Alt Penedès.",
+  "ca": "Vinyes de muntanya, ramats transhumants i masies disperses al racó més alt i tranquil de l’Alt Penedès.",
+  "en": "Mountain vineyards, transhumant flocks and scattered farmhouses in the highest, quietest corner of the Alt Penedès."
+ },
+ "hist": {
+  "es": "Pontons ocupa la cabecera del valle del Foix, en el límite con el Alt Camp y la Anoia, y es uno de los municipios menos poblados de la comarca. Su término es un mosaico de barrios y masías, como Santa Magdalena, Les Solanes o Els Sobals, entre bosques y viñedos de altura. Aquí sobrevive la trashumancia: cada año los rebaños cruzan sus carreradas camino de los pastos. Algunas masías, como el Mas de Pontons, se han convertido en bodegas que reciben visitantes.",
+  "ca": "Pontons ocupa la capçalera de la vall del Foix, al límit amb l’Alt Camp i l’Anoia, i és un dels municipis menys poblats de la comarca. El seu terme és un mosaic de barris i masies, com Santa Magdalena, les Solanes o els Sobals, entre boscos i vinyes d’altura. Aquí sobreviu la transhumància: cada any els ramats travessen les carrerades camí de les pastures. Algunes masies, com el Mas de Pontons, s’han convertit en cellers que reben visitants.",
+  "en": "Pontons sits at the head of the Foix valley, on the border with the Alt Camp and Anoia, and is one of the least populated municipalities in the area. It is a patchwork of hamlets and farmhouses, such as Santa Magdalena, Les Solanes and Els Sobals, among woods and high vineyards. Transhumance survives here: every year flocks cross its drove roads on the way to pasture. Some farmhouses, such as the Mas de Pontons, have become wineries that welcome visitors."
+ },
+ "sights": [
+  {
+   "key": "santamagdalena",
+   "img": "WLM14ES - Santa Magdalena de Pontons al capvespre, Alt Penedès - MARIA ROSA FERRE.jpg",
+   "name": {
+    "es": "Santa Magdalena al atardecer",
+    "ca": "Santa Magdalena al capvespre",
+    "en": "Santa Magdalena at dusk"
+   },
+   "d": {
+    "es": "La iglesia del núcleo principal, sobre los campos del valle.",
+    "ca": "L’església del nucli principal, sobre els camps de la vall.",
+    "en": "The church of the main hamlet, above the valley fields."
+   }
+  },
+  {
+   "key": "ovelles",
+   "img": "Ramat d'ovelles, les Solanes, Pontons, Alt Penedès.jpg",
+   "name": {
+    "es": "Rebaños en Les Solanes",
+    "ca": "Ramats a les Solanes",
+    "en": "Flocks at Les Solanes"
+   },
+   "d": {
+    "es": "La trashumancia sigue viva en las carreradas de Pontons.",
+    "ca": "La transhumància continua viva a les carrerades de Pontons.",
+    "en": "Transhumance is still alive on the Pontons drove roads."
+   }
+  },
+  {
+   "key": "mas",
+   "img": "Enoturisme, el Mas de Pontons, Alt Penedès.jpg",
+   "name": {
+    "es": "El Mas de Pontons",
+    "ca": "El Mas de Pontons",
+    "en": "El Mas de Pontons"
+   },
+   "d": {
+    "es": "Una masía convertida en bodega, rodeada de viñas de altura.",
+    "ca": "Una masia convertida en celler, envoltada de vinyes d’altura.",
+    "en": "A farmhouse turned winery, surrounded by high vineyards."
+   }
+  },
+  {
+   "key": "montagut",
+   "img": "Vinyes de Pontons i el Montagut, el Penedès.jpg",
+   "name": {
+    "es": "Viñas y el Montagut",
+    "ca": "Vinyes i el Montagut",
+    "en": "Vines and the Montagut"
+   },
+   "d": {
+    "es": "Cepas al pie del Montagut, la montaña que cierra el valle por el oeste.",
+    "ca": "Ceps al peu del Montagut, la muntanya que tanca la vall per l’oest.",
+    "en": "Vines below the Montagut, the mountain closing the valley to the west."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "24 Vinyes del Mallol, amb el turó al fons (Bonastre).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:24_Vinyes_del_Mallol,_amb_el_tur%C3%B3_al_fons_(Bonastre).jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Enric"
+ },
+ "barboli": {
+  "file": "Puig Barbolí vist des de Bonastre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puig_Barbol%C3%AD_vist_des_de_Bonastre.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Crespinell"
+ },
+ "mola": {
+  "file": "La Mola (Bonastre).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Mola_(Bonastre).jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Moogido"
+ },
+ "font": {
+  "file": "Font de Santa Magdalena, Bonastre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Font_de_Santa_Magdalena,_Bonastre.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Crespinell"
+ },
+ "setro": {
+  "file": "Cal Setró (Bonastre).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cal_Setr%C3%B3_(Bonastre).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Crespinell"
+ }
+}

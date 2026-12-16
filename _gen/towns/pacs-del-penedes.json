@@ -1,0 +1,78 @@
+{
+ "slug": "pacs-del-penedes",
+ "name": "Pacs del Penedès",
+ "agenda": "pacs-del-penedes",
+ "hero": "Turons de Pacs del Penedès - 4.jpg",
+ "intro": {
+  "es": "Una iglesia románica, cerros con miradores sobre Vilafranca y pequeñas bodegas familiares entre viñas.",
+  "ca": "Una església romànica, turons amb miradors sobre Vilafranca i petits cellers familiars entre vinyes.",
+  "en": "A Romanesque church, hills with views over Vilafranca and small family wineries among vines."
+ },
+ "hist": {
+  "es": "Pacs del Penedès es un municipio pequeño al sur de Vilafranca, formado por el núcleo de Pacs y barrios como la Rectoria, la Serra o el Pla de Cavalls. Su iglesia de Sant Genís es de origen románico y el término se extiende por la riera de Pacs y los cerros de Sant Pau y Sant Jaume, desde donde se domina todo el llano. Es tierra de viña, con varias bodegas y cavas familiares, y en lo alto del mirador de Sant Pau hay un restaurante con vistas.",
+  "ca": "Pacs del Penedès és un municipi petit al sud de Vilafranca, format pel nucli de Pacs i barris com la Rectoria, la Serra o el Pla de Cavalls. L’església de Sant Genís és d’origen romànic i el terme s’estén per la riera de Pacs i els turons de Sant Pau i Sant Jaume, des d’on es domina tota la plana. És terra de vinya, amb diversos cellers i caves familiars, i dalt del mirador de Sant Pau hi ha un restaurant amb vistes.",
+  "en": "Pacs del Penedès is a small municipality south of Vilafranca, made up of Pacs village and hamlets such as la Rectoria, la Serra and el Pla de Cavalls. Its church of Sant Genís is Romanesque in origin, and the municipality spreads along the Pacs stream and the hills of Sant Pau and Sant Jaume, which overlook the whole plain. It is vine country, with several family wineries and cava cellars, and the Sant Pau viewpoint has a restaurant with views."
+ },
+ "sights": [
+  {
+   "key": "santgenis",
+   "img": "Sant Genís de Pacs, del Penedes, Barcelona.jpg",
+   "name": {
+    "es": "Sant Genís de Pacs",
+    "ca": "Sant Genís de Pacs",
+    "en": "Sant Genís de Pacs"
+   },
+   "d": {
+    "es": "La iglesia de origen románico, en el corazón del pueblo.",
+    "ca": "L’església d’origen romànic, al cor del poble.",
+    "en": "The Romanesque-origin church, at the heart of the village."
+   }
+  },
+  {
+   "key": "torre",
+   "img": "Torre Cercós - P1110492.jpg",
+   "name": {
+    "es": "Torre Cercós",
+    "ca": "Torre Cercós",
+    "en": "Torre Cercós"
+   },
+   "d": {
+    "es": "Una casa señorial con torre entre los campos.",
+    "ca": "Una casa senyorial amb torre entre els camps.",
+    "en": "A stately house with a tower among the fields."
+   }
+  },
+  {
+   "key": "placavalls",
+   "img": "El Pla de Cavalls - Pacs del Penedès - P1110277.jpg",
+   "name": {
+    "es": "El Pla de Cavalls",
+    "ca": "El Pla de Cavalls",
+    "en": "El Pla de Cavalls"
+   },
+   "d": {
+    "es": "Masías y viñas al pie de los cerros, uno de los barrios del término.",
+    "ca": "Masies i vinyes al peu dels turons, un dels barris del terme.",
+    "en": "Farmhouses and vines below the hills, one of the hamlets."
+   }
+  },
+  {
+   "key": "poble",
+   "img": "Pacs del Penedès (1).jpg",
+   "name": {
+    "es": "El pueblo",
+    "ca": "El poble",
+    "en": "The village"
+   },
+   "d": {
+    "es": "Calles tranquilas de casas de payés.",
+    "ca": "Carrers tranquils de cases de pagès.",
+    "en": "Quiet streets of farmhouses."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

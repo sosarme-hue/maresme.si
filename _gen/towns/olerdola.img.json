@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Sant Miquel d'Olèrdola - Olèrdola - 2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Miquel_d%27Ol%C3%A8rdola_-_Ol%C3%A8rdola_-_2010.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Till F. Teenck"
+ },
+ "santmiquel": {
+  "file": "Iglesia de sant miquel d'olerdola-2014 (14).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_sant_miquel_d%27olerdola-2014_(14).JPG",
+  "lic": "CC BY-SA 3.0 es",
+  "artist": "Alberto-g-rovi"
+ },
+ "cisterna": {
+  "file": "12 Jaciment d'Olèrdola, cisterna romana i feixes, amb Sant Miquel al fons.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:12_Jaciment_d%27Ol%C3%A8rdola,_cisterna_romana_i_feixes,_amb_Sant_Miquel_al_fons.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enric"
+ },
+ "necropolis": {
+  "file": "39 Necròpolis de Sant Miquel d'Olèrdola, tombes antropomorfes.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:39_Necr%C3%B2polis_de_Sant_Miquel_d%27Ol%C3%A8rdola,_tombes_antropomorfes.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enric"
+ },
+ "poble": {
+  "file": "Església parroquial de Sant Miquel d'Olèrdola - 6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_de_Sant_Miquel_d%27Ol%C3%A8rdola_-_6.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ }
+}

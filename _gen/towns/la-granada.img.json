@@ -1,0 +1,26 @@
+{
+ "hero": {
+  "file": "La Granada del Penedès, Barcelona - 52358904446.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Granada_del_Pened%C3%A8s,_Barcelona_-_52358904446.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "carrerada": {
+  "file": "La Carrerada, vinyes, la Granada, Alt Penedes (26640641273).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Carrerada,_vinyes,_la_Granada,_Alt_Penedes_(26640641273).jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop from Spain"
+ },
+ "campanar": {
+  "file": "La Granada - Granges Cabestany i campanar de Sant Cristòfol - P1090932.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Granada_-_Granges_Cabestany_i_campanar_de_Sant_Crist%C3%B2fol_-_P1090932.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "placa": {
+  "file": "La Granada - plaça de l'Església - 20240329 125847.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Granada_-_pla%C3%A7a_de_l%27Esgl%C3%A9sia_-_20240329_125847.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ }
+}

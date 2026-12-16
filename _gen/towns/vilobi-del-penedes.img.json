@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "La Torre (Vilobí del Penedès) - P1160037.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Torre_(Vilob%C3%AD_del_Pened%C3%A8s)_-_P1160037.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "pelags": {
+  "file": "20250330 Pèlag D (Vilobí del Penedès) 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20250330_P%C3%A8lag_D_(Vilob%C3%AD_del_Pened%C3%A8s)_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Masquer11"
+ },
+ "pelag2": {
+  "file": "20250330 Pèlag C (Vilobí del Penedès).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20250330_P%C3%A8lag_C_(Vilob%C3%AD_del_Pened%C3%A8s).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Masquer11"
+ },
+ "torre": {
+  "file": "La Torre (Vilobí del Penedès) - P1160021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Torre_(Vilob%C3%AD_del_Pened%C3%A8s)_-_P1160021.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "vinyes": {
+  "file": "La Torre (Vilobí del Penedès) - P1150859.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Torre_(Vilob%C3%AD_del_Pened%C3%A8s)_-_P1150859.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ }
+}

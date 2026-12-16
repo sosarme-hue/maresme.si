@@ -1,0 +1,78 @@
+{
+ "slug": "el-montmell",
+ "name": "el Montmell",
+ "agenda": "el-montmell",
+ "hero": "El Montmell-Marmellar - 33.jpg",
+ "intro": {
+  "es": "Sierras, castillos en ruinas y pueblos dispersos en el rincón más montañoso del Baix Penedès.",
+  "ca": "Serres, castells en ruïnes i pobles dispersos al racó més muntanyós del Baix Penedès.",
+  "en": "Hills, ruined castles and scattered hamlets in the most mountainous corner of the Baix Penedès."
+ },
+ "hist": {
+  "es": "El Montmell ocupa la sierra que separa el Baix Penedès del Alt Camp y el Alt Penedès, y es el municipio más extenso de la comarca. Su capital es La Joncosa, y el término reúne muchos núcleos y masías dispersas, como Aiguaviva, Can Ferrer de la Cogullada o Marmellar. En lo alto se conservan las ruinas del castillo del Montmell y la iglesia románica de Sant Miquel, y cimas como la Talaia ofrecen vistas hasta el mar. Es un territorio de bosque, senderos y viña en los valles.",
+  "ca": "El Montmell ocupa la serra que separa el Baix Penedès de l’Alt Camp i l’Alt Penedès, i és el municipi més extens de la comarca. La capital és la Joncosa, i el terme aplega molts nuclis i masies disperses, com Aiguaviva, Can Ferrer de la Cogullada o Marmellar. Al cim es conserven les ruïnes del castell del Montmell i l’església romànica de Sant Miquel, i cims com la Talaia ofereixen vistes fins al mar. És un territori de bosc, senders i vinya a les valls.",
+  "en": "El Montmell covers the range separating the Baix Penedès from the Alt Camp and Alt Penedès, and is the largest municipality in the area. Its centre is La Joncosa, and it includes many scattered hamlets and farmhouses, such as Aiguaviva, Can Ferrer de la Cogullada and Marmellar. Up on the ridge stand the ruins of Montmell Castle and the Romanesque church of Sant Miquel, and peaks such as la Talaia offer views to the sea. It is a land of woods, trails and vines in the valleys."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Castell del Montmell - 2.jpg",
+   "name": {
+    "es": "Castillo del Montmell",
+    "ca": "Castell del Montmell",
+    "en": "Montmell Castle"
+   },
+   "d": {
+    "es": "Ruinas medievales en lo alto de la sierra.",
+    "ca": "Ruïnes medievals dalt de la serra.",
+    "en": "Medieval ruins high on the ridge."
+   }
+  },
+  {
+   "key": "santmiquel",
+   "img": "Església de Sant Miquel del Montmell (el Montmell) - 2.jpg",
+   "name": {
+    "es": "Sant Miquel del Montmell",
+    "ca": "Sant Miquel del Montmell",
+    "en": "Sant Miquel del Montmell"
+   },
+   "d": {
+    "es": "Iglesia románica junto al castillo, entre bosques.",
+    "ca": "Església romànica al costat del castell, entre boscos.",
+    "en": "A Romanesque church beside the castle, among woods."
+   }
+  },
+  {
+   "key": "marmellar",
+   "img": "El Montmell-Marmellar - 33.jpg",
+   "name": {
+    "es": "Marmellar",
+    "ca": "Marmellar",
+    "en": "Marmellar"
+   },
+   "d": {
+    "es": "Un antiguo núcleo de montaña entre pinares.",
+    "ca": "Un antic nucli de muntanya entre pinedes.",
+    "en": "An old mountain hamlet among pines."
+   }
+  },
+  {
+   "key": "talaia",
+   "img": "Talaia del Montmell.JPG",
+   "name": {
+    "es": "La Talaia",
+    "ca": "La Talaia",
+    "en": "La Talaia"
+   },
+   "d": {
+    "es": "Una de las cimas de la sierra, con vistas al mar y al Penedès.",
+    "ca": "Un dels cims de la serra, amb vistes al mar i al Penedès.",
+    "en": "One of the peaks of the range, with views of the sea and the Penedès."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

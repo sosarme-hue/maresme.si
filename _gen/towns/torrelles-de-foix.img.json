@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Can Solé de Secabecs (Torrelles de Foix) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_Sol%C3%A9_de_Secabecs_(Torrelles_de_Foix)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "castell": {
+  "file": "Església del Castell de Foix (Torrelles de Foix) - 10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_del_Castell_de_Foix_(Torrelles_de_Foix)_-_10.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "ermita": {
+  "file": "Ermita nova de Santa Maria (Torrelles de Foix) - 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ermita_nova_de_Santa_Maria_(Torrelles_de_Foix)_-_3.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "masflorit": {
+  "file": "Mas Florit (Torrelles de Foix) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mas_Florit_(Torrelles_de_Foix)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "guineu": {
+  "file": "Mas Guineu, Torrelles de Foix, el Penedes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mas_Guineu,_Torrelles_de_Foix,_el_Penedes.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ }
+}

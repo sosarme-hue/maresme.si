@@ -1,0 +1,78 @@
+{
+ "slug": "avinyonet-del-penedes",
+ "name": "Avinyonet del Penedès",
+ "agenda": "avinyonet-del-penedes",
+ "hero": "Avinyonet - panoramio.jpg",
+ "intro": {
+  "es": "Masías, viñedos y pequeños núcleos rurales entre la llanura del Penedès y las sierras del Garraf.",
+  "ca": "Masies, vinyes i petits nuclis rurals entre la plana del Penedès i les serres del Garraf.",
+  "en": "Farmhouses, vineyards and small hamlets between the Penedès plain and the Garraf hills."
+ },
+ "hist": {
+  "es": "Avinyonet del Penedès es un municipio disperso, formado por núcleos como Cantallops, Les Gunyoles, Les Cabòries y el propio Avinyonet. Su nombre aparece en documentos del siglo X, cuando la zona era tierra de frontera. Durante siglos vivió de la viña en grandes masías, algunas convertidas hoy en bodegas y cavas, y conserva un paisaje de cultivos y bosque al pie del Garraf, a pocos minutos de Vilafranca.",
+  "ca": "Avinyonet del Penedès és un municipi dispers, format per nuclis com Cantallops, les Gunyoles, les Cabòries i el mateix Avinyonet. El seu nom apareix en documents del segle X, quan la zona era terra de frontera. Durant segles va viure de la vinya en grans masies, algunes convertides avui en cellers i caves, i conserva un paisatge de conreus i bosc al peu del Garraf, a pocs minuts de Vilafranca.",
+  "en": "Avinyonet del Penedès is a scattered municipality made up of hamlets such as Cantallops, Les Gunyoles, Les Cabòries and Avinyonet itself. Its name appears in 10th-century documents, when this was frontier land. For centuries it lived from vines grown on large farmhouses, some of them now wineries and cava cellars, and it keeps a landscape of fields and woods at the foot of the Garraf, a few minutes from Vilafranca."
+ },
+ "sights": [
+  {
+   "key": "vinyes",
+   "img": "Avinyonet del Penedès- Camps.jpg",
+   "name": {
+    "es": "Viñedos de Avinyonet",
+    "ca": "Vinyes d’Avinyonet",
+    "en": "Avinyonet vineyards"
+   },
+   "d": {
+    "es": "Hileras de cepas entre masías: el paisaje que define el municipio.",
+    "ca": "Fileres de ceps entre masies: el paisatge que defineix el municipi.",
+    "en": "Rows of vines between farmhouses: the landscape that defines the area."
+   }
+  },
+  {
+   "key": "calvendrell",
+   "img": "Cal Vendrell, Avinyonet del Penedès.jpg",
+   "name": {
+    "es": "Masía Cal Vendrell",
+    "ca": "Masia Cal Vendrell",
+    "en": "Cal Vendrell farmhouse"
+   },
+   "d": {
+    "es": "Una de las grandes masías del término, rodeada de cipreses y cultivos.",
+    "ca": "Una de les grans masies del terme, envoltada de xiprers i conreus.",
+    "en": "One of the large farmhouses of the area, surrounded by cypresses and fields."
+   }
+  },
+  {
+   "key": "pujol",
+   "img": "El Pujol, Avinyonet del Penedès.jpg",
+   "name": {
+    "es": "Sierras del Garraf",
+    "ca": "Serres del Garraf",
+    "en": "Garraf hills"
+   },
+   "d": {
+    "es": "Bosques y caminos para pasear y pedalear al sur del municipio.",
+    "ca": "Boscos i camins per passejar i pedalar al sud del municipi.",
+    "en": "Woods and tracks for walking and cycling in the south of the area."
+   }
+  },
+  {
+   "key": "ajuntament",
+   "img": "Ajuntament d'Avinyonet del Penedès.jpg",
+   "name": {
+    "es": "Ayuntamiento",
+    "ca": "Ajuntament",
+    "en": "Town hall"
+   },
+   "d": {
+    "es": "Edificio de ladrillo de principios del siglo XX, sede del gobierno municipal.",
+    "ca": "Edifici de maó de principis del segle XX, seu del govern municipal.",
+    "en": "Early 20th-century brick building that houses the town council."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

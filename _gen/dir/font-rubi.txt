@@ -1,0 +1,10 @@
+Cal Pau Xich|Mediterranean restaurant|Avinguda de Catalunya, 3, Guardiola de Font-rubí|+34938979382||4.2|2772|41.4142415|1.6509258|12498276309242030613
+Celler Miquel Jané|Winery|Masia Cal Costas, s/n, Guardiola de Font-rubí|+34934140948|http://www.miqueljane.com/|4.6|520|41.4249199|1.6448655|10510728317506536630
+Papet del Mas|Winery|Les Casetes d'en Raspall, 20|+34938988318|http://www.papetdelmas.com/|5.0|131|41.42984|1.67607|17798663636160440535
+Celler Can Suriol|Winery|Carrer Grabuac, 18, Grabuac|+34938978426|https://suriol.com/|4.5|119|41.3965325|1.6757818|8369433027524650792
+Cavas Olivella Galimany|Winery|Masia Can Pere del Maset, 16|+34938979310||4.8|104|41.4147103|1.6713686|2235829373521649868
+Celler Josep Piñol|Winery|Cal Pep Piñol, s/n|+34938979208||4.7|87|41.4213239|1.6384312|18009567328727467517
+Rexach Baqués|Winery|Carrer de Santa Maria, 12, Guardiola de Font-rubí|+34938979170|http://rexachbaques.com/|4.9|47|41.4156707|1.6516179|1380498668580069858
+Cava Martín Soler|Winery|Finca La Serra, Sabanell|+34938988220|https://www.cavamartinsoler.com/|4.9|34|41.4106328|1.6917551|5348459385221507431
+Cavas Ferret|Winery|Avinguda de Catalunya, 36, Guardiola de Font-rubí|+34661269273|http://cavaferret.com/|4.7|19|41.415129|1.6502191|1314753486299889906
+Cava Josep Mª Ferret Guasch|Winery|Carretera de l'Alzinar|+34938979037|http://www.ferretguasch.com/|4.8|16|41.4340319|1.6394156|11886927161661037963

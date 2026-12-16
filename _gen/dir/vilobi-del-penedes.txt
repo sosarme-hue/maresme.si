@@ -1,0 +1,6 @@
+Restaurant Jaume Via|Restaurant|Plaça de la Vila, s/n|+34690037972||4.1|784|41.390005|1.6642269|8607060097910010441
+La Taba (La Sínia de Can Suriol)|Grill|Camí de la Font, s/n|+34645859551|http://www.lataba.cat/|4.3|271|41.3922581|1.6713033|17033605080717560858
+Can Descregut|Winery|Masia Can Descregut, s/n|+34667643483|http://www.descregut.com/|4.8|38|41.3910762|1.672656|1561615782207436946
+Vallformosa|Winery|Carrer La Sala, 45|+34938978286|http://www.vallformosa.com/|4.3|176|41.383914|1.6778887|1188514434083456474
+Casa Rural Cal Joli|Cottage|La Sala de Vallformosa, Casa Joli, 14|+34690785635|http://www.caljoli.com/|4.9|25|41.3836843|1.68196|4445053952819804668
+Planas Albareda|Winery|Carretera a Guardiola|+34607340098|http://planasalbareda.com/|4.6|19|41.3717608|1.6864905|14116166223103152708

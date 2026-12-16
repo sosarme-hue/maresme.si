@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Castellvell de la Marca (Castellví de la Marca) - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castellvell_de_la_Marca_(Castellv%C3%AD_de_la_Marca)_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "santsadurni": {
+  "file": "Església parroquial de Sant Sadurní (Castellví de la Marca) - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_de_Sant_Sadurn%C3%AD_(Castellv%C3%AD_de_la_Marca)_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "munia": {
+  "file": "Església de Santa Maria de la Múnia (Castellví de la Marca) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Santa_Maria_de_la_M%C3%BAnia_(Castellv%C3%AD_de_la_Marca)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "torreta": {
+  "file": "Torre de la Torreta (Castellví de la Marca) - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_de_la_Torreta_(Castellv%C3%AD_de_la_Marca)_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Mª África"
+ },
+ "vinyet": {
+  "file": "Capella de la Verge del Vinyet (Castellví de la Marca) - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Capella_de_la_Verge_del_Vinyet_(Castellv%C3%AD_de_la_Marca)_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ }
+}

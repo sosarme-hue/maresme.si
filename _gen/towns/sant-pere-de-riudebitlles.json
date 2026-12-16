@@ -1,0 +1,64 @@
+{
+ "slug": "sant-pere-de-riudebitlles",
+ "name": "Sant Pere de Riudebitlles",
+ "agenda": "sant-pere-de-riudebitlles",
+ "hero": "Sant Pere de Riudebitlles.JPG",
+ "intro": {
+  "es": "El pueblo de los molinos de papel: un acueducto de dos pisos, calles junto a la riera y viñas con Montserrat delante.",
+  "ca": "El poble dels molins paperers: un aqüeducte de dos pisos, carrers vora la riera i vinyes amb Montserrat al davant.",
+  "en": "The village of paper mills: a two-tier aqueduct, streets beside the stream and vines facing Montserrat."
+ },
+ "hist": {
+  "es": "Sant Pere de Riudebitlles creció a orillas de la riera que le da nombre, cuyo caudal movió durante siglos molinos harineros y, sobre todo, molinos de papel, que hicieron del pueblo uno de los centros papeleros históricos de Cataluña. Para llevar el agua a esos molinos se construyó el Pont Nou, un acueducto de piedra de dos pisos que hoy es su imagen más conocida. Alrededor, el término mantiene un paisaje de viñedos con la silueta de Montserrat al norte.",
+  "ca": "Sant Pere de Riudebitlles va créixer vora la riera que li dona nom, el cabal de la qual va moure durant segles molins fariners i, sobretot, molins paperers, que van fer del poble un dels centres papers històrics de Catalunya. Per portar l’aigua a aquells molins es va construir el Pont Nou, un aqüeducte de pedra de dos pisos que avui és la seva imatge més coneguda. Al voltant, el terme manté un paisatge de vinyes amb la silueta de Montserrat al nord.",
+  "en": "Sant Pere de Riudebitlles grew up along the stream that gives it its name, whose water drove flour mills and, above all, paper mills for centuries, making the village one of Catalonia’s historic papermaking centres. To carry water to the mills, the Pont Nou was built, a two-tier stone aqueduct that is now its best-known landmark. Around it, the municipality keeps a landscape of vineyards with the outline of Montserrat to the north."
+ },
+ "sights": [
+  {
+   "key": "pontnou",
+   "img": "El Pont Nou (Sant Pere de Riudebitlles) - 2.jpg",
+   "name": {
+    "es": "El Pont Nou",
+    "ca": "El Pont Nou",
+    "en": "The Pont Nou"
+   },
+   "d": {
+    "es": "Acueducto de piedra de dos pisos entre jardines, junto al pueblo.",
+    "ca": "Aqüeducte de pedra de dos pisos entre jardins, al costat del poble.",
+    "en": "A two-tier stone aqueduct among gardens, beside the village."
+   }
+  },
+  {
+   "key": "aqueducte",
+   "img": "El Pont Nou, aqüeducte, Sant Pere de Riudebitlles, Detalls 17.jpg",
+   "name": {
+    "es": "Arcos del acueducto",
+    "ca": "Arcs de l’aqüeducte",
+    "en": "Aqueduct arches"
+   },
+   "d": {
+    "es": "Desde el fondo de la riera se aprecia la altura de sus arcos.",
+    "ca": "Des del fons de la riera s’aprecia l’alçada dels arcs.",
+    "en": "From the stream bed you see how tall its arches are."
+   }
+  },
+  {
+   "key": "ajuntament",
+   "img": "Ajuntament de Sant Pere de Riudebitlles - 2.jpg",
+   "name": {
+    "es": "Ayuntamiento",
+    "ca": "Ajuntament",
+    "en": "Town hall"
+   },
+   "d": {
+    "es": "Fachada con espadaña y cerámica en el centro del pueblo.",
+    "ca": "Façana amb espadanya i ceràmica al centre del poble.",
+    "en": "A façade with a bell gable and tiles in the village centre."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

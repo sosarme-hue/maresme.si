@@ -1,0 +1,10 @@
+El Racó de la Cigonya|Mediterranean restaurant|Avinguda de Catalunya, 26, Els Monjos|+34938981101|https://elracodelacigonya.com/|4.4|2266|41.3222656|1.6646663|8410350124881011923
+Restaurant Paco|Spanish restaurant|Avinguda de Cal Rubió, 36, Els Monjos|+34938980376|http://www.restaurantepaco.com/|4.1|1760|41.3231134|1.6583538|16829680557504525561
+Restaurant Braseria Granero|Grill|Avinguda del Penedès, 57, La Ràpita|+34938983878||4.1|641|41.3116798|1.6489324|4212943780769086375
+Restaurant Bar El Polígon|Restaurant|Avinguda de Cal Rubió, 14, Els Monjos|+34938981235|https://www.restauranteelpoligono.com/|4.3|158|41.3210967|1.6602573|1976392471411566587
+Celleteca Cal Bayó|Restaurant|Carrer del Ribat, 27, La Ràpita|+34611703307||4.9|157|41.3080251|1.646555|10744397896059128735
+Hostal Milenium|Hotel|Passeig Fluvial, 30, Els Monjos|+34938980376||4.2|113|41.3234779|1.6589103|17259377791519578736
+Osteria Bocca Buona|Restaurant|Avinguda de Cal Rubió, 32, Els Monjos|+34640821702||4.4|73|41.3230017|1.6586488|13053641448735517015
+Maieutiké Winery|Winery|Avinguda del Penedès, 31, La Ràpita|+34938978556|http://maieutikewinery.com/|4.0|24|41.3104278|1.6478434|6653156394810265421
+El Serral Hotel|Hotel|Carrer del Camí Fondo, s/n|+34935285898|https://www.elserralhotel.com/|5.0|18|41.3193262|1.6522426|15679767896988811694
+Celler Cal Tiques|Winery|Masia Cal Tiques, Cal Rubió|+34610808538|http://www.tiques.cat/|4.9|16|41.3363541|1.6475097|17985122474955039211

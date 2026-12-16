@@ -1,0 +1,4 @@
+Bar Restaurant Cal Torrents Xic|Restaurant|Carretera BV-2122, 17|+34938971787||4.0|258|41.3873258|1.5727139|17423424607028661205
+El Castell Hotel Rural|Hotel|Plaça de les Moreres, 10|+34609668322|http://www.elcastell.com.es/|4.7|111|41.3879851|1.5684835|13634794410536367364
+Can Cruset Agroturisme|Cottage|Masia Can Cruset de Greansola|+34687819608|http://www.cancruset.cat/|4.7|66|41.4059729|1.5986202|10258751454173633207
+Arianella B&B Penedès|Guest house|Avinguda Can Coral, s/n|+34670068395|http://www.arianella.com/|4.7|23|41.4005801|1.5762139|2672571154431041142

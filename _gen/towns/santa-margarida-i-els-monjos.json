@@ -1,0 +1,78 @@
+{
+ "slug": "santa-margarida-i-els-monjos",
+ "name": "Santa Margarida i els Monjos",
+ "agenda": "santa-margarida-i-els-monjos",
+ "hero": "Santa Margarida i els Monjos - 51978001368.jpg",
+ "intro": {
+  "es": "El convento-castillo de Penyafort, masías modernistas y un paisaje de viña y rebaños junto al río Foix.",
+  "ca": "El castell-convent de Penyafort, masies modernistes i un paisatge de vinya i ramats vora el riu Foix.",
+  "en": "The castle-convent of Penyafort, Modernista country houses and a landscape of vines and flocks by the river Foix."
+ },
+ "hist": {
+  "es": "El municipio reúne varios núcleos, Els Monjos, La Ràpita, Santa Margarida, Cal Rubió y Sant Pere Molanta, en la llanura del Foix al sur de Vilafranca. Su monumento más conocido es el castillo de Penyafort, cuna de Sant Ramon de Penyafort, el jurista dominico del siglo XIII; más tarde se convirtió en convento y hoy se puede visitar. La llegada del ferrocarril y de la carretera N-340 hizo crecer Els Monjos como núcleo industrial y comercial, sin perder sus masías, algunas de estilo modernista, y sus viñedos.",
+  "ca": "El municipi aplega diversos nuclis, els Monjos, la Ràpita, Santa Margarida, Cal Rubió i Sant Pere Molanta, a la plana del Foix al sud de Vilafranca. El seu monument més conegut és el castell de Penyafort, bressol de Sant Ramon de Penyafort, el jurista dominicà del segle XIII; més tard es va convertir en convent i avui es pot visitar. L’arribada del ferrocarril i de la carretera N-340 va fer créixer els Monjos com a nucli industrial i comercial, sense perdre les masies, algunes d’estil modernista, i les vinyes.",
+  "en": "The municipality brings together several villages, Els Monjos, La Ràpita, Santa Margarida, Cal Rubió and Sant Pere Molanta, on the Foix plain south of Vilafranca. Its best-known monument is Penyafort Castle, birthplace of Saint Raymond of Penyafort, the 13th-century Dominican jurist; it later became a convent and can be visited today. The railway and the N-340 road made Els Monjos grow as an industrial and shopping centre, while it kept its farmhouses, some of them Modernista, and its vineyards."
+ },
+ "sights": [
+  {
+   "key": "penyafort",
+   "img": "Castell-Convent de Penyafort (Santa Margarida i els Monjos) - 1.jpg",
+   "name": {
+    "es": "Castillo-convento de Penyafort",
+    "ca": "Castell-convent de Penyafort",
+    "en": "Penyafort castle-convent"
+   },
+   "d": {
+    "es": "Cuna de Sant Ramon de Penyafort, con su iglesia gótica y el claustro del antiguo convento.",
+    "ca": "Bressol de Sant Ramon de Penyafort, amb l’església gòtica i el claustre de l’antic convent.",
+    "en": "Birthplace of Saint Raymond of Penyafort, with its Gothic church and the old convent cloister."
+   }
+  },
+  {
+   "key": "eixala",
+   "img": "Ca N'ayxela, Santa Margarida i els Monjos.jpg",
+   "name": {
+    "es": "Ca l’Eixalà",
+    "ca": "Ca l’Eixalà",
+    "en": "Ca l’Eixalà"
+   },
+   "d": {
+    "es": "Casa señorial con jardín y templete, ejemplo de las villas de recreo del Penedès.",
+    "ca": "Casa senyorial amb jardí i templet, exemple de les torres d’estiueig del Penedès.",
+    "en": "A stately house with a garden and pavilion, typical of Penedès country villas."
+   }
+  },
+  {
+   "key": "vinyes",
+   "img": "Alzina a Espitlles (Santa Margarida i els Monjos) - 20260829 190630.jpg",
+   "name": {
+    "es": "Viñedos de Espitlles",
+    "ca": "Vinyes d’Espitlles",
+    "en": "Espitlles vineyards"
+   },
+   "d": {
+    "es": "Encinas centenarias entre las cepas, en el camino hacia el Montmell.",
+    "ca": "Alzines centenàries entre els ceps, al camí cap al Montmell.",
+    "en": "Old holm oaks among the vines, on the way to the Montmell hills."
+   }
+  },
+  {
+   "key": "casavila",
+   "img": "Casa de la Vila (Santa Margarida i els Monjos) - 1.jpg",
+   "name": {
+    "es": "Casa de la Vila",
+    "ca": "Casa de la Vila",
+    "en": "Town hall"
+   },
+   "d": {
+    "es": "El ayuntamiento, en el centro de Els Monjos.",
+    "ca": "L’ajuntament, al centre dels Monjos.",
+    "en": "The town hall, in the centre of Els Monjos."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

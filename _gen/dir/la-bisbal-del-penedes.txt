@@ -1,0 +1,4 @@
+Restaurant Ull de Llebre|Mediterranean restaurant|Carrer Santa Cristina, 15|+34977688888|http://www.restaurantulldellebre.com/|4.5|1236|41.28067|1.4852593|8125680486566983790
+Mas Les Planes|Mediterranean restaurant|Carrer la Vinya, s/n, Pol. Ind. Les Planes Baixes|+34678838787||4.4|412|41.2767562|1.5056856|15263297005964802137
+El Castell Restaurant|Grill|Avinguda de la Miralba, Castell de la Bisbal|+34640319395||4.0|345|41.2617548|1.494242|10762117623783691283
+Autocton Celler - Masia Mas Vilella|Winery|Camí del Cementiri, s/n|+34672432691|https://autoctonceller.com/|4.1|10|41.2874196|1.498443|16591807485086017117

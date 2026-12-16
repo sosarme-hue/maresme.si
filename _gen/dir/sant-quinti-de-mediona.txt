@@ -1,0 +1,3 @@
+Restaurant Gabiretxe|Restaurant|Avinguda de Montserrat, 5|+34938999773||4.2|451|41.4617628|1.6670736|13076041936897255058
+Bodega Sant Quintí|Winery|Carrer de Ramón i Cajal, 3|+34938998460||4.2|13|41.4624415|1.6637045|17157010961690108980
+Celler Can Sala|Winery|Carrer de Ponent, 1|+34664070830|https://ferrerwines.com/can-sala|4.6|8|41.4643923|1.659855|5016945822354645381

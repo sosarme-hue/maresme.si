@@ -1,0 +1,64 @@
+{
+ "slug": "sant-cugat-sesgarrigues",
+ "name": "Sant Cugat Sesgarrigues",
+ "agenda": "sant-cugat-sesgarrigues",
+ "hero": "Sant Cugat Sesgarrigues - P1150064.jpg",
+ "intro": {
+  "es": "Un pueblo pequeño entre viñas y masías, con una gran bodega de Freixenet y la Serra de les Gunyoles al fondo.",
+  "ca": "Un poble petit entre vinyes i masies, amb un gran celler de Freixenet i la serra de les Gunyoles al fons.",
+  "en": "A small village among vines and farmhouses, with a large Freixenet winery and the Gunyoles hills behind."
+ },
+ "hist": {
+  "es": "Sant Cugat Sesgarrigues se encuentra entre Vilafranca y Avinyonet, al pie de la Serra de les Gunyoles. Es un pueblo de origen medieval que creció alrededor de su iglesia y de grandes masías como la Torre o Can Suriol, rodeadas de viñedos. Por el término corre la riera de Sant Marçal, con pequeños puentes y una antigua sínia. En las afueras, Freixenet tiene la bodega Elyssia, un espacio para visitas y celebraciones con vistas sobre el Penedès.",
+  "ca": "Sant Cugat Sesgarrigues és entre Vilafranca i Avinyonet, al peu de la serra de les Gunyoles. És un poble d’origen medieval que va créixer al voltant de l’església i de grans masies com la Torre o Can Suriol, envoltades de vinyes. Pel terme hi corre la riera de Sant Marçal, amb petits ponts i una antiga sínia. Als afores, Freixenet hi té el celler Elyssia, un espai per a visites i celebracions amb vistes sobre el Penedès.",
+  "en": "Sant Cugat Sesgarrigues lies between Vilafranca and Avinyonet, at the foot of the Gunyoles hills. It is a village of medieval origin that grew around its church and large farmhouses such as la Torre and Can Suriol, surrounded by vineyards. The Sant Marçal stream crosses the municipality, with small bridges and an old water wheel. On the outskirts, Freixenet runs the Elyssia winery, a venue for visits and events with views over the Penedès."
+ },
+ "sights": [
+  {
+   "key": "torre",
+   "img": "Masia la Torre (Sant Cugat Sesgarrigues) - 9.jpg",
+   "name": {
+    "es": "Masia la Torre",
+    "ca": "Masia la Torre",
+    "en": "Masia la Torre"
+   },
+   "d": {
+    "es": "Una de las grandes masías históricas del municipio.",
+    "ca": "Una de les grans masies històriques del municipi.",
+    "en": "One of the great historic farmhouses of the area."
+   }
+  },
+  {
+   "key": "elyssia",
+   "img": "Caves Elyssia, Sant Cugat Sesgarrigues.jpg",
+   "name": {
+    "es": "Elyssia by Freixenet",
+    "ca": "Elyssia by Freixenet",
+    "en": "Elyssia by Freixenet"
+   },
+   "d": {
+    "es": "Bodega con visitas y vistas abiertas sobre los viñedos.",
+    "ca": "Celler amb visites i vistes obertes sobre les vinyes.",
+    "en": "A winery offering tours and wide views over the vineyards."
+   }
+  },
+  {
+   "key": "sinia",
+   "img": "Sínia i pou de Milà i Fontanals, Sant Cugat Sesgarrigues.jpg",
+   "name": {
+    "es": "Sínia y pozo",
+    "ca": "Sínia i pou",
+    "en": "Water wheel and well"
+   },
+   "d": {
+    "es": "Antigua noria para regar los huertos, junto al pueblo.",
+    "ca": "Antiga sínia per regar els horts, al costat del poble.",
+    "en": "An old water wheel for irrigating gardens, beside the village."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

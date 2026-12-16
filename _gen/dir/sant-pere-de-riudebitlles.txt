@@ -1,0 +1,6 @@
+La Taverna d'en Silè|Mediterranean restaurant|Carrer de l'Hospital, 10|+34653309000||4.7|524|41.4538192|1.7020927|16772045989000577400
+Restaurant Clos d'en Pep|Restaurant|La Carretera, 73|+34938995900|http://www.closdenpep.cat/|4.4|417|41.4508171|1.7025261|18374553804472017963
+Restaurant Can Miguel|Restaurant|La Carretera|||4.6|106|41.4497224|1.7058435|9887269564840683130
+Del Tros Vins i Platets|Restaurant|Carrer Major, 36|+34623016986||4.8|57|41.4534594|1.703601|1068077687390483584
+La Conquistada|Restaurant|Carrer Major, 36|+34932326023||5.0|36|41.4534594|1.703601|3276966184472235634
+Cal Pau Jai|Restaurant|Carrer la Carretera, 27|+34601929347||4.4|21|41.4483895|1.70766|15827728076102626646

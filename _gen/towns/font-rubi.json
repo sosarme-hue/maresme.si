@@ -1,0 +1,78 @@
+{
+ "slug": "font-rubi",
+ "name": "Font-rubí",
+ "agenda": "font-rubi",
+ "hero": "Els Pujols (Font-rubí) - P1160048.jpg",
+ "intro": {
+  "es": "Viñedos en terrazas, cipreses y masías con bodega en el valle más alto del Alt Penedès, con Montserrat al fondo.",
+  "ca": "Vinyes en terrasses, xiprers i masies amb celler a la vall més alta de l’Alt Penedès, amb Montserrat al fons.",
+  "en": "Terraced vineyards, cypresses and farmhouse wineries in the highest valley of the Alt Penedès, with Montserrat behind."
+ },
+ "hist": {
+  "es": "Font-rubí es un municipio formado por pequeños núcleos y barrios, con la capital en Guardiola de Font-rubí, a orillas de la riera de Lavernó. Su nombre aparece ya en documentos medievales, cuando la zona dependía de los castillos de frontera de la comarca. Durante siglos fue tierra de payeses y de viña, y hoy reúne una de las mayores concentraciones de bodegas familiares y cavas del Penedès, en un paisaje de lomas y terrazas que se ve entero desde el mirador de la Creu de Font-rubí.",
+  "ca": "Font-rubí és un municipi format per petits nuclis i barris, amb la capital a Guardiola de Font-rubí, vora la riera de Lavernó. El seu nom ja apareix en documents medievals, quan la zona depenia dels castells de frontera de la comarca. Durant segles va ser terra de pagesos i de vinya, i avui aplega una de les concentracions més grans de cellers familiars i caves del Penedès, en un paisatge de serrats i terrasses que es veu sencer des del mirador de la Creu de Font-rubí.",
+  "en": "Font-rubí is made up of small villages and quarters, with its centre at Guardiola de Font-rubí by the Lavernó stream. Its name appears in medieval documents, when the area depended on the frontier castles of the region. For centuries it was farming and vine country, and today it has one of the highest concentrations of family wineries and cava cellars in the Penedès, in a landscape of ridges and terraces that you can take in from the Creu de Font-rubí viewpoint."
+ },
+ "sights": [
+  {
+   "key": "creu",
+   "img": "Creu de Font-rubí - 45.jpg",
+   "name": {
+    "es": "Mirador de la Creu de Font-rubí",
+    "ca": "Mirador de la Creu de Font-rubí",
+    "en": "Creu de Font-rubí viewpoint"
+   },
+   "d": {
+    "es": "Una cruz de piedra sobre el valle, con vistas a todo el Penedès.",
+    "ca": "Una creu de pedra sobre la vall, amb vistes a tot el Penedès.",
+    "en": "A stone cross above the valley, with views over the whole Penedès."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "Font-Rubi.jpg",
+   "name": {
+    "es": "Font-rubí",
+    "ca": "Font-rubí",
+    "en": "Font-rubí"
+   },
+   "d": {
+    "es": "La iglesia y la casa de la galería roja, en el núcleo antiguo que da nombre al municipio.",
+    "ca": "L’església i la casa de la galeria vermella, al nucli antic que dona nom al municipi.",
+    "en": "The church and the house with the red gallery, in the old village that gives the municipality its name."
+   }
+  },
+  {
+   "key": "vinyes",
+   "img": "Els Pujols (Font-rubí) - P1160047.jpg",
+   "name": {
+    "es": "Viñedos de Els Pujols",
+    "ca": "Vinyes dels Pujols",
+    "en": "Els Pujols vineyards"
+   },
+   "d": {
+    "es": "Cepas, cipreses y masías: un paisaje para recorrer a pie o en bicicleta.",
+    "ca": "Ceps, xiprers i masies: un paisatge per recórrer a peu o en bicicleta.",
+    "en": "Vines, cypresses and farmhouses: a landscape to explore on foot or by bike."
+   }
+  },
+  {
+   "key": "ramona",
+   "img": "La Torre o Vil·la Ramona (Font-rubí) - P1150943.jpg",
+   "name": {
+    "es": "Vil·la Ramona",
+    "ca": "Vil·la Ramona",
+    "en": "Vil·la Ramona"
+   },
+   "d": {
+    "es": "Una torre señorial entre las casas y los campos del valle.",
+    "ca": "Una torre senyorial entre les cases i els camps de la vall.",
+    "en": "A stately villa among the houses and fields of the valley."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

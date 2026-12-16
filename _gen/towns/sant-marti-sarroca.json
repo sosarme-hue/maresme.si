@@ -1,0 +1,78 @@
+{
+ "slug": "sant-marti-sarroca",
+ "name": "Sant Martí Sarroca",
+ "agenda": "sant-marti-sarroca",
+ "hero": "Castell de Sant Martí Sarroca - 29.jpg",
+ "intro": {
+  "es": "Un castillo del siglo X y una iglesia románica en lo alto de un cerro rodeado de viñedos, en el valle del Foix.",
+  "ca": "Un castell del segle X i una església romànica dalt d’un turó envoltat de vinyes, a la vall del Foix.",
+  "en": "A 10th-century castle and a Romanesque church on a hill ringed by vineyards, in the Foix valley."
+ },
+ "hist": {
+  "es": "El castillo de Sant Martí Sarroca se documenta en el siglo X como una de las fortalezas que defendían la frontera del Penedès. A su lado se construyó en el siglo XII la iglesia de Santa Maria, una de las joyas del románico de la comarca, con un ábside decorado con arcos y relieves. El pueblo se formó por barrios dispersos entre viñedos y masías, que aún hoy le dan su carácter. El castillo, restaurado, acoge un espacio museístico sobre la historia del municipio y la vida en el campo.",
+  "ca": "El castell de Sant Martí Sarroca es documenta al segle X com una de les fortaleses que defensaven la frontera del Penedès. Al costat s’hi va construir al segle XII l’església de Santa Maria, una de les joies del romànic de la comarca, amb un absis decorat amb arcuacions i relleus. El poble es va formar per barris dispersos entre vinyes i masies, que encara avui li donen caràcter. El castell, restaurat, acull un espai museístic sobre la història del municipi i la vida al camp.",
+  "en": "Sant Martí Sarroca Castle is recorded in the 10th century as one of the fortresses guarding the Penedès frontier. Beside it the church of Santa Maria was built in the 12th century, one of the Romanesque gems of the area, with an apse decorated with arches and carvings. The village grew as scattered quarters among vineyards and farmhouses, which still shape it today. The restored castle houses a museum on local history and rural life."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Castell de Sant Martí Sarroca - 28.jpg",
+   "name": {
+    "es": "Castillo de Sant Martí Sarroca",
+    "ca": "Castell de Sant Martí Sarroca",
+    "en": "Sant Martí Sarroca Castle"
+   },
+   "d": {
+    "es": "Fortaleza de frontera sobre el cerro, con vistas al valle del Foix y al Montmell.",
+    "ca": "Fortalesa de frontera sobre el turó, amb vistes a la vall del Foix i al Montmell.",
+    "en": "Frontier fortress on the hilltop, with views over the Foix valley and the Montmell hills."
+   }
+  },
+  {
+   "key": "conjunt",
+   "img": "Castell de Sant Martí Sarroca, Alt Penedès (38485946350).jpg",
+   "name": {
+    "es": "Castillo e iglesia de Santa Maria",
+    "ca": "Castell i església de Santa Maria",
+    "en": "Castle and church of Santa Maria"
+   },
+   "d": {
+    "es": "El conjunto medieval sobre el barranco, con la iglesia románica junto al castillo.",
+    "ca": "El conjunt medieval sobre el barranc, amb l’església romànica al costat del castell.",
+    "en": "The medieval ensemble above the ravine, with the Romanesque church beside the castle."
+   }
+  },
+  {
+   "key": "finestres",
+   "img": "Castell de Sant Martí Sarroca, Alt Penedès, Barcelona. (38460711350).jpg",
+   "name": {
+    "es": "Ventanales góticos",
+    "ca": "Finestrals gòtics",
+    "en": "Gothic windows"
+   },
+   "d": {
+    "es": "Detalles de la reforma medieval del castillo, en su patio interior.",
+    "ca": "Detalls de la reforma medieval del castell, al pati interior.",
+    "en": "Details of the castle’s medieval rebuilding, in its inner courtyard."
+   }
+  },
+  {
+   "key": "museu",
+   "img": "Castillo de Sant Martí Sarroca-Cataluña (17).jpg",
+   "name": {
+    "es": "Museo del castillo",
+    "ca": "Museu del castell",
+    "en": "Castle museum"
+   },
+   "d": {
+    "es": "Salas abovedadas con prensas, herramientas y objetos de la vida payesa.",
+    "ca": "Sales voltades amb premses, eines i objectes de la vida pagesa.",
+    "en": "Vaulted rooms with presses, tools and objects from farming life."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

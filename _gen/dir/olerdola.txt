@@ -1,0 +1,5 @@
+Cantina Viladellops Hnos. Alonso|Catalonian restaurant|Carrer Principal, s/n, Viladellops|+34931313064|https://www.grupo-sagaz.com/cantinaviladellops|4.3|746|41.3064828|1.7369818|15218717551503301287
+La Serreta|Restaurant|Camí la Serreta, s/n, Sant Miquel d'Olèrdola|+34696363650||4.0|745|41.3241932|1.7192906|645833661031268163
+Finca Viladellops|Winery|Carrer Principal, 7, Viladellops|+34696730799|https://www.viladellops.com/|4.8|441|41.3064126|1.7367178|4364377975744249343
+Can Virgili|Winery|Masia Farreny, s/n, Sant Miquel d'Olèrdola|+34685987759|http://www.can-virgili.com/|4.4|34|41.3243112|1.7303154|14072930155785486184
+Casa Montserrat Ruralvilla|Cottage|Carrer la Plana Rodona, 8, Sant Miquel d'Olèrdola|+34640165729|http://ruralvilla.es/|4.6|9|41.320728|1.720993|12842202666608105772

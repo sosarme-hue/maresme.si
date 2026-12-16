@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Avinyonet - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avinyonet_-_panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Meri Sabater"
+ },
+ "vinyes": {
+  "file": "Avinyonet del Penedès- Camps.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avinyonet_del_Pened%C3%A8s-_Camps.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Kippelboy"
+ },
+ "calvendrell": {
+  "file": "Cal Vendrell, Avinyonet del Penedès.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cal_Vendrell,_Avinyonet_del_Pened%C3%A8s.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "pujol": {
+  "file": "El Pujol, Avinyonet del Penedès.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Pujol,_Avinyonet_del_Pened%C3%A8s.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Joandrés"
+ },
+ "ajuntament": {
+  "file": "Ajuntament d'Avinyonet del Penedès.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ajuntament_d%27Avinyonet_del_Pened%C3%A8s.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Pere prlpz"
+ }
+}

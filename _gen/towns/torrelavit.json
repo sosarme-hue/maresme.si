@@ -1,0 +1,78 @@
+{
+ "slug": "torrelavit",
+ "name": "Torrelavit",
+ "agenda": "torrelavit",
+ "hero": "Santa Maria de Lavit (Torrelavit) - 1.jpg",
+ "intro": {
+  "es": "Una iglesia románica, una cruz con vistas a Montserrat y algunas de las bodegas y cavas más conocidas del Penedès.",
+  "ca": "Una església romànica, una creu amb vistes a Montserrat i alguns dels cellers i caves més coneguts del Penedès.",
+  "en": "A Romanesque church, a wayside cross facing Montserrat and some of the best-known wineries and cava cellars in the Penedès."
+ },
+ "hist": {
+  "es": "Torrelavit, en el valle de la riera de Lavernó, une en su nombre dos núcleos históricos, Terrassola y Lavit. El más antiguo es Lavit, con la iglesia románica de Santa Maria y su casa rectoral, documentadas desde la Edad Media. Durante siglos fue un territorio de masías y viña, y en el siglo XX se convirtió en una pieza clave del mundo del cava: aquí tienen sus fincas bodegas como Segura Viudas, Jean Leon o Caves Nadal, rodeadas de viñedos con Montserrat en el horizonte.",
+  "ca": "Torrelavit, a la vall de la riera de Lavernó, uneix en el seu nom dos nuclis històrics, Terrassola i Lavit. El més antic és Lavit, amb l’església romànica de Santa Maria i la casa rectoral, documentades des de l’edat mitjana. Durant segles va ser un territori de masies i vinya, i al segle XX es va convertir en una peça clau del món del cava: aquí tenen les seves finques cellers com Segura Viudas, Jean Leon o Caves Nadal, envoltades de vinyes amb Montserrat a l’horitzó.",
+  "en": "Torrelavit, in the valley of the Lavernó stream, joins in its name two historic villages, Terrassola and Lavit. The older is Lavit, with the Romanesque church of Santa Maria and its rectory, recorded since the Middle Ages. For centuries it was a land of farmhouses and vines, and in the 20th century it became a key part of the cava world: wineries such as Segura Viudas, Jean Leon and Caves Nadal have their estates here, among vineyards with Montserrat on the horizon."
+ },
+ "sights": [
+  {
+   "key": "creu",
+   "img": "Creu de Lavit (Torrelavit) - 3.jpg",
+   "name": {
+    "es": "Creu de Lavit",
+    "ca": "Creu de Lavit",
+    "en": "Creu de Lavit"
+   },
+   "d": {
+    "es": "Una cruz de término con una de las mejores vistas de Montserrat sobre los viñedos.",
+    "ca": "Una creu de terme amb una de les millors vistes de Montserrat sobre les vinyes.",
+    "en": "A wayside cross with one of the best views of Montserrat over the vineyards."
+   }
+  },
+  {
+   "key": "rectoria",
+   "img": "Casa rectoral de Lavit (Torrelavit) - 2.jpg",
+   "name": {
+    "es": "Casa rectoral de Lavit",
+    "ca": "Casa rectoral de Lavit",
+    "en": "Lavit rectory"
+   },
+   "d": {
+    "es": "La casa del párroco, con su galería de arcos, junto a la iglesia de Santa Maria.",
+    "ca": "La casa del rector, amb la galeria d’arcs, al costat de l’església de Santa Maria.",
+    "en": "The rectory, with its arched gallery, beside the church of Santa Maria."
+   }
+  },
+  {
+   "key": "segura",
+   "img": "Caves of Cava producer Segura Viudas, Torrelavit, el Penedes.jpg",
+   "name": {
+    "es": "Segura Viudas",
+    "ca": "Segura Viudas",
+    "en": "Segura Viudas"
+   },
+   "d": {
+    "es": "La masía y las cavas de una de las grandes casas de cava, al pie de un risco.",
+    "ca": "La masia i les caves d’una de les grans cases de cava, al peu d’una cinglera.",
+    "en": "The farmhouse and cellars of one of the great cava houses, below a cliff."
+   }
+  },
+  {
+   "key": "vinyes",
+   "img": "Bell Penedès (Torrelavit) i vinyes i masies de Font-rubí - P1150939.jpg",
+   "name": {
+    "es": "Viñas del valle de Lavernó",
+    "ca": "Vinyes de la vall de Lavernó",
+    "en": "Lavernó valley vineyards"
+   },
+   "d": {
+    "es": "Masías y cepas entre Torrelavit y Font-rubí.",
+    "ca": "Masies i ceps entre Torrelavit i Font-rubí.",
+    "en": "Farmhouses and vines between Torrelavit and Font-rubí."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Celler cooperatiu (Llorenç del Penedès) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Celler_cooperatiu_(Lloren%C3%A7_del_Pened%C3%A8s)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "estrella": {
+  "file": "Ermita de l'Estrella (Llorenç del Penedès) - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ermita_de_l%27Estrella_(Lloren%C3%A7_del_Pened%C3%A8s)_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Mª África"
+ },
+ "esglesia": {
+  "file": "Esglesia Llorenç del Penedès.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esglesia_Lloren%C3%A7_del_Pened%C3%A8s.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Sergi Esteve (Sel_commons)"
+ },
+ "celler": {
+  "file": "Celler cooperatiu (Llorenç del Penedès) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Celler_cooperatiu_(Lloren%C3%A7_del_Pened%C3%A8s)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "jardi": {
+  "file": "Jardí d'Oriol Martorell 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jard%C3%AD_d%27Oriol_Martorell_06.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Jordi Gili"
+ }
+}

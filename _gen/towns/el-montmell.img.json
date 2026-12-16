@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "El Montmell-Marmellar - 33.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Montmell-Marmellar_-_33.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "castell": {
+  "file": "Castell del Montmell - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_del_Montmell_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Mª África"
+ },
+ "santmiquel": {
+  "file": "Església de Sant Miquel del Montmell (el Montmell) - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Miquel_del_Montmell_(el_Montmell)_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "marmellar": {
+  "file": "El Montmell-Marmellar - 33.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Montmell-Marmellar_-_33.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "talaia": {
+  "file": "Talaia del Montmell.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Talaia_del_Montmell.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Moogido"
+ }
+}

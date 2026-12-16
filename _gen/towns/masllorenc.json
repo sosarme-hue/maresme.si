@@ -1,0 +1,64 @@
+{
+ "slug": "masllorenc",
+ "name": "Masllorenç",
+ "agenda": "masllorenc",
+ "hero": "077 Sindicat Agrícola, c. Major 42-44 (Masllorenç).jpg",
+ "intro": {
+  "es": "Uno de los pueblos más pequeños del Baix Penedès, rodeado de viñas al pie del macizo de Bonastre.",
+  "ca": "Un dels pobles més petits del Baix Penedès, envoltat de vinyes al peu del massís de Bonastre.",
+  "en": "One of the smallest villages in the Baix Penedès, surrounded by vines at the foot of the Bonastre massif."
+ },
+ "hist": {
+  "es": "Masllorenç es un pueblo pequeño del interior del Baix Penedès, en el límite con el Alt Camp, al pie del macizo de Bonastre. Su vida ha girado siempre alrededor de la viña, como recuerda el edificio del Sindicat Agrícola en la calle Mayor. Alrededor se extienden campos de cultivo, pinares y caminos hacia fuentes y cerros como el Turó del Masnou o la Serra de les Vinyes.",
+  "ca": "Masllorenç és un poble petit de l’interior del Baix Penedès, al límit amb l’Alt Camp, al peu del massís de Bonastre. La seva vida sempre ha girat al voltant de la vinya, com recorda l’edifici del Sindicat Agrícola al carrer Major. Al voltant s’estenen camps de conreu, pinedes i camins cap a fonts i turons com el Turó del Masnou o la Serra de les Vinyes.",
+  "en": "Masllorenç is a small village in the inland Baix Penedès, on the border with the Alt Camp, at the foot of the Bonastre massif. Life here has always revolved around the vine, as the Sindicat Agrícola building on the main street recalls. Around it stretch fields, pine woods and paths to springs and hills such as Turó del Masnou and Serra de les Vinyes."
+ },
+ "sights": [
+  {
+   "key": "sindicat",
+   "img": "077 Sindicat Agrícola, c. Major 42-44 (Masllorenç).jpg",
+   "name": {
+    "es": "Sindicat Agrícola",
+    "ca": "Sindicat Agrícola",
+    "en": "Farmers’ union building"
+   },
+   "d": {
+    "es": "El edificio de la antigua cooperativa agrícola, en la calle Mayor.",
+    "ca": "L’edifici de l’antiga cooperativa agrícola, al carrer Major.",
+    "en": "The old farmers’ cooperative building on the main street."
+   }
+  },
+  {
+   "key": "calvives",
+   "img": "20251019 Cal Vives (Masllorenç) 2.jpg",
+   "name": {
+    "es": "Cal Vives",
+    "ca": "Cal Vives",
+    "en": "Cal Vives"
+   },
+   "d": {
+    "es": "Una de las casas tradicionales del pueblo.",
+    "ca": "Una de les cases tradicionals del poble.",
+    "en": "One of the village’s traditional houses."
+   }
+  },
+  {
+   "key": "pedrera",
+   "img": "20241230 La Pedrera (Masllorenç).jpg",
+   "name": {
+    "es": "La Pedrera",
+    "ca": "La Pedrera",
+    "en": "La Pedrera"
+   },
+   "d": {
+    "es": "Paisaje de campos y bosque en las afueras.",
+    "ca": "Paisatge de camps i bosc als afores.",
+    "en": "Fields and woodland on the outskirts."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

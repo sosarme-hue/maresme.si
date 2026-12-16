@@ -5,3 +5,6 @@ Hotel Boutique Font de la Canya|Hotel|Camí d'Avinyó, 12|+34621190699|https://h
 Artcava|Winery|Masia Can Batlle, s/n, Avinyó Nou|+34622907862|https://artcava.com/|4.7|362|41.3682199|1.7730334|17045431835053558140
 Celler El Jardí dels Sentits|Winery|Carrer del Campanar, 2, Sant Sebastià dels Gorgs||http://www.eljardidelssentits.cat/|5.0|179|41.3808392|1.7660839|11539871572798744418
 Cava Avinyó|Winery|Masia Can Fontanals|+34938970055|http://www.avinyo.com/|4.8|84|41.3714519|1.7679698|16986388937959304591
+Mas Comtal|Winery|Mas Comtal, 1|+34938970052|http://www.mascomtal.com/|4.8|135|41.3684521|1.7535444|5421668270795202996
+AT Roca - Celler i visites|Winery|BV-2429, km 23,8, Sant Sebastià dels Gorgs|+34935165043|http://atroca.eu/|4.9|80|41.379486|1.7610754|5293574736339453129
+Raventós-Basagoiti|Winery|Camí de Montargull, Sant Sebastià dels Gorgs|+34609308414|https://raventos-basagoiti.wine/|5.0|10|41.3795151|1.754718|15360445970633236245

@@ -1,0 +1,78 @@
+{
+ "slug": "banyeres-del-penedes",
+ "name": "Banyeres del Penedès",
+ "agenda": "banyeres-del-penedes",
+ "hero": "Santa Maria del Priorat de Banyeres (Banyeres del Penedès) - 1.jpg",
+ "intro": {
+  "es": "Un castillo medieval, iglesias románicas y una cooperativa vinícola en el corazón del Baix Penedès.",
+  "ca": "Un castell medieval, esglésies romàniques i un celler cooperatiu al cor del Baix Penedès.",
+  "en": "A medieval castle, Romanesque churches and a wine cooperative in the heart of the Baix Penedès."
+ },
+ "hist": {
+  "es": "Banyeres del Penedès se formó alrededor de su castillo medieval y de la iglesia de Santa Eulàlia. Su término reúne también núcleos como Saifores, Sant Miquel o Els Boscos, con ermitas y masías, y el antiguo priorato de Santa Maria. Durante siglos fue un pueblo de payeses y vino, como recuerda el edificio de su cooperativa, y hoy combina el núcleo antiguo con urbanizaciones entre pinares.",
+  "ca": "Banyeres del Penedès es va formar al voltant del castell medieval i de l’església de Santa Eulàlia. El terme aplega també nuclis com Saifores, Sant Miquel o els Boscos, amb ermites i masies, i l’antic priorat de Santa Maria. Durant segles va ser un poble de pagesos i vi, com recorda l’edifici del celler cooperatiu, i avui combina el nucli antic amb urbanitzacions entre pinedes.",
+  "en": "Banyeres del Penedès grew around its medieval castle and the church of Santa Eulàlia. The municipality also includes hamlets such as Saifores, Sant Miquel and Els Boscos, with chapels and farmhouses, and the old priory of Santa Maria. For centuries it was a farming and wine village, as its cooperative building recalls, and today it combines the old centre with housing among pine woods."
+ },
+ "sights": [
+  {
+   "key": "santaeulalia",
+   "img": "Església parroquial de Santa Eulàlia (Banyeres del Penedès) - 2.jpg",
+   "name": {
+    "es": "Santa Eulàlia",
+    "ca": "Santa Eulàlia",
+    "en": "Santa Eulàlia"
+   },
+   "d": {
+    "es": "La iglesia parroquial, junto al castillo.",
+    "ca": "L’església parroquial, al costat del castell.",
+    "en": "The parish church, beside the castle."
+   }
+  },
+  {
+   "key": "priorat",
+   "img": "Santa Maria del Priorat de Banyeres (Banyeres del Penedès) - 1.jpg",
+   "name": {
+    "es": "Santa Maria del Priorat",
+    "ca": "Santa Maria del Priorat",
+    "en": "Santa Maria del Priorat"
+   },
+   "d": {
+    "es": "Iglesia del antiguo priorato, entre campos.",
+    "ca": "Església de l’antic priorat, entre camps.",
+    "en": "Church of the old priory, among fields."
+   }
+  },
+  {
+   "key": "saifores",
+   "img": "Ermita de Sant Pere (Banyeres del Penedès).jpg",
+   "name": {
+    "es": "Ermita de Sant Pere de Saifores",
+    "ca": "Ermita de Sant Pere de Saifores",
+    "en": "Sant Pere chapel, Saifores"
+   },
+   "d": {
+    "es": "Pequeña ermita en el núcleo de Saifores.",
+    "ca": "Petita ermita al nucli de Saifores.",
+    "en": "A small chapel in the hamlet of Saifores."
+   }
+  },
+  {
+   "key": "celler",
+   "img": "Celler Cooperatiu de Banyeres (Banyeres del Penedès).jpg",
+   "name": {
+    "es": "Cooperativa vinícola",
+    "ca": "Celler cooperatiu",
+    "en": "Wine cooperative"
+   },
+   "d": {
+    "es": "El edificio donde se elaboraba el vino del pueblo.",
+    "ca": "L’edifici on s’elaborava el vi del poble.",
+    "en": "The building where the village wine was made."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

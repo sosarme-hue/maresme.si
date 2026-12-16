@@ -1,0 +1,78 @@
+{
+ "slug": "sant-jaume-dels-domenys",
+ "name": "Sant Jaume dels Domenys",
+ "agenda": "sant-jaume-dels-domenys",
+ "hero": "Aqüeducte romà (Sant Jaume dels Domenys) - 1.jpg",
+ "intro": {
+  "es": "Un puente y un acueducto romanos, torres medievales y ermitas entre viñas en el norte del Baix Penedès.",
+  "ca": "Un pont i un aqüeducte romans, torres medievals i ermites entre vinyes al nord del Baix Penedès.",
+  "en": "A Roman bridge and aqueduct, medieval towers and chapels among vines in the north of the Baix Penedès."
+ },
+ "hist": {
+  "es": "Sant Jaume dels Domenys está en el norte del Baix Penedès, junto al límite con el Alt Penedès. Su término conserva huellas romanas, como el puente de Cornudella y un tramo de acueducto, y torres medievales como la de Lleger. El municipio reúne varios núcleos, como Sant Jaume, Lleger o La Torregassa, y ermitas como la de la Mare de Déu dels Arquets. La viña es el cultivo principal de sus campos.",
+  "ca": "Sant Jaume dels Domenys és al nord del Baix Penedès, al costat del límit amb l’Alt Penedès. El terme conserva empremtes romanes, com el pont de Cornudella i un tram d’aqüeducte, i torres medievals com la de Lleger. El municipi aplega diversos nuclis, com Sant Jaume, Lleger o la Torregassa, i ermites com la de la Mare de Déu dels Arquets. La vinya és el conreu principal dels seus camps.",
+  "en": "Sant Jaume dels Domenys is in the north of the Baix Penedès, by the Alt Penedès border. It keeps Roman traces, such as the Cornudella bridge and a stretch of aqueduct, and medieval towers like that of Lleger. The municipality brings together several hamlets, including Sant Jaume, Lleger and La Torregassa, and chapels like that of the Mare de Déu dels Arquets. Vines are the main crop in its fields."
+ },
+ "sights": [
+  {
+   "key": "aqueducte",
+   "img": "Aqüeducte romà (Sant Jaume dels Domenys) - 1.jpg",
+   "name": {
+    "es": "Acueducto romano",
+    "ca": "Aqüeducte romà",
+    "en": "Roman aqueduct"
+   },
+   "d": {
+    "es": "Restos de la conducción de agua de época romana.",
+    "ca": "Restes de la conducció d’aigua d’època romana.",
+    "en": "Remains of a Roman water channel."
+   }
+  },
+  {
+   "key": "lleger",
+   "img": "Torre de Lleger (Sant Jaume dels Domenys) - 1.jpg",
+   "name": {
+    "es": "Torre de Lleger",
+    "ca": "Torre de Lleger",
+    "en": "Lleger tower"
+   },
+   "d": {
+    "es": "Torre medieval en uno de los núcleos del término.",
+    "ca": "Torre medieval en un dels nuclis del terme.",
+    "en": "A medieval tower in one of the hamlets."
+   }
+  },
+  {
+   "key": "arquets",
+   "img": "Ermita de la Mare de Déu dels Arquets (Sant Jaume dels Domenys) - 1.jpg",
+   "name": {
+    "es": "Ermita dels Arquets",
+    "ca": "Ermita dels Arquets",
+    "en": "Arquets chapel"
+   },
+   "d": {
+    "es": "Una ermita rural rodeada de campos.",
+    "ca": "Una ermita rural envoltada de camps.",
+    "en": "A country chapel surrounded by fields."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "Església de Sant Andreu i Santa Marina (Sant Jaume dels Domenys) - 1.jpg",
+   "name": {
+    "es": "Sant Andreu i Santa Marina",
+    "ca": "Sant Andreu i Santa Marina",
+    "en": "Sant Andreu i Santa Marina"
+   },
+   "d": {
+    "es": "Una de las iglesias de los núcleos del municipio.",
+    "ca": "Una de les esglésies dels nuclis del municipi.",
+    "en": "One of the churches of the municipality’s hamlets."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

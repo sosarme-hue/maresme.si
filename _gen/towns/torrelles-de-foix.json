@@ -1,0 +1,78 @@
+{
+ "slug": "torrelles-de-foix",
+ "name": "Torrelles de Foix",
+ "agenda": "torrelles-de-foix",
+ "hero": "Can Solé de Secabecs (Torrelles de Foix) - 1.jpg",
+ "intro": {
+  "es": "El castillo que dio nombre al río Foix, fuentes entre bosques y masías rodeadas de viña en el valle alto del Penedès.",
+  "ca": "El castell que va donar nom al riu Foix, fonts entre boscos i masies envoltades de vinya a la vall alta del Penedès.",
+  "en": "The castle that gave the river Foix its name, springs in the woods and farmhouses ringed by vines in the upper Penedès."
+ },
+ "hist": {
+  "es": "Torrelles de Foix se extiende por el valle del Foix, entre Sant Martí Sarroca y Pontons. Su monumento más antiguo es el castillo de Foix, una fortaleza medieval de frontera en lo alto de un cerro, junto a su iglesia románica de Santa Maria. El pueblo creció más abajo, junto a la riera, con calles de casas de payés y algunas fachadas modernistas, y vive de la viña, que ocupa los campos alrededor de masías como Mas Florit o Mas Guineu. Los caminos hacia la Font de l’Omeda y les Dous permiten descubrir su lado más verde.",
+  "ca": "Torrelles de Foix s’estén per la vall del Foix, entre Sant Martí Sarroca i Pontons. El seu monument més antic és el castell de Foix, una fortalesa medieval de frontera dalt d’un turó, al costat de l’església romànica de Santa Maria. El poble va créixer més avall, vora la riera, amb carrers de cases de pagès i algunes façanes modernistes, i viu de la vinya, que ocupa els camps al voltant de masies com Mas Florit o Mas Guineu. Els camins cap a la Font de l’Omeda i les Dous permeten descobrir-ne la banda més verda.",
+  "en": "Torrelles de Foix stretches along the Foix valley, between Sant Martí Sarroca and Pontons. Its oldest monument is Foix Castle, a medieval frontier fortress on a hilltop, beside its Romanesque church of Santa Maria. The village grew further down by the stream, with streets of farmhouses and a few Modernista façades, and it lives from vines that fill the fields around farmhouses such as Mas Florit and Mas Guineu. Paths to the Font de l’Omeda and Les Dous springs reveal its greener side."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Església del Castell de Foix (Torrelles de Foix) - 10.jpg",
+   "name": {
+    "es": "Castillo de Foix",
+    "ca": "Castell de Foix",
+    "en": "Foix Castle"
+   },
+   "d": {
+    "es": "La iglesia románica y los muros de la fortaleza que dio nombre al río.",
+    "ca": "L’església romànica i els murs de la fortalesa que va donar nom al riu.",
+    "en": "The Romanesque church and the walls of the fortress that named the river."
+   }
+  },
+  {
+   "key": "ermita",
+   "img": "Ermita nova de Santa Maria (Torrelles de Foix) - 3.jpg",
+   "name": {
+    "es": "Ermita de Santa Maria",
+    "ca": "Ermita de Santa Maria",
+    "en": "Santa Maria chapel"
+   },
+   "d": {
+    "es": "Pequeña ermita de piedra entre árboles, en el camino del castillo.",
+    "ca": "Petita ermita de pedra entre arbres, al camí del castell.",
+    "en": "A small stone chapel among trees, on the way to the castle."
+   }
+  },
+  {
+   "key": "masflorit",
+   "img": "Mas Florit (Torrelles de Foix) - 1.jpg",
+   "name": {
+    "es": "Mas Florit",
+    "ca": "Mas Florit",
+    "en": "Mas Florit"
+   },
+   "d": {
+    "es": "Una gran masía entre palmeras y viñedos, imagen del Penedès rural.",
+    "ca": "Una gran masia entre palmeres i vinyes, imatge del Penedès rural.",
+    "en": "A large farmhouse among palms and vineyards, a picture of the rural Penedès."
+   }
+  },
+  {
+   "key": "guineu",
+   "img": "Mas Guineu, Torrelles de Foix, el Penedes.jpg",
+   "name": {
+    "es": "Mas Guineu",
+    "ca": "Mas Guineu",
+    "en": "Mas Guineu"
+   },
+   "d": {
+    "es": "Cipreses, viñas y casas blancas en las afueras del pueblo.",
+    "ca": "Xiprers, vinyes i cases blanques als afores del poble.",
+    "en": "Cypresses, vines and white houses on the edge of the village."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

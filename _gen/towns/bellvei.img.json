@@ -1,0 +1,26 @@
+{
+ "hero": {
+  "file": "Castell de la Muga, Bellvei.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_la_Muga,_Bellvei.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela LLop"
+ },
+ "torre": {
+  "file": "Cal Roig (Bellvei) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cal_Roig_(Bellvei)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "sinia": {
+  "file": "La Sínia (Bellvei) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_S%C3%ADnia_(Bellvei)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ },
+ "rectoral": {
+  "file": "Casa Rectoral (Bellvei) - 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_Rectoral_(Bellvei)_-_2.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop"
+ }
+}

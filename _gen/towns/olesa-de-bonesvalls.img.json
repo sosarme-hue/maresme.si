@@ -1,0 +1,32 @@
+{
+ "hero": {
+  "file": "Muntanyes de l'Ordal - 8.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Muntanyes_de_l%27Ordal_-_8.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "MARIA ROSA FERRE ✿"
+ },
+ "hospital": {
+  "file": "Antic Hospital de Cervelló (Olesa de Bonesvalls) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antic_Hospital_de_Cervell%C3%B3_(Olesa_de_Bonesvalls)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela LLop"
+ },
+ "esglesia": {
+  "file": "Església parroquial de Sant Joan Baptista (Olesa de Bonesvalls) - 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_de_Sant_Joan_Baptista_(Olesa_de_Bonesvalls)_-_1.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Mª África"
+ },
+ "garraf": {
+  "file": "Turó del Fanxó i Puig del Cérvol.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tur%C3%B3_del_Fanx%C3%B3_i_Puig_del_C%C3%A9rvol.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "joan ggk"
+ },
+ "forn": {
+  "file": "Forn de calç d'en Ràfols, Olesa de Bonesvalls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Forn_de_cal%C3%A7_d%27en_R%C3%A0fols,_Olesa_de_Bonesvalls.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Joandrés"
+ }
+}

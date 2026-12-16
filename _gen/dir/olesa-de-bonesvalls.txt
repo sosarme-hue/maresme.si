@@ -1,0 +1,3 @@
+Bar El Punt d'Olesa|Restaurant|Carretera BV-2411|+34636763893||4.4|531|41.3466614|1.8468787|11817499737028636791
+Casa Ionita Restaurant|Mediterranean restaurant|Plaça de la Vila|+34934277796||4.3|199|41.3520394|1.8509039|9723018925076473629
+Celler Avenc del Garraf|Winery|Ctra. de Gavà a Avinyonet, km 18,7|+34627176388|http://avencdelgarraf.com/|4.8|30|41.3456172|1.8441481|18077345969941907569
