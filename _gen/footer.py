@@ -23,7 +23,7 @@ FO = (CSS + '<footer class="mfoot"><div class="wrap fcols">'
       '<div class="about"><div class="fname">Maresme <b>Sí</b></div>'
       f'<p data-t="{tr("Guía independiente de los 30 municipios del Maresme. No es una web oficial: la información turística oficial está en turismemaresme.cat y en la web de cada ayuntamiento.","Guia independent dels 30 municipis del Maresme. No és un web oficial: la informació turística oficial és a turismemaresme.cat i al web de cada ajuntament.","Independent guide to the 30 towns of the Maresme. Not an official site: official tourist information is at turismemaresme.cat and on each town council website.")}"></p></div>'
       f'<div class="fc"><h2 data-t="La guía|La guia|The guide"></h2><ul>'
-      + li('/#towns', 'Los 30 municipios|Els 30 municipis|All 30 towns') + li('/escapadas/', 'Escapadas|Escapades|Day trips') + li('/blog/', 'Blog|Blog|Blog')
+      + li('/#towns', 'Los 30 municipios|Els 30 municipis|All 30 towns') + li('/escapadas/', 'Escapadas|Escapades|Day trips') + li('/agenda/', 'Agenda del Maresme|Agenda del Maresme|What’s on') + li('/blog/', 'Blog|Blog|Blog')
       + li('/mataro/directorio/', 'Directorio de Mataró|Directori de Mataró|Mataró directory') + li('/anade-tu-negocio/', 'Añade tu negocio|Afegeix el teu negoci|Add your business')
       + li('https://guias.ai/?origen=maresme.si', 'Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses', True) + '</ul></div>'
       f'<div class="fc og"><h2 data-t="Otras guías|Altres guies|Other guides"></h2><ul>'

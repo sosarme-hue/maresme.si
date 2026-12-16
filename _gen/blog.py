@@ -46,7 +46,7 @@ def shell(title, desc, canon, body, img=''):
     return f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="https://maresme.si{canon}">{og}
 <style>{CSS}{BCSS}</style>
-<header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="/#towns" data-t="Municipios|Municipis|Towns"></a><a href="/blog/" data-t="Blog|Blog|Blog"></a>{G}</nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
+<header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="/#towns" data-t="Municipios|Municipis|Towns"></a><a href="/escapadas/" data-t="Escapadas|Escapades|Day trips"></a><a href="/agenda/" data-t="Agenda|Agenda|What’s on"></a><a href="/blog/" data-t="Blog|Blog|Blog"></a>{G}</nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main>{body}</main>
 {FO}<small data-t="{tr('Fotos de Wikimedia Commons con su licencia indicada en cada post.','Fotos de Wikimedia Commons amb la llicència indicada a cada post.','Photos from Wikimedia Commons, licence shown in each post.')}"></small>{FC}
 {SCRIPT}<script src="/lang.js"></script></html>'''

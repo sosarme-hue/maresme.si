@@ -53,14 +53,15 @@ MES={'es':'ene feb mar abr may jun jul ago sep oct nov dic','ca':'gen febr març
 def fd(iso):
     d=datetime.date.fromisoformat(iso[:10]); return '|'.join(f'{d.day} {MES[l].split()[d.month-1]}' for l in ('es','ca','en'))
 def agenda(slug):
-    ev=AG.get('events',{}).get(slug,[])
+    ev=[e for e in AG.get('events',{}).get(slug,[]) if e['end']>=datetime.date.today().isoformat()]
     if not ev:
         return f'<p class="muted" data-t="{tr("No hay actos publicados en la agenda cultural para las próximas semanas.","No hi ha actes publicats a l’agenda cultural per a les properes setmanes.","No events listed in the cultural agenda for the coming weeks.")}"></p>'
     out=[]
     for e in ev[:8]:
         a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
-        out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
-    return ''.join(out)
+        href=f'/{slug}/agenda/{e["slug"]}/' if e.get('slug') else e.get('url','/agenda/')
+        out.append(f'<a class="ev" href="{E(href,quote=True)}"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
+    return ''.join(out)+f'<p><a class="pill" href="/{slug}/agenda/" data-t="{tr("Ver toda la agenda →","Veure tota l’agenda →","See all events →")}"></a></p>'
 SALUD=json.load(open(f'{GEN}/data/salud.json'))
 def tel_a(t):
     t=(t or '').replace(' ','').replace('+34','')
@@ -152,3 +153,9 @@ for s in args:
     h=h.replace('<a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="/'+s+'/directorio/" data-t="Directorio|Directori|Directory"></a>')
     open(f'{ROOT}/{s}/index.html','w').write(h)
     print('dir',s,n)
+
+# Agenda (listas y fichas de cada acto) y sitemap: se regeneran siempre tras los municipios,
+# así la tarea semanal (fetch_agenda.py + build.py) lo deja todo al día.
+import agenda as _agenda, runpy as _runpy
+_agenda.build()
+_runpy.run_path(os.path.join(GEN, 'sitemap.py'))

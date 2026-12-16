@@ -1,226 +1,1113 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "events": {
 "mataro": [
 {
+"id": "20251024021",
+"slug": "exposicio-gaudi-pages-i-lobrera-24021",
+"town": "mataro",
 "title": "Exposició \"Gaudí, Pagès i l’Obrera\"",
+"sub": "",
 "start": "2026-07-01",
 "end": "2027-03-07",
+"desc": "Fruit de la recerca documental duta a terme, i per primera vegada, en aquesta exposició s’explica que Gaudí va construir els seus tres primers edificis a Mataró: la casa de Salvador Pagès (1878), la nau de blanqueig (1883) i l’edicle de les latrines (1883); que Gaudí, llavors un jove arquitecte de 25 anys, s’interessa i contribueix en la millora de les condicions de vida i de treball dels obrers, i que res de tot això no hauria estat possible sense Salvador Pagès, ànima i líder de la Societat Cooperativa L’Obrera Mataronesa, qui encarrega a Gaudí donar forma al seu ideal cooperativista. Gaudí distribueix la urbanització del terreny de L’Obrera en tres espais ben definits: el de producció, el de residència i el dels serveis. És per l’encàrrec d’una cooperativa que Gaudí construieix la seva primera casa; experimenta amb el desenvolupament dels arcs com a elements sustentadors a la nau de blanqueig, i utilitza per primera vegada rajoles de ceràmica com a element decoratiu a les latrines. Gaudí, Pagès i L’Obrera no s’expliquen l’un sense l’altre en el que fou el bell i efímer somni de la cooperativa de producció més important a casa nostra de la segona meitat del segle XIX. Aquesta activitat està emmarcada dins la commemoració de l'Any Gaudí.",
+"horari": "De dimarts a divendres: de 17 a 20 h Dissabtes: d’11 a 14 h i de 17 a 20 h Diumenges: d’11 a 14 h Tancat els dilluns i els festius (excepte el 12 d'octubre, l'1 de novembre i el 6 i 8 de desembre que està obert d'11 a 14 h sempre que no siguin dilluns)",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "https://www.naugaudi.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/temes/commemoracions/2026/anygaudi/",
+"https://www.naugaudi.cat/"
+],
 "place": "Nau Gaudí",
-"url": "https://www.naugaudi.cat/"
+"addr": "C. de la Cooperativa, 47",
+"cp": "08302",
+"lat": "41.5338281",
+"lon": "2.4426167",
+"tel": "937 412 930",
+"email": "educacultura@ajmataro.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2025/10/24/021/annexos/1-expo-foto-Sergio-Ruiz.jpg",
+"cats": [
+"divulgacio",
+"exposicions",
+"any-gaudi"
+]
 },
 {
+"id": "2026070900005",
+"slug": "exposicio-nulla-dies-sine-linea-una-mirada-a-edificis-de-mat-00005",
+"town": "mataro",
 "title": "Exposició \"Nulla dies sine linea. Una mirada a edificis de Mataró\"",
+"sub": "",
 "start": "2026-07-08",
 "end": "2027-01-31",
+"desc": "Exposició de dibuixos arquitectònics dedicada als edificis patrimonials de la ciutat de Mataró, realitzada per l’artista i dissenyador gràfic Pere Fradera. La mostra presenta una mirada personal sobre el patrimoni arquitectònic local a partir del dibuix com a eina d’observació i interpretació. El projecte sorgeix de la voluntat de reprendre un treball iniciat anys enrere i basa el seu plantejament en la màxima llatina “nulla dies sine linea” (cap dia sense una línia), atribuïda a Apel·les. A través d’aquest principi, l’autor utilitza exclusivament la línia per representar els edificis, mostrant-ne detalls constructius, formes i solucions arquitectòniques que sovint passen desapercebudes. L’exposició reuneix dibuixos d’una selecció d’edificis significatius de Mataró i proposa una reflexió sobre la manera de mirar i entendre el patrimoni com a bé compartit. La mostra s’emmarca en la programació vinculada a Barcelona 2026, Capital Mundial de l’Arquitectura, i vol contribuir a una millor apreciació del llegat arquitectònic de la ciutat. Podeu consultar més informació de l'exposició \"Nulla dies sine linea. Una mirada a edificis de Mataró\" al web del Museu de Mataró.",
+"horari": "De dimarts a divendres: de 17 a 20 h Dissabtes: d’11 a 14 h i de 17 a 20 h Diumenges: d’11 a 14 h Dilluns i festius tancat (excepte 12 d’octubre, 1 de novembre i 6 i 8 de desembre)",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "https://www.culturamataro.cat/can-serra-historia-de-la-ciutat-museu-de-mataro",
+"links": [
+"https://www.culturamataro.cat/agenda-cultura/2026-nulla-dies-sine-linea-una-mirada-a-edificis-de-mataro",
+"https://www.culturamataro.cat/can-serra-historia-de-la-ciutat-museu-de-mataro"
+],
 "place": "Can Serra. Museu de Mataró",
-"url": "https://www.culturamataro.cat/can-serra-historia-de-la-ciutat-museu-de-mataro"
+"addr": "C. El Carreró, 17",
+"cp": "08301",
+"lat": "41.5400831",
+"lon": "2.4452878",
+"tel": "937 582 401",
+"email": "museum@ajmataro.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/07/09/000/05/annexos/nulla-dies-def.jpg",
+"cats": [
+"arts-visuals",
+"exposicions"
+]
 },
 {
+"id": "2026112500048",
+"slug": "fira-de-nadal-a-mataro-00048",
+"town": "mataro",
 "title": "Fira de Nadal a Mataró",
+"sub": "",
 "start": "2026-11-27",
 "end": "2026-12-23",
+"desc": "La Fira de Nadal de Mataró ofereix parades d’ornaments per decorar la llar, avets naturals i artificials, flors, plantes, tions i centres nadalencs. També s’hi poden trobar figures i elements per fer o ampliar el pessebre, torrons, neules i altres dolços tradicionals. Consulta més informació al web de la Fira de Nadal de Mataró.",
+"horari": "de 10 a 13.30 h i de 16.30 a 21 h",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "",
+"links": [
+"https://www.firanadal.com/"
+],
 "place": "Plaça de Santa Anna",
-"url": "https://agenda.cultura.gencat.cat/"
+"addr": "",
+"cp": "",
+"lat": "41.537728",
+"lon": "2.4447633",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/25/000/48/annexos/nadalmataro2.jpg",
+"cats": [
+"tradicional-i-popular",
+"nadal",
+"fires-i-mercats"
+]
 },
 {
+"id": "2026090900019",
+"slug": "el-llac-dels-cignes-00019",
+"town": "mataro",
 "title": "El llac dels cignes",
+"sub": "Imperial Heritage Ballet",
 "start": "2026-12-16",
 "end": "2026-12-16",
+"desc": "El llac dels cignes, interpretat per la prestigiosa companyia de dansa clàssica internacional Imperial Heritage Ballet, presenta la història d’amor entre Odette i el príncep Siegfried. L’obra combina romanticisme, misteri i emoció a través d’un relat en què l’amor s’enfronta a l’engany i a les forces de la foscor. Amb la música intemporal de Txaikovski i una destacada exhibició de virtuosisme tècnic, elegància i bellesa escènica, l’espectacle ofereix una experiència visual i musical inoblidable. Edat recomanada: a partir de 3 anys.",
+"horari": "20.30 h Durada aproximada: 140 minuts (inclou 20 minuts de descans).",
+"entrades": "Preus 38 € platea 32 € amfiteatre",
+"free": false,
+"tickets": "https://entrades.culturamataro.cat/events/el-llac-dels-cignes-1",
+"web": "https://www.culturamataro.cat/teatre-monumental",
+"links": [
+"https://www.culturamataro.cat/agenda-cultura/2026-el-llac-dels-cignes",
+"https://www.culturamataro.cat/teatre-monumental",
+"https://entrades.culturamataro.cat/events/el-llac-dels-cignes-1"
+],
 "place": "Teatre Monumental",
-"url": "https://www.culturamataro.cat/teatre-monumental"
+"addr": "C. de La Riera, 169",
+"cp": "08301",
+"lat": "41.5437447",
+"lon": "2.442441",
+"tel": "937 582 361",
+"email": "cultura@ajmataro.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/09/09/000/19/annexos/el-llac-dels-cignes-imperial-heritage-ballet-1.jpg",
+"cats": [
+"espectacles",
+"dansa"
+]
 },
 {
+"id": "2026111900007",
+"slug": "els-pastorets-de-mataro-00007",
+"town": "mataro",
 "title": "Els Pastorets de Mataró",
+"sub": "",
 "start": "2026-12-20",
 "end": "2027-01-17",
+"desc": "Cada any, quan arriba Nadal, el teló de la Sala Cabanyes s'alça perquè es representin Els Pastorets de Mataró. Àngels, dimonis, pastors i pastores; nimfes, bruixes i follets; actors, actrius, músics i tècnics... fins a unes 300 persones fan possible un dels principals espectacles nadalencs del país, amb orquestra en directe, més de 50 decorats i espectaculars efectes especials. Basats en L'Estel de Natzaret de Ramon Pàmies i amb música dels mestres Enric Torra, Felip Vilaró i Miquel Ferrer, els nostres Pastorets s'han adaptat als nous temps incorporant les darreres novetats tècniques en un muntatge que encara conserva molts dels seus tocs artesanals. Declarats Patrimoni Cultural de Mataró l'any 1981 i amb la distinció de la Creu de Sant Jordi a Sala Cabanyes pel seu centenari el 2016. Podeu consultar més informació dels Pastorets de Mataró al web de la Sala Cabanyes.",
+"horari": "Desembre Diumenge 20: 17 h Dissabte 26: 19 h Diumenge 27: 17 h Gener Dissabte 2: 19 h Diumenge 3: 17 h Dimecres 6: 19 h Dissabte 9: 19 h Diumenge 10: 17 h Dissabte 16: 19 h Diumenge 17: 17 h Durada aproximada: 3h amb dos entreactes",
+"entrades": "",
+"free": false,
+"tickets": "https://entrades.salacabanyes.cat/Espectacle/ShowId/31173/els-pastorets-de-mataro",
+"web": "https://salacabanyes.cat/",
+"links": [
+"https://www.pastoretsdecatalunya.cat/pastorets/?activityId=057e7b07-1609-4224-b37e-cf4c9f25bd86",
+"https://www.salacabanyes.cat/els-pastorets-de-mataro",
+"https://salacabanyes.cat/",
+"https://entrades.salacabanyes.cat/Espectacle/ShowId/31173/els-pastorets-de-mataro"
+],
 "place": "Sala Cabanyes",
-"url": "https://salacabanyes.cat/"
+"addr": "C. de La Riera, 110",
+"cp": "08301",
+"lat": "41.5422787",
+"lon": "2.4437328",
+"tel": "618 773 013",
+"email": "salacabanyes@salacabanyes.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/19/000/07/annexos/mataro3.jpg",
+"cats": [
+"tradicional-i-popular",
+"espectacles",
+"infantil",
+"nadal",
+"teatre"
+]
 },
 {
+"id": "20260511026",
+"slug": "salvador-pages-i-lobrera-11026",
+"town": "mataro",
 "title": "Salvador Pagès i l’Obrera",
+"sub": "Visita escenificada",
 "start": "2026-12-20",
 "end": "2026-12-20",
+"desc": "Salvador Pagès i l’Obrera: visita escenificada en la que el director de l’Obrera Mataronesa explica la història de la cooperativa i la seva relació amb Antoni Gaudí. Aquesta activitat està emmarcada dins la commemoració de l'Any Gaudí.",
+"horari": "12 h",
+"entrades": "Activitat gratuïta amb reserva prèvia: Tel. 93 7412930 (de dilluns a divendres de 9 a 14 h) A/e: educacultura@ajmataro.cat",
+"free": true,
+"tickets": "",
+"web": "https://www.naugaudi.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/temes/commemoracions/2026/anygaudi/",
+"https://www.naugaudi.cat/"
+],
 "place": "Nau Gaudí",
-"url": "https://www.naugaudi.cat/"
+"addr": "C. de la Cooperativa, 47",
+"cp": "08302",
+"lat": "41.5338281",
+"lon": "2.4426167",
+"tel": "937 412 930",
+"email": "educacultura@ajmataro.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/05/11/026/annexos/20260809-1-visita-salvador-pages-i-l-obrera.jpg",
+"cats": [
+"divulgacio",
+"rutes-i-visites",
+"any-gaudi",
+"commemoracions"
+]
 },
 {
+"id": "2026090900024",
+"slug": "akri-00024",
+"town": "mataro",
 "title": "Ákri",
+"sub": "Manel Rosés",
 "start": "2026-12-20",
 "end": "2026-12-20",
+"desc": "Ákri, de Manel Rosés, és un solo de circ d’un acròbata i una escala que explora el concepte de “llindar”. L’escala, que és aparell de circ i escenografia a la vegada, representa una zona de pas entre dos espais a l’hora que simbolitza un ofici i un mode de vida. Dins del cicle Sortim en Família.",
+"horari": "18 h Durada aproximada: 45 minuts.",
+"entrades": "Preu 9 € 7 € socis Grup Xarxa i carnet de família nombrosa",
+"free": false,
+"tickets": "https://entrades.culturamataro.cat/events/akri",
+"web": "https://www.culturamataro.cat/teatre-monumental",
+"links": [
+"https://www.culturamataro.cat/agenda-cultura/2026-akri",
+"https://www.culturamataro.cat/teatre-monumental",
+"https://entrades.culturamataro.cat/events/akri"
+],
 "place": "Teatre Monumental",
-"url": "https://www.culturamataro.cat/teatre-monumental"
+"addr": "C. de La Riera, 169",
+"cp": "08301",
+"lat": "41.5437447",
+"lon": "2.442441",
+"tel": "937 582 361",
+"email": "cultura@ajmataro.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/09/09/000/24/annexos/akri-manel-roses.jpg",
+"cats": [
+"espectacles",
+"infantil",
+"circ"
+]
 },
 {
+"id": "2026112600030",
+"slug": "cor-madrigalista-de-mataro-00030",
+"town": "mataro",
 "title": "Cor Madrigalista de Mataró",
+"sub": "La pau no és un estat, és una activitat",
 "start": "2026-12-25",
 "end": "2026-12-25",
+"desc": "El Cor Madrigalista de Mataró presenta el seu concert La pau no és un estat, és una activitat. Fitxa artística: Direcció: Clàudia Dubé Oranías Piano: Àlex Plaza García",
+"horari": "20.30 h",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "",
+"links": [],
 "place": "Església de Sant Josep",
-"url": "https://agenda.cultura.gencat.cat/"
+"addr": "",
+"cp": "",
+"lat": "41.5396655",
+"lon": "2.4438888",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/26/000/30/annexos/partitura-3.jpg",
+"cats": [
+"musica",
+"concerts"
+]
 }
 ],
 "arenys-de-mar": [
 {
+"id": "2026111600031",
+"slug": "concert-d-any-nou-00031",
+"town": "arenys-de-mar",
 "title": "Concert d'Any Nou",
+"sub": "Arts Simfònica Jove (Jove Projecte Orquestral)",
 "start": "2026-12-20",
 "end": "2026-12-20",
+"desc": "El Jove Projecte Orquestral de Catalunya es una Orquestra Simfònica integrada per 40 musics joves de gran talent que cursen estudis superiors de música i també graduats en el grau professional de música, sota el lideratge i direcció de Josep Maria Sauret, reconegut director d'orquestra professional i també pedagog. Ofereixen un concert amb una selecció del ballet \"El Trencanous\" de Txaikovski. Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "19 h",
+"entrades": "Preu: 18 €",
+"free": false,
+"tickets": "",
+"web": "https://www.teatreprincipal.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/",
+"https://www.teatreprincipal.cat/"
+],
 "place": "Teatre Principal d'Arenys de Mar",
-"url": "https://www.teatreprincipal.cat/"
+"addr": "C. de l'Església, 45",
+"cp": "08350",
+"lat": "41.581826",
+"lon": "2.5481778",
+"tel": "679 08 99 27",
+"email": "info@teatreprincipal.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/16/000/31/annexos/jm sauret.jpg",
+"cats": [
+"musica",
+"nadal",
+"concerts"
+]
 },
 {
+"id": "2026113000006",
+"slug": "els-pastorets-de-serafics-00006",
+"town": "arenys-de-mar",
 "title": "Els Pastorets de Seràfics",
+"sub": "L'Estel de Natzaret, de Ramon Pàmies",
 "start": "2026-12-26",
 "end": "2027-01-03",
+"desc": "Els Pastorets de Seràfics és una adaptació de l’obra teatral L’Estel de Natzaret escrita per Ramon Pàmies i que es va representar per primera vegada l’any 1903. Des d’aleshores forma part de la tradició cultural de Nadal a Catalunya. Fitxa artística Direcció: Laia Gómez i Mariona Mas Més informació Més detalls i venda d'entrades dels Pastorets de Seràfics Pastorets arreu de Catalunya Coordinadora de Pastorets de Catalunya",
+"horari": "26 de desembre: 19 h 27 de desembre: 18 h 28 de desembre: 18 h 2 de gener: 18 h 3 de gener: 18 h",
+"entrades": "Preus General: 12 € Anticipada: 10 € Persona jubilada: 8 € Soci/a: 7 €",
+"free": false,
+"tickets": "",
+"web": "https://www.serafics.cat/",
+"links": [
+"https://www.serafics.cat/agenda/",
+"https://agenda.cultura.gencat.cat/ca/resultats.html/altres-categories/pastorets/?page=0",
+"https://www.pastoretsdecatalunya.cat",
+"https://www.serafics.cat/"
+],
 "place": "Teatre dels Seràfics",
-"url": "https://www.serafics.cat/"
+"addr": "Carrer de la Torre, 78",
+"cp": "08350",
+"lat": "41.58215999999999",
+"lon": "2.5466882",
+"tel": "",
+"email": "juntaserafics@gmail.com",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/30/000/06/annexos/Els-Pastorets.jpg",
+"cats": [
+"espectacles",
+"tradicional-i-popular",
+"infantil",
+"nadal",
+"teatre"
+]
 }
 ],
 "vilassar-de-mar": [
 {
+"id": "2026111800053",
+"slug": "melic-teixint-memories-00053",
+"town": "vilassar-de-mar",
 "title": "Melic, Teixint Memòries",
+"sub": "If Circus",
 "start": "2026-12-20",
 "end": "2026-12-20",
+"desc": "Sinopsi Teixir és l’art ancestral que inspira a la companyia juntament amb la recuperació del saber de les seves àvies. Un diàleg entre cordes teixides a mà que es transformen, es tensen i destensen, es teixeixen i desteixeixen. Cordes que ens sostenen, que ens bressolen. Fitxa artística Artistes i creadores: Mar Olivé i Shalom Gramiccioli Edat recomanada + 4 anys Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "19 h",
+"entrades": "Preu: 7 €",
+"free": false,
+"tickets": "",
+"web": "https://ateneuvilassanes.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/",
+"https://ateneuvilassanes.cat/"
+],
 "place": "Teatre de l'Ateneu Vilassanès",
-"url": "https://ateneuvilassanes.cat/"
+"addr": "C. de Sant Josep, 35-37",
+"cp": "08340",
+"lat": "41.5042535",
+"lon": "2.3927439",
+"tel": "689 120 418",
+"email": "ateneuvilassanes@gmail.com",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/18/000/53/annexos/teixin-4.jpg",
+"cats": [
+"espectacles",
+"infantil",
+"circ"
+]
 },
 {
+"id": "2026121400005",
+"slug": "impro-side-story-00005",
+"town": "vilassar-de-mar",
 "title": "Impro Side Story",
+"sub": "Les Improvisables",
 "start": "2027-01-09",
 "end": "2027-01-09",
+"desc": "IMPRO SIDE STORY és el xou d'impro sense guió... ni partitura on res està assajat ni pactat. Ni els actors, ni el músic, ni el públic saben el que faran, cantaran o interpretaran. Talent, bogeria i humor al servei del públic, l’autèntic guionista. A cada funció naixeran sobre l'escenari noves històries on la música i les cançons tenen un paper fonamental, i on viatjaran des dels elegants musicals de Broadway al fantàstic univers de Disney o de l’època daurada, la Golden Age, entre d’altres. Fitxa artística Intèrprets: Rai Borrell, Xavi Duch, Anna Herebia, Marc García, Gustavo Llull, Toni Viñals, Clara Solé i Gerard Alonso Text i lletra cançó obertura: Marc Gómez Disseny Gràfic i fotografia. Cia. Les Improvisables Idea original i producció: Cia. Les Improvisables Disseny de vestuari: Cia. Les Improvisables Idioma Català i Castellà Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "18 h",
+"entrades": "Preu: 11 €",
+"free": false,
+"tickets": "",
+"web": "https://ateneuvilassanes.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/",
+"https://ateneuvilassanes.cat/"
+],
 "place": "Teatre de l'Ateneu Vilassanès",
-"url": "https://ateneuvilassanes.cat/"
+"addr": "C. de Sant Josep, 35-37",
+"cp": "08340",
+"lat": "41.5042535",
+"lon": "2.3927439",
+"tel": "689 120 418",
+"email": "ateneuvilassanes@gmail.com",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/14/000/05/annexos/1-ImproSideStory.jpg",
+"cats": [
+"espectacles",
+"musica",
+"teatre"
+]
 },
 {
+"id": "2026121400035",
+"slug": "arts-simfonica-jove-00035",
+"town": "vilassar-de-mar",
 "title": "Arts Simfònica Jove",
+"sub": "Concert Nadal i Any Nou",
 "start": "2027-01-10",
 "end": "2027-01-10",
+"desc": "L'Arts Simfònica Jove és una Orquestra Simfònica integrada per 40 musics joves de gran talent que cursen estudis superiors de música i també graduats en el grau professional de música, sota el lideratge i direcció de Josep Maria Sauret, reconegut director d'orquestra professional i també pedagog. Ofereixen un concert amb una Selecció de valsos d'Strauss, del Ballet El Trencanous de Txaikovski i nadales catalanes. Activitat inclosa dins del Programa.cat, impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "19 h",
+"entrades": "Preu: 11 €",
+"free": false,
+"tickets": "",
+"web": "https://ateneuvilassanes.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat",
+"https://ateneuvilassanes.cat/"
+],
 "place": "Teatre de l'Ateneu Vilassanès",
-"url": "https://ateneuvilassanes.cat/"
+"addr": "C. de Sant Josep, 35-37",
+"cp": "08340",
+"lat": "41.5042535",
+"lon": "2.3927439",
+"tel": "689 120 418",
+"email": "ateneuvilassanes@gmail.com",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/14/000/35/annexos/arts-simfonica-jove-1.jpg",
+"cats": [
+"musica",
+"nadal",
+"concerts"
+]
 }
 ],
 "cabrera-de-mar": [
 {
+"id": "2026100100015",
+"slug": "37e-cicle-de-concerts-dorgue-de-cabrera-de-mar-00015",
+"town": "cabrera-de-mar",
 "title": "37è Cicle de Concerts d’Orgue de Cabrera de Mar",
+"sub": "",
 "start": "2026-10-04",
 "end": "2026-12-24",
+"desc": "Un any més, l’Església Parroquial de Sant Feliu acull una nova edició del Cicle de Concerts d’Orgue de Cabrera de Mar, una cita que permet gaudir de la sonoritat única d’aquest instrument històric. El cicle arriba enguany a la seva 36a edició i compta amb sis concerts programats entre octubre i desembre, amb la participació d’organistes, cors i músics de prestigi: 4 d’octubre - Miquel Carr, orgue. Obres de Bach, Bruhns, Correa de Arauxo i Cercós 25 d’octubre - Cor Voxalba. Direcció: E. Carrasco. Orgue: Jonatan Carbó 15 de novembre - Quartet de corda. Orgue: Miquel González 29 de novembre - Cor Vila Azari. Direcció: Josep Maria Gregori. Orgue: Guido Iotti 13 de desembre - Cor Parroquial. Orgue i direcció: Carme Godall 24 de desembre - El Cant de la Sibil·la, abans de la missa del Gall Consulta més informació sobre el 37è Cicle de Concerts d’Orgue al web de Gaudeix Cabrera.",
+"horari": "",
+"entrades": "",
+"free": false,
+"tickets": "",
+"web": "",
+"links": [
+"https://gaudeixcabrera.cat/agenda/xxxvi-cicle-de-concerts-dorgue-766bb/"
+],
 "place": "Església Parroquial de Sant Feliu",
-"url": "https://agenda.cultura.gencat.cat/"
+"addr": "",
+"cp": "",
+"lat": "41.5279578",
+"lon": "2.3925519",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/10/01/000/15/annexos/concerts orgue cabrera.jpg",
+"cats": [
+"tradicional-i-popular",
+"musica",
+"concerts",
+"cicles"
+]
 }
 ],
 "cabrils": [
 {
+"id": "2026111700010",
+"slug": "caga-tio-o-les-aventures-de-l-oncle-buscall-00010",
+"town": "cabrils",
 "title": "Caga, Tió! (o les aventures de l'Oncle Buscall)",
+"sub": "Cinc Cèntims Teatre",
 "start": "2026-12-24",
 "end": "2026-12-24",
+"desc": "Cada Nadal, l’Oncle Buscall desperta els tions d’arreu. Però aquest any rep una notícia inesperada: el Tió que va portar a la seva cosina Caterina s’ha fet gegant. Acompanyat pel seu ramat de cabretes —els nens i nenes—, s’endinsarà en un recorregut ple de misteris, reptes i descobertes per fer cagar el Tió. Una experiència familiar i participativa que transforma aquesta tradició en un viatge compartit i inoblidable. Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "11 h",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/"
+],
 "place": "Plaça de l'Església",
-"url": "https://agenda.cultura.gencat.cat/"
+"addr": "",
+"cp": "",
+"lat": "41.5255219",
+"lon": "2.3684844",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/17/000/10/annexos/caga-tio-1.jpg",
+"cats": [
+"espectacles",
+"teatre",
+"infantil",
+"nadal"
+]
 }
 ],
 "montgat": [
 {
+"id": "2026111700015",
+"slug": "cap-a-mirmanda-o-l-ultim-nas-de-l-any-00015",
+"town": "montgat",
 "title": "Cap a Mirmanda (o l'últim nas de l'any)",
+"sub": "Cia. Cinc Cèntims Teatre",
 "start": "2026-12-27",
 "end": "2026-12-27",
+"desc": "La Silvana desitja ser carbonera, com ho són els homes de la seva família. Per demostrar que ho pot ser, tot i ser una noia, s’endinsa als boscos. Per error comença a tallar un arbre ancestral i màgic: l’Arbre dels Nassos, provocant-li una ferida que només es pot curar amb un ungüent que fan les bruixes. Al bosc coneix l’Home dels Nassos, un personatge que té tants nassos com dies té l’any. Junts decideixen anar fins a Mirmanda, una ciutat màgica on la nit de Cap d’Any les bruixes hi fan una festa, per aconseguir l’ungüent que pot salvar l’Arbre dels Nassos. Activitat inclosa dins del Programa.cat, impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "17.30 h",
+"entrades": "Preu: 4 €",
+"free": false,
+"tickets": "",
+"web": "https://www.montgat.cat",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat",
+"https://www.montgat.cat"
+],
 "place": "Sala Polivalent Pau Casals",
-"url": "https://www.montgat.cat"
+"addr": "Rda. dels Països Catalans, s/n",
+"cp": "08390",
+"lat": "41.4688111",
+"lon": "2.2743211",
+"tel": "934 690 098",
+"email": "culturamontgat@montgat.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/17/000/15/annexos/cap-a-mirmanda-1.jpg",
+"cats": [
+"espectacles",
+"teatre",
+"infantil",
+"nadal"
+]
 }
 ],
 "canet-de-mar": [
 {
+"id": "2026111700048",
+"slug": "dins-el-cor-del-mon-00048",
+"town": "canet-de-mar",
 "title": "Dins el cor del món",
+"sub": "Engruna Teatre",
 "start": "2026-12-27",
 "end": "2026-12-27",
+"desc": "Quina relació té l’ésser humà amb el seu entorn? Hi ha una manera més harmònica de connectar-hi per trobar l’equilibri? Mentre bussegem entre les tonyines dels oceans i els humans de la terra, descobrirem que és possible un nou pacte amb la realitat, i que l’autenticitat rau en trobar la nostra essència i la nostra diferència, i només així, la nostra llibertat. Dins el cor del món parteix de la novel·la 'La mujer que buceó dentro del corazón del mundo', de l'autora mexicana Sabina Berman. L’espectacle planteja la metàfora de l'actitud autista que les persones neurotípiques adopten envers el medi. Fitxa artística Idea original i creació: Anna Farriol, Iria Corominas, Txell Felip i Mireia Fernàndez Direcció: Mireia Fernàndez Dramatúrgia: Denise Duncan i Engruna Teatre Interpretació: Iria Corominas i Anna Farriol Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "18 h",
+"entrades": "Preu: 8 €",
+"free": false,
+"tickets": "https://www.entrapolis.com/entrades/dins-el-cor-del-mon-ti-ens-veiem-al-teatre",
+"web": "https://teatrecanet.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/",
+"https://teatrecanet.cat/",
+"https://www.entrapolis.com/entrades/dins-el-cor-del-mon-ti-ens-veiem-al-teatre"
+],
 "place": "Teatre Municipal de Canet de Mar - Sala del Centru",
-"url": "https://teatrecanet.cat/"
+"addr": "Pl. de l'Església, 17",
+"cp": "08360",
+"lat": "41.5897106",
+"lon": "2.5822981",
+"tel": "666 167 580",
+"email": "canet.tmc@canetdemar.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/17/000/48/annexos/dinscor.jpg",
+"cats": [
+"espectacles",
+"teatre",
+"infantil"
+]
 },
 {
+"id": "2026121500004",
+"slug": "avi-et-traure-d-aqui-00004",
+"town": "canet-de-mar",
 "title": "Avi et trauré d'aquí",
+"sub": "Teatre Nu",
 "start": "2027-01-16",
 "end": "2027-01-16",
+"desc": "Sinopsi L’any 1939, Joan Colom, un home de quaranta anys i pare de tres fills, és cridat a files a les acaballes de la Guerra Civil. Mor poc després en una presó de Lleida, víctima del tifus. Dècades més tard, el seu net, Joan Pinyol, descobreix que el cos del seu avi va ser traslladat en secret al Valle de los Caídos, on encara reposa. L’obra reconstrueix aquest viatge personal i col·lectiu entre la memòria i l’oblit, entre la intimitat i la història. Un relat sobre la recerca de justícia, la persistència del record i la necessitat de donar nom i lloc a allò que encara no s’ha reparat. Fitxa artística Autoria original: Joan Pinyol Dramatúrgia i direcció: Víctor Borràs Gasch Intèrprets: Àurea Márquez i Miquel Malirach Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "20 h",
+"entrades": "Preu: 20 €",
+"free": false,
+"tickets": "https://www.entrapolis.com/entradas/avi-et-traure-daqui-tmc-sala-odeon",
+"web": "https://teatrecanet.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/",
+"https://teatrecanet.cat/",
+"https://www.entrapolis.com/entradas/avi-et-traure-daqui-tmc-sala-odeon"
+],
 "place": "Teatre Municipal de Canet de Mar - Sala del Centru",
-"url": "https://teatrecanet.cat/"
+"addr": "Pl. de l'Església, 17",
+"cp": "08360",
+"lat": "41.5897106",
+"lon": "2.5822981",
+"tel": "666 167 580",
+"email": "canet.tmc@canetdemar.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/15/000/04/annexos/teatre nu.jpg",
+"cats": [
+"espectacles",
+"teatre"
+]
 }
 ],
 "el-masnou": [
 {
+"id": "2026110900043",
+"slug": "exposicio-xesco-boix-encara-canta-00043",
+"town": "el-masnou",
 "title": "Exposició \"Xesco Boix encara canta!\"",
+"sub": "",
 "start": "2026-12-04",
 "end": "2026-12-31",
+"desc": "El juliol de l'any 2024 es va voler commemorar els 40 anys de la mort del músic, pedagog i contacontes Xesco Boig, que lluitava per la llengua, la cultura i la natura en cadascuna de les seves actuacions i amb el seu estil de vida humil i d'entrega. Després d'aquellla primera mostra de l'exposició, van sortir propostes per fer-la itinerant i ara ja fa més de dos anys que volta per Catalunya. A través d'un recorregut per la seva trajectòria i el seu llegat, l'exposició vol apropar la seva figura a les noves generacions i recordar la seva contribució a la recuperació de les cançons populars, la narració oral i l'animació infantil. Consulta més informació de l'exposició \"Xesco Boix encara canta!\" al seu lloc web.",
+"horari": "De dilluns a dissabtes: de 18 a 20 h Diumenges: d'11 a 13 h",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "",
+"links": [
+"https://exposicioxescoboixencaracanta.blogspot.com/"
+],
 "place": "Sala d'Exposicions Gent del Masnou – Fundació La Calàndria",
-"url": "https://agenda.cultura.gencat.cat/"
+"addr": "C. del Dr. Josep Agell, 5",
+"cp": "",
+"lat": "41.4798054",
+"lon": "2.3201883",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/09/000/43/annexos/xesco-boig-def.jpg",
+"cats": [
+"musica",
+"exposicions"
+]
+},
+{
+"id": "2026121600005",
+"slug": "bulle-a-bulle-00005",
+"town": "el-masnou",
+"title": "Bulle à Bulle",
+"sub": "Pep Bou",
+"start": "2027-01-24",
+"end": "2027-01-24",
+"desc": "BULLE à BULLE és una creació de l'artista de renom mundial Pep Bou, que juntament amb l'artista Martín Cattani ens submergeix una vegada més en el seu fascinant món de les bombolles de sabó. L'espectacle ens endinsa en un laboratori on els personatges -com a alquimistes- ens revelen les múltiples facetes del seu impressionant procés de recerca a partir del joc còmic i teatral entre un mestre i el seu aprenent, els qui desenvolupen una interacció simbiòtica, una fusió de bombolles, un BULLE à BULLE. Fitxa artística Idea original i creació: Pep Bou Intèrprets: Pep Bou i Martín Cattani Música: Ferran Martínez Palou Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "18 h",
+"entrades": "Preu: 10 €",
+"free": false,
+"tickets": "",
+"web": "https://www.elmasnou.cat/temes/cultura",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/",
+"https://www.elmasnou.cat/temes/cultura"
+],
+"place": "Espai Escènic Iago Pericot Ca N'Humet",
+"addr": "C. de Fontanills, 77-79",
+"cp": "08320",
+"lat": "41.4821593",
+"lon": "2.3228937",
+"tel": "935 571 843",
+"email": "sij@elmasnou.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/16/000/05/annexos/bulle.jpg",
+"cats": [
+"espectacles",
+"teatre",
+"infantil"
+]
 }
 ],
 "arenys-de-munt": [
 {
+"id": "2026121400002",
+"slug": "autoficcio-00002",
+"town": "arenys-de-munt",
 "title": "Autoficció",
+"sub": "Pep Plaza Missé",
 "start": "2027-01-02",
 "end": "2027-01-02",
+"desc": "Monòleg d'humor a càrrec de Pep Plaza, ple d'imitacions de personatges de la vida real i també inventats, gags còmics, cançons i moltes rialles. L’Autoficció és un espectacle espontani, fresc i molt àgil. Pep Plaza es reinventa en cada actuació creant gags divertits, de vegades absurds, molts d’ells reals, des de les seves vivències, sempre des de el respecte i la gracia que el caracteritza. Connecta amb el públic, s’adapta a cada circumstància, ajusta el guió, improvisa sense deixar de transmetre allò que vol provocar. Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "21.30 h Durada aproximada: 60 minuts",
+"entrades": "Preu: 6 €",
+"free": false,
+"tickets": "",
+"web": "https://www.arenysdemunt.cat",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/",
+"https://www.arenysdemunt.cat"
+],
 "place": "Sala Municipal d'Arenys de Munt",
-"url": "https://www.arenysdemunt.cat"
+"addr": "Rbla. de Francesc Macià, 59",
+"cp": "08538",
+"lat": "41.6113587",
+"lon": "2.5395069",
+"tel": "937 937 980",
+"email": "ajuntament@arenysdemunt.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/14/000/02/annexos/Blanes-Pep-Plaza.jpg",
+"cats": [
+"espectacles",
+"teatre"
+]
 }
 ],
 "premia-de-mar": [
 {
+"id": "20251211002",
+"slug": "nadal-a-premia-de-mar-11002",
+"town": "premia-de-mar",
 "title": "Nadal a Premià de Mar",
+"sub": "",
 "start": "2026-11-27",
 "end": "2027-01-05",
+"desc": "El programa de Nadal de Premià de Mar inclou activitats familiars, propostes de cultura popular, concerts, tallers i activitats esportives en diferents espais del municipi. Entre els actes programats hi ha l’encesa dels llums de Nadal, l'espectacle “Contes amb gust de torrons”, un concert de l’alumnat més jove de l’Escola Municipal de Música, el taller de diorames d’hivern, el dinar en companyia de Sant Esteve i l’activitat “Els reis reciclats del pessebre”. La programació continua al gener amb el primer bany de l’any, la Cursa del Tió i la visita dels Reis d’Orient a les residències de Premià de Mar. Consulta la programació de Nadal al web de l’Ajuntament de Premià de Mar.",
+"horari": "",
+"entrades": "",
+"free": false,
+"tickets": "",
+"web": "",
+"links": [
+"https://premiademar.cat/programanadal"
+],
 "place": "Diferents espais",
-"url": "https://agenda.cultura.gencat.cat/"
+"addr": "",
+"cp": "",
+"lat": "41.4946642",
+"lon": "2.3591531",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2025/12/11/002/annexos/firapremia.jpg",
+"cats": [
+"tradicional-i-popular",
+"infantil",
+"nadal"
+]
 },
 {
+"id": "2026121500015",
+"slug": "l-estel-de-natzaret-00015",
+"town": "premia-de-mar",
 "title": "L'Estel de Natzaret",
+"sub": "De Ramon Pàmies Els Pastorets de Premià de Mar",
 "start": "2026-12-19",
 "end": "2027-01-03",
+"desc": "Adaptació de l'obra L'Estel de Natzaret de Ramon Pàmies. Seran uns Pastorets diferents i renovats. Més curts, una mica innovadors però que volen ser, sobretot, entranyables com sempre. Consulteu més informació dels Pastorets de Premià de Mar al web de la Coordinadora de Pastorets de Catalunya.",
+"horari": "Desembre Dissabte 19: 18 h Diumenge 20: 18 h Gener Dissabte 2: 18 h Diumenge 3: 12 h Durada aproximada: 2 hores (amb entreacte)",
+"entrades": "Preus: Socis: 8 € No socis: 12 €",
+"free": false,
+"tickets": "https://elpatronatpremia.fila12.cat/Espectacle/ShowId/31514/teatre-amateur---els-pastorets",
+"web": "https://www.patronatpremia.cat/",
+"links": [
+"https://www.pastoretsdecatalunya.cat/pastorets/?activityId=0875dca0-3fb2-42e4-b8be-2d3d7c5ce4bd",
+"https://www.patronatpremia.cat/",
+"https://elpatronatpremia.fila12.cat/Espectacle/ShowId/31514/teatre-amateur---els-pastorets"
+],
 "place": "Patronat Teatre",
-"url": "https://www.patronatpremia.cat/"
+"addr": "C. del Reverend Paradeda, 26",
+"cp": "08330",
+"lat": "41.489543",
+"lon": "2.357897",
+"tel": "937 523 676",
+"email": "gestio@patronatpremia.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/15/000/15/annexos/PA-generica-marius-masip.jpg",
+"cats": [
+"tradicional-i-popular",
+"espectacles",
+"teatre",
+"infantil",
+"nadal"
+]
 },
 {
+"id": "2026121400036",
+"slug": "en-tomeu-el-ratoli-que-anava-a-peu-00036",
+"town": "premia-de-mar",
 "title": "En Tomeu, el ratolí que anava a peu",
+"sub": "Cia. Deliri",
 "start": "2027-01-10",
 "end": "2027-01-10",
+"desc": "\"En Tomeu és un Ratolí que vol anar a visitar a la seva mamà. Hi anirà en cotxe? Amb bicicleta? En coet? En patinet?... Em sembla que en Tomeu al final hi anirà a peu. Ara sí, estigueu atents, perquè hi ha un gat tant babau com afamat, que se'l vol servir en un plat. Però nosaltres ja sabem, que ni en somnis l’atraparà, així que senyor Gat llepis la cua i tal dia un any farà!\" Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "12 h",
+"entrades": "Preu: 10 €",
+"free": false,
+"tickets": "https://elpatronatpremia.fila12.cat/Espectacle/ShowId/31325/petits-al-teatre---en-tomeu-el-ratoli-que-anava-a-peu",
+"web": "https://www.patronatpremia.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/",
+"https://www.patronatpremia.cat/",
+"https://elpatronatpremia.fila12.cat/Espectacle/ShowId/31325/petits-al-teatre---en-tomeu-el-ratoli-que-anava-a-peu"
+],
 "place": "Patronat Teatre",
-"url": "https://www.patronatpremia.cat/"
+"addr": "C. del Reverend Paradeda, 26",
+"cp": "08330",
+"lat": "41.489543",
+"lon": "2.357897",
+"tel": "937 523 676",
+"email": "gestio@patronatpremia.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/14/000/36/annexos/article (42).jpg",
+"cats": [
+"espectacles",
+"teatre",
+"infantil"
+]
 },
 {
+"id": "2026121500013",
+"slug": "ebri-knight-00013",
+"town": "premia-de-mar",
 "title": "Ebri Knight",
+"sub": "Bon vent!",
 "start": "2027-01-17",
 "end": "2027-01-17",
+"desc": "Un grup de músics haurà d’ajudar en Xesco Boix a trobar les cançons que ha perdut del seu cançoner. A través de l'endevinalla, la memòria i el joc aniran apareixent les cançons robades en un espectacle musical que es mou entre l'escenari, el públic i la veu d'en Xesco que ens parla des del més enllà. A mig espectacle apareixerà un vell conegut, el Gripau Blau. A través de l'escenografia, aquest nou personatge anirà ocupant l'escenari cada cop més, fins que els músics, amb l'ajuda de la canalla, aconseguirà recuperar totes les cançons que el gripau s'havia cruspit. Fitxa artística Alba Atcher | Veu, flauta i teclat Arnau Aymerich | Veu, guitarra i banjo Toni Corrales | Veu, violí i banjo Albert Avilés | Baix Laia Anglada | Bateria Toti Julià | Producció musical i sonora Marçal Sesé | So de directe Arnau Benach | Disseny d’il·luminació Edat recomanada: de 6 a 8 anys. Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "11.30 h Durada aproximada: 50 minuts.",
+"entrades": "Preu: 5,50 €",
+"free": false,
+"tickets": "https://espailamistat.koobin.com/ca/bon-vent-/-un-viatge-a-traves-de-les-cancons-d%E2%80%99en-xesco-boix%09%09%09------20270117-1130",
+"web": "https://www.espailamistat.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/",
+"https://www.espailamistat.cat/",
+"https://espailamistat.koobin.com/ca/bon-vent-/-un-viatge-a-traves-de-les-cancons-d%E2%80%99en-xesco-boix%09%09%09------20270117-1130"
+],
 "place": "Sala Polivalent Espai L'Amistat",
-"url": "https://www.espailamistat.cat/"
+"addr": "C. de Sant Antoni, 60",
+"cp": "08330",
+"lat": "41.49009789999999",
+"lon": "2.3591456",
+"tel": "937 529 990",
+"email": "cultura@premiademar.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/15/000/13/annexos/1-Bon_Vent.jpg",
+"cats": [
+"musica",
+"espectacles",
+"concerts",
+"infantil"
+]
 }
 ],
 "santa-susanna": [
 {
+"id": "2026121400032",
+"slug": "nadal-a-espais-susanna-00032",
+"town": "santa-susanna",
 "title": "Nadal a Espais Susanna",
+"sub": "",
 "start": "2026-12-05",
 "end": "2027-01-05",
+"desc": "L'Associació de Comerciants Espais Susanna organitza un programa d'activitats gratuïtes de Nadal adreçades als infants i a tota la família al parc comercial Espais Susanna, a Santa Susanna. El programa inclou les activitats següents: 5 de desembre: Mickey i Minnie de Nadal passegen pel parc comercial. 19 de desembre: el Grinch passeja pel parc comercial. 22 de desembre: Caga Tió Gegant amb regals per als més petits. 23 i 24 de desembre: recollida de cartes amb el Pare Noel i l'Elf. 2 de gener: espectacle Dreams Disney. 4 i 5 de gener: visita del Patge Reial i un amic. Consulteu tota la informació al web dels Espais Susanna.",
+"horari": "",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "",
+"links": [
+"https://www.espaissusanna.cat/nadal-a-espais-susanna-2/"
+],
 "place": "Espais Susanna",
-"url": "https://agenda.cultura.gencat.cat/"
+"addr": "Ctra. N-II, Km. 673",
+"cp": "",
+"lat": "41.6368179",
+"lon": "2.7175649",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/14/000/32/annexos/espais susanna.jpg",
+"cats": [
+"tradicional-i-popular",
+"nadal",
+"infantil"
+]
 }
 ],
 "caldes-d-estrac": [
 {
+"id": "2026092900025",
+"slug": "exposicio-mots-robats-d-anet-duncan-00025",
+"town": "caldes-d-estrac",
 "title": "Exposició \"Mots robats, d'Anet Duncan\"",
+"sub": "",
 "start": "2026-10-17",
 "end": "2027-01-10",
+"desc": "Anet Duncan Byng (Durban, Sudàfrica, 1943) es va formar com artista a la seva ciutat natal, on va dirigir una fàbrica d’estampació i va treballar el batik i la pintura. Més endavant portà un taller de serigrafia a Ginebra. La seva primera exposició té lloc a Dunkerque l’any 1974 i l’any 1984 arriba a Barcelona, on ha viscut des de llavors. Dos anys més tard, coneix a Josep Palau i Fabre. L’exposició mostra els seus treballs en un diàleg amb la poesia de Palau i Fabre. La seva obra es mou en diferents direccions, on la figuració i l’abstracció es fusionen. La figura, el retrat i el paisatge són les seves temàtiques preferents. La llum actua com a element catalitzador de les seves composicions. La llum, el color i l’ambient, creen una atmosfera especial i els tracta de forma molt subtil. El seu estil ha anat canviant d’un realisme figuratiu a un compendi d’abstracció i poesia. Consulta més informació de l'exposició \"Mots robats, d'Anet Duncan\" al web de la Fundació Palau.",
+"horari": "Matins: de dimarts a diumenges i festius d'11 a 14 h Tardes: de dimarts a dissabtes de 17 a 20 h",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "http://www.fundaciopalau.cat",
+"links": [
+"https://www.fundaciopalau.cat/event/exposicio-mots-robats-danet-duncan/?utm_source=Fundaci%C3%B3+Palau&utm_campaign=a9e236bd15-EMAIL_CAMPAIGN_2026_09_16_01_10_COPY_01&utm_medium=email&utm_term=0_-4c8e07de59-345143190",
+"http://www.fundaciopalau.cat"
+],
 "place": "Fundació Palau",
-"url": "http://www.fundaciopalau.cat"
+"addr": "Caldes d'Estrac, Barcelona",
+"cp": "08393",
+"lat": "41.5711321",
+"lon": "2.527602",
+"tel": "937913593-937914818",
+"email": "fundaciopalau@fundaciopalau.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/09/29/000/25/annexos/mots-robats-def.jpg",
+"cats": [
+"arts-visuals",
+"exposicions"
+]
 },
 {
+"id": "2026102700026",
+"slug": "exposicio-el-cos-revelat-colleccio-victoria-combalia-00026",
+"town": "caldes-d-estrac",
 "title": "Exposició \"El cos revelat. Col·lecció Victoria Combalia\"",
+"sub": "",
 "start": "2026-11-07",
 "end": "2027-04-04",
+"desc": "L’exposició \"El cos revelat. Col·lecció Victoria Combalía\" explora la representació del cos en el dibuix, la pintura, la fotografia, el gravat, el collage i la obra gràfica, entre d’altres. A través d’una selecció d’obres col·lecció de Victoria Combalía que recorre els anys de 1930 fins a final de segle XX, l’exposició mostra el cos vist per artistes de diferents generacions i moviments artístics, com el Dadà, el Surrealisme, l’Art Conceptual, el Pop Art, l’Informalisme i la fotografia contemporània. Entre els noms que figuren a la seva col·lecció podem trobar els artistes espanyols i estrangers més internacionals, com Man Ray, Georges Hugnet, André Masson, Dora Maar, Clovis Prévost, Erró, així com Antonio Saura, Antoni Tàpies, Joan Brossa, Eduardo Arroyo, Miquel Barceló, Jaume Plensa i Alberto García Alix. La formació de la col·lecció reflecteix un treball intens de recerca i el seu compromís amb l’art contemporani. Consulta més informació de l'exposició \"El cos revelat. Col·lecció Victoria Combalía\" al web de la Fundació Palau.",
+"horari": "Horari d’estiu (de l’1 de juny al 30 de setembre) Matins: De dimarts a diumenges i festius: d'11 a 14 h Tardes: De dimarts a dissabtes: de 17 a 20 h Horari d’hivern (de l’1 d’octubre al 31 de maig) Matins: De dimarts a diumenges i festius: de 10.30 a 14 h Tardes: De dijous a dissabtes: de 17 a 19 h",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "http://www.fundaciopalau.cat",
+"links": [
+"https://www.fundaciopalau.cat/event/exposicio-el-cos-revelat/?utm_source=Fundaci%C3%B3+Palau&utm_campaign=5508e72c0d-Inauguraci%C3%B3+exposici%C3%B3+l%27Art+de+les+Ics_COPY_01&utm_medium=email&utm_term=0_1b98df875b-5508e72c0d-345143190",
+"http://www.fundaciopalau.cat"
+],
 "place": "Fundació Palau",
-"url": "http://www.fundaciopalau.cat"
+"addr": "Caldes d'Estrac, Barcelona",
+"cp": "08393",
+"lat": "41.5711321",
+"lon": "2.527602",
+"tel": "937913593-937914818",
+"email": "fundaciopalau@fundaciopalau.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/10/27/000/26/annexos/cos-revelat-def.jpg",
+"cats": [
+"arts-visuals",
+"exposicions"
+]
 }
 ],
 "argentona": [
 {
+"id": "2026110900004",
+"slug": "exposicio-elogi-a-la-forma-00004",
+"town": "argentona",
 "title": "Exposició \"Elogi a la forma\"",
+"sub": "Fernando Daza",
 "start": "2026-11-13",
 "end": "2027-01-10",
+"desc": "Fernando Daza (Sevilla, 1979) és un artista plàstic establert a Brenes el treball del qual se situa entre la pintura i l'objecte, amb una recerca sostinguda sobre estructures de paper i processos de tall i esquinçat aplicats a superfícies i suports tèxtils. Es va llicenciar en Belles Arts per la Universitat de Sevilla, va ampliar estudis en la Universitat d'Atenes (gravat sota la supervisió de Vasilis Kazakos) i ha desenvolupat també un vessant acadèmic: va ser assistent honorari col·laborador en docència universitària i membre del grup de recerca GIACEC. La seva trajectòria expositiva combina un recorregut sòlid a Espanya i una presència internacional continuada, amb exposicions individuals a Madrid, Barcelona, Lisboa, París, Seül i Connecticut, a més de participació en fires com a Estampa, Justmad o Art Madrid. En paral·lel, la seva obra ha rebut reconeixements en certàmens i premis des de 2009, incloent-hi premis d'adquisició, seleccions i beques vinculades a la producció i la difusió. \"Elogi a la forma\" és un exalçament a la geometria bàsica, un estudi de compensació i equilibri dels oposats, els inversos i els complementaris; blanc al costat de negre, colors complementaris juxtaposats i estructures iguals o inverses que es contraposen. Formes que no al·ludeixen a cap referència figurativa, composicions geomètriques centrades en l'espai que són presentades com a estructura-unitat en format individual o com a obra composta de dos formats com en el cas del díptic. Consulteu més informació de l'exposició \"Elogi a la forma\" al web del Museu del Càntir d'Argentona.",
+"horari": "Dilluns: tancat Dimarts, diumenges i festius: d'11 a 14 h Dimecres a dissabtes: d'11 a 14 h i de 17 a 20 h Tancat els dies: 01/01, 06/01, 24/06, 25/12, 26/12",
+"entrades": "General: 4 € Reduïda: 2 € per persona Infants fins a 12 anys: entrada lliure Grups de jubilats o pensionistes (mínim 10 persones): entrada lliure",
+"free": false,
+"tickets": "",
+"web": "http://www.museucantir.org",
+"links": [
+"https://www.museucantir.org/ca/exposicions/elogi-la-forma",
+"http://www.museucantir.org"
+],
 "place": "Museu del Càntir",
-"url": "http://www.museucantir.org"
+"addr": "Pl. de l'Església, 9",
+"cp": "08310",
+"lat": "41.554039",
+"lon": "2.400335",
+"tel": "937 972 732-937 972 152",
+"email": "correu@museucantir.org",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/11/09/000/04/annexos/elogi-forma-def.jpg",
+"cats": [
+"arts-visuals",
+"exposicions"
+]
+},
+{
+"id": "2026121600018",
+"slug": "la-inauguracio-00018",
+"town": "argentona",
+"title": "La inauguració",
+"sub": "Cia. Las Kakofónikas",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"desc": "Sinopsi Preparades per tallar la cinta vermella allà on els hi demanin, Marie Claire, Aurora i La cantant intentaran muntar la millor inauguració que mai hauràs vist. Encara que potser no se’n en surtin de la millor manera... La inauguració és un show hilarant, ple d'humor, irreverent i divertit. Un espectacle de carrer en estat pur amb la participació del públic. Fitxa artística Creació i interpetació: Emma Bassas, Cristina García, i Marta Renyer Co-direcció: Judit Martín Col·laboració: Merche 8A Escenografia: Eric Rieu Suport a la creació: Circ Cric, Festival Pallasses Circ Cric, La Farinera El Clot I Fundació La Plana Durada aproximada 50 minuts Edat recomanada Per a tots els públics Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "12.30 h",
+"entrades": "",
+"free": true,
+"tickets": "",
+"web": "",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/"
+],
+"place": "Plaça Nova",
+"addr": "Pl. Nova",
+"cp": "",
+"lat": "41.5544428",
+"lon": "2.4029656",
+"tel": "",
+"email": "",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/16/000/18/annexos/1 - Article - 2025-06-12T143513.689.jpg",
+"cats": [
+"espectacles",
+"infantil",
+"teatre"
+]
+}
+],
+"tiana": [
+{
+"id": "2026121600038",
+"slug": "nallar-00038",
+"town": "tiana",
+"title": "Nallar",
+"sub": "Inspira Teatre",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"desc": "Un espectacle dedicat a la primera infància que uneix música, veu i moviment. Nallar ens convida a entrar a un espai íntim i lluminós, de protecció i escalf, que ens connecta amb el sentit de pertinença. Un viatge a partir de la creació d’una llar que es va construint poc a poc amb aquells elements que ens fan sentir a casa i acompanyat d’una sonoritat particular que parteix de la tradició d’arrel i del vincle que establim entre les persones i els animals. Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "18 h",
+"entrades": "Preu: 8 €",
+"free": false,
+"tickets": "",
+"web": "https://tiana.cat/cultura/sala-albeniz/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/",
+"https://tiana.cat/cultura/sala-albeniz/"
+],
+"place": "Sala Albéniz",
+"addr": "Av. d'Isaac Albéniz, 8-10",
+"cp": "08391",
+"lat": "41.48193870000001",
+"lon": "2.2681148",
+"tel": "933 955 011",
+"email": "cultura@tiana.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/16/000/38/annexos/nallar3.jpg",
+"cats": [
+"espectacles",
+"musica",
+"teatre",
+"dansa",
+"infantil"
+]
+}
+],
+"vilassar-de-dalt": [
+{
+"id": "2026121600002",
+"slug": "metropolitan-union-00002",
+"town": "vilassar-de-dalt",
+"title": "Metropolitan Union",
+"sub": "Barberismes",
+"start": "2027-01-24",
+"end": "2027-01-24",
+"desc": "Barberismes és el primer espectacle i disc de barbershop íntegrament en català. Neix de la voluntat de portar aquest estil vocal nord-americà al nostre imaginari cultural, amb repertori propi i compositors de proximitat. Inspirat tant pel moviment coral de Clavé com per la tradició barbershop, el projecte crea un pont entre dues realitats amb una essència musical compartida. Coincidint amb el 10è aniversari de Metropolitan Union, Barberismes vol ser una proposta artística, pedagògica i exportable que projecti la cultura catalana arreu del món. Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "19 h",
+"entrades": "Preu: 18 €",
+"free": false,
+"tickets": "https://lamassateatre.koobin.cat/barberismes",
+"web": "https://www.lamassateatre.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/ca/inici/",
+"https://www.lamassateatre.cat/",
+"https://lamassateatre.koobin.cat/barberismes"
+],
+"place": "La Massa Teatre",
+"addr": "Pl. del Teatre, 3",
+"cp": "08339",
+"lat": "41.5180923",
+"lon": "2.3582211",
+"tel": "937 509 090",
+"email": "info@lamassateatre.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/16/000/02/annexos/metropolitan-union-1.jpg",
+"cats": [
+"musica",
+"concerts"
+]
+}
+],
+"tordera": [
+{
+"id": "2026121600037",
+"slug": "bambi-00037",
+"town": "tordera",
+"title": "Bambi",
+"sub": "Cia. Luna Teatro",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"desc": "Teatre de titelles i objectes basat en el clàssic de Félix Salten, un relat líric i profund sobre la vida d’un jove cabirol fins que es converteix en un cérvol adult. Amb una visió poètica, l’espectacle transmet valors com l’empatia, l’autoconeixement, la resiliència i el respecte per la vida salvatge i l’equilibri natural, a través del creixement i la maduració del jove Bambi. Activitat inclosa dins del Programa.cat, ajut impulsat pel Departament de Cultura de la Generalitat de Catalunya i les Diputacions de Barcelona, Girona, Lleida i Tarragona.",
+"horari": "18 h",
+"entrades": "Preu: 9 €",
+"free": false,
+"tickets": "",
+"web": "https://www.teatreclave.cat/",
+"links": [
+"https://cultura.gencat.cat/ca/programacat/inici/",
+"https://cultura.gencat.cat/",
+"https://www.teatreclave.cat/"
+],
+"place": "Teatre Clavé",
+"addr": "Pl. de Miquel Martí I Pol, s/n",
+"cp": "08490",
+"lat": "41.6995364",
+"lon": "2.7189771",
+"tel": "937 650 572",
+"email": "clave@teatreclave.cat",
+"img": "https://agenda.cultura.gencat.cat/content/dam/agenda/ca/activitats/2026/12/16/000/37/annexos/bambi-1.jpg",
+"cats": [
+"espectacles",
+"infantil",
+"teatre"
+]
 }
 ]
 }
