@@ -3,6 +3,15 @@
 import os,sys,json,html,glob,datetime,urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from footer import FO, FC
 GEN=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(GEN)
+_TD={t['name']:t for t in json.load(open(os.path.join(GEN,'data','towns.json')))}
+def LD(s,T_):
+    d=_TD.get(T_['name'],{})
+    o={'@context':'https://schema.org','@type':'TouristDestination','name':T_['name'],'url':f'https://maresme.si/{s}/','description':T_['intro']['es'],
+       'image':f'https://maresme.si/img/{s}/hero.jpg','containedInPlace':{'@type':'AdministrativeArea','name':'Maresme, Barcelona, Cataluña, España'}}
+    if d.get('lat'): o['geo']={'@type':'GeoCoordinates','latitude':round(d['lat'],5),'longitude':round(d['lon'],5)}
+    same=[d[k] for k in ('item','es','ca','en') if d.get(k)]
+    if same: o['sameAs']=same
+    return json.dumps(o,ensure_ascii=False).replace('</','<\\/')
 E=html.escape
 TOWNS={t['name']:t for t in json.load(open(f'{GEN}/data/towns.json'))}
 AG=json.load(open(f'{GEN}/data/agenda.json')) if os.path.exists(f'{GEN}/data/agenda.json') else {}
@@ -63,8 +72,8 @@ def page(T_):
     credits=' · '.join(f'<a href="{E(m["page"],quote=True)}" target="_blank" rel="noopener">{E(m["artist"] or "Wikimedia Commons")}</a> ({E(m["lic"])})' for m in img.values())
     idx=base['idescat']
     return f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(T_["name"])} · Maresme Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
-<link rel="icon" href="/{s}/logo.svg"><link rel="alternate" hreflang="es" href="https://maresme.si/{s}/?lang=es"><link rel="alternate" hreflang="ca" href="https://maresme.si/{s}/?lang=ca"><link rel="alternate" hreflang="en" href="https://maresme.si/{s}/?lang=en">
+<title>{E(T_["name"])} (Maresme): qué ver, dónde comer y dormir · Maresme Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
+<link rel="icon" href="/{s}/logo.svg"><link rel="canonical" href="https://maresme.si/{s}/"><meta property="og:title" content="{E(T_["name"])} · Maresme Sí"><meta property="og:image" content="https://maresme.si/img/{s}/hero.jpg"><script type="application/ld+json">{LD(s,T_)}</script>
 <style>{CSS}</style>
 <header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=maresme.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main><div class="hero" style="background-image:linear-gradient(90deg,#08222fcc,#08222f55 55%,#0000),url(/img/{s}/hero.jpg)"><div class="wrap">
