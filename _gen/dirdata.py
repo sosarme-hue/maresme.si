@@ -185,6 +185,10 @@ TYPES = {
  'Historical landmark': ('ocio', 'Monumento', 'Monument', 'Landmark'),
  'Castle': ('ocio', 'Castillo', 'Castell', 'Castle'),
  'Water park': ('ocio', 'Parque acuático', 'Parc aquàtic', 'Water park'),
+ 'Go-karting venue': ('ocio', 'Karting', 'Karting', 'Go-karting'),
+ 'Galician restaurant': ('comer', 'Cocina gallega', 'Cuina gallega', 'Galician'),
+ 'Barbecue restaurant': ('comer', 'Brasa', 'Brasa', 'Grill'),
+ 'Brasserie': ('comer', 'Brasería', 'Braseria', 'Brasserie'),
 }
 SECTIONS = [
  ('comer', 'Comer y beber', 'Menjar i beure', 'Eat & drink'),

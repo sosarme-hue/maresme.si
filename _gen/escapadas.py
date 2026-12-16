@@ -30,6 +30,7 @@ def sight(town, k):
             f'<h3 data-t="{t3(s["name"])}"></h3><p data-t="{t3(s["d"])}"></p>{cr}</div></div>')
 
 def cover(r):
+    if r.get('cover'): return r['cover']
     t, ks = r['stops'][0]; return f'img/{t}/{ks[0]}.jpg'
 
 def card(r):

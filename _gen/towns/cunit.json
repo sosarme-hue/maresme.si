@@ -1,0 +1,64 @@
+{
+ "slug": "cunit",
+ "name": "Cunit",
+ "agenda": "cunit",
+ "hero": "Playa de Cunit. Platja de Cunit.jpg",
+ "intro": {
+  "es": "El pueblo marinero del Baix Penedès que limita con el Garraf: playas largas, paseo marítimo y arroces frente al mar.",
+  "ca": "El poble mariner del Baix Penedès que limita amb el Garraf: platges llargues, passeig marítim i arrossos davant del mar.",
+  "en": "The seaside town of the Baix Penedès on the Garraf border: long beaches, a seafront promenade and rice dishes by the sea."
+ },
+ "hist": {
+  "es": "Cunit aparece en los documentos en el siglo X como un pequeño término en la frontera del condado de Barcelona, con una torre de defensa y la iglesia de Sant Cristòfol. Durante siglos fue un pueblo de payeses que vivía de la viña, el algarrobo y el olivo, muy cerca del mar pero de espaldas a él por miedo a los piratas. A partir de los años sesenta del siglo XX las urbanizaciones y el turismo lo transformaron en una villa de veraneo y, después, de residencia permanente, con un paseo marítimo de varios kilómetros abierto a sus playas.",
+  "ca": "Cunit apareix als documents al segle X com un petit terme a la frontera del comtat de Barcelona, amb una torre de defensa i l'església de Sant Cristòfol. Durant segles va ser un poble de pagesos que vivia de la vinya, el garrofer i l'olivera, molt a prop del mar però d'esquena a ell per por dels pirates. A partir dels anys seixanta del segle XX les urbanitzacions i el turisme el van transformar en una vila d'estiueig i, després, de residència permanent, amb un passeig marítim de diversos quilòmetres obert a les seves platges.",
+  "en": "Cunit appears in records in the 10th century as a small district on the frontier of the County of Barcelona, with a defensive tower and the church of Sant Cristòfol. For centuries it was a farming village living from vines, carob and olive trees, close to the sea but turning its back on it for fear of pirates. From the 1960s onwards, new estates and tourism turned it into a summer resort and later a year-round town, with a promenade several kilometres long along its beaches."
+ },
+ "sights": [
+  {
+   "key": "platja",
+   "img": "Cunit, Penedès Marítim.jpg",
+   "name": {
+    "es": "Playas de Cunit",
+    "ca": "Platges de Cunit",
+    "en": "Cunit beaches"
+   },
+   "d": {
+    "es": "Arena dorada y aguas tranquilas a lo largo de un paseo marítimo de varios kilómetros.",
+    "ca": "Sorra daurada i aigües tranquil·les al llarg d’un passeig marítim de diversos quilòmetres.",
+    "en": "Golden sand and calm water along a promenade several kilometres long."
+   }
+  },
+  {
+   "key": "santcristofol",
+   "img": "Església de Sant Cristòfol (Cunit) - 1.jpg",
+   "name": {
+    "es": "Iglesia de Sant Cristòfol",
+    "ca": "Església de Sant Cristòfol",
+    "en": "Church of Sant Cristòfol"
+   },
+   "d": {
+    "es": "La iglesia parroquial del núcleo antiguo, en lo alto del pueblo.",
+    "ca": "L’església parroquial del nucli antic, a la part alta del poble.",
+    "en": "The parish church of the old village, at the top of the town."
+   }
+  },
+  {
+   "key": "romanica",
+   "img": "Església romànica de Cunit.jpeg",
+   "name": {
+    "es": "Iglesia románica",
+    "ca": "Església romànica",
+    "en": "Romanesque church"
+   },
+   "d": {
+    "es": "Un templo de origen románico, testimonio del Cunit medieval.",
+    "ca": "Un temple d’origen romànic, testimoni del Cunit medieval.",
+    "en": "A church of Romanesque origin, a reminder of medieval Cunit."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

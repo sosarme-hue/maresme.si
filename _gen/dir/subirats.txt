@@ -3,3 +3,18 @@ Llopart|Winery|Ctra. de Sant Sadurní a Ordal, km 4, Els Casots|+34938993125|htt
 Can Vidal Masia|Country house|Camí de Can Figueres, s/n|+34622223405|http://www.canvidalmasia.com/|4.7|136|41.4038665|1.8127795|1693986757373400202
 Casa Rural Masia Olivera|Country house|Can Julià|+34630929058|http://www.masiaolivera.com/|4.6|129|41.4020504|1.7543804|4657838569480325422
 Masia Can Milà de la Roca|Country house|Lavern|+34677315267|http://www.masiacanmiladelaroca.com/|4.8|22|41.3900569|1.7821582|3677051743161558721
+Hotel Restaurant Sol i Vi|Mediterranean restaurant|Ctra. de Sant Sadurní a Vilafranca (C-243a), km 4|+34938993204|https://solivi.com/|4.3|2487|41.4018052|1.7571907|4942127622856334532
+Masia Canals & Casanovas de Lavern|Grill|Masia Les Vinyes, s/n, Lavern|+34938993202|https://lavern.canalscasanovas.com/|4.3|1577|41.402115|1.7634666|14695122881702031990
+Restaurant Cal Xim|Mediterranean restaurant|Plaça de Subirats, 5, Sant Pau d'Ordal|+34938993092||4.5|1306|41.3837692|1.7964875|7115835045481936817
+El Racó del Pago|Restaurant|N-340, km 1232, El Pago|+34634343051||4.1|1227|41.3848134|1.813111|6905485562340493736
+Restaurant Cal Ton Vell|Grill|Ctra. N-340, km 1220, Cantallops|+34938906590|http://www.rafolssuria.com/|4.4|1131|41.3696261|1.8030318|1336810736964580985
+Restaurant Can Pau Xic|Catalonian restaurant|Plaça de Subirats, Sant Pau d'Ordal|+34938993051||4.0|902|41.383262|1.796386|17383038138772248049
+Cal Pere del Maset|Catalonian restaurant|Carrer de Ponent, 20, Sant Pau d'Ordal|+34938993028|http://www.calperedelmaset.com/|4.5|808|41.38288|1.79524|17207959207522601454
+La Botiga Verda|Restaurant|Carrer del Dr. Zamenhof, 6B, Sant Pau d'Ordal|+34938993454||4.6|161|41.3832778|1.794897|6847275564025784105
+Albet i Noya|Winery|Can Vendrell, s/n, Sant Pau d'Ordal|+34938994812|http://www.albetinoya.cat/|4.7|526|41.3847222|1.8066667|17862929592274751800
+Cava Bertha|Winery|Ctra. de Lavern, km 2,4|+34938911091|http://www.cavabertha.com/|4.7|278|41.4109375|1.7656875|13134046552749268614
+Celler Eudald Massana|Winery|Finca El Maset, Sant Pau d'Ordal|+34938994124|http://www.eudaldmassana.com/|4.9|227|41.381337|1.781382|9878788715533930556
+Júlia Bernet, Vinyes de Muntanya|Winery|Avinguda de Barcelona, 24, El Pago|+34639273965||4.8|149|41.385094|1.813548|2256475781713501435
+Finca Batllori, Caves Olivé Batllori|Winery|Els Casots, s/n|+34938993103|http://www.fincabatllori.com/|4.8|140|41.4099564|1.8105916|3357021570737749103
+Casa Rural Cal Cols|Cottage|Carrer Nou, 16, Sant Pau d'Ordal|+34686621075|http://www.calcols.com/|4.9|171|41.382403|1.7972604|11836577194900940198
+Bikemotions|Bicycle rental|Estació de Lavern-Subirats|+34656908590|https://bikemotions.es/|5.0|174|41.3951838|1.7672251|7524939785324752252

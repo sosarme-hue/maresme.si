@@ -1,0 +1,11 @@
+L'Arrosseria de Cunit|Rice restaurant|Passeig Marítim, 57|+34977160291|https://larrosseria.com/|4.2|3726|41.1921923|1.6249172|16399848670192828007
+Parrilla Argentina La Farola de Cunit|Argentinian restaurant|Avinguda de Barcelona, 147|+34672823279|http://www.parrillalafarola.es/|4.7|3045|41.19783|1.62919|12329954925589866701
+Restaurant El Rodavi|Mediterranean restaurant|Avinguda de Tarragona, 160|+34977943954||4.4|1625|41.1952958|1.6396723|18324520019970699971
+Bar Restaurant Casa Lola|Restaurant|Avinguda de Tarragona, 9|+34977672551||4.3|1526|41.1924974|1.6176148|397343781440744295
+Ca l'Avi|Mediterranean restaurant|Passeig Marítim, 53|+34977164864|http://www.restaurantcalavi.com/|4.2|1505|41.1921084|1.6245916|7002044903471485437
+Can Martí|Mediterranean restaurant|Avinguda de Juli Cèsar, 2|+34601990330|http://www.canmarticunit.com/|4.3|924|41.1917979|1.6201787|7915383809972876496
+Restaurante El Bambú|Restaurant|Avinguda de Barcelona, 71-73|+34977051890||4.0|913|41.19765|1.6261699|6476452046418658518
+Masia Can Nicolau|Mediterranean restaurant|Avinguda de Can Nicolau, 47|+34977943954||4.4|627|41.2019979|1.6158858|13343914477669825693
+Ronsito Gastrobar|Tapas bar|Passeig Marítim, 7|+34977160474||4.2|529|41.1914296|1.6180161|2337744307226738910
+Restaurant Sancho Casa Manolo 2|Restaurant|Avinguda de Tarragona, 158|+34977674546||4.1|500|41.1951805|1.6393154|9110469778175912535
+Hotel Adia Cunit|Hotel|Avinguda de Tarragona, 2|+34977161280|http://www.adiahotel.com/|4.2|1548|41.1920695|1.6163207|3811008074100737119

@@ -1,35 +1,12 @@
 {
  "order": [
-  "alella",
-  "arenys-de-mar",
-  "arenys-de-munt",
-  "argentona",
-  "cabrera-de-mar",
-  "cabrils",
-  "caldes-d-estrac",
-  "calella",
-  "canet-de-mar",
-  "dosrius",
-  "el-masnou",
-  "malgrat-de-mar",
-  "mataro",
-  "montgat",
-  "palafolls",
-  "pineda-de-mar",
-  "premia-de-dalt",
-  "premia-de-mar",
-  "sant-andreu-de-llavaneres",
-  "sant-cebria-de-vallalta",
-  "sant-iscle-de-vallalta",
-  "sant-pol-de-mar",
-  "sant-vicenc-de-montalt",
-  "santa-susanna",
-  "teia",
-  "tiana",
-  "tordera",
-  "vilassar-de-dalt",
-  "vilassar-de-mar",
-  "orrius"
+  "sant-sadurni-d-anoia",
+  "el-vendrell",
+  "subirats",
+  "cunit",
+  "vilafranca-del-penedes",
+  "calafell"
  ],
- "next": 2
+ "next": 0,
+ "nota": "Añadir cada municipio nuevo al final de order cuando tenga ficha. Cada 3 días se publican 2 posts: order[next] y order[next+1]."
 }

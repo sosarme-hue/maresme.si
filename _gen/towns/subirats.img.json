@@ -1,0 +1,56 @@
+{
+ "hero": {
+  "file": "Castell de Subirats (Alt Penedès).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Subirats_(Alt_Pened%C3%A8s).jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela LLop"
+ },
+ "castell": {
+  "file": "Castell de Subirats, Alt Penedès, Barcelona. (25923221087).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Subirats,_Alt_Pened%C3%A8s,_Barcelona._(25923221087).jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Angela Llop from Spain"
+ },
+ "creu": {
+  "file": "Creu del castell de Subirats - 5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Creu_del_castell_de_Subirats_-_5.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "MARIA ROSA FERRE ✿"
+ },
+ "santpere": {
+  "file": "Castell de Subirats.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Subirats.jpg",
+  "lic": "CC0",
+  "artist": "Amalia154"
+ },
+ "portal": {
+  "file": "Castell de Subirats i església de Sant Pere del Castell (Subirats) - 7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Subirats_i_esgl%C3%A9sia_de_Sant_Pere_del_Castell_(Subirats)_-_7.jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Turisme Subirats"
+ },
+ "vista": {
+  "file": "Castell de Subirats 4.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Castell_de_Subirats_4.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "DagafeSQV"
+ },
+ "lavern": {
+  "file": "Sant Pere de Lavern - P1060631.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Pere_de_Lavern_-_P1060631.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "xiprers": {
+  "file": "Cementiri de Lavern - P1060618.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cementiri_de_Lavern_-_P1060618.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pere López Brosa"
+ },
+ "ordal": {
+  "file": "Sant Pau d'Ordal - 50124480778.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sant_Pau_d%27Ordal_-_50124480778.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Jorge Franganillo"
+ }
+}

@@ -1,1 +1,1 @@
-window.PAGES={"Sant Sadurní d'Anoia": "sant-sadurni-d-anoia", "Vilafranca del Penedès": "vilafranca-del-penedes"}
+window.PAGES={"Calafell": "calafell", "Cunit": "cunit", "el Vendrell": "el-vendrell", "Sant Sadurní d'Anoia": "sant-sadurni-d-anoia", "Subirats": "subirats", "Vilafranca del Penedès": "vilafranca-del-penedes"}

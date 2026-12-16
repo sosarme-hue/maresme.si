@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-16",
+ "slug": "2026-12-16-el-vendrell-pau-casals-y-mar",
+ "town": "el-vendrell",
+ "img": "img/el-vendrell/comaruga.jpg",
+ "alt": {
+  "es": "Playa de Coma-ruga, en el Vendrell",
+  "ca": "Platja de Coma-ruga, al Vendrell",
+  "en": "Coma-ruga beach, el Vendrell"
+ },
+ "title": {
+  "es": "El Vendrell: la villa de Pau Casals, entre el casco antiguo y el mar",
+  "ca": "El Vendrell: la vila de Pau Casals, entre el nucli antic i el mar",
+  "en": "El Vendrell: Pau Casals’ home town, between the old centre and the sea"
+ },
+ "lead": {
+  "es": "Museos de artistas, una iglesia barroca con un ángel en lo alto y kilómetros de playa en Sant Salvador y Coma-ruga.",
+  "ca": "Museus d’artistes, una església barroca amb un àngel dalt de tot i quilòmetres de platja a Sant Salvador i Coma-ruga.",
+  "en": "Artists’ museums, a Baroque church with an angel on top and kilometres of beach at Sant Salvador and Coma-ruga."
+ },
+ "body": {
+  "es": [
+   "El Vendrell, capital del Baix Penedès, tiene dos caras que se complementan bien en una visita de un día: un casco antiguo con iglesias, casas señoriales y museos dedicados a grandes nombres de la cultura catalana, y una franja de costa con las playas de Sant Salvador y Coma-ruga.",
+   "## La tierra de Pau Casals",
+   "El violonchelista Pau Casals nació en el Vendrell en 1876. Su padre era organista de la iglesia de Sant Salvador, y el pequeño Pau tocó de niño su órgano. Años después, ya famoso en todo el mundo, Casals se hizo construir una casa frente al mar en Sant Salvador: la Vil·la Casals, que hoy es el museo dedicado a su vida y su música. Muy cerca está el auditorio que lleva su nombre.",
+   "## Un paseo por el centro",
+   "La iglesia de Sant Salvador, del siglo XVIII, preside el casco antiguo con su portada barroca esculpida y un campanario coronado por un ángel que gira con el viento, símbolo de la villa. A pocos pasos están la casa museo de Àngel Guimerà, el dramaturgo de «Terra baixa», que pasó aquí su infancia, y la Fundación Apel·les Fenosa, con obra del escultor que vivió en el Vendrell. En la Plaça Nova, el Palau Rabassó acoge el Museu Deu, y por las calles se conservan rincones como el Portal del Pardo.",
+   "## Sant Salvador y Coma-ruga",
+   "Bajando hacia el mar se llega a Sant Salvador, barrio de pescadores y veraneantes, y a Coma-ruga, con su paseo marítimo, hoteles y el antiguo balneario. Las playas son amplias, de arena fina y aguas tranquilas, y el paseo está lleno de restaurantes de arroces y pescado. Algunos de los más valorados del Penedès están aquí, frente a la arena.",
+   "## Fiestas",
+   "La fiesta mayor, por Santa Anna a finales de julio, llena la villa de castells, gigantes y música. Los Nens del Vendrell son una de las collas castelleras más antiguas.",
+   "## Cómo llegar",
+   "El Vendrell tiene estación de Rodalies en la línea R4, y la estación de Sant Vicenç de Calders, dentro del municipio, es un nudo de líneas de la costa. En coche, la AP-7 y la C-32 pasan junto a la villa."
+  ],
+  "ca": [
+   "El Vendrell, capital del Baix Penedès, té dues cares que es complementen bé en una visita d’un dia: un nucli antic amb esglésies, cases senyorials i museus dedicats a grans noms de la cultura catalana, i una franja de costa amb les platges de Sant Salvador i Coma-ruga.",
+   "## La terra de Pau Casals",
+   "El violoncel·lista Pau Casals va néixer al Vendrell el 1876. El seu pare era organista de l’església de Sant Salvador, i el petit Pau en va tocar l’orgue de nen. Anys després, ja famós a tot el món, Casals es va fer construir una casa davant del mar a Sant Salvador: la Vil·la Casals, que avui és el museu dedicat a la seva vida i la seva música. Molt a prop hi ha l’auditori que porta el seu nom.",
+   "## Un passeig pel centre",
+   "L’església de Sant Salvador, del segle XVIII, presideix el nucli antic amb la portalada barroca esculpida i un campanar coronat per un àngel que gira amb el vent, símbol de la vila. A poques passes hi ha la casa museu d’Àngel Guimerà, el dramaturg de «Terra baixa», que hi va passar la infantesa, i la Fundació Apel·les Fenosa, amb obra de l’escultor que va viure al Vendrell. A la Plaça Nova, el Palau Rabassó acull el Museu Deu, i pels carrers es conserven racons com el Portal del Pardo.",
+   "## Sant Salvador i Coma-ruga",
+   "Baixant cap al mar s’arriba a Sant Salvador, barri de pescadors i estiuejants, i a Coma-ruga, amb el passeig marítim, hotels i l’antic balneari. Les platges són amples, de sorra fina i aigües tranquil·les, i el passeig és ple de restaurants d’arrossos i peix. Alguns dels més ben valorats del Penedès són aquí, davant de la sorra.",
+   "## Festes",
+   "La festa major, per Santa Anna a finals de juliol, omple la vila de castells, gegants i música. Els Nens del Vendrell són una de les colles castelleres més antigues.",
+   "## Com arribar-hi",
+   "El Vendrell té estació de Rodalies a la línia R4, i l’estació de Sant Vicenç de Calders, dins del municipi, és un nus de línies de la costa. En cotxe, l’AP-7 i la C-32 passen al costat de la vila."
+  ],
+  "en": [
+   "El Vendrell, capital of the Baix Penedès, has two sides that combine well on a day trip: an old centre with churches, manor houses and museums devoted to great names of Catalan culture, and a strip of coast with the beaches of Sant Salvador and Coma-ruga.",
+   "## Pau Casals’ home town",
+   "The cellist Pau Casals was born in el Vendrell in 1876. His father was organist at the church of Sant Salvador, and young Pau played its organ as a boy. Years later, by then world famous, Casals had a house built by the sea at Sant Salvador: the Vil·la Casals, now the museum devoted to his life and music. The auditorium bearing his name is close by.",
+   "## A walk through the centre",
+   "The 18th-century church of Sant Salvador presides over the old town with its carved Baroque doorway and a bell tower topped by an angel that turns in the wind, the town’s emblem. A few steps away are the house museum of Àngel Guimerà, the playwright of “Terra baixa”, who spent his childhood here, and the Apel·les Fenosa Foundation, with work by the sculptor who lived in el Vendrell. On Plaça Nova, the Palau Rabassó houses the Museu Deu, and the streets keep corners such as the Portal del Pardo.",
+   "## Sant Salvador and Coma-ruga",
+   "Heading down to the sea you reach Sant Salvador, a district of fishermen and summer visitors, and Coma-ruga, with its promenade, hotels and the old spa. The beaches are wide, with fine sand and calm water, and the promenade is lined with rice and fish restaurants. Some of the best rated in the Penedès are here, facing the sand.",
+   "## Festivals",
+   "The main festival, for Santa Anna in late July, fills the town with human towers, giants and music. The Nens del Vendrell are one of the oldest human-tower teams.",
+   "## Getting there",
+   "El Vendrell has a Rodalies station on the R4 line, and Sant Vicenç de Calders station, within the municipality, is a junction for the coastal lines. By car, the AP-7 and C-32 run past the town."
+  ]
+ },
+ "credit": "Foto: Luis Miguel Bugallo Sánchez (Lmbuga), Wikimedia Commons, CC BY-SA 3.0"
+}

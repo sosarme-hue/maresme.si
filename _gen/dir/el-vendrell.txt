@@ -1,0 +1,19 @@
+Casinet|Mediterranean restaurant|Passeig Marítim Joan Reventós, 11, Sant Salvador|+34977680047|http://casinet.net/|4.8|20750|41.1839041|1.5460985|1692532030710026745
+La Cuina de la Marga|Mediterranean restaurant|Passeig Marítim Joan Reventós, 50, Sant Salvador|+34640692909|http://www.lacuinadelamarga.com/|4.5|4100|41.1828906|1.5380457|14111048948550917848
+Restaurant Vil·la Casals|Mediterranean restaurant|Passeig Marítim Joan Reventós, 41, Sant Salvador|+34977683141|http://www.vilacasals.com/|4.4|3260|41.1832709|1.5405733|13097485141309519548
+La Barretina|Tapas bar|Carrer de les Flors, 40|+34977663768|http://www.barlabarretina.com/|4.4|1828|41.2175835|1.5274632|16574682488147887293
+Tama|Bar & grill|Carretera de Sant Salvador, 1, Sant Salvador|+34977681537|http://tamasantsalvador.com/|4.2|1760|41.1836162|1.5441551|7870455862416501442
+Casa Pepe|Seafood restaurant|Passeig Marítim de Coma-ruga, 26|+34977683674||4.1|1634|41.1810205|1.5252075|12063674013917818006
+La Calma Salada|Seafood restaurant|Port de Coma-ruga|+34660263560|https://lacalmasalada.com/|4.5|1401|41.1765808|1.5255463|7559957817630735887
+La Locanda dei Sapori|Italian restaurant|Carrer de Mar, 10-12|+34977661625||4.7|1294|41.2196576|1.5346629|385198999244365698
+El Niu 1976|Restaurant|Carrer del Born, 2|+34657588312|https://www.elniu1976.com/|4.3|1278|41.2193745|1.535957|4531579043429857654
+Restaurant Xaloquell|Catalonian restaurant|Carrer Cantàbric, 10, Sant Salvador|+34977680819|http://www.restaurantxaloquell.com/|4.4|1274|41.1840414|1.5374285|5505502310013411014
+Bar La Família|Restaurant|Av. del Sanatori, 15, Sant Salvador|+34977690665||4.5|1171|41.1862518|1.5598956|6208648313891593891
+Els Secallets|Mediterranean restaurant|Passeig Marítim Joan Reventós, 33, Sant Salvador|+34623452578||4.2|1067|41.1834768|1.5429601|4114420157630158242
+El Cubo Tapes i Bar|Tapas bar|Avinguda de la Generalitat, 65, Coma-ruga|+34629929137||4.3|953|41.1883333|1.5197222|16459381854798108129
+Le Méridien Ra Beach Hotel & Spa|Hotel|Av. del Sanatori, 1|+34977694200|https://www.marriott.com/|4.5|3131|41.1864659|1.5629433|17464167677570316645
+Estival Maramar|Hotel|Av. Brisamar, 44-55, Coma-ruga|+34977421846|https://www.estivalgroup.com/|4.0|3657|41.1794706|1.5160969|1701804362689602260
+Hotel Balneari Platja de Coma-ruga|Hotel|Avinguda Balneari, 4-6, Coma-ruga|+34977684808|http://hotelbalnearioplayadecomarruga.com/|4.0|2489|41.1818406|1.5243153|2153466990366802396
+4R Gran Europe|Resort hotel|Av. Palfuriana, 125, Coma-ruga|+34977684200|https://www.4rhotels.com/|4.0|2038|41.1827476|1.532976|8710134885269237456
+Hotel Brisamar Suites|Hotel|Avinguda de la Generalitat, 2, Coma-ruga|+34977680011|http://www.hotelbrisamarsuites.com/|4.2|1510|41.1806835|1.5231792|12833492224915615039
+Karting Vendrell|Go-karting venue|Ctra. N-340, km 1189|+34977663776|https://kartingvendrell.com/|4.3|2894|41.1982154|1.5286926|18288894096552608720

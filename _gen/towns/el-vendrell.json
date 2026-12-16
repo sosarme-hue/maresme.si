@@ -1,0 +1,134 @@
+{
+ "slug": "el-vendrell",
+ "name": "el Vendrell",
+ "agenda": "el-vendrell",
+ "hero": "Praia e vila de Coma Ruga. El Vendrell. Tarragona-24.jpg",
+ "intro": {
+  "es": "Capital del Baix Penedès, tierra de Pau Casals: un centro histórico con museos y las playas de Sant Salvador y Coma-ruga.",
+  "ca": "Capital del Baix Penedès, terra de Pau Casals: un nucli antic amb museus i les platges de Sant Salvador i Coma-ruga.",
+  "en": "Capital of the Baix Penedès and home town of Pau Casals: an old centre with museums and the beaches of Sant Salvador and Coma-ruga."
+ },
+ "hist": {
+  "es": "El Vendrell creció en la Edad Media en el camino entre Barcelona y Tarragona y se convirtió en el centro comercial del Baix Penedès, del que hoy es capital. Su gran iglesia barroca de Sant Salvador, del siglo XVIII, se reconoce de lejos por el ángel que corona el campanario. Aquí nació en 1876 el violonchelista Pau Casals, y aquí se crió el dramaturgo Àngel Guimerà; el escultor Apel·les Fenosa vivió en la villa sus últimos veranos. En el siglo XX el municipio se abrió al mar con los barrios de Sant Salvador y Coma-ruga, donde están la Vil·la Casals, hoy museo, y el antiguo balneario.",
+  "ca": "El Vendrell va créixer a l'edat mitjana al camí entre Barcelona i Tarragona i es va convertir en el centre comercial del Baix Penedès, del qual avui és capital. La seva gran església barroca de Sant Salvador, del segle XVIII, es reconeix de lluny per l'àngel que corona el campanar. Aquí hi va néixer el 1876 el violoncel·lista Pau Casals, i aquí s'hi va criar el dramaturg Àngel Guimerà; l'escultor Apel·les Fenosa hi va passar els darrers estius. Al segle XX el municipi es va obrir al mar amb els barris de Sant Salvador i Coma-ruga, on hi ha la Vil·la Casals, avui museu, i l'antic balneari.",
+  "en": "El Vendrell grew in the Middle Ages on the road between Barcelona and Tarragona and became the market town of the Baix Penedès, of which it is now the capital. Its large 18th-century Baroque church of Sant Salvador is recognisable from afar by the angel crowning its bell tower. The cellist Pau Casals was born here in 1876, the playwright Àngel Guimerà grew up here, and the sculptor Apel·les Fenosa spent his last summers in the town. In the 20th century the town opened up to the sea with the districts of Sant Salvador and Coma-ruga, home to the Vil·la Casals, now a museum, and the old spa."
+ },
+ "sights": [
+  {
+   "key": "comaruga",
+   "img": "Coma Ruga. El Vendrell. Abril 2014 01.jpg",
+   "name": {
+    "es": "Playa de Coma-ruga",
+    "ca": "Platja de Coma-ruga",
+    "en": "Coma-ruga beach"
+   },
+   "d": {
+    "es": "Arena fina y paseo marítimo con hoteles, restaurantes y el antiguo balneario.",
+    "ca": "Sorra fina i passeig marítim amb hotels, restaurants i l’antic balneari.",
+    "en": "Fine sand and a promenade with hotels, restaurants and the old spa."
+   }
+  },
+  {
+   "key": "palmeres",
+   "img": "Praia de Coma-ruga. El Vendrell. Tarragona-28.jpg",
+   "name": {
+    "es": "Palmeras junto al mar",
+    "ca": "Palmeres vora mar",
+    "en": "Palms by the sea"
+   },
+   "d": {
+    "es": "Las playas del Vendrell suman varios kilómetros de costa abierta y tranquila.",
+    "ca": "Les platges del Vendrell sumen diversos quilòmetres de costa oberta i tranquil·la.",
+    "en": "El Vendrell’s beaches add up to several kilometres of open, quiet coastline."
+   }
+  },
+  {
+   "key": "esglesia",
+   "img": "016 Església de Sant Salvador, detall de la façana.jpg",
+   "name": {
+    "es": "Iglesia de Sant Salvador",
+    "ca": "Església de Sant Salvador",
+    "en": "Church of Sant Salvador"
+   },
+   "d": {
+    "es": "Templo barroco del siglo XVIII con una portada esculpida y el famoso ángel del campanario.",
+    "ca": "Temple barroc del segle XVIII amb una portalada esculpida i el famós àngel del campanar.",
+    "en": "18th-century Baroque church with a carved doorway and the famous angel on its tower."
+   }
+  },
+  {
+   "key": "nau",
+   "img": "013 Església de Sant Salvador, nau central.jpg",
+   "name": {
+    "es": "Interior de Sant Salvador",
+    "ca": "Interior de Sant Salvador",
+    "en": "Inside Sant Salvador"
+   },
+   "d": {
+    "es": "Retablos dorados y un órgano histórico en el que Pau Casals tocó de niño.",
+    "ca": "Retaules daurats i un orgue històric que Pau Casals va tocar de petit.",
+    "en": "Gilded altarpieces and a historic organ that Pau Casals played as a boy."
+   }
+  },
+  {
+   "key": "placanova",
+   "img": "Plaça Nova, El Vendrell.jpg",
+   "name": {
+    "es": "Plaça Nova",
+    "ca": "Plaça Nova",
+    "en": "Plaça Nova"
+   },
+   "d": {
+    "es": "La plaza del centro, con terrazas y el Palau Rabassó, sede del Museu Deu.",
+    "ca": "La plaça del centre, amb terrasses i el Palau Rabassó, seu del Museu Deu.",
+    "en": "The central square, with café terraces and the Palau Rabassó, home of the Museu Deu."
+   }
+  },
+  {
+   "key": "guimera",
+   "img": "Casa d'Àngel Guimerà (El Vendrell).jpg",
+   "name": {
+    "es": "Casa Museo Àngel Guimerà",
+    "ca": "Casa Museu Àngel Guimerà",
+    "en": "Àngel Guimerà House Museum"
+   },
+   "d": {
+    "es": "La casa familiar del autor de «Terra baixa», en el casco antiguo.",
+    "ca": "La casa familiar de l’autor de «Terra baixa», al nucli antic.",
+    "en": "The family home of the author of “Terra baixa”, in the old town."
+   }
+  },
+  {
+   "key": "fenosa",
+   "img": "Casa y museo del escultor Apel-les Fenosa en El Vendrell, Tarragona.jpg",
+   "name": {
+    "es": "Fundación Apel·les Fenosa",
+    "ca": "Fundació Apel·les Fenosa",
+    "en": "Apel·les Fenosa Foundation"
+   },
+   "d": {
+    "es": "Casa museo con esculturas del artista, en una casa señorial del centro.",
+    "ca": "Casa museu amb escultures de l’artista, en una casa senyorial del centre.",
+    "en": "House museum with the artist’s sculptures, in a manor house in the centre."
+   }
+  },
+  {
+   "key": "portal",
+   "img": "El Portal del Pardo (El Vendrell).jpg",
+   "name": {
+    "es": "Portal del Pardo",
+    "ca": "Portal del Pardo",
+    "en": "Portal del Pardo"
+   },
+   "d": {
+    "es": "Antigua puerta del recinto amurallado, junto a una casa de fachada esgrafiada.",
+    "ca": "Antic portal del recinte emmurallat, al costat d’una casa de façana esgrafiada.",
+    "en": "Old gateway of the walled town, beside a house with a sgraffito façade."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

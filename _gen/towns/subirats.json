@@ -1,0 +1,134 @@
+{
+ "slug": "subirats",
+ "name": "Subirats",
+ "agenda": "subirats",
+ "hero": "Castell de Subirats (Alt Penedès).jpg",
+ "intro": {
+  "es": "Municipio de viñedos y pequeños pueblos, coronado por el castillo de Subirats y con vistas a Montserrat.",
+  "ca": "Municipi de vinyes i petits pobles, coronat pel castell de Subirats i amb vistes a Montserrat.",
+  "en": "A municipality of vineyards and small villages, crowned by Subirats castle with views of Montserrat."
+ },
+ "hist": {
+  "es": "Subirats no tiene un pueblo con ese nombre: es un conjunto de núcleos como Sant Pau d'Ordal, Lavern, Els Casots, Ordal o El Pago repartidos entre viñas. Toma el nombre de su castillo, documentado en el siglo X como fortaleza de la frontera del condado de Barcelona, sobre un risco desde el que se domina todo el Penedès. Junto a sus ruinas se alzan la iglesia románica de Sant Pere del Castell y el santuario de la Fontsanta. Durante siglos fue tierra de payeses; hoy es uno de los municipios con más viña y bodegas del Penedès, y Sant Pau d'Ordal es conocido además por sus melocotones de secano.",
+  "ca": "Subirats no té cap poble amb aquest nom: és un conjunt de nuclis com Sant Pau d'Ordal, Lavern, els Casots, Ordal o el Pago repartits entre vinyes. Pren el nom del seu castell, documentat al segle X com a fortalesa de la frontera del comtat de Barcelona, sobre un cingle des del qual es domina tot el Penedès. Al costat de les ruïnes s'aixequen l'església romànica de Sant Pere del Castell i el santuari de la Fontsanta. Durant segles va ser terra de pagesos; avui és un dels municipis amb més vinya i cellers del Penedès, i Sant Pau d'Ordal és conegut a més pels préssecs de secà.",
+  "en": "There is no village called Subirats: it is a group of hamlets such as Sant Pau d'Ordal, Lavern, Els Casots, Ordal and El Pago scattered among vineyards. It takes its name from its castle, recorded in the 10th century as a frontier fortress of the County of Barcelona, on a crag overlooking the whole Penedès. Beside its ruins stand the Romanesque church of Sant Pere del Castell and the Fontsanta shrine. For centuries it was farming country; today it is one of the Penedès municipalities with the most vineyards and wineries, and Sant Pau d'Ordal is also known for its dry-farmed peaches."
+ },
+ "sights": [
+  {
+   "key": "castell",
+   "img": "Castell de Subirats, Alt Penedès, Barcelona. (25923221087).jpg",
+   "name": {
+    "es": "Castillo de Subirats",
+    "ca": "Castell de Subirats",
+    "en": "Subirats castle"
+   },
+   "d": {
+    "es": "Las ruinas de la fortaleza medieval sobre un risco, con la torre y el santuario a sus pies.",
+    "ca": "Les ruïnes de la fortalesa medieval sobre un cingle, amb la torre i el santuari als peus.",
+    "en": "The ruins of the medieval fortress on a crag, with its tower and the shrine below."
+   }
+  },
+  {
+   "key": "creu",
+   "img": "Creu del castell de Subirats - 5.jpg",
+   "name": {
+    "es": "Cruz del castillo y mirador",
+    "ca": "Creu del castell i mirador",
+    "en": "Castle cross and viewpoint"
+   },
+   "d": {
+    "es": "Una cruz de piedra frente a Montserrat y el mar de viñas del Penedès.",
+    "ca": "Una creu de pedra davant de Montserrat i el mar de vinyes del Penedès.",
+    "en": "A stone cross facing Montserrat and the Penedès sea of vines."
+   }
+  },
+  {
+   "key": "santpere",
+   "img": "Castell de Subirats.jpg",
+   "name": {
+    "es": "Sant Pere del Castell",
+    "ca": "Sant Pere del Castell",
+    "en": "Sant Pere del Castell"
+   },
+   "d": {
+    "es": "Iglesia románica junto al castillo, con el camino de subida entre muros de piedra.",
+    "ca": "Església romànica al costat del castell, amb el camí de pujada entre murs de pedra.",
+    "en": "Romanesque church beside the castle, reached by a path between stone walls."
+   }
+  },
+  {
+   "key": "portal",
+   "img": "Castell de Subirats i església de Sant Pere del Castell (Subirats) - 7.jpg",
+   "name": {
+    "es": "Portal de acceso",
+    "ca": "Portal d’accés",
+    "en": "Gateway"
+   },
+   "d": {
+    "es": "El arco de entrada al recinto del castillo y la iglesia.",
+    "ca": "L’arc d’entrada al recinte del castell i l’església.",
+    "en": "The arched entrance to the castle and church precinct."
+   }
+  },
+  {
+   "key": "vista",
+   "img": "Castell de Subirats 4.JPG",
+   "name": {
+    "es": "Vistas desde el castillo",
+    "ca": "Vistes des del castell",
+    "en": "Views from the castle"
+   },
+   "d": {
+    "es": "Desde arriba se ve el llano del Penedès salpicado de pueblos y bodegas.",
+    "ca": "Des de dalt es veu la plana del Penedès esquitxada de pobles i cellers.",
+    "en": "From the top you see the Penedès plain dotted with villages and wineries."
+   }
+  },
+  {
+   "key": "lavern",
+   "img": "Sant Pere de Lavern - P1060631.jpg",
+   "name": {
+    "es": "Lavern",
+    "ca": "Lavern",
+    "en": "Lavern"
+   },
+   "d": {
+    "es": "Pueblo con estación de tren entre viñas, punto de partida de rutas a pie y en bici.",
+    "ca": "Poble amb estació de tren entre vinyes, punt de partida de rutes a peu i en bici.",
+    "en": "A village with a railway station among vineyards, starting point for walks and bike rides."
+   }
+  },
+  {
+   "key": "xiprers",
+   "img": "Cementiri de Lavern - P1060618.jpg",
+   "name": {
+    "es": "Paisaje de viñedos",
+    "ca": "Paisatge de vinyes",
+    "en": "Vineyard landscape"
+   },
+   "d": {
+    "es": "Cipreses del cementerio de Lavern entre cepas, con la sierra al fondo.",
+    "ca": "Xiprers del cementiri de Lavern entre ceps, amb la serra al fons.",
+    "en": "Cypresses of Lavern cemetery among the vines, with the hills behind."
+   }
+  },
+  {
+   "key": "ordal",
+   "img": "Sant Pau d'Ordal - 50124480778.jpg",
+   "name": {
+    "es": "Sant Pau d'Ordal",
+    "ca": "Sant Pau d'Ordal",
+    "en": "Sant Pau d'Ordal"
+   },
+   "d": {
+    "es": "El núcleo principal, con restaurantes de cocina catalana y huertos de melocotoneros.",
+    "ca": "El nucli principal, amb restaurants de cuina catalana i horts de presseguers.",
+    "en": "The main village, with Catalan restaurants and peach orchards."
+   }
+  }
+ ],
+ "rest": [],
+ "hotel": [],
+ "near": [],
+ "biz": []
+}

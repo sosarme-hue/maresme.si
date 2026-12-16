@@ -96,11 +96,11 @@ def build():
 <p class="lead" data-t="{tr('Cada día, dos municipios distintos del Penedès: historia, qué ver, dónde comer y planes. Todos los posts quedan aquí archivados.','Cada dia, dos municipis diferents del Penedès: història, què veure, on menjar i plans. Tots els posts queden arxivats aquí.','Every day, two different Penedès towns: history, sights, food and things to do. Every post stays archived here.')}"></p>
 {"".join(arch)}</section>'''
     os.makedirs(f'{ROOT}/blog', exist_ok=True)
-    open(f'{ROOT}/blog/index.html', 'w').write(shell('Blog del Penedès · Penedès Sí', 'Dos posts al día sobre los municipios del Penedès.', '/blog/', body))
-    # portada: bloque con los 6 últimos
+    open(f'{ROOT}/blog/index.html', 'w').write(shell('Blog del Penedès · Penedès Sí', 'Dos posts nuevos cada tres días sobre los municipios del Penedès.', '/blog/', body))
+    # portada: bloque con los 3 últimos
     idx = f'{ROOT}/index.html'; s = open(idx).read()
     blk = (f'<!--BLOG--><section class="wrap" id="blog"><div class="tag" data-t="Blog|Blog|Blog"></div><div class="row"><h2 data-t="{tr("Lo último del Penedès","El més nou del Penedès","Latest from the Penedès")}"></h2>'
-           f'<a class="pill" href="/blog/" data-t="Ver todo el blog →|Veure tot el blog →|See the whole blog →"></a></div><div class="bgrid">{"".join(card(p) for p in P[:6])}</div></section><!--/BLOG-->')
+           f'<a class="pill" href="/blog/" data-t="Ver todo el blog →|Veure tot el blog →|See the whole blog →"></a></div><div class="bgrid">{"".join(card(p) for p in P[:3])}</div></section><!--/BLOG-->')
     if '<!--BLOG-->' in s:
         a = s.index('<!--BLOG-->'); b = s.index('<!--/BLOG-->') + len('<!--/BLOG-->'); s = s[:a] + blk + s[b:]
     else:

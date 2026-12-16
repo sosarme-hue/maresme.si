@@ -1,0 +1,56 @@
+{
+ "hero": {
+  "file": "Praia e vila de Coma Ruga. El Vendrell. Tarragona-24.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_e_vila_de_Coma_Ruga._El_Vendrell._Tarragona-24.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)"
+ },
+ "comaruga": {
+  "file": "Coma Ruga. El Vendrell. Abril 2014 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coma_Ruga._El_Vendrell._Abril_2014_01.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)"
+ },
+ "palmeres": {
+  "file": "Praia de Coma-ruga. El Vendrell. Tarragona-28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_de_Coma-ruga._El_Vendrell._Tarragona-28.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)"
+ },
+ "esglesia": {
+  "file": "016 Església de Sant Salvador, detall de la façana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:016_Esgl%C3%A9sia_de_Sant_Salvador,_detall_de_la_fa%C3%A7ana.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "nau": {
+  "file": "013 Església de Sant Salvador, nau central.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:013_Esgl%C3%A9sia_de_Sant_Salvador,_nau_central.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Enfo"
+ },
+ "placanova": {
+  "file": "Plaça Nova, El Vendrell.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Nova,_El_Vendrell.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Juan Emilio Prades Bel"
+ },
+ "guimera": {
+  "file": "Casa d'Àngel Guimerà (El Vendrell).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_d%27%C3%80ngel_Guimer%C3%A0_(El_Vendrell).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Juan Emilio Prades Bel"
+ },
+ "fenosa": {
+  "file": "Casa y museo del escultor Apel-les Fenosa en El Vendrell, Tarragona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_y_museo_del_escultor_Apel-les_Fenosa_en_El_Vendrell,_Tarragona.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Juan Emilio Prades Bel"
+ },
+ "portal": {
+  "file": "El Portal del Pardo (El Vendrell).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Portal_del_Pardo_(El_Vendrell).jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Juan Emilio Prades Bel"
+ }
+}

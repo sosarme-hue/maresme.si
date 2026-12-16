@@ -1,11 +1,11 @@
-# Blog diario de penedes.si
+# Blog de penedes.si
 
-Cada día se publican 2 posts completos sobre 2 municipios distintos, en castellano, catalán e inglés.
-Todos los posts quedan archivados y visibles en /blog/ y los 6 últimos salen en la portada.
+Cada tres días se publican 2 posts completos sobre 2 municipios distintos, en castellano, catalán e inglés.
+Todos los posts quedan archivados y visibles en /blog/ y los 3 últimos salen en la portada.
 
 ## Cómo añadir los posts del día
-1. `blog/rotation.json`: `order` es la lista de los 41 municipios y `next` el índice del siguiente.
-   Los dos municipios del día son `order[next]` y `order[(next+1) % 30]`. Después, `next = (next + 2) % 30`.
+1. `blog/rotation.json`: `order` es la lista de los municipios con ficha y `next` el índice del siguiente.
+   Los dos municipios de la tanda son `order[next]` y `order[(next+1) % len(order)]`. Después, `next = (next + 2) % len(order)`.
 2. Crear `blog/posts/AAAA-MM-DD-<municipio>-<tema>.json` por cada post, con estos campos:
    - `date` (AAAA-MM-DD, fecha de Madrid), `slug` (= nombre del archivo sin .json), `town` (slug del municipio)
    - `img`: una foto ya publicada en `img/<municipio>/` (mejor una que no se haya usado en posts anteriores del mismo municipio)
