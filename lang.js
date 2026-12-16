@@ -11,3 +11,5 @@ s.parentNode.insertBefore(w,s);
 function mark(){var i=['es','ca','en'].indexOf(document.documentElement.lang);if(i<0)i=s.selectedIndex;[].forEach.call(w.children,function(b,k){b.setAttribute('aria-pressed',k==i)})}
 new MutationObserver(mark).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});mark();
 })();
+
+(function(){var s=document.createElement("script");s.src="/cc.js";document.head.appendChild(s)})();
