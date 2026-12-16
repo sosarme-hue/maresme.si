@@ -61,6 +61,36 @@ def agenda(slug):
         a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
         out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
     return ''.join(out)
+
+DEMO=json.load(open(f'{GEN}/data/demografia.json')) if os.path.exists(f'{GEN}/data/demografia.json') else {}
+def _n(x): return f'{x:,.0f}'.replace(',', '.')
+def demo(T_):
+    d=DEMO.get(T_['name'])
+    if not d or not d['pops']: return ''
+    P={int(k):v for k,v in d['pops'].items()}; y=max(P); pop=P[y]
+    allp=sorted(((max(map(int,v['pops'])) and v['pops'][max(v['pops'])]) for v in DEMO.values() if v['pops']),reverse=True)
+    rank=allp.index(pop)+1; tot=sum(allp)
+    def ch(a):
+        if a not in P: return ''
+        v=(pop-P[a])/P[a]*100; s=('+' if v>=0 else '')+f'{v:.1f}'.replace('.',',')+' %'
+        return f'<div class="st"><b>{s}</b><span data-t="{tr("desde "+str(a),"des de "+str(a),"since "+str(a))}"></span></div>'
+    stats=[f'<div class="st"><b>{_n(pop)}</b><span data-t="{tr("habitantes ("+str(y)+")","habitants ("+str(y)+")","inhabitants ("+str(y)+")")}"></span></div>']
+    if d.get('area'):
+        stats.append(f'<div class="st"><b>{str(d["area"]).replace(".",",")} km²</b><span data-t="Superficie|Superfície|Area"></span></div>')
+        stats.append(f'<div class="st"><b>{_n(pop/d["area"])}</b><span data-t="hab./km²|hab./km²|people/km²"></span></div>')
+    if d.get('elev') is not None: stats.append(f'<div class="st"><b>{_n(d["elev"])} m</b><span data-t="Altitud|Altitud|Altitude"></span></div>')
+    stats.append(f'<div class="st"><b>{rank}.º</b><span data-t="{tr("de 30 en población","de 30 en població","of 30 by population")}"></span></div>')
+    stats.append(f'<div class="st"><b>{str(round(pop/tot*100,1)).replace(".",",")} %</b><span data-t="{tr("de la población del Maresme","de la població del Maresme","of the Maresme population")}"></span></div>')
+    stats+= [ch(2001), ch(2015)]
+    yrs=[a for a in (1857,1900,1920,1940,1960,1970,1981,1991,2001,2011,2021) if a in P]+[y]
+    mx=max(P[a] for a in yrs); W=640; bw=W/len(yrs)
+    bars=''.join(f'<g><rect x="{i*bw+6:.0f}" y="{200-P[a]/mx*170:.0f}" width="{bw-12:.0f}" height="{P[a]/mx*170:.0f}" rx="4" fill="{"#d95121" if a==y else "#2f7d8c"}"/><text x="{i*bw+bw/2:.0f}" y="{194-P[a]/mx*170:.0f}" text-anchor="middle" font-size="11" fill="#103548">{_n(P[a])}</text><text x="{i*bw+bw/2:.0f}" y="218" text-anchor="middle" font-size="12" fill="#4a5a63">{a}</text></g>' for i,a in enumerate(yrs))
+    svg=f'<svg class="demo-ch" viewBox="0 0 {W} 226" role="img" aria-label="Evolución de la población de {E(T_["name"])}">{bars}</svg>'
+    return (f'<section class="wrap" id="demografia"><div class="tag" data-t="Datos demográficos|Dades demogràfiques|Demographics"></div>'
+            f'<h2 data-t="{tr(T_["name"]+" en cifras",T_["name"]+" en xifres",T_["name"]+" in figures")}"></h2>'
+            f'<style>.demo-g{{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}}.demo-g .st{{background:#fff;border:1px solid #eadfcd;border-radius:14px;padding:12px 14px}}.demo-g b{{display:block;font:400 26px Georgia,serif;color:#103548}}.demo-g span{{font-size:13px;color:#4a5a63}}.demo-ch{{width:100%;max-width:760px;height:auto;margin:6px 0}}@media(max-width:700px){{.demo-g{{grid-template-columns:1fr 1fr}}}}</style>'
+            f'<div class="demo-g">{"".join(stats)}</div><h3 data-t="Evolución de la población|Evolució de la població|Population over time"></h3>{svg}'
+            f'<p class="muted"><span data-t="Fuente|Font|Source"></span>: <span data-t="{tr("Padrón municipal (INE e Idescat), vía Wikidata","Padró municipal (INE i Idescat), via Wikidata","Municipal register (INE and Idescat), via Wikidata")}"></span> · <a href="https://www.idescat.cat/emex/?id={d.get("idescat") or ""}" target="_blank" rel="noopener" data-t="{tr("Más datos en Idescat →","Més dades a Idescat →","More data on Idescat →")}"></a></p></section>')
 SALUD=json.load(open(f'{GEN}/data/salud.json'))
 def tel_a(t):
     t=(t or '').replace(' ','').replace('+34','')
@@ -97,7 +127,7 @@ def page(T_):
 <title>{E(T_["name"])} (Maresme): qué ver, dónde comer y dormir · Maresme Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
 <link rel="icon" href="/{s}/logo.svg"><link rel="canonical" href="https://maresme.si/{s}/"><meta property="og:title" content="{E(T_["name"])} · Maresme Sí"><meta property="og:image" content="https://maresme.si/img/{s}/hero.jpg"><script type="application/ld+json">{LD(s,T_)}</script>
 <style>{CSS}</style>
-<header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=maresme.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
+<header class="wrap"><a class="brand" href="/">Maresme <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#demografia" data-t="Cifras|Xifres|Figures"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=maresme.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main><div class="hero" style="background-image:linear-gradient(90deg,#08222fcc,#08222f55 55%,#0000),url(/img/{s}/hero.jpg)"><div class="wrap">
 <img class="logo" src="/{s}/logo.svg" alt="{E(T_["name"])} Sí" width="300" height="52">
 <div class="tag"><a href="/" data-t="Maresme|Maresme|Maresme"></a> / <span data-t="{tr("Costa","Costa","Coast") if coast else tr("Interior","Interior","Inland")}"></span></div>
@@ -110,7 +140,7 @@ def page(T_):
 <p class="muted" data-t="{tr("Valoraciones y número de opiniones de Google Maps. Selección por nota y volumen de opiniones.","Valoracions i nombre d’opinions de Google Maps. Selecció per nota i volum d’opinions.","Ratings and review counts from Google Maps. Chosen by score and number of reviews.")}"></p></div></section>
 <section class="wrap" id="agenda"><div class="tag" data-t="{tr("Se actualiza cada semana","S’actualitza cada setmana","Updated weekly")}"></div><h2 data-t="{tr("Agenda en "+T_["name"],"Agenda a "+T_["name"],"What’s on in "+T_["name"])}"></h2><div class="agenda">{agenda(s)}</div>
 <p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{" · "+upd if upd else ""}</p></section>
-{services(T_,base)}<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 30 municipios|← Els 30 municipis|← All 30 towns"></a></section></main>
+{demo(T_)}{services(T_,base)}<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 30 municipios|← Els 30 municipis|← All 30 towns"></a></section></main>
 {FO}<small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small>{FC}
 <script>
 let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))
