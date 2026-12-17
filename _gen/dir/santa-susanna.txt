@@ -12,3 +12,13 @@ Styl Café|Cafe|Carrer Montagut, 17|+34930312392||4.3|185|41.636022|2.707436|127
 Bella Nails Art|Nail salon|Avinguda del Mar, 10, local 12|+34661982299|http://www.bellanailsart.com/|4.4|178|41.6328564|2.7189693|18411532714123208951
 Anytime Fitness Santa Susanna|Gym|Plaça de la Bòbila, 13|+34631502286|https://www.anytimefitness.es/|4.8|167|41.6373851|2.7189368|793831906002350552
 Rodi Motor Services Santa Susanna|Auto repair shop|N-II, km 672,7|+34937678786|https://www.rodi.es/talleres-mecanicos/barcelona/sta-susanna/|4.3|508|41.6349258|2.7100427|1480481789967462498
+AQUA Hotel Aquamarina & Spa|Hotel|Carrer del Pla de la Torre, 24|+34937678060|https://www.aquahotel.com/es/hoteles/santa-susanna/aquamarina/hotel/|4.4|5961|41.63475|2.7213224|289880521281462393
+Atzavara Hotel & Spa|Hotel|Carrer del Pla de la Torre, 16|+34936699100|https://www.atzavarahotel.com/es/|4.7|5062|41.6324875|2.7187745|1002827907697853783
+Càmping Bon Repòs|Campground|Passeig Marítim, 17|+34937678475|http://www.campingbonrepos.com/|4.1|4428|41.6317495|2.7210797|13880257396556059723
+Hotel Don Angel|Hotel|Carrer del Pla de la Torre, 14|+34937678340|http://www.hoteldonangel.com/|4.1|3575|41.6338417|2.7207176|10471906924656185537
+ALEGRIA Florida & Spa|Hotel|Avinguda del Mar, 17|+34937678090|https://www.alegria-hotels.com/es/hoteles-apartamentos/alegria-florida/hotel|4.2|3274|41.6349608|2.7222334|11697189749217689171
+Hotel Alhambra|Hotel|Avinguda del Mar, 20|+34645623021|https://www.hotelalhambra.net/|4.0|2421|41.6357725|2.7240314|18069478107141761106
+Hotel Mar Mediterrània|Hotel|Passeig Marítim, s/n|+34937679055|https://alegria-hotels.com/es/hoteles-apartamentos/theplace-mar-mediterrania/hotel|4.6|2185|41.6340845|2.7238667|15423368812740519521
+AQUA Hotel The Breeze|Hotel|Torrentó de Can Gelat, s/n|+34937679128|https://www.aquahotel.com/es/hoteles/santa-susanna/thebreeze/hotel/|4.4|1998|41.6362048|2.7230581|4592115603328397600
+Hotel DWO Sirius|Hotel|Carrer del Pla de la Torre, 18|+34937677800|https://www.dwohotels.com/nuestros-hoteles/dwo-sirius|4.2|1880|41.6352081|2.7227811|2382572656695347262
+Hotel Riviera|Hotel|Avinguda del Mar, 21|+34937678450|http://www.hotelriviera.cat/|4.0|1828|41.6356137|2.7249466|18004278456089146335

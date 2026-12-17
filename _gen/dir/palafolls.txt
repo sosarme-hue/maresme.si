@@ -15,3 +15,4 @@ L'Arome Templo Zen|Massage therapist|Plaça Major, 1|+34722362541|https://templo
 RACC Autoescola Palafolls|Driving school|Carrer Pompeu Fabra, 1|+34937997198|https://raccautoescuela.es/racc-palafolls-es/|4.9|188|41.6693767|2.7495263|189822048196969922
 Sabater Palafolls|Garden center|Carrer Camí de Llevant, 23|+34937657007|http://www.sabater1903.com/|4.3|177|41.6658363|2.7523149|2129698663819745806
 Can Mateu|Mediterranean restaurant|Carrer Major, 6|+34937620083||4.3|173|41.6675232|2.7492668|7185358602273973059
+Hotel Restaurant Solfina|Hotel|Carretera Accés Costa Brava, km 1,7|+34937620096|http://www.solfina.cat/|4.1|1862|41.6645451|2.7497301|631087166837399217

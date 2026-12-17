@@ -33,3 +33,10 @@ Creperia Gelateria Cosí|Ice cream shop|Plaça Nova de les Dones del Tèxtil, lo
 La Magnòlia Taverna|Restaurant|Carrer de Buenos Aires, 22|+34935049090|http://lamagnoliataverna.com/|4.5|319|41.4796461|2.3145077|825816520555214875
 Cool Studio|Hair salon|Carrer d'Almeria, 10|+34935111245|http://www.coolstudio.es/|4.8|315|41.4867197|2.3089485|7985210363787041289
 Guingueta Wayra|Restaurant|Platja d'Ocata, Passeig Marítim|+34623976545|http://www.chiringuitowayra.com/|4.5|301|41.4796697|2.323313|17009194168750964586
+Hotel Torino|Hotel|Carrer de Pere Grau, 21|+34935552313|http://www.hoteltorinoelmasnou.com/|4.0|398|41.480157|2.321128|13525972848295603336
+Llar de Capitans Hotel|Hotel|Passeig Prat de la Riba, 48|+34935407309|https://www.llardecapitanshotel.com/|4.1|358|41.4799709|2.322614|5413957317075383132
+Vilador Beach Hotel|Hotel|Passeig Prat de la Riba, 67|+34671453446|http://www.vilador.es/|4.0|181|41.4802223|2.3239334|7394365483175056609
+Masia La Bomba|Country house|Camí del Mig, 15|+34607980712|https://labomba9.webnode.es/|4.9|111|41.4855103|2.3390214|5644460392769309984
+Alberg El Masnou Xanascat|Hostel|Av. Srs. Cusí i Fortunet, 52|+34935555600|https://xanascat.gencat.cat/ca/albergs/albergs/el-masnou-xanascat|4.1|84|41.485296|2.321406|8149930948275159457
+ecoGrusApartments|Serviced apartment|Carrer Josep Anselm Clavé, 13|+34930412477|http://www.grusapartments.cat/|4.4|75|41.4787538|2.3158036|4508970160972083229
+BlauMasnou|Holiday apartment rental|Plaça Jaume Bertran, 7|+34620394403||4.6|14|41.4791473|2.3179057|9008189758469357657

@@ -42,3 +42,5 @@ TinuFoodtruck|Hamburger restaurant|Carrer de Can Tosca, 5|+34623813319||5.0|32|4
 Jungle Barber|Barber shop|Av. Santa Elena, 36|+34631302777||4.7|30|41.5247923|2.3663422|13514047455833507897
 AIDA Espai de Cura Personal|Beauty salon|Carrer Emília Carles, 18-20, local 3|+34651540560|https://esteticaida.com/|5.0|28|41.5268435|2.3675514|14939526438233854984
 Integrosalus|Physical therapist|Carrer Anselm Clavé, 8|+34937537701|https://integrosalus.com/|4.9|28|41.52683|2.365924|903882094251156323
+Racó de Pau II, casa rural|Country house|Carrer Bellesguard, 7|+34692864375||4.2|33|41.525747|2.3612364|11370812252115648982
+L'Hostalet de Cabrils|Hotel|Carrer Maria Teresa, 5|+34677248825|https://www.hostalet.cat/|4.8|9|41.5253604|2.3688104|2312008874965844929

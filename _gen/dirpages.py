@@ -72,7 +72,11 @@ def ficha(slug, town, x, items):
     facts.append(f'<div><span class="tag" data-t="Valoración en Google|Valoració a Google|Google rating"></span><p>★ {x["rating"]:.1f} / 5 · {x["votes"]:,} <span data-t="opiniones|opinions|reviews"></span></p></div>')
     sec = SEC[x['sec']]
     ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', 'name': x['name'], 'address': {'@type': 'PostalAddress', 'streetAddress': x['addr'], 'addressLocality': town, 'addressRegion': 'Barcelona', 'addressCountry': 'ES'},
-          'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lon']}, 'aggregateRating': {'@type': 'AggregateRating', 'ratingValue': x['rating'], 'reviewCount': x['votes']}}
+          'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lon']}}
+    ld['@type'] = ldtype(x)
+    ld = [ld, {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': 'https://maresme.si' + u} for i, (n, u) in enumerate(
+        [('Maresme', '/'), (town, f'/{slug}/'), ('Directorio', f'/{slug}/directorio/'), (x['name'], f'/{slug}/directorio/{x["slug"]}/')])]}]
     if x['tel']: ld['telephone'] = x['tel']
     if x['web']: ld['url'] = x['web']
     body = f'''<section class="wrap fic"><nav class="crumbs"><a href="/">Maresme</a> / <a href="/{slug}/">{E(town)}</a> / <a href="/{slug}/directorio/" data-t="Directorio|Directori|Directory"></a> / <a href="/{slug}/directorio/#{x["sec"]}" data-t="{T3(sec)}"></a></nav>
@@ -84,7 +88,34 @@ def ficha(slug, town, x, items):
 <section class="band"><div class="wrap"><h2 data-t="{tr("Más en "+town+": "+sec[0].lower(),"Més a "+town+": "+sec[1].lower(),"More in "+town+": "+sec[2].lower())}"></h2><div class="dgrid">{"".join(card(slug,y) for y in rel)}</div>
 <p><a class="pill alt" href="/{slug}/directorio/" data-t="← Todo el directorio|← Tot el directori|← Full directory"></a></p></div></section>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'''
-    return shell(f'{x["name"]} · {town} · Maresme Sí', desc(x, town)[0][:155], slug, town, body, canon=f'/{slug}/directorio/{x["slug"]}/')
+    return shell(f'{x["name"]} · {town} · Maresme Sí', metadesc(x, town), slug, town, body, canon=f'/{slug}/directorio/{x["slug"]}/')
+
+LDT = {'Restaurant': 'Restaurant', 'Hotel': 'Hotel', 'Resort hotel': 'Resort', 'Campground': 'Campground', 'Hostel': 'Hostel',
+       'Bed & breakfast': 'BedAndBreakfast', 'Guest house': 'BedAndBreakfast', 'Real estate agency': 'RealEstateAgent', 'Real estate agent': 'RealEstateAgent',
+       'Bar': 'BarOrPub', 'Cafe': 'CafeOrCoffeeShop', 'Coffee shop': 'CafeOrCoffeeShop', 'Bakery': 'Bakery', 'Ice cream shop': 'IceCreamShop'}
+SECT = {'comer': 'FoodEstablishment', 'dormir': 'LodgingBusiness', 'compras': 'Store', 'inmo': 'RealEstateAgent'}
+def ldtype(x):
+    return LDT.get(x.get('type')) or SECT.get(x['sec']) or 'LocalBusiness'
+
+def _cut(t, n=158):
+    """Recorta en una frase completa o, si no cabe, en la última palabra entera, y cierra con punto."""
+    t = ' '.join(t.split())
+    if len(t) <= n: return t if t.endswith(('.', '!', '?')) else t + '.'
+    parts, out = t.replace('. ', '.|').split('|'), ''
+    for p in parts:
+        if len(out) + len(p) + 1 > n: break
+        out = (out + ' ' + p).strip()
+    if not out:
+        out = t[:n - 1].rsplit(' ', 1)[0].rstrip(',;:') + '.'
+    return out if out.endswith(('.', '!', '?')) else out + '.'
+
+def metadesc(x, town):
+    lab = x['lab'][0]
+    street = x['addr']
+    a = f"{x['name']}, {lab.lower()} en {town}."
+    b = f" Dirección: {street}." if len(a) + len(street) < 120 else ''
+    c = ' Teléfono, web, mapa y cómo llegar.' if x['tel'] or x['web'] else ' Mapa y cómo llegar.'
+    return _cut(a + b + c)
 
 def listing(slug, town, items):
     counts = {k: sum(1 for x in items if x['sec'] == k) for k, *_ in SECTIONS}
@@ -101,6 +132,9 @@ const cs=[...document.querySelectorAll('#dl .dcard')],bs=[...document.querySelec
 function run(){const w=q.value.toLowerCase().trim();let n=0;cs.forEach(c=>{const ok=(!f||c.dataset.s===f)&&(!w||c.dataset.n.includes(w));c.hidden=!ok;n+=ok});bs.forEach(b=>b.classList.toggle('on',b.dataset.f===f));document.getElementById('none').hidden=!!n}
 bs.forEach(b=>b.onclick=()=>{f=b.dataset.f;history.replaceState(0,'',f?'#'+f:location.pathname+location.search);run()});q.oninput=run;run()
 </script>'''
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': f'Directorio de {town}', 'numberOfItems': len(items),
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': f'https://maresme.si/{slug}/directorio/{x["slug"]}/', 'name': x['name']} for i, x in enumerate(items)]}
+    body += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     return shell(f'Directorio de {town} · Maresme Sí', f'Restaurantes, hoteles, tiendas y servicios de {town} mejor valorados.', slug, town, body, js, canon=f'/{slug}/directorio/')
 
 def build(slug, town, items):

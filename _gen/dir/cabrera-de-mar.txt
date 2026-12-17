@@ -40,3 +40,4 @@ Centre d'Estètica Cristina|Beauty salon|Av. Pare Jaume Català, 20|+34690091948
 Whitesalon|Hair salon|Carrer Torrent Sant Feliu, 28|+34937591254||4.9|28|41.5299259|2.3930062|8956963526853015810
 Clavell Formatgers|Cheese shop|Camí les Corts, 31|+34937993455|http://www.clavellformatgers.com/|4.3|26|41.5231248|2.403736|6030769756414625312
 Casa Marblava|Event venue|Camí d'Agell, 39|+34666404718|https://www.casamarblava.com/|5.0|25|41.5306693|2.3999059|11492597658662579779
+Cabrera de Mar Barcelona Beach|Holiday apartment rental|Passeig Montserrat, 21|+34667448704||4.9|57|41.509953|2.4023915|16262958447044425849

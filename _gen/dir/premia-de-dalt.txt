@@ -11,3 +11,5 @@ Taxi Premià de Dalt|Taxi service|Carretera d'Enllaç, 46|+34678298808|https://t
 BarberChop|Barber shop|Carrer Jacint Verdaguer, 2-4|+34693248877||4.5|146|41.4967617|2.3621735|5126502639541695861
 Can Casadella|Hotel|Carrer de la Cisa, 53|+34656855299|http://www.cancasadella.com/|4.5|130|41.5076693|2.3472442|15289910969439969566
 Catalonia Ceramic|Hardware store|Carretera de Vilassar de Dalt, 21|+34935611206|http://www.cataloniaceramica.es/|4.4|101|41.4996657|2.359199|8737095360567622216
+Cal Music B&B|Bed & breakfast|Camí Font, 24|+34937548018|https://www.hostalcalmusic.com/|4.8|125|41.5096759|2.349841|15275914195309168944
+B&B Premium|Bed & breakfast|Carrer de la Cisa, 110|+34608245616|http://hotelpremiadedalt.site/|4.9|50|41.5094502|2.3489191|13726595576276241667

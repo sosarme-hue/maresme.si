@@ -25,3 +25,4 @@ Opulence by Irene|Hair salon|Marina Port, Camí Ral, s/n|+34669516098|https://op
 Canut|Catalonian restaurant|Carrer de Sant Miquel, 2|+34604926873||4.9|344|41.4901189|2.3604156|14409958008258753166
 Centre Òptic Maresme|Optician|Carrer de Mossèn Jacint Verdaguer, 71|+34937522798|https://centreopticmaresme.com/|5.0|341|41.4928838|2.3569692|16244950136739356235
 Clínica Dental Boquera|Dentist|Carrer de la Plaça, 72|+34937523503|https://clinicaboquera.com/|5.0|324|41.4925676|2.3551855|6043903813617415681
+Hotel Vila de Premià|Hotel|Camí Ral, 69|+34937525347|http://www.hotelviladepremia.com/|3.9|462|41.488888|2.35834|8572179670913641678

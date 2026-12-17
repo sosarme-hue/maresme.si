@@ -20,3 +20,7 @@ Ignasi Pastisser|Bakery|Via Octaviana, 46|+34937541567||4.4|413|41.5011777|2.385
 Pastisseria Falgueras|Pastry shop|Plaça d'Àngel Guimerà, 5|+34937590691|http://www.pastisseriesfalgueras.com/|4.4|395|41.5032009|2.3933322|13302200272717743978
 Gran Chef|Takeaway|Plaça de Vicenç Martí Oliver, 1|+34937595508|http://www.granchef.net/|4.6|386|41.508467|2.3861617|17940009871873829379
 Coffee Ride Maresme|Cafe|Carrer de Narcís Monturiol, 76-82|+34640114299|https://coffeeride.es/|4.7|353|41.5063801|2.3910124|10995752278229580269
+Hello Time|Real estate agency|Avinguda Montevideo, 95, Loc 1|+34930111954|http://www.hellotime.es/|4.3|156|41.5072972|2.3885724|4947215733361947199
+Aparthotel Vilassar|Holiday apartment rental|Carrer de Cristòfor Colom, 20|+34654214461|https://aparthotelvilassar.com/|4.8|51|41.5045181|2.3906933|14378686189964308719
+Vilassarmarlux II|Holiday apartment rental|Carrer Camí Ral, 24|+34669867004|http://www.matarolux.com/|4.4|29|41.5030007|2.3942432|13589385492715625428
+Apartament Can Mateu|Holiday apartment rental|Carrer del Carme, 10||https://apartamentocanmateu.com/|5.0|16|41.5016954|2.3903288|13612617900317730183

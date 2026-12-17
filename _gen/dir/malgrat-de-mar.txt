@@ -35,3 +35,7 @@ Immobiliària Flamat|Real estate agency|Carrer del Carme, 22|+34687872563|https:
 Clínica Dental Catar|Dentist|Carrer de Desclapers, 6|+34937619088|https://www.clinicadentalcatar.com/|4.9|351|41.6464872|2.7411777|5148890294936164203
 Vladimir Shopping Center|Gift shop|Passeig Marítim, 18|+34937612387|http://www.tiendaelena.com/|4.4|335|41.6397126|2.7357355|8549095963515160151
 Perruqueria Anvi23|Hair salon|Carrer de Sant Antoni Abat, 13|+34643533441||4.9|304|41.6462779|2.7455195|217361489912117094
+Tropic Park Hotel|Hotel|Passeig Marítim, 68|+34937654387|http://www.tropic-park.com/|4.3|2562|41.6377972|2.7304917|14081701641425288768
+Hotel Europa Splash & Spa|Hotel|Passeig Marítim, 76-78|+34937619695|http://www.hoteleuropasplash.net/|4.1|2543|41.6374397|2.7294687|18187650372160540399
+Luna Club Hotel Yoga & Spa|Hotel|Avinguda Colom, 12||https://www.lunashotels.com/luna-club-hotel-spa-4/|4.0|2496|41.6386424|2.7252873|18076812468376236750
+ALEGRIA Maripins|Hotel|Passeig Marítim, 20-22|+34937654212|https://alegria-hotels.com/es/hoteles-apartamentos/alegria-maripins/hotel|4.0|1987|41.6399443|2.735137|4699868808907297785

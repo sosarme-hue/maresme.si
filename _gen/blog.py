@@ -74,6 +74,11 @@ def post_page(p, others):
 </article>
 <section class="wrap"><h2 data-t="Más del blog|Més del blog|More from the blog"></h2><div class="bgrid">{more}</div><p><a href="/blog/" data-t="Ver todos los posts →|Veure tots els posts →|See all posts →"></a></p></section>
 <script>self.onlang=()=>document.querySelectorAll('.lg').forEach(d=>d.hidden=+d.dataset.l!==l)</script>'''
+    ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': p['title']['es'], 'description': p['lead']['es'],
+          'datePublished': p['date'], 'image': 'https://maresme.si/' + p['img'], 'inLanguage': ['es', 'ca', 'en'],
+          'mainEntityOfPage': 'https://maresme.si' + p['url'], 'author': {'@type': 'Organization', 'name': 'Maresme Sí', 'url': 'https://maresme.si/'},
+          'publisher': {'@type': 'Organization', 'name': 'Maresme Sí', 'url': 'https://maresme.si/'}, 'about': {'@type': 'Place', 'name': t}}
+    html_ += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     return shell(f'{p["title"]["es"]} · Maresme Sí', p['lead']['es'], p['url'], html_, p['img'])
 
 def build():

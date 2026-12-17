@@ -30,3 +30,7 @@ Con Sabor Venezolano|Venezuelan restaurant|Carrer de la Riera, 13|+34931647379||
 Buccaneer International Pub|British restaurant|Passeig Marítim, 12||http://www.thebuccaneer.es/|4.5|393|41.6210919|2.6887316|17765549147498624825
 Bocattan|Brewery|Carrer Tribala, 31|+34937671489||4.6|392|41.62286|2.6881037|9066120035522459268
 Pizzeria Italal|Pizza restaurant|Carrer de l'Església, 2, local 1|+34657782543||4.8|389|41.622993|2.6937884|15101638058569052214
+Golden Taurus Aquapark Resort|Hotel|Passeig Marítim, 33|+34937671044|https://www.goldenhotels.com/es/hotel-taurus-aquapark-resort/|4.4|4062|41.6200533|2.6829472|12272846373169815435
+FERGUS Club Pineda Splash|Hotel|Carrer de les Puntaires, 20|+34937670002|https://www.fergushotels.com/en/fergus-club-pineda-splash|4.3|3469|41.6257198|2.6929607|15138757576953656758
+Camping Bellsol|Campground|Passeig Marítim, 46|+34937671778|http://www.campingbellsol.com/|4.3|2099|41.619099|2.6791795|9504803092051779115
+Camping Sènia Caballo de Mar|Campground|Passeig Marítim, 52|+34937671706|https://www.senia.es/campings/camping-senia-caballo-de-mar|4.1|1723|41.6185311|2.6764801|13342650875252917385

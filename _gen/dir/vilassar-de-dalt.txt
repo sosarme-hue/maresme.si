@@ -18,3 +18,5 @@ Nacho Borracho|Mexican restaurant|Carrer Dr. Martí Soler, 13|+34613016913|https
 Artero|Pet supply store|Carrer Narcís Monturiol, 2|+34937509750|http://www.artero.com/|4.6|139|41.5116316|2.3656933|15264891905319607391
 Espai Habitat|Real estate agency|Carrer Pius XII, 9|+34935554156|http://www.espaihabitatbcn.com/|4.9|136|41.514109|2.3594996|9540479561049873392
 Bar Casinet|Bar|Carrer Manuel Moreno, 15|+34937530451||4.4|136|41.516262|2.3593797|9577567124103071575
+Hotel Sorli Emocions|Hotel|Carrer Lluís Jordà Cardona, 2|+34937538240|https://hotelsorliemocions.cat/|4.2|1777|41.507353|2.35946|17601517308017950068
+Nits de Bosc|Bed & breakfast|Camí de can Lloberas, 14|+34629707915|http://www.nitsdebosc.com/|4.6|143|41.5354449|2.3254414|11505549714037530739

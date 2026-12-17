@@ -60,3 +60,7 @@ Krubs Calella|Ice cream shop|Carrer de la Riera, 32|+34603687131||4.9|87|41.6132
 Klsat's Calella|Shoe store|Carrer de les Ànimes, 20|+34937692824|https://www.instagram.com/klsats_calella/|4.6|85|41.6145246|2.6641457|6978357079831652304
 Cache Cache|Clothing store|Carrer de l'Església, 153|+34930247210|http://www.cache-cache.es/|4.7|82|41.6149899|2.6624717|1089495958233361628
 Zamora Shop|Shoe store|Carrer de Sant Pere, 43|+34937829579|http://www.zamorashop.com/|4.3|64|41.6149523|2.6626393|18305591784677887244
+Hotel htop Amaika|Hotel|Carrer de la Diputació, 2|+34937664270|https://www.htophotels.com/hoteles-destinos/hoteles/amaika|4.2|3601|41.612215|2.653896|5701557087262286108
+Hotel Internacional|Hotel|Carrer Gaudí, 2|+34937690250|http://www.hinternacional.com/|4.2|1785|41.6107406|2.6509685|9730069173741764927
+Hotel Mar Blau|Hotel|Carrer de Valldebanador, 23-29|+34937690350|http://www.hotelmarblau.cat/|4.2|1638|41.6142307|2.6514356|6077538485656002922
+Camping Roca Grossa|Campground|N-2, km 665|+34937691297|http://www.rocagrossa.com/|4.3|1579|41.6064135|2.6391268|10921810750960491213

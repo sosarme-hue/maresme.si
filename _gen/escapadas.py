@@ -60,6 +60,10 @@ def page(r):
 </article>
 <section class="wrap"><h2 data-t="Más escapadas|Més escapades|More day trips"></h2><div class="ecards">{others}</div></section>
 <script>self.onlang=()=>document.querySelectorAll('.lg').forEach(d=>d.hidden=+d.dataset.l!==l)</script>'''
+    ld = {'@context': 'https://schema.org', '@type': 'TouristTrip', 'name': r['title']['es'], 'description': r['sub']['es'],
+          'image': 'https://maresme.si/' + cover(r), 'url': f'https://maresme.si/escapadas/{r["slug"]}/',
+          'itinerary': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n, 'item': {'@type': 'TouristDestination', 'name': T[t]['name'], 'url': f'https://maresme.si/{t}/'}} for n, (t, ks) in enumerate(r['stops'], 1)]}}
+    body += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     return blog.shell(f'{r["title"]["es"]}: escapada por el Maresme · Maresme Sí', r['sub']['es'], f'/escapadas/{r["slug"]}/', body, cover(r)).replace('</style>', ECSS + '</style>', 1)
 
 def build():
