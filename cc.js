@@ -17,7 +17,7 @@ function init(){
 var st=document.createElement('style');st.textContent='#ssi-cc{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:720px;margin:0 auto;background:#fff;color:#1d2a33;border:1px solid #d9e1e7;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:16px 18px;font-size:15px;line-height:1.45;display:none}#ssi-cc p{margin:0 0 12px}#ssi-cc a{color:inherit;text-decoration:underline}#ssi-cc .b{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}#ssi-cc button{font:inherit;font-weight:600;border-radius:999px;padding:.55em 1.3em;cursor:pointer;border:1px solid #173a4a}#ssi-cc .ok{background:#173a4a;color:#fff}#ssi-cc .no{background:#fff;color:#173a4a}';
 document.head.appendChild(st);
 var b=document.createElement('div');b.id='ssi-cc';b.setAttribute('role','dialog');b.setAttribute('aria-live','polite');
-b.innerHTML='<p><span></span> <a href="/cookies/"></a></p><div class="b"><button type="button" class="no"></button><button type="button" class="ok"></button></div>';
+b.innerHTML='<p><span></span> <a href="'+({ca:'/ca',en:'/en'}[document.documentElement.lang]||'')+'/cookies/"></a></p><div class="b"><button type="button" class="no"></button><button type="button" class="ok"></button></div>';
 document.body.appendChild(b);
 function txt(){var t=T[document.documentElement.lang]||T.es;b.querySelector('span').textContent=t[0];b.querySelector('.ok').textContent=t[1];b.querySelector('.no').textContent=t[2];b.querySelector('a').textContent=t[3];b.setAttribute('aria-label',t[4])}
 txt();new MutationObserver(txt).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
