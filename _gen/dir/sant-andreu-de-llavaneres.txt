@@ -27,3 +27,45 @@ Immodivor|Real estate agency|Carrer Munt, 56, Bajos|+34937928440|https://www.imm
 Premium Houses Llavaneres|Real estate agency|Avinguda de Catalunya, 2|+34937927777|https://www.premiumhouses.es/|4.7|46|41.5732252|2.4839517|16481344201887356784
 Hostal Santa Gemma|Hotel|N-2, 46, KM-652|+34689536360|http://www.hostalsantagemma.es/|4.4|407|41.5589669|2.5029627|15194040128421477152
 Can Masriera - Educa+|Hostel|Camí Garingol, 1|+34931641806|http://www.canmasriera.cat/|4.5|81|41.5791097|2.4768714|16041486317355844111
+Can Jaume|Mediterranean restaurant|Port Balís, s/n|+34937926960|http://www.canjaume.cat/|4.3|1335|41.5569865|2.502099|467237124878268413
+la Cuina del Pou|Restaurant|Avinguda de Sant Andreu, 43|+34619825372|http://lacuinadelpou.com/|4.4|954|41.5580081|2.4986116|553483508699482385
+Can Pere Joan|Restaurant|Avinguda de Sant Andreu, 49|+34937926790||4.4|671|41.5574197|2.4991553|6485960948716070218
+Restaurant L'Ibèric del Mar|Mediterranean restaurant|Port Balis, 6|+34937910514|https://ibericdelmar.es/|4.5|502|41.5597315|2.5072037|13603962971240660817
+Yucca Restaurant - Port Balís|Castilian restaurant|Port Balís, 2-3|+34623542358|https://www.yuccafusion.com/|4.6|435|41.5597931|2.5075851|9545326560530182750
+Viterra Restaurant|Restaurant|Port Balís, 11|+34932317341|https://viterrarestaurant.es/|4.8|293|41.5577262|2.502947|8370110793427414969
+Club nàutic restaurant Aura Balis|Restaurant|N-2|+34934280579|http://www.aurabalis.com/|4.4|285|41.560035|2.5077524|14963738893124491279
+El Baresito|Bar & grill|Travessia de Sant Pere, 31|+34619909289||4.5|231|41.5575924|2.4972795|7436701873718380390
+teca-balis|Restaurant|Port Balis 1|||4.4|154|41.5573415|2.5026097|17661380013798393861
+Cafeteria Minerva|Cafe|Carrer del Maresme, 1|+34930078475|https://laminerva.es/|4.7|132|41.574893|2.4836926|5181070583297898343
+Alex restaurant|Restaurant|Av. Can Sans, 68|||4.5|73|41.5567199|2.493407|9900860120861687481
+La Gelateria del Duomo|Ice cream shop|Passeig de la Mare de Déu de Montserrat, 2-12º, Local 4C|+34605787190||5|70|41.5739627|2.4837497|6289845764293514304
+Restaurant HCP1|Restaurant|Carr. de Cornellà a Fogars de Tordera|+34601516413|https://hcp1.es/restaurant/|4.7|44|41.5749635|2.4952634|15460521782991874360
+Restaurant Park|Restaurant|Av. Can Sans, 68|+34619558320|https://restaurantpark.es/|4.3|29|41.5567315|2.4934681|17794258627394850037
+Perruqueria Juan Alfonso|Hair salon|Avinguda de Catalunya, 22|+34937928511|https://peluqueriajuanalfonso.com/|4.8|137|41.5728349|2.4831509|6719525108562449608
+Clínica Veterinària Tres Viles|Veterinarian|Carrer Clòsens, s/n|+34937927353|http://www.cvtresviles.com/|4.7|104|41.5732962|2.4833615|14182598221488017223
+EL MÓN dels ANIMALS|Veterinarian|Carrer Munt, 60|+34937952245||4.6|102|41.572888|2.4809643|6483269188885762088
+La Peca de Lupe|Clothing store|Port Balis, Local 9|+34938585475|http://www.lapecadelupe.com/|4.5|95|41.5576073|2.5030288|7856821323553864652
+Carnicería Can Quintí|Butcher shop|Passeig de la Mare de Déu de Montserrat, 15|+34643749907||4.5|93|41.5742726|2.4841781|11306419404951027325
+Consulta Veterinària Albèitar|Veterinarian|Av. Pau Casals, 29, Loc 11|+34616068236||4.9|84|41.5760363|2.4833775|12226460486874225607
+depila ràpid|Beauty salon|Carrer Munt, 25|+34937928347|https://depila-rapid.com/|4.6|84|41.5737515|2.4822654|6419959649457764627
+Yolanda G|Beauty salon|Passeig de la Mare de Déu de Montserrat, 19|+34937963190|https://instagram.com/yolanda_g_estilista|4.6|70|41.5742208|2.4841892|3387894091442805104
+Floristeria Sibilla|Florist|Carrer Munt, 57, Sant Joan, 6|+34937926023|http://www.sibilla.es/|4.7|68|41.5730242|2.4814454|17980382689624848558
+Lloveras Plant S.L.|Florist|KM 650,, N-2, 8|+34937928485|https://www.lloverasplant.com/|4.7|66|41.5533866|2.4904951|10277070788284487599
+Anna Majó Perruqueria|Hair salon|Passeig Jaume Brutau|+34937928596||4.6|66|41.5763285|2.4821354|8951798933877648593
+Carnisseria Giralt|Butcher shop|Carrer Munt, 46|+34937926074||4.8|65|41.5732029|2.4814302|8306978417412470747
+Farmàcia Minerva|Pharmacy|Carrer dels Pintors Masriera, 14|+34935972264|https://wa.me/34646532787|4.9|62|41.5725756|2.4816089|17782149068252417338
+Farmàcia Pigrau|Pharmacy|Carrer de Sant Pere, 20|+34620947426|https://wa.me/34620947426|4.7|57|41.5572423|2.4977653|9416103162712414590
+Espaiup Llavaneres|Gym|Plaça de la Vila, 11|+34693005529|http://www.espaiup.net/|5|52|41.5742489|2.483452|7422818242379531623
+MILÀ ESTILISTA|Hair salon|Travessia de Sant Pere, 27|+34936386631||4.8|46|41.5574626|2.4974162|10241853622509354060
+Farmàcia Ametllareda C.B.|Pharmacy|Carrer de l'Alzina, 38|+34937929688||4.7|46|41.5669735|2.4908032|622413301421962925
+Peluqueria ARTECNIC IMATGE|Hair salon|Carrer del Doctor, 47|+34937928736||4.7|45|41.573437|2.4807508|13056285437098529895
+CAN FARNÉS|Supermarket|Carrer Munt, 12|+34937926096||4.7|42|41.5740384|2.4825004|9619699034548345330
+Clínica Dental Llavaneres|Dentist|Plaça de la Vila, 11, baixos Local 1|+34937928853|http://www.clinicamorales.net/|5|41|41.5741704|2.4836594|1976522546851821810
+Tot Ungles Llavaneres|Nail salon|Av. Pau Casals, 29-31|+34692691654||4.4|41|41.576053|2.4833986|3329459749000749311
+Farmàcia Mª Àngels de Regàs|Pharmacy|Avinguda de Sant Andreu, 68|+34937929493|http://www.farmaciallavaneres.com/|4.7|39|41.5696678|2.4848086|15509233139497527757
+Peluquería N&N Estilistes|Hair salon|Carrer del Doctor, 15|+34937929346|https://www.ninestilistes.com/|4.7|33|41.5742518|2.4817134|11601717762563358029
+Gim Llavaneres S.L.|Gym|Passeig de la Mare de Déu de Montserrat, 24|+34937927756|http://gimllavaneres.com/|4.6|27|41.573651|2.4838784|3281043760929163185
+Farmàcia Juan A. Rodríguez Vargas|Pharmacy|Carrer Clòsens, 36|+34937926199|https://www.facebook.com/farmaciajoanrodriguez/|4.4|23|41.5743262|2.4830817|10277134980851177956
+Salomé|Clothing store|Carrer Munt, 27|+34937926474||5|23|41.5736798|2.4822275|16131896751829966360
+NB Estética Avanzada Academy (Natalia Barberio)|Beauty salon|Passeig de la Mare de Déu de Montserrat, 12, Local NB|+34681363350|https://www.instagram.com/nb_estetica_avanzada|4.9|17|41.5740409|2.4837331|9461817029971874990
+Congelats Krill|Supermarket|Carrer Munt, 26|+34937928680||4.3|15|41.5737529|2.4820899|14435521519788687208

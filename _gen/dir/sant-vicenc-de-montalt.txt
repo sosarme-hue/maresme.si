@@ -13,3 +13,27 @@ Montalthouse|Real estate agency|Plaça del Poble, 1|+34937912811|http://www.mont
 ACCESS HOME Inversions Immobiliàries|Real estate agency|Carrer Major, 2|+34937915309|http://www.accesshome.es/|4.8|23|41.5790959|2.5081919|11890620922390972197
 Can Mora de Dalt|Hotel|Raval de Font Mitjana, 3|+34937910570|http://www.canmoradedalt.com/|4.6|250|41.5831195|2.5068531|12492179043365550371
 AB Boutique Hotel|Hotel|Passeig del Marquès de Casa Riera, 7|+34930330888|https://www.abboutiquehotel.com/|4.3|198|41.5653654|2.5198641|2067060912421177809
+Guingueta Acamar Santvi|Restaurant|Passeig del Marquès de Casa Riera, 23|+34663397060|https://www.instagram.com/xiringuito_acamar/|4.5|204|41.5628613|2.5155319|13976783484405564693
+Cafè Sílvia|Bakery|Carrer de la Ginesta, 69|+34937913212||4.6|107|41.5801942|2.5128241|8709763286294083809
+Granja bar la Cortesa|Bar|Avinguda Montalnou, 66|||4.4|86|41.57833|2.5142391|2020738621174061722
+Club Turó Blanc|Sports club|Carrer del Sol Naixent, 0 S/N|+34937910168|http://www.turoblanc.com/|4.3|83|41.5844863|2.5169839|11698340865182603971
+RACÓ DE LA VINYA|Bar|Plaça del Poble, 8|+34937912500||4.5|64|41.5788894|2.5085647|13880676890344827280
++ Ke Bokata|Cafe|Carrer del Montseny, 1|+34938539652||4.5|55|41.5653381|2.5155258|7312352913077045354
+Castell de l'Oliver|Restaurant|BV-5031, km. 10|+34937911529||4.4|41|41.5871175|2.5174253|16060314230257903165
+Farmàcia Les 3 Viles - M. Carme Aymà|Pharmacy|Carrer Riera de Torrentbó, 1|+34930377537||5|18|41.5748761|2.5249455|12101987620271391501
+Alimentació Alsina S.L.|Supermarket|Carrer de Joan Maragall, 3|+34937910916|https://carnsalsina.com/|4.5|103|41.5799679|2.5137842|16880730534028988631
+Peixos Guitart Sant Vicenç|Fish store|Carrer de la Ginesta, 59|+34937914963|http://www.peixosguitart.com/|4.8|25|41.5799769|2.5126478|127631547589187276
+J Perruqueria i estètica|Hair salon|ES, Carrer de la Costa Daurada, 4, 6 Local 54|+34612270255||4.7|109|41.56624|2.51785|13443663942652583049
+Maria hanh nails|Nail salon|Carrer del Mediterrani, 1, local 25-26|+34626457160||4.3|51|41.56688|2.51968|3555333085676681739
+VICTOR MASIP PERRUQUERS|Hair salon|Carrer de la Ginesta, 67|+34937911704||4.5|42|41.5801585|2.5128775|11803602885588755083
+NAIA women wellness club|Yoga studio|Camí del Transformador, 7, B|+34611010764|https://www.naiaclub.com/|5|38|41.5762835|2.5093464|10378529644900965447
+Francadent Centre Odontològic|Dentist|Carrer de la Costa Brava|+34937913029|http://www.francadent.com/|4.8|98|41.5666641|2.5196441|7626636536883485678
+Clínica Veterinaria Kairos|Veterinarian|Carrer de la Ginesta, 49 - 51|+34931372861||4.8|73|41.5799132|2.5124888|18191575441969534357
+Santvidental|Dentist|Carrer de la Ginesta, 65|+34937910529|http://www.santvidental.com/|4.8|21|41.5800794|2.5128009|1084908831758719198
+La Mar de Peluts|Pet groomer|Carrer del Mediterrani, 3-5, Loc 24|+34676720349||4.6|17|41.5670751|2.5194985|11073220022493454101
+Garden MÓN-VERD|Garden center|Ctra. Sant Vicenç, 158|+34937430554|http://mon-verd.com/|4.9|61|41.5678538|2.5202159|649183836317643757
+Farmacia De La Costa —Sara Planas|Pharmacy|Carrer de la Costa Brava, 88|+34937913125|https://www.facebook.com/farmaciadelacosta/|4.5|79|41.5664341|2.5191116|15410640259899651911
+La PELU de Toñi Muñoz|Hair salon|Carrer del Montseny, 1, Loc 4|+34930344860|http://www.lapelutm.com/|4.5|26|41.5650964|2.5158367|5636306473912601350
+Natura Sàvia, Estética i teràpies manuals|Beauty salon|Carrer de la Ginesta, 53|+34937911153|http://www.naturasavia.es/|4.9|25|41.5799056|2.512493|7047136556844766705
+ESTETICA AMANCAY|Beauty salon|Carrer de la Costa Daurada, 8-10, Local 64|+34640110194|http://esteticamancay.com/|5|22|41.5668376|2.5173856|11774948998159194662
+Estètica Món|Beauty salon|Carr. de Cornellà a Fogars de Tordera|+34669870370||4.9|18|41.5794067|2.5047167|9479526683002898999

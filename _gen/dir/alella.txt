@@ -75,3 +75,9 @@ iCOMaCASA|Real estate agency|Carrer Santa Madrona, 8, local 4|+34649981001|http:
 AGuguGaga|Baby store|Carrer del Dr. Faus, 18|+34935558370|http://www.agugugaga.com/|5.0|41|41.4901112|2.2933247|4447734005675735986
 Setclaus   Christie's International Real Estate|Real estate agency|Carrer de la Riera Principal, 46|+34935409090|http://www.setclaus.com/|4.6|141|41.4884286|2.2976145999999997|3038228141425299133
 HJAPÓN - Inmobiliaria de lujo en Alella y El Maresme|Real estate agency|Ctra. d' Alella, 13|+34935408161|https://hjapon.com/|4.2|85|41.4825933|2.3038827|9388269557272828930
+Dentalella|Dentist|Clinica Dentalella, Carrer les Heures|+34675515102|http://dentalella.com/|4.9|131|41.4956056|2.2955223|15907034316444276849
+UNA PIZZA Foodtruck Teià|Pizza restaurant|Camí a Alella|+34711282618|https://unapizzafoodtruck.es/|4.8|34|41.4910493|2.3202576|5675913955995094919
+Parc Joan Armengol|Park|Camí de Dalt d'Alella, 15|||4.3|134|41.4867168|2.2700334|17037727613879053003
+Xarel·lo Parxet|Winery|Rambla Àngel Guimerà, 30|+34935552141||4.6|31|41.4938967|2.2955743|13531650513343221642
+Masia Museu Municipal Can Magarola|Museum|Av. Sant Mateu, 2|+34935400216||4.4|22|41.5048394|2.2994419|6507398312734910488
+Bodegues Roura|Winery|Vall de Rials, s/n|+34933527456|http://www.roura.es/|4.8|16|41.4967745|2.3047173|3883102848516085220

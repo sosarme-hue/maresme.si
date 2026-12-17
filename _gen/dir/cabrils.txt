@@ -44,3 +44,5 @@ AIDA Espai de Cura Personal|Beauty salon|Carrer Emília Carles, 18-20, local 3|+
 Integrosalus|Physical therapist|Carrer Anselm Clavé, 8|+34937537701|https://integrosalus.com/|4.9|28|41.52683|2.365924|903882094251156323
 Racó de Pau II, casa rural|Country house|Carrer Bellesguard, 7|+34692864375||4.2|33|41.525747|2.3612364|11370812252115648982
 L'Hostalet de Cabrils|Hotel|Carrer Maria Teresa, 5|+34677248825|https://www.hostalet.cat/|4.8|9|41.5253604|2.3688104|2312008874965844929
+Jordi Falgueras JOIER|Jewelry store|Plaça de l'Església, 8|+34937507142||4.5|24|41.5254798|2.3683059|18259213525287718142
+WOLF PADEL CLUB|Sports club|Passatge Vilassar, 4|+34689667103|https://playtomic.com/es/clubs/xp-padel-cabrils-manager|4.3|44|41.5171345|2.3864778|7447094023202626216

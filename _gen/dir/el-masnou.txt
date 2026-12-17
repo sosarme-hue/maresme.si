@@ -54,3 +54,82 @@ Cadórniga Tu Socio Inmobiliario|Real estate agency|Plaza Nova de les Dones del 
 Star Homes Immobiliària|Real estate agency|Carrer Pau Casals, 4, Loc|+34682613494|https://starhomes.es/|5|36|41.4830545|2.3145778|9226955366046983608
 The Wolf Properties|Real estate agency|Pg. del Bellresguard, 12|+34604988584|https://www.thewolfproperties.com/|4.5|33|41.4780631|2.3043925|5939493511516610790
 FINQUES SOL|Real estate agency|Pg. del Bellresguard|+34623591265|http://www.finquessol.com/|4.7|23|41.478111399999996|2.3044124999999998|9355925924745197435
+Bonpreu|Supermarket|Carrer Flos i Calcat, 2|+34937615005|https://www.bonpreuesclat.cat/|4.3|618|41.48223|2.31889|15380818860802112115
+Àgora|Cafe|Carrer Torrent Vallmora, 16|+34931275796||4.3|427|41.4829767|2.3161407|16568631847671778181
+Punyetetes|Restaurant|Passeig del Port Esportiu, 23|+34935406197||4.3|327|41.4774675|2.3143145|4692739991592901101
+Mesón Aragonés El Cachirulo|Bar|Carrer Flos i Calcat, 17|+34935400245||4.3|317|41.4816522|2.317054|14230998786954142956
+El Cub de Baix|Cafe|Passeig Prat de la Riba, 3|+34628298094||4.3|271|41.4791923|2.3194753|11090724803764248211
+Wimpi Ocata|Restaurant|Plaça d'Ocata, 11|+34931268521||4.9|256|41.4813344|2.3222515|307331685235545916
+Cal Xurru|Restaurant|Plaça de les dones del tèxtil, 7|+34659439305|https://www.instagram.com/calxurru/|4.5|252|41.4821555|2.3179704|3703727642024886715
+Casa Celia Brunch & Cafe|Cafe|Carrer Itàlia, 7|||4.9|240|41.4827226|2.3180787|16529482112819662079
+El Bodegon d'Alella|Restaurant|Ctra. d' Alella, 5|+34931298216|https://www.instagram.com/elbodegondealella|4.5|232|41.4814515|2.3045973|17190651135614904709
+Nomu Coffee Haus|Cafe|Carrer Navarra, 11|+34680619020|https://nomucoffeehaus.com/|4.9|216|41.4815119|2.3182014|12561657011900589318
+Bar La Penúltima|Tapas bar|C, Carrer dels Ametllers, 21|+34935402272||4.3|203|41.4867866|2.3070799|17412369824750526124
+ANASTASIOS GELATERIA|Ice cream shop|Plaça Llibertat, 3|+34665839510|https://www.anastasiosgelateria.com/|4.9|194|41.4790322|2.3182975|14668639668671946601
+Café Tribuna|Cafe|Plaça Llibertat, 4|+34935404033||4.5|189|41.479081|2.3182749|6838332985438409923
+LA NACIONAL - Espai Degustació|Bakery|Passeig Prat de la Riba, 89|+34606954620||4.8|177|41.4807589|2.3256866|3928771248968663392
+VELLMUT Masnou|Tapas bar|Carrer Mare de Déu de Lourdes, 16|+34677667950|https://instagram.com/vell_mut_masnou|4.5|169|41.4786264|2.3160078|2296410258034286524
+L'Amagatall Bar - Cafeteria|Tapas bar|Carrer del Pintor Domènech Farré, 11|+34931803416|https://m.facebook.com/LAmagatall-425571944271639/|4.4|158|41.4820615|2.3188243|7850399521980060654
+Còsmic|Cafe|Plaça Catalunya, 4|+34679739034||4.9|142|41.4799805|2.3177908|2899928707193212789
+Tito Angus|Restaurant|Passeig del Port Esportiu, 1C, Loc.2|+34697359207|http://www.titoangus.com/|4.6|127|41.477823|2.3158698|4968741040792574493
+Sotacel|Restaurant|Carrer de la Generalitat de Catalunya, 14|+34938095379||4.5|122|41.4830997|2.3255466|16259762610758104622
+Granja Bar, El Cantir Blau|Tapas bar|Carrer Rosa Sensat, nº 11, Loc B|+34935550585||4.5|91|41.479472|2.3035393|16362359770226917292
+Cafè Central|Cafe|Carrer Sant Miquel, 19|+34661840742|http://cafecentralelmasnou.wordpress.com/|4.4|87|41.4811492|2.3179425|230601743708864801
+Entre Amics|Tapas bar|Carrer Itàlia, 7|+34930388044||4.6|83|41.4827197|2.3180197|8669031606529401376
+Mimuna|Bakery|Plaça Catalunya, 4|+34661098614||4.7|82|41.4799805|2.3177908|18437917113999196569
+La Boulangerie|Bakery|Carrer Navarra, 46|+34671756364||4.9|71|41.481174|2.3162224|5495932866185848075
+Bona Vida Masnou|Restaurant|Carrer de Barcelona, 34|+34623544998||4.8|62|41.4783927|2.315663|14437520478962367327
+El Far Del Mas|Bakery|Passeig Prat de la Riba, 89|+34662237833||4.3|59|41.4806564|2.325733|7356154288964760985
+Abacus Cooperativa Masnou|Bookstore|Carrer Mestral, Km.635|+34935197181|https://cooperativa.abacus.coop/ca/locations/abacus-el-masnou/|4.4|48|41.4835751|2.3370116|8584376294750567891
+bonÀrea|Supermarket|Carrer Sant Miquel, 34|+34935408201|http://www.bonarea.com/|4.3|547|41.4810522|2.3168626|8867856136013652989
+Xarcuteria Can Rac|Butcher shop|Carrer Mestres Villà, 101|+34676584039|http://www.canrac.com/|4.8|104|41.4813602|2.3228574|16554335989475916623
+Sandra Palazon Pastisseria Taller|Pastry shop|Carrer Fontanills, 1|+34696516847|https://www.sandrapalazon.com/|4.9|89|41.4808053|2.3175597|3050874419760062566
+Dos Més Dos|Gourmet grocery store|Carrer Navarra, 100|+34935551482|https://www.facebook.com/Dos.Mes.Dos/|4.3|78|41.4802962|2.3129156|5970178246608887266
+Carnicería y Congelados Mari|Butcher shop|Carrer Flos i Calcat, 51|+34935401239|https://carnisseria-mari.com/inicio|4.9|57|41.4812715|2.315685|5331874020008990345
+Peixos Ramón Codina i fills|Fish store|Mercat municipal, Carrer Itàlia, 50|+34935404197||4.6|48|41.4824948|2.316077|4402987986684005968
+Cal Tete|Butcher shop|Carrer Almería, 37|+34935559419|http://www.facebook.com/CalTeteMasnou/|4.7|37|41.4863809|2.3075635|9642127094014539034
+Pescaderia Mari Loli|Fish store|Carrer Almería, 10, local 2|+34695322508|http://xn--pescaderamariloli-kvb.com/|4.6|30|41.4867164|2.3089401|18440977693201855423
+Can Ventura|Butcher shop|Pg. Roman Fabra, 18|+34935557395|https://canventura1964.wordpress.com/|4.7|25|41.4812229|2.3162118|5224375610376701400
+Peixateria Menut|Fish store|C. Almería, 1|+34934644513||4.8|24|41.4866244|2.309624|9697457374259497837
+Dekocake|Pastry shop|Plaça Catalunya, 2|+34690375031||4.6|19|41.4798703|2.3179134|11738180710722739249
+Iryna Beauty|Beauty salon|Carrer de Barcelona, 22|+34936271918||4.8|222|41.478531|2.3165463|2513321384322225288
+Espai de Llum - Terápias Naturales|Massage therapist|Av. Joan XXIII, 37, 39|+34699769513|http://www.espaidellum.com/|4.9|213|41.4809488|2.31238|17023846693693355849
+Centro de estética Mim's Atelier|Beauty salon|Carrer Puerto Rico, 37, Loc 2|+34622769075|http://www.mimsatelier.com/|4.9|154|41.4818191|2.3293112|7113987503954226250
+Cristina Carballo Estilistas|Beauty salon|Carrer Roger de Flor, 36|+34935552612||4.6|138|41.4813228|2.3170913|7188890560073618317
+Shampoo|Hair salon|Carrer Navarra, 49|+34935408467||4.9|137|41.4810719|2.3163017|13770110222599435836
+Peluqueria Dreams|Hair salon|Carrer Itàlia, 56|+34935154484||4.6|119|41.4821903|2.3156415|10836483423841303966
+Almar El Masnou|Beauty salon|Carrer Itàlia, 37|+34683406673|https://almarwellness.com/almar-el-masnou/|4.6|119|41.48197|2.3153632|6659122779535421085
+La Pelu de la Cris|Hair salon|Carrer Uruguai, 34|+34931186306||4.8|106|41.4820348|2.3292406|12453473927273611065
+Ken Nails|Nail salon|Carrer Amadeu I, 17|+34602810897||4.5|105|41.4794547|2.3055357|15765258594667208872
+Barbería el Masnou|Barber shop|Carrer Almería, 8|+34634962152||4.8|99|41.4867703|2.3092306|10781185587246052620
+Sara & Gloss|Beauty salon|Carrer Almería, 23|+34687021468|http://www.centrosaragloss.com/|4.9|96|41.4864218|2.3078767|16069054715197168357
+Kal Barber|Barber shop|Carrer de Tomàs Vives, 16|+34935400749|http://www.kalbarber.cat/|4.6|93|41.4800367|2.3191703|16297225558391595530
+Barber shop BSA|Barber shop|Carrer de Sant Felip, 6-18|+34936272224||4.7|79|41.4799254|2.3195943|2513007168533112498
+Barberia 41|Barber shop|Carrer Itàlia, 24|+34649977533||4.6|78|41.482745|2.3174855|7690956552210738632
+Peluqueria Laura Roig|Hair salon|Passeig Prat de la Riba, 87|+34935401543|http://peluqueriaroig.com/|4.6|74|41.4806091|2.3254809|17675653752388463635
+Peluquería Jufrans|Hair salon|Carrer Itàlia, 23|+34935552022||4.9|67|41.4822113|2.3161958|1719161045907373478
+Elisabet Gasi|Beauty salon|Plaça Llibertat, 12|+34935555627|https://www.elisabetgasi.com/|4.6|66|41.479216|2.318155|10995032667711360668
+Lydia's House|Holiday apartment rental|Carrer Mossèn Jacint Verdaguer, 52|+34676173904||4.7|3|41.4768791|2.3089628|10944805747989501589
+Maricel veterinaris|Veterinarian|Carrer Almería, 29|+34935554972||4.8|277|41.4864096|2.3077165|14872078689874734657
+Harmonia Dental Masnou|Dentist|Carrer Almería, 9|+34932777674|https://harmoniadental.es/|4.9|205|41.4865184|2.3091945|2919496204230536101
+Fitback - centro de entrenamiento y salud|Physical therapist|C/ Agricultura, num 16, 1º, 8ª|+34623535037|https://fitback.es/|5|197|41.4830133|2.3323|818263245931927867
+Dental Masnou|Dentist|Plaça nova de les Dones del Tèxtil, 8|+34931287947|https://dentalmasnou.com/|4.9|184|41.4822378|2.318271|4893130885361258313
+Mareny Veterinària|Veterinarian|Carrer Flos i Calcat, 53|+34935551881|http://www.marenyvet.com/|4.9|136|41.4812486|2.3154915|9911564956346816427
+Farmacia Maricel|Pharmacy|Carrer Almería, 14|+34935550381|https://www.farmaciamaricel.com/|4.5|101|41.486853|2.308657|4515547101659302259
+Centre Veterinari Ocata|Veterinarian|Av. Joan Maragall, 19, Loc B|+34935551373|https://www.facebook.com/centreveterinariocata|4.8|89|41.4822855|2.3263019|7040730711666077179
+Centre Veterinari El Masnou|Veterinarian|Carrer Sant Miquel, 9|+34935557352|http://www.cvelmasnou.com/|4.6|83|41.481304|2.318494|11876343750044417339
+Vistaóptica El Masnou|Optician|Av. Joan XXIII, 110, Loc 2C|+34620805971|http://www.vistaoptica.es/esp/21-centros/30-optica-vistaoptica-el-masnou-el-masnou|4.8|66|41.4872883|2.3102044|14484549444098524838
+Masnouballet|Dance school|Carrer Jaume I, 5|+34678917570|http://www.masnouballet.cat/|4.4|115|41.480984|2.3197067|11357600029895737432
+Grapplers Paradise Jiu Jitsu Maresme|Sports club|Av. Joan Maragall, 4|+34647920132|https://grapplersparadise.es/|5|106|41.48152|2.32693|16539267001457177519
+Shankara|Yoga studio|Calle Agricultura, 16 1º 5ª|+34626761577|http://www.escolashankara.com/|5|93|41.483013|2.3323|3165030330637553632
+Bosch Car Service Rijor Automoció|Auto repair shop|Carrer República Argentina, 29|+34935404205|https://www.boschcarservice.com/es/es|4.4|88|41.48324|2.3273754|749822995153465578
+El Templo Yoga, Coworking & Cultura|Yoga studio|Carrer Mestres Villà, 73|+34617583679|http://eltemplomasnou.com/|5|85|41.481016|2.321539|8650795007899253151
+ICON TRAINING El Masnou|Gym|Av. President Kennedy, 22|+34640072702|http://www.icontraining.es/|5|81|41.4833908|2.3272937|2417374455344399447
+Evo Gym Club|Gym|Carrer Garrofers, 7|+34932049425|https://www.evogymclub.com/|4.9|68|41.4883704|2.3203405|18140386071099302253
+UP, Respira i Tonifica|Dance school|Av. Generalitat de Catalunya, 14|+34695672204||5|52|41.4830359|2.3255621|11139549485501644490
+Espacio Althea|Yoga studio|Carrer Mare de Déu de Núria, 1||https://espacioalthea.com/|5|44|41.4805456|2.3246466|3900645008096354195
+Beach Tennis El Masnou|Sports club|Pg. Maritim|||5|40|41.4786648|2.3198204|10566533696383081086
+Vibra Osteopatia y Fisioterapia|Physical therapist|Carrer Fontanills, 18|+34613189532||5|38|41.4807683|2.3184263|7768447013476389298
+Escape Masnou|Escape room center|Carrer Rosa Sensat, 8|+34644455495|https://escapemasnou.com/|4.8|206|41.4797834|2.3036961|7365288921004776955
+El Celler del Mar|Winery|Carrer Àngel Guimerà, 12|+34935402953|http://cellerdelmar.com/|4.6|194|41.4813398|2.3285117|11325914501026323713
+Oficina de Turisme - Casa de Cultura|Cultural center|Passeig Prat de la Riba, 16|+34935571834|https://elmasnouterrademar.cat/equipament-casa-de-cultura/|4.6|58|41.4794933|2.3204421|10969139726930169431

@@ -28,3 +28,19 @@ Fornieles Immobiliaris|Real estate agency|Plaça de la Mare, 7, casa 23|+3460708
 FINQUES TOLHER|Real estate agency|Avda. Mediterranea N º1, Av. de la Mediterrània, 3|+34931755820|http://www.finquestolher.com/|4.6|23|41.463639199999996|2.2720377|6190847448387025065
 Medblau|Holiday apartment rental|Carrer l'Avenir, 5|+34651054018|https://medblau.es/|5.0|5|41.4632238|2.2709666|14593111204705235012
 Bonavista Apartament Montgat|Holiday apartment rental|Carrer Pujada Costes, 8B|+34722542307||4.8|5|41.4695342|2.2653364|5697495627817282034
+Clínica Lumed|Beauty salon|Carrer Isidre Duño, 7|+34642972893|https://lumed.es/|4.9|163|41.4639567|2.271335|8618606445789944374
+SteelmanBarbershop|Barber shop|Carrer Riera de Sant Jordi, 25|+34937048318||4.9|145|41.463519|2.2710073|16405021474095976487
+THE CLINIC - Mercat de Montgat|Beauty salon|Plaça de la Mare, s/n - CC Mercat de Montgat|+34930385938|http://www.theclinic.es/|4.8|126|41.4723219|2.2842497|3221862118917788510
+Barberia Legends Montgat|Barber shop|Carrer Espanya, 16|+34932315743|https://barberialegends.com/|4.7|117|41.4679471|2.2789944|3511300984823859291
+Panificadora Montgat|Bakery|Carrer Riera de Sant Jordi, 9|||4.8|96|41.4631569|2.2713419|6516239302531899902
+1+delaFamilia|Veterinarian|Mercat de Montgat, Plaça de la Mare, S/N|+34937606419|http://www.1masdelafamilia.com/|4.6|68|41.4726226|2.2846872|4025404050723817404
+Perruqueria Vera|Hair salon|Carrer de la Rosella, 32|+34934691732||4.4|59|41.4726448|2.2764827|9982642354266896653
+FITSUE|Gym|Avinguda de les Vilares, 6|+34690921714|https://www.fitsue.es/|4.9|55|41.4698885|2.2774531|17839903909759082202
+Duo dance Montgat|Gym|nave 11, Vial de les Pedreres|+34678763379|https://duodance.org/|4.8|55|41.4704913|2.2691998|8250302939546924954
+Carnisseria i Xarcuteria ManduK|Butcher shop|Carrer Riera de Sant Jordi, 23|+34657346794||4.8|51|41.463438|2.2710832|13881002534815508235
+Mainada|Florist|Ctra. de Mataró, 107, local 1|+34934693565|https://www.florsmainada.com/|4.7|47|41.4637519|2.2730863|7089253487705904812
+Nude Estètica|Beauty salon|Plaça Antoni Gaudí, Local 4|||4.7|31|41.470403|2.2782548|1456312155645079371
+Perruqueria Institut de Bellesa|Hair salon|Av. de la Mediterrània|+34934691517||4.3|28|41.4644238|2.2718767|11569442974316690428
+Urban Garden Napuplant|Florist|Plaça de la Mare|+34651699505|https://napuplant.com/|5|27|41.4720379|2.2847196|10714286519247987134
+Tendency Estilistes|Hair salon|Rambla Turó, 9|+34934693999||4.8|25|41.469411|2.2806447|17920425697545746958
+Salón De Peluquería Y Belleza Donna|Beauty salon|Plaça Josep Tarradellas, 13|+34934692240||4.8|18|41.4754719|2.2804887|12745716939255745555

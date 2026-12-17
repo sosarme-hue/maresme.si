@@ -43,3 +43,51 @@ Maison Maresme|Real estate agency|Riera Buscarons, 49|+34937956721|http://www.ma
 Finques Canet Serveis Immobiliaris|Real estate agency|Carrer Ample, 1|+34937943168|http://www.finquescanet.com/|4.8|56|41.5883049|2.5815196|9449611453015508530
 Clau15 Properties|Real estate agency|Carrer Clausell, 15, local|+34930323807|https://clau15.properties/|4.7|22|41.5921566|2.5795524|16148357021710412780
 Càmping El Carro|Campground|N-2, 3, km 658,8|+34937940838||4.2|71|41.5845643|2.5711574|4833790343701260710
+PuntClau multiserveis sl|Gift shop|Riera Gavarra, 75|+34937940272|http://www.puntclau.com/|4.6|61|41.5897973|2.5752571|9048569506959425539
+Bley Floristes|Florist|Riera Gavarra, 27|+34654587809|http://bley-floristes.com/|4.5|55|41.5884521|2.5800842|13771686527594936962
+FARMÀCIA CANNETUM CB|Pharmacy|Plaça Busquets, 5|+34938082080||4.8|55|41.5909057|2.5749948|6355366936822885792
+Farmàcia Elisabeth Viejo|Pharmacy|Ronda Dr. Anglès, 66|+34937942116|http://www.farmaciaelisabethviejo.es/|4.4|40|41.5942787|2.5779697|2033600500041673175
+Farmacia Martínez Alvarez|Pharmacy|Carrer Clausell, 7|+34937940045||4.8|28|41.5919343|2.5797941|12870830550209380890
+HF Farmàcia|Pharmacy|Avinguda Maresme, N-2, 12, KM 659|+34937954777|https://hffarmacia.com/|4.9|23|41.5849232|2.5737477|11315806931184277956
+@Roba|Clothing store|Av. Dr. Fleming, 3|+34937943061||4.8|17|41.5900635|2.5771388|15510350114966082859
+Motorpassion|Clothing store|Av. Castellmar, 13|+34606368467|http://www.motorpassion.com/|4.4|16|41.5856376|2.5766191|2230916219339480370
+Pizzeria Torre Rossa|Italian restaurant|Calle, Riera Buscarons, 25|+34938534768|https://www.pizzeriatorrerossa.com/|4.3|130|41.5890419|2.5812185|4100163379161739205
+El Racó del Pollastre 2.0|Caterer|Riera del Pinar|+34675623720||4.5|121|41.592332|2.5805053|11851741859015039484
+Guingueta Quatre Canyes|Restaurant|Av. Maresme|+34937447544||4.5|119|41.5859543|2.5810119|5045745249006315675
+Forn de pa artesà Masvidal|Bakery|Carrer Abell, 7|+34655507252|http://wa.me/34655507252|4.8|110|41.5910978|2.5814599|2363089104893115396
+Forn d'en Txus|Bakery|Plaça Busquets, 6|+34660847332||4.9|108|41.5910844|2.5747456|12791172814663029275
+La Rossi degustacion|Cafe|Plaça Onze de Setembre|+34654029140||4.6|87|41.5895087|2.5770101|18083038092112028306
+L'Estel|Ice cream shop|Riera Sant Domènec, 3|||4.9|87|41.5877148|2.5819886|8515798266188303519
+Bar el Abuelo|Bar|Carrer Clausell, 10|+34937942602||4.3|76|41.5920538|2.5799016|9142637429256001436
+Cal Mirall|Bakery|Ronda Dr. Anglès, 41|+34609028277|https://www.calmirallcanet.com/es/panaderia-y-confiteria-canet-de-mar|4.5|60|41.5947032|2.5778298|2381281128324616180
+Pastisseria Campassol|Pastry shop|Carrer Ample, 42|+34937940256|http://www.campassol.com/|4.6|140|41.5883848|2.5831707|4434685827107036936
+SUMA CANET DE MAR|Supermarket|Carrer Pas d'en Marges, 5|+34937049180||4.3|116|41.5931858|2.5792759|5568963674257930076
+El Desig Pastissers|Pastry shop|Riera Buscarons, 28|+34640327585||4.9|101|41.5892214|2.5815037|9726926420466498766
+VA DE PEIX - CAL FEDERAL|Fish store|Riera Gavarra, 77-79|+34633270061||4.3|65|41.5901522|2.5749676|9229945512337049879
+EL REBOST ALIMENTACIÓ!|Bakery|Riera Gavarra, 71|+34684751596|https://www.elrebost.es/|4.9|34|41.5895076|2.5754869|4499764653259643860
+Queviures Montse|Gourmet grocery store|Riera Buscarons, 34|+34937954175||4.7|30|41.5898146|2.5814408|7924544317557998239
+La Peixateria de l'Anna|Fish store|Av. Dr. Marià Serra, 16|+34656255440||4.5|21|41.5939977|2.5798821|6886103481747699281
+Ca la Rosa|Butcher shop|Riera Buscarons|+34930133418||4.9|20|41.5904429|2.5812387|15508039136121553239
+Carniceria supermercado reda y Adam halal|Butcher shop|Riera Gavarra, 77|+34620368585||4.4|16|41.5899947|2.5750182|8935965678116790443
+Barber Maresma|Barber shop|Carrer Vall, 55|+34617211405||4.7|122|41.588204|2.5856405|13919995454735223734
+ESTUDIO 24 BARBERIA|Barber shop|Carrer Castañer, 3, Loc 5||https://wa.me/+34613770621|4.8|114|41.5886678|2.5828275|11677745492344810631
+Vida Moderna. "Otro rollo"|Hair salon|Riera del Pinar, 19|+34646320944|https://www.facebook.com/Vida-Moderna-185590694919391/|5|110|41.5920836|2.5806583|12676388680154870071
+Cat Nails - salon uñas Vietnamita|Nail salon|Riera Gavarra, 23|+34602810785||4.4|105|41.5884068|2.5802359|1520315848687656230
+El Tocador perruqueria, estètica i moda|Hair salon|Carrer Tarragona, 2|+34937943854||4.7|101|41.5883866|2.5785853|3817941037321987668
+Loli Perruqueria I Estetica Unisex|Hair salon|Carrer Pas d'en Marges, 14|+34937956824||4.7|85|41.5930175|2.5786941|9628701708867659328
+Sandra estètica integral Canet de mar|Beauty salon|Carrer la Font, 2|+34630793164|https://www.sandraesteticaintegral.es/ca|4.8|83|41.5887146|2.5816121|10661483865340268330
+Origens Spai|Massage therapist|Passeig Misericòrdia, 17|+34645414553||4.7|52|41.5945853|2.5815485|17517851138183273838
+Beauty Salon Sandra estètica integral|Beauty salon|Riera Buscarons, 58|+34673741641|http://www.beautysalon58.com/|4.8|45|41.5913254|2.5812484|4582570719499883430
+Pajareria El Pajaro Loco|Pet store|Carrer Clausell, 8|+34930385906|http://elpajarolococanet.com/|4.5|139|41.5919904|2.5798913|16278476205539483480
+Optica & Audiologia Andorrana - Canet de Mar|Optician|Riera Buscarons, 10|+34935389496|https://www.optica-andorrana.com/tiendas/canet-de-mar/|4.8|98|41.5887409|2.5814567|6546398973830634987
+Clínica Veterinaria Judit|Veterinarian|Riera Buscarons, 54|+34611778272|http://www.clinicaveterinariajudit.com/|4.9|83|41.5911216|2.5812975|16957178541315992844
+El Mastí - Perruqueria Canina i Felina|Pet groomer|Riera Buscarons, 89|+34614161460||5|54|41.5909395|2.5811712|15885734329105526483
+IOS SALUT . FISIOTERÀPIA I OSTEOPATIA.|Physical therapist|Carrer Josep Móra, 22|+34639326542|http://www.iossalut.com/|4.7|50|41.592281|2.582441|11117082044721033250
+GABA. Centre Salut Integral. Escola Intel·ligència Emocional.|Physical therapist|Carrer Tomàs Milans, 2, bajo 2|+34620588536|http://www.gabaessalud.com/|4.8|29|41.589384|2.5749325|14895923311116464814
+NUCLI Centre de Salut|Physical therapist|Carrer Francesc Cambó, 7, local 4|+34641257086|https://www.instagram.com/nuclicanet|5|19|41.5900755|2.5736736|5435253347002755705
+I Love Dog Wash - Canet de Mar|Pet groomer|Carrer Francesc Cambó, 7, Local 2||https://ilovedogwash.com/|4.9|18|41.59011|2.5736531|11249954273495468453
+Opticalia Canet de Mar|Optician|Carrer Ample, 26|+34937954523|https://www.opticalia.com/es/tiendas/optica-canet-de-mar-carrer-ample-26-bjo-opticalia|4.9|17|41.5883563|2.5827138|14196190593045713841
+Sisè Sentit Estudi de Pilates i Dansa|Dance school|Carrer Sant Josep, 11|+34615091794|https://www.sisesentit.com/|5|67|41.5881106|2.5775953|13283464807743495330
+LOTTA Training Canet Box|Gym|Carrer Germans Bassas, 5|+34933977023|http://lottatraining.com/|4.8|66|41.5965642|2.567819|13593834803844547632
+The Rock GYM|Gym|Ronda Josep Anselm Clavé, 2|+34931745931||4.6|51|41.5900185|2.5890359|13632968553493341104
+Escola de Dansa Natalia Prior|Dance school|Riera Gavarra, 46|+34630088090|http://ensemblecentredansa.wixsite.com/ensemblecentredansa|4.8|21|41.5886701|2.578919|7122060923865445736

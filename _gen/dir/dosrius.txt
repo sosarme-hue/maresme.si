@@ -19,3 +19,10 @@ El Bosc Vertical|Amusement park|BV-5101, km 1,5 (Canyamars)|+34666591988|http://
 Floristeria Heroica|Florist|Ronda de Francesc Macià, 40|+34609718800|https://heroicafloral.com/|4.9|91|41.5961784|2.4059837|15781194634167237550
 ElTero Pizzeria|Pizza restaurant|Carrer de Mossèn Jacint Verdaguer, 4|+34933963842|https://www.elteropizzeria.es/|4.4|72|41.5948831|2.4053956|4387172561782386810
 Casa Rural Can Marc|Country house|Veïnat de Rimblas, 2 (Canyamars)|+34617314135||4.5|52|41.5867669|2.4386935|10516695381286329780
+Condis el Teu Super|Supermarket|Carrer Bomba, 3|+34937918072|http://www.condis.es/|4.4|463|41.597126|2.40989|9005019937180168228
+Supermercat Dosrius|Supermarket|Plaça de Catalunya, 4|+34937919034|https://www.sumasupermercados.es/ca|4.3|112|41.5944127|2.4053612|16359045150152452716
+bonÀrea|Supermarket|Carrer Sant Llop, 7|+34937919054|http://www.bonarea.com/|4.4|112|41.5940495|2.407408|8263467362283724571
+Skatepark Dosrius|Park|Carrer Bomba, 1|||4.7|49|41.598308|2.4091367|1812122903379842887
+Farmàcia Jacint Verdaguer (carretera)|Pharmacy|Carrer Mossèn Jacint Verdaguer, 24|+34937919507||4.5|40|41.59577|2.40385|14379688423442070848
+Farmàcia Marina Martínez|Pharmacy|Carrer Pau Casals, 3|+34937918221||4.7|29|41.5937153|2.4068038|13502722076372626913
+El Racó de Dosrius|Restaurant|BV-5101|||4.9|15|41.5977035|2.4113096|601706489914533605

@@ -20,3 +20,20 @@ Finques Palafolls|Real estate agency|Av. Costa Brava, 28|+34629273707|http://www
 Immobiliària Salmerón|Real estate agency|Carrer Ramon Turró, 49|+34937620244|http://www.inmobiliariasalmeron.com/|4.8|93|41.6693412|2.7501501999999998|8261285587822790752
 Finques Diaz|Real estate agency|Plaça de les Valls d'Ax, 2|+34670352672|http://www.finquesdiaz.com/|4.8|84|41.668843599999995|2.75236|12146243014636531149
 Immobiliaria Massegú|Real estate agency|Carrer Major, 46|+34669225842|https://www.inmobiliariamassegu.com/|4.2|25|41.669235199999996|2.7492767|5982879922805664422
+Skatepark de Palafolls|Park|Plaça Saló de Mas Pedrer, 20|||4.3|92|41.6657469|2.7469814|17083004355791522843
+Novostetic|Nail salon|Av. Pau Casals, 1|+34937666096|http://www.novostetic.com/|4.7|118|41.6694359|2.7492132|1745514490116513420
+Peluquería Ana Jiménez|Barber shop|Plaça Major, 7|+34937620041||4.8|92|41.6670891|2.7493619|1566484239478807905
+Estética Marlac|Beauty salon|Plaça de les Valls d'Ax|+34693929200|http://www.esteticamarlac.com/|5|74|41.6685783|2.7523567|7532928702505771137
+Virno Perruquers|Hair salon||+34626548421||4.8|65|41.6683055|2.7467128|13178774740303177129
+Salut i Estètica Cosvitalè|Beauty salon|Plaça Saló de Mas Pedrer, 2|+34640062343||4.9|64|41.6665905|2.7470405|7258124949591772655
+Revolding|Hair salon|Carrer de Baix, 2|+34937620474||4.4|55|41.6694305|2.7490492|4606274205422265489
+Avícola Pepita|Pet store||+34629392525|http://facebook.com/Avicolapepita|4.7|159|41.6868916|2.7243818|9175546224257053237
+NG Centre Veterinari Palafolls|Veterinarian|Av. Pau Casals, 2|+34937620938|https://www.ngveterinaris.cat/instalacions/centre-veterinari-palafolls/|4.8|108|41.66955|2.7493507|16883899935944412703
+CLÍNICA DENTAL PREMOS|Dentist|Les Conquilles, Local 1|+34937657900|https://dentalpremos.com/|4.7|78|41.6701897|2.7538394|16513055829935630328
+JACK & JONES (Palafolls)|Clothing store|Carrer Ramon Turró, 31, Loc 4 BIS|+34647476907|https://www.outletsocial.org/ca/botigues/fora-de-serie-jack-jones-ca/|4.8|118|41.6681285|2.7499584|5719361590069510304
+Maja - Clothes and Accessories|Clothing store|C/ Sindicato n 10|+34933809446|https://www.instagram.com/majaropaycomplementos/|5|113|41.667087|2.7505845|9019972160909211476
+Oysho for&from|Clothing store|Av. Costa Brava, 5|+34678617803|https://www.outletsocial.org/oysho/|4.5|94|41.6683956|2.7493282|16201198701227947480
+GISELA|Clothing store|Carrer Ramon Turró, 54|+34627507388|https://www.outletsocial.org/|5|70|41.6682121|2.7501955|15986030608392758574
+Silabel|Clothing store|Carrer Pompeu Fabra, n° 1, Loc 2|+34613988555|http://silabel.es/|4.9|19|41.6694009|2.749442|361329992715261285
+Nalagreen|Florist|Av. Ribera de la Burgada, 26|+34615167778|http://www.nalagreen.com/|4.6|18|41.6693895|2.7525817|371489392391163089
+Floristeria Punt de Llum|Florist|Av. Costa Brava, 1|+34653891272||4.8|15|41.6683703|2.7491878|6157648330550805393

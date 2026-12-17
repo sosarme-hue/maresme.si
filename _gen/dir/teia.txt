@@ -19,3 +19,16 @@ Farmàcia Teià|Pharmacy|Passeig de la Riera, 130|+34689989927|http://www.farmac
 Més Metres|Real estate agency|Passeig de la Riera, 86|+34935407171|http://www.mesmetres.com/|4.8|102|41.498587|2.3216615|12275270285480496511
 Forn Nou Jaume Novell|Bakery|Torrent Dr. Barrera, 12|+34935553787||4.7|90|41.4985945|2.3222585|12772692367933486105
 Perruqueria Elisabeth Creus|Hair salon|Passeig de la Riera, 82|+34935403706||4.9|81|41.4983424|2.3216904|15653675167501278347
+Carns J. Mónico|Butcher shop|Passeig de la Riera, 68|+34935553945||4.8|37|41.4978697|2.3220089|9357353822142774513
+EspaiUp Masnou|Physical therapist|Torrent de Vallmora, 10|+34693005529|http://www.espaiup.net/|5|115|41.4830109|2.3163344|8426017141412874783
+Academia Alella Internacional|Language school|Carrer d'Ernest Lluch, 10|+34650971179|https://www.academiaalella.com/|5|36|41.4896523|2.312335|16507785421220816662
+Escola d'Arts Escèniques Bibiana Morales|Dance school|Plaça de les Teixidores i Ordidores, 16, 18|+34650105874|http://bibianamorales.com/|4.9|35|41.501003|2.3185585|6828322035900928883
+Ardest Restobar|Restaurant|Torrent Sant Berger|+34630868650||4.6|80|41.4985313|2.3281511|8392133633019057981
+El Món de les Flors|Florist|Calle Diseminado, 7|+34935557015|http://www.elmondelesflors.com/|4.3|69|41.4919487|2.3304248|11625318834541508209
+Forn de Llenya Mateu|Bakery|Passeig de la Riera, 122|+34935401257|http://www.forndellenyamateu.cat/|4.8|69|41.4998668|2.3206312|9600431715133786914
+La Barberia|Barber shop|Passeig de la Riera, 109-111|+34673351146||4.8|60|41.5005399|2.3195302|10419878225208124993
+Ambient Plantes i Decoració|Florist|Passeig de la Riera, 128|+34622640337|http://www.ambient128.com/|4.6|52|41.4999404|2.3205197|14082855677212884649
+Espai Can Llaurador|Cultural center|Avinguda José Roca Suárez Llanos, 32, 38|+34935555699|http://www.teia.cat/|4.5|51|41.4937277|2.3233017|3361987486783353621
+Motos Teià|Motorcycle repair shop|Carrer Mestre Riera, 30|+34935556006|http://www.facebook.com/pages/Motos-Tei%C3%A0/209915859020273|4.7|50|41.4963644|2.3226232|17484251551386349396
+Fast Bikes Teià|Motorcycle repair shop|Avinguda José Roca Suárez Llanos, 39|+34935402579||4.5|35|41.4935727|2.3230262|9633905583315448699
+Natural Centre d'Estètica i Salut|Beauty salon|Passeig de la Riera, 101, 103|+34695371504||4.8|33|41.5002462|2.3198663|11843884538507240702

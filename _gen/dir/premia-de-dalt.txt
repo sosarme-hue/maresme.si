@@ -16,3 +16,18 @@ B&B Premium|Bed & breakfast|Carrer de la Cisa, 110|+34608245616|http://hotelprem
 Späce Architecture and Lifestyle|Real estate agency|Ctra. Ramal, 9|+34656446872|https://www.nestseekers.com/agent/cristina-aquino/|4.9|55|41.503358399999996|2.3443109|16088466701914385841
 FINCAS VIAGA|Real estate agency|Carretera de Premià de Dalt, 18, BAJOS|+34937522724|http://www.fincasviaga.com/|4.3|54|41.488046499999996|2.3535774|16761759968486891518
 GRAONS|Real estate agency|Riera de Sant Pere, 153, baixos|+34937523832|http://www.graons.net/|4.3|46|41.507069699999995|2.3422711|18137268724267455393
+Calçats Duran|Shoe store|Passatge del Sant Crist, 22|+34640223495||4.6|45|41.5074977|2.3438997|7757937382691530405
+Floristeria Fl Jardí Flor G|Florist|Carrer Josep Mª de Sagarra, 16|+34937513339||4.6|25|41.5062281|2.3443898|7487627146786413483
+Vagabondians|Clothing store|Carrer Folch i Torres, 8|+34652842403|http://www.vagabondianswear.com/|4.9|24|41.5058047|2.3440872|3717420474768222511
+Celler Sant Antoni|Wine store|Carrer Penedès, 45|+34937522614||4.8|115|41.4998141|2.3585257|8936112635948392368
+Carns Laura|Butcher shop|Plaça de la Fàbrica, 2, Local 8|+34937523808|http://www.carnslaura.cat/|4.4|43|41.505636|2.3456634|9785702149675427944
+El peix de la mar|Fish store|Ctra. Premià de Dalt, 39 / Gran Via Lluís Companys|+34937514493||4.8|37|41.4901667|2.3523333|11708626377617672077
+La Llavor De La Vida|Yoga studio|Carretera de Premià de Dalt, 52|+34646513548|https://www.lallavordelavida.com/|5|118|41.4901877|2.3526383|2954210808522593281
+DENTAL PREMIA|Dentist|Espai la Fàbrica, Carrer de les Teixidores, 1, Loc 20|+34696421360|http://www.dentalpremia.com/|5|93|41.505777|2.3460668|9245147275761825163
+Centre Veterinari|Veterinarian|Riera de Sant Pere, 78|+34688946886||5|90|41.5035669|2.3466425|7402985996624779906
+Beach Sports Catalunya|Sports club|Carrer Montseny, 19|+34617412995|https://bsccenter.cat/|4.8|113|41.4997071|2.3535409|3242836917956999606
+OM Yoga Studio|Yoga studio|Carrer de les Teixidores, 7C|+34654584772|https://instagram.com/studioyoga.om|5|37|41.5055864|2.3471846|14205846969100457075
+Ermita de Sant Mateu|Church|Carrer Can Riera de Sant Mateu, s/n|+34699449087||4.5|614|41.5169582|2.3287719|7671157856745100789
+Plaça de Salvador Moragas|Park|Carretera de Premià de Dalt, 2|+34937417400||4.3|107|41.4895411|2.3524636|8373486361810276166
+Parc de Can Verboom|Park|Carrer Can Verboom|||4.6|35|41.5009507|2.3471314|12971409133146305113
+Can Figueres|Park|Riera de Sant Pere, 88|+34937510942||4.6|21|41.5046886|2.3466729|8191971152583241845

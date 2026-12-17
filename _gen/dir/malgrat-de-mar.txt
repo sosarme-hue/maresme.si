@@ -44,3 +44,78 @@ CONROMA ASESORES INMOBILIARIOS   MALGRAT DE MAR|Real estate agency|Av. Mediterr�
 House&Go! immobiliària|Real estate agency|Av. Tarragona, 39|+34935664263|http://www.houseandgo.es/|4.8|59|41.644039|2.7341705|17196609063351963966
 Housfy   Castellà Socis · Inmobiliaria · Administración de Fincas|Real estate agency|Av. Tarragona, 33|+34935136098|http://www.clickhabitat.com/|4.8|34|41.6441988|2.7348011999999997|86155019643162499
 Promociones Ibérica|Real estate agency|Avinguda del Bon Pastor, 39, Bajos, local 1|+34937654445|http://www.promocionesiberica.com/|4.2|21|41.641586499999995|2.7384579|6708459137844178499
+Parc polivalent Francesc Macià|Park|Av. de la Costa Brava, 77|+34937653300|http://www.turismemalgrat.com/viu-malgrat/parc-francesc-macia/|4.6|9897|41.6503727|2.7390933|14417394953051062377
+Parc del Castell|Park|Carrer de Ponent, 58|||4.4|2348|41.648004|2.7402919|7617123265124509599
+Malgrat de Mar dog beach|Park|Camí de la Pomereda, 1|+34937653300|https://www.ajmalgrat.cat/|4.4|608|41.6444917|2.7512932|1010857852130192227
+Ascensor inclinat del Parc del Castell|Park|Carrer de Passada, 14||http://ajmalgrat.cat/|4.5|265|41.6469858|2.7408676|11021828614106604284
+ESCAPE ROOM MALGRAT DE MAR: Holmes, Escuela de detectives.|Escape room center|Carrer de Passada, 44|+34722432777|http://www.blindmiceescape.es/|4.9|71|41.6467717|2.7398967|11636060081774263811
+Restaurant Maui Beach Club|Mediterranean restaurant|Carrer dels Pins, 33|+34930112471|https://www.maui-beach-club.com/|4.4|3894|41.6358911|2.7280712|7818802760676437203
+Restaurant Pizzeria La Maduixa|Pizza restaurant|Passeig Marítim, 62|+34937653379|https://restaurantlamaduixa.com/|4.3|3684|41.6379494|2.7308112|7515263059336275364
+Bar Restaurant Stella Maris|Pizza restaurant|Passeig Marítim, 84|+34937654883|https://pizzeria-stella-maris.com/|4.3|2055|41.6371656|2.7286981|8872261533037792363
+El Yate|Restaurant|Carrer dels Pins, 23|+34657837614|http://www.elyatemalgrat.es/|4.6|1432|41.6363907|2.7293501|14241403827293966515
+El Racó de La Bodega|Restaurant|Passeig Marítim, 44, 46|+34930078276|https://www.racodelabodega.com/|4.7|962|41.6386106|2.7327164|14442124477625714746
+Restaurant Can Brasa N - II|Restaurant|N-2, KM 674|+34623966292|https://www.instagram.com/canbrasa.n_ll|4.5|940|41.640996|2.7227331|4166695506523103299
+Frog|Bar|Passeig Marítim, 62|+34605114957||4.5|612|41.6380002|2.730931|8734312551603117628
+Beertual|Bar|Passeig Marítim, 68|||4.5|415|41.6378047|2.7304709|15041291627081344861
+Pub Eureka|Restaurant|Avinguda de Barcelona, 34|||4.4|406|41.6402037|2.7329207|4880566747309274688
+Pizzeria Basilico Malgrat de mar|Pizza restaurant|Av.Barcelona 34,acceso por, Av.Paisos Catalan, local 6|+34936227544|https://www.tupizzabasilico.com/|4.9|355|41.6406782|2.7324582|18327164769287875321
+Pub Eric Cantona's|Bar|Av. Països Catalans||http://www.facebook.com/ericcantona.bar|4.6|351|41.6406475|2.7330398|2389001411037728229
+The Godfather Tattoo Malgrat de Mar|Tattoo shop|Carrer de Sant Esteve, 68|+34931155022|http://www.thegodfathertattoo.com/|4.8|202|41.641548|2.739485|5584229035634144551
+Mundo nails. Salón de uñas de Vietnamita, Nails Art|Nail salon|Carrer de Sant Esteve, 78|+34631094499|http://mundonailsmalgrat.com/|4.5|186|41.641292|2.7389222|6185295758463336937
+EAGLE NAIL MALGRAT|Nail salon|Plaça de Josep Anselm Clavé, 6|+34612506636|https://instagram.com/eagle_nail05|4.6|185|41.6467181|2.7407494|7229438515246529269
+The Godfather Tattoo Santa Susanna|Tattoo shop|Passeig Marítim, 86||http://www.thegodfathertattoo.com/|4.4|181|41.6370308|2.7284361|18069907890037568110
+Peluquería Elegance|Hair salon|Carrer de Mar, 47|+34653324422|http://peluqueriabarbero.blogspot.com/|4.8|135|41.6448637|2.7427708|8498569129480026206
+La Belle Clinique|Beauty salon|Av. Mediterrània, 47|+34652390353|https://labelleclinique.es/|5|126|41.6483132|2.7460199|11390773381492952811
+Singular Imatge - Medicina Estètica Avançada|Beauty salon|Carrer del Carme, 46|+34610107905|https://singularimatge.com/|4.8|124|41.645411|2.7404856|10742910124439634963
+David Morillas|Hair salon|Carrer Pompeu Fabra, 6|+34675209934|https://davidmorillasbarberia.es/|4.8|103|41.6490021|2.7415664|16225658337868504460
+Elegance by midanota_nails|Nail salon|Av. Mediterrània, 18|+34620507165||5|102|41.6501322|2.7438582|13172238562210722792
+Perruqueria Unisex Laura|Beauty salon|Av. Mediterrània, 18|+34935136396|https://www.facebook.com/perruqueria.unisexlaura/|4.6|98|41.650069|2.743916|15035672510481508599
+Centre Corpore|Beauty salon|Carrer Ramon Turró, 29|+34687323547|http://www.centrecorpore.com/|4.7|91|41.6436253|2.7395614|18327465029962486188
+Adara Centre Estètica I Bellesa Unisex|Beauty salon||+34931645610||5|90|41.6512549|2.7434558|12066574865467313841
+Inneva|Hair salon|Carrer Mossèn Fèlix Paradeda, 39|+34937614484|https://app.barclik.com/local/inneva|4.9|90|41.6468832|2.7354844|13216938765360847505
+Barberia Taybi|Barber shop|Carrer de Sant Esteve, 39|+34611448473|http://barberiataybi.com/|4.6|81|41.6415096|2.740061|12844187546353877735
+Dàvila Perruquers|Hair salon|Av. Mediterrània, 33|+34937619565||4.5|79|41.6492547|2.7451489|10529045326193263042
+EvaLara salut i bellesa|Beauty salon|Carrer de Francesc Rossetti i Sánchez, 15|+34662958999|https://evalara.com/|4.8|75|41.6496283|2.7471923|14657252726255296853
+Robert Perruqueria|Hair salon|Carrer dels Ollers, 9|+34690357361||4.8|69|41.6470828|2.7416289|12898230539026550822
+Lunéa - Centre d'estètica|Beauty salon|Av. de la Verge de Montserrat, 21|+34634491027|https://esteticalunea.es/|5|69|41.6442572|2.7357175|4183431807250731410
+Centre d'Estètica Avançada Beatriz - Malgrat de mar|Beauty salon|Av. de la Verge de Montserrat, 52, local 3-4|+34633076490|http://www.esteticaavanzadabeatriz.com/|4.6|65|41.6447825|2.7355375|11689241125235582113
+Barber Shop Abdel|Barber shop|Carrer de Mar, 2|+34641232569||4.8|61|41.6458061|2.7417575|6050134170695787996
+Dead Dog Tattoo|Tattoo shop|Avinguda de Barcelona, 34, escalera B, local 10|+34931892953|https://instagram.com/dead_dog_tattoo|4.9|60|41.6406535|2.7324847|9688903431064306125
+Hd Perruquers|Hair salon|Carrer de Girona, 67|+34937610347||4.7|59|41.649216|2.7436474|17391483848555580474
+Perruquria chamal|Hair salon|Av. Mediterrània, 45|+34612551299||4.4|59|41.648403|2.7459339|6885424140438372717
+CENTRO DE MASAJES, ESTETICA Y PELUQUERIA BELLA|Massage therapist|Carrer de Sant Esteve, 48|+34647015116||4.5|55|41.6420503|2.7407772|12723704410994640771
+TATTOO MALGRAT|Tattoo shop|Carrer de Mar, 45|+34685282594|http://instagram.com/malgrattattoo|4.8|54|41.6449337|2.7426697|17382183574218119600
+Perruqueria Estilisme Katy|Hair salon|Carrer de Passada, 55|+34931372812|https://www.facebook.com/katyestilisme|4.9|54|41.6458569|2.7379872|3398060105420093144
+Peluquería Ana|Hair salon|Carrer Abat Oliba, 13|+34937654944||4.8|53|41.6467363|2.7452495|17873745585183435323
+Cinos Veterinaris|Veterinarian|Carrer de Passada, 49, 51|+34937612700|http://www.cinos.cat/|4.8|100|41.6459909|2.73836|16265867480141649317
+Farmàcia Llansó|Pharmacy|Carrer de Ponent, 8|+34937611904|https://farmaciallanso.com/|4.5|90|41.6473635|2.7373074|12876616602003229138
+ÒPTICA & AUDIOLOGIA HOSPITALÀRIA MALGRAT DE MAR|Optician|Carrer de Mar, 24|+34937611126|https://www.opticahospitalaria.com/|5|80|41.6450416|2.7424748|13394607604849955648
+Farmacia Mariona Malgrat|Pharmacy|Carrer Escoles, 31|+34937612531|https://www.farmaciamariona.com/|4.9|79|41.6428242|2.7397496|13256010000652957260
+Egea Fisioteràpia|Physical therapist|Carrer del Carme, 107, 1r 2a|+34636133060|http://www.egeafisioterapia.es/|4.9|78|41.6451119|2.7401716|16482115393033512756
+Farmàcia Carlos Juan Peña|Pharmacy|Passatge de Maria Aurèlia Capmany, 1|+34937613193|https://www.instagram.com/farmaciamarinafleque/|4.8|63|41.64183|2.73252|5009029690037339971
+Perruqueria Canina 4 Potes|Pet groomer|Av. del Carme, n°9|+34662557382||4.7|51|41.6475598|2.7449529|14321485372381160398
+Auto Aulet Servei Oficial i Vendes Volkswagen i Seat|Car dealer|Av. de la Costa Brava, 122|+34937611250|https://www.autoaulet.net/|4.5|253|41.6524157|2.7395121|1404773578641801627
+Autoescoles CAP FORMACIÓ Malgrat|Driving school|Carrer de Passada, 20|+34930064358|http://www.capformacio.cat/|4.8|180|41.6469887|2.7407202|7358361666778688346
+Renault Malgrat - Vila Borrell Joaquim|Auto repair shop|Av. de la Costa Brava, 55|+34937653414|https://www.renaultmalgrat.com/|4.5|95|41.6454189|2.7355098|18109016017791149921
+GYMNOS|Gym|Av. de la Verge de Montserrat, 8|+34932328295|http://www.gymnosmalgrat.com/|4.8|84|41.6415129|2.737731|12709965295303417365
+TALLER JULI 4X4|Car dealer|Av. de la Costa Brava, 134|+34937611856|https://www.tallerjuli.com/|4.5|72|41.6537968|2.7403841|3031280469251342843
+Kids&Us Malgrat de Mar|Language school|Carrer del Carme, 107|+34640560496|https://www.kidsandus.es/es/academias-ingles/malgratdemar|5|71|41.6451239|2.7402566|7635270012983879661
+Gym Antares|Gym|Carrer d'Aragó, 38|+34646432448||4.9|55|41.6472534|2.7378491|945504566740090778
+Autoescola Solé Malgrat|Driving school|Carrer de Passada, 2|+34937654907|https://www.autoescolasole.com/|4.7|47|41.6473019|2.7414085|4327851514744001344
+Top King Training Center|Gym|Carrer Germanes Torrell, 11|||4.8|42|41.6450989|2.7373483|17320924232549626263
+ALE-HOP|Gift shop|Passeig Marítim, 72|+34966477347|http://www.ale-hop.org/|4.4|1896|41.6376088|2.7298397|13726723132338111460
+Joyería Blanco|Jewelry store|Carrer Ramon Turró, 5|+34937655008||4.6|101|41.644976|2.7418359|6906631008688264715
+Don Dino Malgrat & Juguetesland|Toy store|Carrer de Mar, 73|+34937610015|http://www.juguetesland.com/|4.7|81|41.6441315|2.7432436|5750998874538605469
+DreamJeans tu moda|Clothing store|Carrer de Sant Esteve, 19|+34937612526|https://www.facebook.com/DreamJeans-tu-moda-tienda-online-1425234381067904/|4.9|78|41.6426256|2.7425722|11841988002481609801
+Llibreria Montalt|Bookstore|Carrer de Mar, 1|+34937610164||4.4|64|41.645922|2.74185|11545794010264012357
+Subirà Mobles|Furniture store|Av. de la Costa Brava, 80|+34937654385|http://www.moblessubira.com/|4.8|58|41.6464551|2.7358127|5034122826563043170
+Foot on Mars Malgrat de Mar|Clothing store|Avinguda del Bon Pastor, 10, local A|+34937610567|https://footonmars.com/|4.5|40|41.642716|2.7378028|9572394444562440850
+Tocs Florals|Florist|Carrer del Carme, 93|+34619745786|https://www.facebook.com/Tocs-Florals-105197394760490/|4.9|38|41.645319|2.7406746|7794823149879390124
+D-PEU|Clothing store|Carrer de Mar, 8|+34639048544|https://linktr.ee/D_peu|4.9|34|41.6455594|2.7419299|12729167016619952428
+Mònica Brun (sabateria)|Shoe store|Carrer Desclapers, 15|+34674213457||5|29|41.6462616|2.7416296|3731522525960381351
+Mora Joiers|Jewelry store|Carrer de Mar, 31|+34610245489|https://www.morajoiers.com/|4.8|28|41.6453562|2.7425642|9427009573412998230
+Francesc Cano|Clothing store|Carrer de Mar, 14|+34937653187||4.6|22|41.6453649|2.7421966|11462199618985668773
+Punt A Punt|Clothing store|Carrer Germanes Torrell, 22|+34937610217||4.7|19|41.6449756|2.737217|1603102027827179493
+YOU & ME|Clothing store|Carrer Ramon Turró, 22|||4.8|17|41.6449177|2.7415925|1676578175788184818
+José María Díez Gispert|Jewelry store|Carrer del Carme, 24|+34937654484|http://www.joyeriadiezgispert.com/|4.5|15|41.6458809|2.7415561|11704965213043600454
+Bosch|Clothing store|Carrer de Mar, 70|||4.9|15|41.6440226|2.7433909|1181021204338078279

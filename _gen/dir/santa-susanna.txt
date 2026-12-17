@@ -24,3 +24,17 @@ Hotel DWO Sirius|Hotel|Carrer del Pla de la Torre, 18|+34937677800|https://www.d
 Hotel Riviera|Hotel|Avinguda del Mar, 21|+34937678450|http://www.hotelriviera.cat/|4.0|1828|41.6356137|2.7249466|18004278456089146335
 SERRA-S immobiliàries|Real estate agency|Centre Comercial Carrefour, N-2, km 673|+34931028444|https://serra-s.com/|4.9|129|41.637299|2.7173502999999997|13949343281472495080
 Virtua Home Santa Susanna|Real estate agency|al lado de Tratoria Rivolto, N-2, km 672|+34937660266|http://virtuahome.es/|4.9|119|41.6344085|2.7063196|6859041028275254008
+Hortplant|Florist|Carretera Vella|+34637061993|http://www.hortplant.com/|4.7|88|41.631946|2.706082|2507458101827364687
+Wine Palace Santa Susanna|Wine store|Carretera Vella núm. 83E, 83F i 83G|+34937677860|https://winepalace.es/|4.5|130|41.637139|2.7192951|10898984576146451036
+La Ginesta|Bakery|Carrer Sant Ramon, 15|+34687760987||4.7|47|41.63609|2.7067899|2234619780049567086
+Activ Natura Parc d'Aventura|Escape room center|Camí de la Riera, s/n|+34683372554|http://www.activ-natura.com/|4.5|1382|41.6530921|2.6919528|13501119373544473002
+Parc Públic De Can Ratés|Park|Carrer Montseny, 4-5|||4.5|57|41.6407326|2.7087763|571511095954391343
+Super Soldier Escape|Escape room center|PARQUE AVENTURA, Camí de la Riera de|+34683372554|https://supersoldierescape.com/|5|31|41.6525232|2.6915859|5692730200791974077
+Virus Party Team Building|Escape room center|N-2, km. 672, 5|+34693729998|https://virusroomescape.com/virus-party/|4.8|22|41.6337671|2.7065798|13261830699053074548
+Espai Agrícola del Pla de Balasc - Santa Susanna|Park|Carretera Vella, 6|||4.4|17|41.6301937|2.7007565|11461024203648745945
+King's Grand Cafe|Restaurant|Carrer del Pla de la Torre, 23||http://www.kingsgrandcafe.com/|4.4|4665|41.6357883|2.7252904|12929177750155822396
+Indalo House Restaurant|Restaurant|Avinguda del Mar, 19|+34608962297|https://www.indalopark.com/en/lua-restaurant/|4.3|2309|41.635002|2.7235949|17220765867435823979
+The Drunken Duck|Restaurant|Plaça Europa, Local 2, Bloque 1|||4.7|1041|41.6365261|2.7248494|2679732627998148068
+EAGLE NAIL SANTASUSANNA|Nail salon|Centre Comercial Santa Susanna, Carrefour, N-2|+34631888131||4.6|143|41.6368179|2.7175649|6369281575440143991
+Kivet Salud Animal|Veterinarian|Carretera Vella, 2, 83, Km 673|+34931691198|https://www.kivet.com/clinicas-veterinarias/kivet-barcelona-santa-susanna/|4.7|102|41.6371537|2.7188999|18264158004579980759
+Mobiprix Santa Susanna Malgrat: Mobles, Sofàs i Matalassos.|Furniture store|N-2|+34937377677|https://www.mobiprix.com/botiga-mobles-malgrat|4.4|418|41.6369058|2.7171658|1712720452571312827

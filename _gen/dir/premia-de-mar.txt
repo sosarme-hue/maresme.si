@@ -29,3 +29,83 @@ Hotel Vila de Premià|Hotel|Camí Ral, 69|+34937525347|http://www.hotelviladepre
 Finques Tur|Real estate agency|Carrer de la Plaça, 86|+34937523941|https://www.finquestur.com/|4.7|215|41.4936887|2.3544898|12899418428329038425
 FINCAS FISA|Real estate agency|Ptge. d'En Manent, 6|+34937511978|http://www.fincasfisa.com/|4.8|140|41.4916328|2.3566834|3252151708445819124
 Arrc Serveis Immobiliaris|Real estate agency|Riera de Premià, 26|+34937523329|https://www.arrc.es/|4.7|68|41.490062699999996|2.3542066|17538316452219997406
+Anna Faure|Jewelry store|Gran Via de Lluís Companys, 163|+34937523388||4.5|144|41.4922959|2.3570311|13877980438876754098
+Joguines Rubio|Toy store|Carrer de Sant Antoni, 19|+34937520574||4.7|131|41.4898318|2.3577462|7161764589388597170
+Llibreria papereria Carbonell|Bookstore|Carrer de l'Aurora, 1|+34937523867|https://www.instagram.com/llibreriacarbonell/|4.7|98|41.4907759|2.3579167|6969577605231492951
+DUNAK INTERIORISME|Furniture store|Carrer de Mossèn Jacint Verdaguer, 13|+34931476466|https://www.dunak.es/|4.7|89|41.4919147|2.354663|17436218183315546992
+FLORS LA GINESTA|Florist|Plaça de l'Ajuntament, 3, BAJO|+34937517168|https://florslaginesta.cat/|4.7|78|41.4893794|2.3566867|12202438721361429614
+Viademonte Jewelry Taller|Jewelry store|Carrer Ramon Llull, 26, local|+34635105371|https://www.viademonte.com/|5|38|41.4934375|2.3609071|18058831311415771226
+Tienda Massana - Premià de Mar|Clothing store|Gran Via de Lluís Companys, 111|+34937520231|https://www.massana.es/es/|4.5|36|41.4913764|2.3544535|7133377887911819843
+JS JOIERS & JS SWING LINE|Jewelry store|Gran Via, 133|+34658965394|http://www.jsswingline.com/|4.9|34|41.4918386|2.3559468|9610862634466588505
+Relojería Joyería Premià|Jewelry store|Carrer del Doctor Fleming, 16|+34937517302|https://www.facebook.com/relojeriajoyeriapremia|4.3|33|41.4934998|2.3567873|8097064435489987845
+Llibreria Santa Maria|Bookstore|Carrer Tarragona, 13|||4.6|31|41.4976144|2.3610734|10360197661308040256
+Premia't amb flors|Florist|Gran Via de Lluís Companys, 182|+34692628178||4.8|25|41.49272|2.35854|11497383360967603896
+Floristeria Ikebana|Florist|Carrer de la Mercè, 22|+34667943831||5|24|41.4947028|2.3543927|11445105721349404945
+El Taller De Costura|Clothing store|Carrer de la Mercè, 18|+34931884169||4.4|21|41.4945517|2.3540688|14608488734073739495
+Floristería Mandri|Florist|Carrer de Joan Prim, 66|+34692628178||4.4|20|41.4929577|2.3582839|7962605912701426774
+Toribio Bisbal|Shoe store|Gran Via de Lluís Companys, 156|+34937522627|https://www.instagram.com/toribiobisbal|4.5|19|41.4920368|2.3568408|4833105279798825486
+Àngels Vila|Furniture store|Plaça de Roma Piera, 4|+34937522252|https://www.angelsvila.com/|4.5|17|41.4920749|2.3591654|1445571753497423415
+Flors Batlle|Florist|Carrer de Mossèn Jacint Verdaguer, 27|+34937523038|https://www.instagram.com/florsbatlle/|4.6|16|41.4920981|2.3550971|1230745063556744819
+Low Key|Clothing store|Gran Via de Lluís Companys, 109|||4.3|16|41.4911861|2.3543083|5931941136117610447
+Kairo's Coffee|Bakery|Carrer Rafael de Casanova, 4|+34680742627|http://www.kairosbakery.es/|4.8|264|41.4946491|2.3698892|900444329767223360
+El Celler d'en Mon|Wine store|Carrer de la Unió, 35|||4.7|253|41.4923585|2.359014|4150423389919242166
+Carnisseria Anna|Butcher shop|Passatge del General Prim, 29, bajos|+34937512391|https://carnisseriaanna.com/|4.9|200|41.4954771|2.3554676|12278582696342799725
+La Vella Lleteria|Restaurant|Plaça de l'Ajuntament, 10|+34655537319||4.3|179|41.4894956|2.35707|3817486385687418995
+Can Jordi|Cheese shop|Gran Via de Lluís Companys, 177|+34937512996|https://www.canjordi.cat/|4.4|163|41.492729|2.35803|12510953292561031890
+Cal Mosso|Bakery|Carrer de l'Eixample, 78|+34933597797|http://www.forncalmosso.cat/|4.4|155|41.49178|2.3574532|2743715754559725581
+Capibara|Pastry shop|Gran Via de Lluís Companys, 76|+34696256330|https://www.instagram.com/capibara.bakery/|4.9|114|41.4901575|2.3523112|5481951030544755145
+Carnicería El Uru|Butcher shop|Gran Via de Lluís Companys, 102|+34643996412||4.8|75|41.4907654|2.3539982|9483036035059209634
+Carnicería Cal Tate|Butcher shop|Carrer de Mossèn Jacint Verdaguer, 42|+34931297696||4.8|46|41.4922905|2.3557709|17815699437322033584
+ChocoArt|Pastry shop|Carrer de Joan Prim, 67|+34934974532||4.9|38|41.4929782|2.3580972|12376868163667048877
+Oriol's|Pastry shop|Carrer de Francesc Moragas, 38|+34623445784|http://www.instagram.com/oriols_premia|5|22|41.4908306|2.3575472|17654874255843660042
+Carnisseria Chentouf Alimentació Halal|Butcher shop|Carrer de Joan Prim, 79|+34631880218||4.5|22|41.4935482|2.3576015|5388050826290307178
+Míguel I Begoña Xarcuteries-Carnisseries|Butcher shop|Carrer d'Enric Granados, 63|+34937522408||5|18|41.4940531|2.3583635|5531666019916312571
+Sabai Thai Massage & Beauty Spa|Beauty salon|Carrer de l'Esperança, 5 (esquina C/l'Eixample)|+34647153770|https://www.sabaithai.cat/|4.9|251|41.4912631|2.357401|2363213468380258509
+Flor de Manila Nails and Beauty|Nail salon|Carrer de Mossèn Jacint Verdaguer, 46|+34930248828|http://www.flordemanila.com/|4.3|211|41.4922506|2.3559345|11241045768652749436
+Sublime Hair Salon by Eva Flores|Barber shop|Carrer de Mossèn Jacint Verdaguer, 24|+34640997403|https://www.sublimebarberia.com/|5|204|41.4919072|2.3548702|12891407119079981201
+Hello Nails|Nail salon|Plaça de la Sardana, Gran Via de Lluís Companys, 138|+34689095270|https://hellonails.es/|4.7|194|41.4917227|2.3566339|6954207050779497320
+Cielo Nails Premià (Safae)|Nail salon|Gran Via de Lluís Companys, 101, Local 2|+34645764131|https://www.instagram.com/cielo_nails_premia/|4.3|165|41.4910354|2.3539774|9815574645167449585
+Barber Xema García|Barber shop|Carrer d'Enric Granados, 8|+34661354929|https://www.instagram.com/barberxemagarcia|4.8|159|41.49232|2.35444|17966141480716037273
+Esther Herrero Perruqueria i Estetica|Hair salon|Carrer de la Mercè, 74|+34937524029|http://estherherreropeluqueria.com/|4.8|151|41.4968051|2.3591891|14125041384891242467
+Nordic Estetic|Massage therapist|Camí Ral, s/n, local 704|+34932524762|http://www.nordicestetic.es/|4.9|137|41.4897025|2.3657775|8606007548474997083
+Barberia Bosco Barbershop|Barber shop|Gran Via de Lluís Companys, 112|+34931544961|http://www.boscobarberia.com/|4.5|131|41.491118|2.3545754|2015010824782366112
+Peluqueria Ecológica Naturalment|Beauty salon|Carrer de Mossèn Jacint Verdaguer, 78|+34646940676|http://naturalmentcabell.es/|4.8|122|41.4927995|2.3570485|5744748739491789533
+Xarter|Beauty salon|Ptge. d'En Manent, 23|+34937520857|https://salonxarter.com/|4.8|99|41.4913943|2.3564079|1380325088635260650
+Vasílissa Estudio de Belleza|Beauty salon|Carrer Pintor Pau Roig|+34608557122|https://www.instagram.com/vasilissa.estudio/|5|86|41.4940492|2.3631545|17991678608818646984
+Claris Estilistas|Hair salon|Carrer de Joan Prim, 84|+34937513017||4.9|77|41.4943689|2.3572307|10933832090181544331
+Misalon|Barber shop|Carrer de Sant Ferran, 38|+34651184279|https://misalon-unisex-hairdresser.negocio.site/|4.9|77|41.4948152|2.3518622|14544520975703739460
+Peluquería Eva Fernández|Hair salon|Carrer de l'Eixample, 45|+34937547736||4.7|74|41.4912996|2.3575727|8752057436001365891
+Mar i mar perruquers|Barber shop|Camí Ral, 23|+34937523991|http://carlespujadaspeluqueria.com/|4.8|69|41.4880664|2.3552393|7933860867193174526
+Mireia Espín Perruqueria i Estetica|Hair salon|Carrer d'Aragó, 4|+34931245633||5|65|41.4978233|2.3600216|12519060079542239718
+CISA|Holiday apartment rental|Camí del Mig|||4.8|5|41.4961505|2.3519379|14973682743068575132
+Premiàdent Clínica dental|Dentist|Carrer de Mossèn Jacint Verdaguer, 56, Loc|+34937511913|https://premiadent.es/|5|304|41.4923952|2.3563022|7079860178233022678
+Clínica Dental Vitaldent Premià de Mar|Dentist|Gran Via de Lluís Companys, 111|+34931027519|https://clinicas.vitaldent.com/barcelona/clinica-dental-vitaldent-premia-de-mar-363/|4.5|276|41.491364|2.354412|15412161554086449397
+Doc's Centre Veterinari|Veterinarian|Gran Via de Lluís Companys, 198|+34937548648|https://www.facebook.com/Centre.Veterinari.Docs/|4.7|267|41.4930547|2.3595772|3025173374278367240
+Clínica Dental FILDENT|Dentist|Carrer de la Mercè, 43, Loc 1|+34624864808||4.9|218|41.4955606|2.3557309|9972226147086330647
+Cottet Òptica|Optician|Gran Via de Lluís Companys, 149|+34937522479|http://www.cottet.com/|4.8|181|41.492033|2.356365|4450789262373159765
+Life Veterinària|Veterinarian|Carrer de la Plaça, 68|+34936338899||4.7|157|41.4923913|2.355317|11891865833131427985
+Óptica Casablanca|Optician|Gran Via de Lluís Companys, 162|+34937524353|https://www.opticacasablanca.com/|4.7|153|41.4921674|2.3572469|375395146198596950
+Nou Premià Veterinaris|Veterinarian|Ptge. d'En Manent, 25|+34937524742|http://www.veteralia.com/clinica-veterinaria-nou-premia-2/|4.6|148|41.4914125|2.3563489|7747557407227651300
+Pinso Express|Pet store|Gran Via de Lluís Companys, 202|+34937524368|https://www.instagram.com/pinsoexpress/|4.6|142|41.4932909|2.3598306|9968583052317414834
+Animal Company|Pet store|Carrer d'Enric Granados, 10|+34722669444||4.8|137|41.4924054|2.3546549|15684153071904338159
+Clínica Dental Marmol|Dentist|Carrer L'Eixample, 80|+34937517742|http://www.marmolclinicadental.com/|4.6|136|41.4920092|2.3572757|18413373602644292217
+Clínica Veterinària Premià|Veterinarian|Gran Via de Lluís Companys, 196, 198|||4.7|135|41.4930547|2.3595772|7826018233191696794
+Nou Premià Veterinaris (Veteralia)|Veterinarian|Carrer de Sant Ferran, 34|+34937510070|http://www.veteralia.com/clinica-veterinaria-nou-premia-1/|4.6|124|41.4945197|2.3520007|896262780610678001
+Univers Dental Premià de Mar|Dentist|Carrer del Doctor Fleming, 3|+34936385645|https://www.universdental.com/|4.3|122|41.4926385|2.3573283|1807897748597702740
+Farmàcia Gran Via|Pharmacy|Gran Via de Lluís Companys, 195, 195 A|+34937515898||4.3|112|41.4933579|2.3592473|7191883671037242456
+Nukitos|Pet groomer|Gran Via de Lluís Companys, 78|+34622427718||5|105|41.4900692|2.3521271|9462425062410778025
+Centro Veterinario La Riera|Veterinarian|Riera de Premià, 42|+34937524897|https://centreveterinarilariera.es/|4.7|96|41.491385|2.3537245|6905916584521598297
+Farmàcia Buenache|Pharmacy|Gran Via de Lluís Companys, 241|+34937520488||4.4|85|41.4954056|2.3640434|12057491926313023546
+FERVET Consultorio Veterinario|Veterinarian|Carrer de la Plaça, 78, bjs 2|+34930133044||4.9|81|41.493252|2.3547441|1094869830903390897
+Centre de ioga - La Matrika|Yoga studio|Carrer Gibraltar, 58|+34678661986|https://espailamatrika.com/|5|136|41.4894279|2.3564817|16832639189028799294
+El Taller de Ioga|Yoga studio|Carrer del Doctor Fleming, 22|+34645475372|http://www.tallerdeiogapremia.cat/|5|100|41.4937349|2.3566061|1341530984445396257
+IP Motor Industries Pou|Auto repair shop|Carrer Roger de Llúria, 53|+34937516303||4.8|86|41.4886267|2.350789|6613136538317338515
+OMKARA YOGA Premià de Mar|Yoga studio|Carrer del Pilar, 73|+34630332764|http://www.omkarayogapremia.com/|5|67|41.4949461|2.3587291|16482901906363136776
+Kids&Us Premià|Language school|Plaça de la Sardana, Gran Via de Lluís Companys, 142, Loc 1|+34686507289|https://www.kidsandus.es/es/academias-ingles/premia|4.9|55|41.491963|2.3566041|13453305985533453958
+Escuela de Flamenco Eric Corzo|Dance school|Club De Tennis, Av. Torrent Castells, 23|+34678178613|https://instagram.com/escueladeflamenco_ericcorzo|5|50|41.4883951|2.3490089|2823345257364757089
+Red Bus English|Language school|Plaça de la Sardana, Gran Via de Lluís Companys, 142, local 2|+34659127992|http://www.redbusenglish.com/|5|44|41.4917469|2.3566418|15164602371055515861
+Escuela Taekwondo Avellaneda|Gym|Gran Via de Lluís Companys, 182|+34659284388|https://www.tkdavellaneda.com/|4.9|36|41.4927244|2.3586161|16246186477491980785
+TLK Premià - The Learning Kingdom|Language school|Marina Port|+34623312693|https://www.instagram.com/thelearningkingdom/|5|34|41.490168|2.3680986|15160029765709175832
+Museu Romà de Premià de Mar|Museum|Carrer de la Vil·la Romana, s/n|+34662418676|https://museuroma.pdm.cat/|4.4|252|41.4960713|2.3619349|6373268901646215814
+Museu de l'Estampació de Premià de Mar|Museum|Carrer Joan XXIII, 8|+34937529197|https://museuestampacio.pdm.cat/|4.3|204|41.4887693|2.352615|2090324149808995926
+Bodega Don Juan|Winery|Carrer de Mossèn Jacint Verdaguer, 71|+34656681885||5|20|41.4929377|2.3570213|16130503727634329164

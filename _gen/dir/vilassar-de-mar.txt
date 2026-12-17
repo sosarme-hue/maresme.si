@@ -34,3 +34,38 @@ Integral Home - Inmobiliaria en el Maresme|Real estate agency|Ctra. de Cabrils, 
 TOUS IMMOBLES I ADVOCATS|Real estate agency|Carrer de Maria Vidal, 69|+34931061477|http://www.tousimmobles.com/|4.7|36|41.5008706|2.3857168|1026703309775789539
 IMMOLEIVA & INMOBLING|Real estate agency|Avinguda Montevideo, 49|+34937594121|http://immoleiva.com/|4.4|25|41.5056039|2.390195|1735672913055862279
 Bcn Maresme, S.L.|Real estate agency|Av. de Carles III, 3-13, Bajos 11|+34653816575|http://bcn-maresme.com/|4.7|19|41.506116|2.387151|13249908798688295514
+Llibreria Index|Bookstore|10, Carrer de Miquel Borotau, 8|+34937590833|http://llibreria-index.cat/|4.6|292|41.503585|2.393376|13583651195080972938
+L'Illa de Paper|Bookstore|Avinguda Montevideo, 5|+34937542881|https://lilladepaper.com/|4.4|92|41.5044133|2.3916687|11336579342771567423
+Eurekakids|Toy store|Plaça de Jeroni Gelpí i Novell, 2, Loc 4|+34937591299|https://www.eurekakids.es/|4.9|78|41.5050498|2.3884001|952059511297428213
+Lunaria estudi floral|Florist|Carrer de Josep Anselm Clavé, 5|+34633669377||4.8|64|41.5028786|2.3926374|5026077680497128062
+Joieria Aurum|Jewelry store|Carrer de Narcís Monturiol, 49|+34937501410|http://aurumvilassar.com/|4.7|58|41.5056801|2.3892142|10156991129366793374
+Blue Moon|Clothing store|Carrer de Sant Josep, 14|+34936386640|http://www.borsadiparma.com/|4.8|44|41.5037604|2.3923356|5951974473893573666
+Läis Taller Floral|Florist|Carrer de Narcís Monturiol, 49|+34690650595|http://www.laistallerfloral.com/|4.9|43|41.5056201|2.3891295|9005343687911147604
+Zeeman Vilassar de Mar|Clothing store|Avinguda Montevideo, 37|+34934456486|https://www.zeeman.com/es/store/vilassar-de-mar-avenida-montevideo|4.5|41|41.5055659|2.3901265|7852276232105700617
+Joieria MASOLIVER|Jewelry store|Avinguda Montevideo, 61|+34937595655||4.9|36|41.5062723|2.3895241|5053345654161775908
+Blanc.EstudiFloral|Florist|Carrer de Sant Ignasi, 73|+34937598217|https://www.blancestudifloral.com/|4.8|35|41.5043675|2.3916525|11636207791709027132
+Mia Flowers Studio|Florist|Carrer de Sant Josep, 12|+34617438792|https://www.miaflowers.es/|5|33|41.5037337|2.3922538|1500714156526133245
+Lera Mobles|Furniture store|Carrer de Sant Jaume, 12, 13|+34937501627|http://www.leramobles.com/|4.3|25|41.5010183|2.3900234|5393923153945057978
+TUIT|Clothing store|Carrer de Narcís Monturiol, 12-14|+34937591947|https://tuitfashion.com/|4.5|22|41.5050355|2.3883677|17274248426283253834
+Flors i Floretes|Florist|Av. de Carles III, 48|+34937500408||4.7|22|41.5066041|2.3889311|790858360523254102
+Il·lusions Teresa Rabat|Jewelry store|Carrer de Narcís Monturiol, 46|+34617972690||4.6|21|41.5056959|2.3897779|1624871185354600351
+Flormania 97|Florist|Camí del Crist, 22|+34937595607|https://www.flormania97sl.com/|4.3|16|41.5028066|2.3727819|2019707677734770105
+Flors Antón Ramón|Florist|Carrer de la Pujada, 18|+34937591143||4.9|16|41.5107579|2.3781706|7138149851258540049
+Magatzems Borotau|Toy store|Carrer de Sant Joan, 28|+34937590585||4.3|15|41.502972|2.392415|6671771484135573380
+Mercat del Maresme|Market|Recinte Mercat de Flor i Planta, Carrer Beniamino Farina, 135|+34937500000|https://www.instagram.com/mercatdelmaresme/|4.4|293|41.4957741|2.3780068|11475246213930776063
+Carnisseria Montse|Butcher shop|Carrer de Santa Eulàlia, 128, Bajo|+34937592362||4.9|38|41.5023973|2.3831041|9588502557701966946
+Peixateria la Lluïsa|Fish store|Via Octaviana, 45|+34653959802||4.7|36|41.5010646|2.3856607|15024547359708199236
+Molt més que Ioga|Yoga studio|Carrer de Santa Eugènia, 97|+34625323701|http://www.moltmesqueioga.com/|4.9|124|41.5008879|2.3821141|11715341010372190899
+Rm Perruqueria Unisex|Hair salon|Carrer Sant Artur, 1|+34937540829|http://www.instagram.com/rm_perruqueria|4.6|75|41.5017384|2.3870392|15988439772894213081
+Veterinari Xinesca|Veterinarian|Carrer de la Xinesca, 53, Local 1|+34937591570||4.4|181|41.4979455|2.3809211|13051666634782940267
+Espai Salut|Physical therapist|Carrer Santa Maria, 88 - 90, bjs 1ª|+34646622464|http://www.espaisalutvilassar.es/|5|163|41.5019869|2.3852574|12605303148484656911
+Guaupissims|Pet groomer|Cami de Can Ramon, 46, 1|+34685693283|https://guaupissims.com/|4.9|112|41.5053143|2.3730139|9848868797181103681
+Caninet perruqueria canina|Pet groomer|Carrer de la Xinesca, 53|+34937594556|http://www.caninet.es/|4.9|80|41.4979979|2.3809826|2647454383375416142
+Farmàcia Juan Altirriba|Pharmacy|Carrer Santa Maria, 93|+34937595958||4.4|68|41.5015241|2.3847137|7258533751149608771
+I-Kids / I-Adults Academy|Language school|Carrer Santa Maria, 32|+34931757659|https://i-kids.es/|4.9|76|41.5031744|2.3876489|13168863802665772879
+El Piri|Sports club|Carrer de Santa Eulàlia, 140||http://www.piri.cat/|4.8|62|41.5024307|2.3825908|5560709350749697136
+CrossFit Vilassar de Mar|Gym|Carrer Torrent de Ca l'Amat, 91|+34633156664|https://crossfitvilassar.com/|5|61|41.5152244|2.3879885|2034088282453883803
+Gimnàs Fitsport|Gym|Avinguda Montevideo, 68|+34937500277|https://www.gimnasfitsport.com/|4.7|60|41.5064358|2.3897814|13437547452901183735
+LESTUDI Yoga|Yoga studio|Carrer de Santa Elena, 2|+34658059870|http://www.lestudiyoga.com/|5|52|41.5059691|2.3964152|14883553643958767346
+Espainterior Yoga & Mindfulness|Yoga studio|Carrer de Sant Guillem, 14|+34625021928|http://www.espainterior.com/|5|40|41.5036648|2.3927117|16514310275069545370
+Bodega Corbalán|Winery|Carrer de Narcís Monturiol, 46|+34937592344|http://bodegacorbalan.blogspot.com/|4.4|16|41.5056959|2.3897779|15806760759564566370

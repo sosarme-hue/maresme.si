@@ -44,3 +44,99 @@ GRUP MARESME|Real estate agency|Av. Ntra. Sra. de Montserrat, 44|+34937690128|ht
 Laura y tu casa|Real estate agency|Avinguda Ntra. Sra. de la Mercè, 20, 3|+34656532147|https://www.lauraytucasa.com/|4.9|39|41.6241349|2.6871951999999997|4222453140399655124
 FLIPME - Inmobiliaria en Pineda de mar|Real estate agency|Carrer Santiago Rusiñol, 20, bajos 2|+34623281827||5|36|41.625387599999996|2.6957139|11898325383558410314
 donpiso|Real estate agency|Av. Ntra. Sra. de Montserrat, 15A|+34674389649|https://www.donpiso.com/|5|31|41.6227397|2.6921577|2190444373915388559
+Llibreria L'Estel|Bookstore|Avinguda Hispanitat, 11|+34937665027|http://www.libreriaestel.es/|4.7|312|41.6178549|2.6703942|6091594886460987858
+Aurica Estudi Floral|Florist|Carrer Doctor Bertomeu, 15|+34666357612|https://www.auricaestudifloral.es/|4.8|209|41.6235043|2.6909454|10140845995507748808
+Floristeria Botànic Grup Pineda de Mar|Florist|Passeig d'Europa, 31, 37|+34937691616|http://www.botanicgrup.com/|4.7|115|41.6196686|2.670525|16734641079655698226
+Noêm & Seque|Shoe store|calle del, Carrer Doctor Bertomeu, 68||http://noemshoes.com/|4.7|90|41.6250627|2.6900225|12188096929770988276
+Floristeria Burjons|Florist|Carrer Doctor Bertomeu, 77|+34937623647||4.6|53|41.6252453|2.6897786|9005508877837860573
+Argent - Regals P S Or - Rellotgeria|Jewelry store|Edificio maritim, Av. Ntra. Sra. de Montserrat, 15|+34937670121||4.9|47|41.6227453|2.6919733|5268877205707628187
+Clínica Del Calçat|Shoe store|Carrer Roig i Jalpí, 4|||4.6|32|41.627564|2.688262|8482260401907410469
+Fete|Clothing store|Carrer Edison, 2|+34937672042|http://fetebarcelona.com/|4.5|31|41.6272818|2.6694566|13435108753739850102
+Mobles I Sofàs Tresiconfort|Furniture store|Carrer Illes Canàries, 107|+34937670017||4.8|29|41.6301376|2.6948957|8938360492945168186
+Verde Limón|Clothing store|Avinguda Hispanitat, 30|+34931579488|https://www.facebook.com/Verde-Limon-221613851704420/|4.3|28|41.6185072|2.6729888|3038811248668878759
+Llibreria l'arbre verd|Bookstore|Plaça de les Melies, 15|+34937672343|https://arbreverdllibreria.com/|4.3|24|41.626223|2.689779|13390753935613335310
+Llibreria Anna|Bookstore|Carrer Doctor Bertomeu, 62|+34640950522||4.3|23|41.6249544|2.6900612|4394319833651549234
+Mobles Tubert|Furniture store|Avinguda del Mediterrani, 44|+34937691196|http://www.moblestubert.com/|5|21|41.618974|2.673006|6120367938483663066
+Calcetes I Mitjons|Clothing store|Rierany dels Frares, 27|||4.3|19|41.6176777|2.669972|11948274729729376390
+Bisuteria y Regalos Capricci|Gift shop|Carrer Doctor Bertomeu, 52|+34937670991||4.8|17|41.6245149|2.6903989|9605107207090957002
+Garbí hosiery & underwear slu|Clothing store|Carrer Garbí, 173, Loc 2/b|+34937690820|http://garbihu.com/|4.7|16|41.6217432|2.6698649|4141687975021742562
+Forn de pa i Pastisseria Isarn|Bakery|Av. Ntra. Sra. de Montserrat, 10|+34937623538||4.4|556|41.6231247|2.6916283|8001283817158509063
+Supermercats Bona Compra|Supermarket|Plaça dels Reis Catòlics, 1|+34937694889|https://bonacompra.cat/|4.3|318|41.620812|2.673776|7257664472773736588
+La Sirena|Frozen food store|Carrer Illes Canàries, 109|+34937627539|https://www.lasirena.es/|4.3|291|41.6302695|2.6948908|16173965070736802882
+bonÀrea|Supermarket|Avinguda del Mediterrani, 45, 47|+34937664922|http://www.bonarea.com/|4.4|189|41.6194418|2.6725249|13221878555724918287
+Carnisseria I Aliments Al Rahma halal|Butcher shop|Carrer Barcelona|+34687144796||4.7|99|41.6244856|2.6892317|11632001819945218956
+Los Extremeños - Pineda|Butcher shop|Carrer Mosén Cinto Verdaguer, 2|+34937672574|http://www.losextremenos.com/|4.4|93|41.626063|2.6879387|8904953787175034708
+Boucherie Larache|Butcher shop|Avinguda del Mediterrani, 64|+34632386647||4.6|77|41.6198405|2.6726144|9278896917455505597
+Peixateria la Escatutxa|Fish store|Carrer Moragas i Barret, 35|+34675127564||4.8|69|41.6239443|2.689164|4173633537052332517
+VINOTECA VIBRANT|Wine bar|Carrer de les Puntaires, 7|+34633785912||4.8|61|41.6260792|2.6924688|5370037904218112130
+Carnisseria Barri del Carme|Butcher shop|Avinguda Carme, 20|+34937624034|https://www.facebook.com/pages/Carnisseria-BARRI-DEL-CARME/253607008154899|4.7|60|41.6280728|2.6945183|2314590925022551481
+Can Tomàs - Forn de pa - Pastisseria - Artesà|Bakery|Avinguda Ntra. Sra. de la Mercè, 17|+34653406500||4.6|58|41.6240509|2.6869521|17575919379770204244
+Coviran|Supermarket|Carrer Santiago Rusiñol, 13|+34937625524||4.3|53|41.6246862|2.6959917|11530559701355902500
+Supermercat Tapias|Supermarket|Avenida Mare de Deu de Montserrat, 30, Carrer de la Justícia, 7|+34937623639||4.7|51|41.6237952|2.6905073|6739710068228655890
+Peixateria Molano|Fish store|delante de La Caixa, Avinguda Hispanitat|+34937661158||4.6|42|41.6180267|2.6716596|15787398016377226251
+Cafeteria Fleca Pastisseria|Pastry shop|Av. Ntra. Sra. de Montserrat|+34631017072||4.3|40|41.6249762|2.6866452|1519303706094297471
+Serendipity Coffee|Pastry shop|Carrer Tarragona, 54|+34627276221|https://www.serendipitydb.com/|4.9|36|41.6216322|2.6882068|2180637503621012456
+Los Extremeños - Poblenou|Butcher shop|Avinguda Hispanitat, 17|+34937661020|https://losextremens.es/|4.4|33|41.6181184|2.671362|9593911802477409746
+CAN LEO Carnisseria-Xarcuteria|Butcher shop|Carrer Roig i Jalpí, 8|+34650907968||4.7|33|41.6276545|2.6882108|9951869216661263349
+La Fleca del Barri|Bakery|Carrer Aragó, 17|||4.4|25|41.6264575|2.6814374|975635001863571190
+Forn Noé|Bakery|Plaça Espanya, 4|+34931920962|http://www.fornnoe.com/|4.9|23|41.6261108|2.6887374|429402347304922076
+La Bona Carn de Girona|Butcher shop|Carrer de la Selva, 1|+34937693690||4.4|19|41.6193899|2.672783|11512539682472664493
+Carnisseria Chamal halal|Butcher shop|Carrer Santiago Rusiñol, 71|+34623144470||4.7|15|41.6284227|2.6933925|5935128024849782960
+EAGLE NAIL PINEDA DE MAR|Nail salon|Carrer Doctor Bertomeu, 67|+34631888131|https://www.instagram.com/eagle_nail67|4.8|190|41.6249955|2.6899408|15574179557984510274
+Quico-Jorge Barbers|Barber shop|Passeig Diputació, 3|+34937697922|https://quicojorgebarbers.es/|4.8|157|41.6204166|2.6724554|4311139406351516163
+THE KING BARBER SHOP|Barber shop|Av. Ntra. Sra. de Montserrat, 15|+34631188177|https://www.instagram.com/theking_barbershop_pineda|4.9|149|41.6228332|2.6920433|10073306679353492562
+Barber MBB|Barber shop|Carrer Major, 43|+34666642356|http://www.barbermbb.com/|4.8|148|41.6270169|2.6875735|9542991164518414471
+Mímate - Centre de massatges terapèutics i higiene facial profunda (Pineda de Mar)|Massage therapist|Passeig Marina, 53|+34657914195|https://www.instagram.com/deja_te.mimar/|5|145|41.6210285|2.676184|2141399820476828866
+Legends Barber Shop|Barber shop|Carrer Ciutadans, 1|+34605745745||4.8|141|41.6277842|2.6893627|15932488288244363536
+Bamboo nails 28|Nail salon|Carrer Doctor Bertomeu, 28|+34681642442|https://instagram.com/bamboo_nails_28|4.5|138|41.6240865|2.6906912|4225557794487742843
+LunaSol Terapeutas|Massage therapist|Plaça del Sol|+34644637343|https://www.facebook.com/LunaSolTerapeutas|5|132|41.6167658|2.6727878|13303220618707040374
+Centro de Depilación y Estética Oni Esthetic No+vello|Beauty salon|Avinguda Hispanitat, 15|+34650346188|https://link.booksy.com/OniEsthetic|4.9|126|41.6180434|2.6711509|2672717165046987919
+Keops|Beauty salon|Carrer Montseny, 25|+34937672129||4.8|119|41.6264066|2.6811784|9342610614204795800
+El R7 Barbershop|Barber shop|Passeig d'Europa|+34602314650|https://www.instagram.com/el_r7_barber95|5|116|41.6185765|2.671439|12567858072150436755
+Duran perruquers|Barber shop|Carrer Major, 2|+34937671435||4.8|114|41.627613|2.6890895|14461393797393265518
+LA397 PRÓTESIS CAPILAR Y CAMBIO DE IMAGEN|Barber shop|Av. Ntra. Sra. de Montserrat, 5|+34931459602|https://www.instagram.com/la397_barbershop|4.5|113|41.6225421|2.6926117|6756723354097865299
+Tahy Nails|Nail salon|Carrer Major, 7-9|+34659590420|http://www.tahynails.com/|4.5|108|41.6273651|2.6889226|433990635793827538
+RUTE 68|Barber shop|Carrer de la Justícia, 8, bajos|+34722840288|https://rute68.es/|5|102|41.6244539|2.6914365|8859583780869035
+New Concept|Hair salon|Carrer Moragas i Barret, 10|+34937629891|https://newconceptestilistas.com/|4.5|84|41.62245|2.69015|18360854189224370831
+Jessica Marin Estilistas|Hair salon|Carrer Santiago Rusiñol, 11|||5|81|41.6245234|2.6960504|1091540008266564874
+Perruqueria Salam|Hair salon|Carrer Barcelona, 18|+34653513802||4.4|81|41.624552|2.6891581|7175536569280163945
+Perruqueria Guti|Hair salon|Av. Ntra. Sra. del Carme, 11|+34649171885||4.8|71|41.6271721|2.6940691|3559952008610191237
+Innovació Perruquers|Barber shop|Passeig Diputació|+34615370517|https://laguia.cat/oficina/innovacioperruquers|4.7|67|41.6197452|2.6703573|17548639092299907442
+Estetic Dlux|Beauty salon|Passeig Marítim, 18|+34937626166||4.5|60|41.6208641|2.6877698|16874758657974196443
+Perruqueria Rachid|Barber shop|Carrer Doctor Bertomeu|+34602813777||4.8|59|41.624134|2.6905522|16926637403970990811
+Perruqueria I Estètica Van Gogh|Hair salon|Carrer Veneçuela, 4|+34930089567||4.7|57|41.6181013|2.6706323|10791526862280974676
+Vintage|Hair salon|Carrer Moragas i Barret, 38|+34937672381|http://www.vintagepineda.es/|4.5|54|41.6249524|2.6888963|1450024335168904430
+PERRUQUERIA & ESTETICA MARTA|Beauty salon|Avinguda del Mediterrani, 10|+34655591194||4.9|53|41.617522|2.6738295|12963682667918950489
+CLÍNICA VETERINÀRIA ZOOLÒGICA DE PINEDA DE MAR|Veterinarian|Carrer Tribala, 55|+34937627524||4.6|315|41.6249252|2.6868016|11408917402907970931
+David Garcés - Fisioterapia y Osteopatía en Pineda de Mar|Physical therapist|Av. Ntra. Sra. de Montserrat, 12|+34651731739|https://davidgarces.com/|5|174|41.6231982|2.6915668|1353866842432769116
+Pinedadental|Dentist|Plaça de les Melies, 11|+34937672058|http://pinedadental.com/|4.8|168|41.6263711|2.6897182|10895278445753347299
+Can Patitas|Pet groomer|Barcelona, 31, local|+34647930326||4.9|168|41.6241749|2.6885669|9732640243890035107
+Òptica Claramunt Pineda|Optician|Plaça de les Melies, 31|+34635980583|http://opticaclaramunt.cat/|5|147|41.6268372|2.6888398|7776313304663308199
+Zenitdental|Dentist|Plaça de les Melies, 26|+34931032840|http://www.zenitclinicadental.com/|4.8|131|41.6258059|2.6891529|5655192681427880179
+Clínica Veterinària Vetpineda|Veterinarian|Carrer Verdaguer, 12|+34623925062|https://www.vetpineda.com/|5|130|41.6257772|2.6873221|17008616577102783237
+Psitahome|Pet store|Passeig d'Europa, 54|+34937697109|http://www.psitahome.es/|4.9|126|41.6195256|2.6710487|1558087177525393948
+Gosblank|Pet groomer|Carrer Ignasi Iglesias, 28|+34932526098||4.9|111|41.6232062|2.6901426|16708297290502317131
+Dental Company Pineda de Mar|Dentist|Carrer Moragas i Barret, 66|+34937069257|https://clinicas.dentalcompany.es/cataluna/barcelona/pineda-de-mar/clinica-dental-en-pineda-del-mar|4.9|97|41.6263322|2.6879371|16975466162869422923
+Clínica Dental Les Mèlies|Dentist|Carrer Jaume Balmes, 21|+34937625855|http://clinicadentallesmelies.com/|4.8|92|41.6250456|2.6877035|15526567601985224655
+Clínica Veterinaria Rosvet|Veterinarian|Carrer Noguera, 1, Loc 11|+34937670454|https://www.cvrosvet.com/|4.7|80|41.622206|2.6699046|11652677388765118822
+Clínica Dental Blanc|Dentist|Carrer Doctor Bertomeu, 42|+34937622424|http://www.clinicadentalblanc.com/|4.8|76|41.6243251|2.6905273|11954314215954980843
+Farmàcia Badia Rubinat|Pharmacy|Carrer Barcelona, 26|+34937672553|https://www.farmaciabadia.com/|4.4|73|41.623847|2.687363|7978957812627556723
+Mundizoo|Pet store|Carrer Veneçuela, 4|+34937695745||4.4|62|41.6180898|2.6706215|12374381241829252470
+Trece Clinica Dental|Dentist|Carrer de la Justícia, 9|+34938678765|https://trececlinicadental.com/|5|61|41.6235486|2.6900843|480410968160607913
+Farmacia Ana Torrent|Pharmacy|Carrer Doctor Bertomeu, 2|+34686097018|https://farmaciaanatorrent.com/|4.5|59|41.6224134|2.6918376|12895477319040671412
+RENAULT PINEDA MOVENTO AUSER|Auto repair shop|Carrer Garbí, 196|+34937667100|https://concesionario.renault.es/garatge-sant-jaume-pineda.html|4.8|2454|41.6229568|2.6715311|960903962534305698
+DACIA PINEDA MOVENTO AUSER|Auto repair shop|Carrer Garbí, 196|+34937667100|https://concesionario.dacia.es/garatge-sant-jaume-pineda.html|4.9|912|41.6227137|2.6709689|1180393517946616811
+Concesionario Peugeot QUADIS Auto95, Pineda de Mar|Car dealer|Carrer Garbí, N-2, 134|+34937671784|https://www.quadisauto95.com/peugeot/|4.4|395|41.6238911|2.6742536|271438505525572337
+Carglass Pineda de Mar|Auto repair shop|Carrer Llebeig, 2|+34935617187|https://www.carglass.es/localizaciones/pineda-llebeig|4.6|229|41.6247679|2.6747944|13294276328278274371
+Món Training|Gym|Carrer Montseny, 82|+34640653032|https://www.montraining.cat/|4.8|166|41.62604|2.67774|5762464278297418393
+Mas Juli|Event venue|Carrer Ramón Casas, 2|+34639779292|http://www.masjuli.com/|4.9|162|41.6306654|2.6897429|11617358578639086685
+Movento Motorprim Hyundai Pineda de Mar|Auto repair shop|Carrer de la Riera, 82-94|+34937076554|https://www.hyundai.es/concesionarios/motorprim-movento|4.5|148|41.626902|2.685127|3440700603352478877
+Pàdel beach Pineda|Sports club|Passeig Marítim|+34629016140||4.6|88|41.6162783|2.6724914|14122433885292178146
+Autoescola Pineda - SantPol|Driving school|Passeig d'Europa, 31, 37|+34937697260|http://www.autoescolapineda.com/|4.9|87|41.6196292|2.670671|3321379781601043040
+Midas PINEDA DE MAR/Carrer Garbí|Auto repair shop|Carrer Garbí, 68|+34930348040|https://www.midas.es/talleres-coche-moto-midas/cataluna/barcelona/pineda-de-mar/pineda-de-marcarrer-garbi_3837|4.5|81|41.625208|2.679136|9762465853524828414
+Autoescola Sobre Rodes|Driving school|Carrer Angel Guimerà, 26|+34937671719||4.9|71|41.6219114|2.6877183|15662531688808730422
+PINEDA MOTOR|Auto repair shop|Carrer Benavente, 21|+34937671263||4.4|71|41.6252308|2.6718284|607221438173988679
+L'Àgora de Pineda (Escola d'idiomes)|Language school|Carrer Montpalau, 97|+34937622006|http://www.lagoradepineda.com/|5|54|41.629652|2.693609|5634091462523484555
+Autoescola Pineda|Driving school|Carrer Santiago Rusiñol, 82|+34937622521|http://www.autoescolapineda.com/|4.8|49|41.6285734|2.6934584|15531835397570190495
+Ananda. Espai de Ioga i Meditació|Yoga studio|Carrer Girona, 7|+34619236968|http://www.anandayogaestudio.es/|5|41|41.6248081|2.6928465|11898101569066145513
+Centre Brilla Agalma|Yoga studio|Paseo Marítimo, Rambla de Catalunya, 2, esquina|+34699450371|https://brillaagalma.com/|4.8|40|41.6200114|2.6850101|17341274501973892108

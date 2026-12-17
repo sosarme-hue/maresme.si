@@ -13,3 +13,8 @@ Clínica Vallalta|Veterinarian|Avinguda Maresme, 15, local 2|+34650806490|https:
 La Pizzeria|Pizza restaurant|Avinguda Maresme, 1, local 7|+34937630500||4.5|114|41.6200477|2.6015742|1140071173751597927
 Carnisseria Can Martri|Butcher shop|Carrer Centre|+34937630043|http://www.canmartri.com/|4.5|105|41.6201754|2.6013719|12988073830192265418
 Can Plana de Baix|Holiday apartment rental|Can Plana de Baix, 50|+34636908262||4.3|70|41.6108301|2.6019342|11810532149403837491
+Can Martri Rostisseria Pollastre Cuit Amb Llenya|Restaurant|Carrer Centre, 8|+34937630023|https://www.canmartri.com/rostisseria/|4.3|77|41.6200769|2.6012069|17358094042626296466
+Alkimia3|Hair salon|Avinguda Maresme, 1, Loc 5|+34937631470||4.7|43|41.6199693|2.6013271|221886203478906299
+Pol Riera Fisioteràpia i Osteopatia|Physical therapist|Avinguda Maresme, 1|+34697386289|http://www.prfisioterapeuta.com/|5|15|41.6199693|2.6013271|9176759206648953182
+Casa Tres Pins|Bed & breakfast|Carrer Reces dels Pins|+34689531207||5|14|41.6091823|2.583865|14744497423811140029
+VillaSol|Holiday apartment rental|Carrer Ronda de Garbi, 7||https://www.investdreamsvacations.com/es/room/11781/Villa-Sol|5|3|41.6059075|2.5876839|12300356611841167774

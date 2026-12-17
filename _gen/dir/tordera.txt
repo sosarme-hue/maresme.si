@@ -26,3 +26,32 @@ Masbell Turisme Rural|Country house|Veïnat Sant Vicenç, 10|+34649461242|https:
 Little Bread House|Country house|Veïnat, Pl. Sant Pere, 27||https://www.maspanella.com/|4.3|87|41.711935|2.721508|18091710019581389080
 Luxmar Spa, masia|Country house|Veïnat de Sant Daniel, 3|+34649175412|http://www.luxmarspa.com/|4.9|32|41.7038615|2.7335784|5375993675722502986
 Can Carquetes|Hotel|Carrer Sant Andreu, 31|+34655251911||4.6|24|41.6936742|2.7043347|12420930732220151221
+Bar Stick|Bar|Carrer Camí Ral, 18|+34937640986||4.3|380|41.7004964|2.7177238|18238760817852558420
+EAGLE NAIL TORDERA|Nail salon|Carrer Camí Ral, 81|+34631888131||4.5|235|41.6981528|2.7193411|5278100227059390054
+Raffel Pagès Tordera|Hair salon|Carrer Amadeu Vives, 12|+34937640152|http://www.raffelpages.com/|4.7|169|41.6974803|2.7207214|6292684062628291647
+Perruqueria Colors|Beauty salon|Carrer de Maragall, 21|+34937643464||4.6|90|41.6960752|2.7213331|399385394889501155
+Ney Estètica|Beauty salon|Carrer dels Ciutadans, 4|+34685226263||4.9|85|41.7013356|2.7190955|7106573148278901373
+Perruquería Durán|Hair salon|Carrer Emili Vendrell, 2|+34936845619||4.6|84|41.7070956|2.7265386|12813933365443053113
+Barber Shop Dream & Style|Barber shop|Carrer Camí Ral, 14|+34643864464|https://www.instagram.com/barberstyledream/|4.6|80|41.70065|2.71762|16967288285862916766
+BARBERÍA ESTUDIO BROWN|Barber shop|Carrer Camí Ral|+34643741525|http://estudiobrown.booksy.com/a/|4.9|77|41.6998937|2.7180348|4815545194651728851
+Santi y olga perruquers|Hair salon|Carrer Amadeu Vives, 38|+34937625456||4.8|71|41.6989547|2.7224576|2373356391714160445
+Amoonica't - Barber Shop & Hair Stylist|Hair salon|Carrer de l'Amistat, 12|+34652471103|https://instagram.com/amoonicat|4.8|69|41.7010143|2.7167383|7625142015569194587
+Only Women|Hair salon|Carrer Camí Ral, 190|+34608416021||4.8|63|41.6940045|2.7217511|8852809940952146796
+jessica paez estilistes|Barber shop|Carrer Amadeu Vives, 46|+34655833888||4.4|53|41.6988188|2.7235123|4791475883265242365
+VeganVET veterinària|Veterinarian|Carrer de Girona, 2|+34633697302||4.7|123|41.6964521|2.7164233|7113012192611240211
+Pràctica - Centre de fisioteràpia|Physical therapist|Carrer Alcalde Vendrell, s/n|+34722764339|http://www.practica.cat/|5|106|41.6974927|2.7166282|13356223716292565311
+Àrea Òptica|Optician|Carrer Camí Ral, 119|+34937645083|https://naturalopticsgroup.com/opticas/centro-Area-Optica-tordera_Tordera_3251.html|4.9|81|41.6965971|2.7200724|16817234071201790548
+Farmàcia Marcoval Martí|Pharmacy|Plaça Església, 8|+34937640992|http://www.farmaciatordera.com/|4.4|75|41.7021093|2.719126|16604065718607869369
+Bosch Car Service - Miquel Manresa|Auto repair shop|Carrer Camí Ral, 202|+34937640191|https://www.boschcarservice.com/es/es|4.7|155|41.6929157|2.7228543|16387381528335415250
+Autoescola Solé Tordera|Driving school|Carrer Camí Ral, 116|+34937640541|http://www.autoescolasole.com/|4.4|121|41.6971359|2.719596|13102012898442747055
+Anandi Yoga|Yoga studio|Carrer del Bruc, 7|+34690996702|http://anandi-yoga.com/|4.8|103|41.6992993|2.7227893|5550174467849478840
+Autoescola L'Oscar|Driving school|Carrer Canigó, 14|+34937645861|http://www.autoescolaoscar.cat/|4.6|43|41.696984|2.7210309|14614209278687065378
+UDS Tordera - Escuela de baile|Dance school|Carrer del Doctor Carreras, 1|+34692727028||4.9|38|41.7013334|2.7159036|17739790715442841956
+Joieria Nova|Jewelry store|Carrer Camí Ral, 66|+34648560370|http://www.joierianova.com/|4.7|72|41.699035|2.7185777|2494640591210490275
+Pètals|Florist|Carrer Camí Ral, 184|+34937645487||4.6|51|41.6942749|2.7214202|15282341271338865372
+Llibreria Papereria Camí Ral|Bookstore|Carrer Camí Ral, 50|+34937643721||4.7|45|41.6995687|2.7178455|5186760026167781992
+KWAPU|Shoe store|Plaça de Pau Casals|+34937643726||4.5|29|41.6963991|2.7211825|4583434254614886068
+Una mà de llibres|Bookstore|Carrer dels Ciutadans, 15|+34936798815|https://unamadellibres.cat/|5|24|41.7009482|2.7194819|1608313700260806196
+Monflor|Florist|Carrer Sant Ramon, 28|+34931153243||4.4|23|41.7002519|2.7186794|10875836258801625034
+Calçats Borrell|Shoe store|Carrer dels Ciutadans, 15|+34937640023|https://www.facebook.com/Cal%C3%A7ats-Borrell-273551269494468/|4.3|22|41.700927|2.7194007|951505237963126236
+J.Manel Florista|Florist|Carrer Amadeu Vives, 8|+34937642117||4.9|15|41.6974901|2.7202652|14500430679027384803

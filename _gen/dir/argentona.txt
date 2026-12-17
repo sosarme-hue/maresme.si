@@ -42,3 +42,23 @@ Taller Creatiu Núria Calsapeu|Shop|Carrer Josep Soler, 70|+34699634838|http://w
 Perruqueria Pere Maco|Hair salon|Av. Dr. Farrero, 2|+34937560860||4.7|86|41.5532035|2.403342|2420819756452320634
 +QSalut|Beauty salon|Carrer Carreras Candi, 22|+34640159381|http://www.mesqsalut.com/|5.0|86|41.5548942|2.4047385|4548482625945328667
 Espai Kybalion|Country house|Carrer 18, 19 (Can Raimi)|+34690210059|https://www.espaciokybalion.com/|4.8|236|41.564108|2.3711536|6560644203094098541
+El Tramvia - Fleca Casas|Bakery|Carrer Gran, 1|+34937971361|http://www.flecacasas.com/|4.3|143|41.554304|2.4022303|14533745442997446433
+Farmàcia Ortopèdia Anna Cortada Sindreu|Pharmacy|Carrer Barcelona, 26|+34937971400|http://www.farmaciasindreu.com/|4.5|73|41.5532174|2.4030797|17519501371425144528
+ÁUREA Beauty Studio|Beauty salon|Carrer Gran, 14|+34687559311||5|35|41.55459|2.4019778|544459238464706624
+Viovet Serveis Veterinaris|Veterinarian|Avinguda de Puig i Cadafalch, 46|+34934365733|https://viovetargentona.com/|4.8|31|41.55255|2.4040137|6079942618795018548
+El Petit Rebost - Can Maresma|Butcher shop|Plaça de Vendre, 4|+34937970363|https://www.alimentariacanmaresma.com/|4.6|28|41.5545427|2.4007845|2267653283875272472
+Perruqueria Elvira|Beauty salon|Carrer Lladó, 24|+34666774896||4.9|27|41.5535809|2.3997685|9217057960145881407
+La Paradeta d'Argentona|Butcher shop|Carrer Dr. Samsó, 17|+34937970906|https://laparadetadargentona.cat/|4.6|21|41.5529882|2.4026699|14957226748294890234
+Peluquería Luisa|Hair salon|Carrer de S. S. Joan XXIII, 42|+34937560681||4.7|20|41.5546691|2.4053513|12502250922047453380
+Farmacia O'Callaghan|Pharmacy|Carretera de Vilassar, 12|+34937561685|https://farmaciaocallaghan.com/|4.7|18|41.5502878|2.4036152|1494982279668433447
+Clínica Dental Algueró - Argentona|Dentist|Carrer Barcelona, 19, Local|+34937144432|http://www.dentalalguero.cat/|4.6|18|41.553443|2.4030223|5164275408075305143
+Clinargent|Dentist|Av. Dr. Farrero, 18|+34937560661|http://www.clinargent.com/|4.6|15|41.5527487|2.4030838|7120216581728066083
+Font de Ferro|Park||||4.6|116|41.5429234|2.3888149|13633861486515483065
+Font del Camí|Park||||4.5|89|41.5453762|2.3915122|10133474680446803145
+Font de la Puput|Park||||4.3|40|41.5421735|2.3931965|1854563844266957263
+Font de l'Esquirol|Park|Torrent la Feu, 23|||4.8|22|41.5450651|2.3899951|3096900051585002686
+Font de les Basses de Can Castells|Park|Lloc Veinat la Pujada|||4.3|20|41.5681173|2.4076868|11547927483612890183
+Font dels Àlbers d'en Javà|Park|Xargall de l'Espinal|||4.9|17|41.5917908|2.3818319|15768468036980313992
+CLÍNICA RESPIRA. Dr. Jordi Juanola|Physical therapist|Carrer d'Argentona, 84|+34935042583|http://www.consultarespira.com/|5|199|41.5407924|2.4408944|6232087220086443703
+MQDENT - Clínica Dental en Mataró|Dentist|Carrer d'Argentona, 54|+34934340459|https://www.mqdent.com/mataro|4.7|134|41.540912999999996|2.4419972|872586842771029586
+Fisioteràpia i Osteopatia Elisabet Villaronga|Physical therapist|Carrer d'Argentona, 65|+34613917257|http://widget.treatwell.es/establecimiento/453440/servicios/|5|125|41.540672|2.4410457|9557805591531184815

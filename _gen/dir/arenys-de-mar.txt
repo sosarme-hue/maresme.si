@@ -75,3 +75,78 @@ Cubo Inmobiliaria|Real estate agency|Carrer de Montalt, 4|+34931054362|https://c
 Hostal Portofino|Hotel|Riera del Bisbe Pol, 4|+34937922703|http://hostalportofinoarenys.com/|4.1|360|41.579199|2.5516265|10236220791556803412
 Hostal la Lluna|Hotel|Carrer d'Avall, 52|+34937959788|http://www.hostallalluna.es/|4.4|198|41.578694|2.5483653|9103420968210443133
 Camping Marcos|Campground|Carretera N-II, Km 658.5|+34937921238|http://www.campingmarcos.com/|4.2|121|41.583834|2.5683362|13934418741669940330
+Hispània|Catalonian restaurant|Camí Ral, 54|+34937910306|https://www.restauranthispania.com/|4.3|768|41.5715666|2.5324861|13154773129751888781
+Llibreria El Set-Ciències|Bookstore|Carrer de Josep Anselm Clavé, 9|+34937922951|http://www.elsetciencies.cat/|4.5|170|41.5796238|2.552021|9389349003513803831
+LUAMARTA|Jewelry store|Riera del Bisbe Pol, 101|+34676820694|https://www.basicsbyluamarta.com/|4.7|75|41.581867|2.548766|15599348735624546874
+Farmàcia Ballester|Pharmacy|Riera del Pare Fita, 109|+34937924055||4.9|40|41.587746|2.544041|17365386922974364659
+VICENÇ Moda i complements|Clothing store|Riera del Bisbe Pol, 61|+34931435547|https://vicencsilver.com/|4.9|38|41.5811823|2.5495206|4234267263332026936
+La Fosforera|Bookstore|Carrer d'Avall, 17|+34661401832|https://lafosforerallibreria.cat/|4.8|36|41.5786633|2.5504208|17318358983729161454
+Marc d'Arenys Tienda Multimarca|Clothing store|del -39, Riera del Bisbe Pol, 35|+34937923913|http://www.marcdarenys.com/|4.3|32|41.580251|2.550323|15641821965156429702
+Farmàcia del Mar EVA ROCA|Pharmacy|Carrer d'Avall, 18|+34937921471||4.8|31|41.5787214|2.549813|7092269180832355218
+Farmàcia Dolça Rigola|Pharmacy|Plaça de l'Església, 3|+34937920237||4.4|24|41.5807324|2.5495074|1713414282453861700
+Joieria Nugüell|Jewelry store|Riera del Bisbe Pol, 101|+34937957682|http://www.luamarta.com/|4.3|24|41.581867|2.5487657|9357098433690627032
+Videotrip|Gift shop|Dirección principal en:, Bisbe Vila Mateu, 5|+34937921148||4.4|23|41.5822229|2.5491712|15315950153157801336
+FLORS LA TORRE|Florist|Carrer de Josep Anselm Clavé, 25|+34936430867||5|23|41.5798154|2.5525424|17032991323766013704
+La Guineu|Clothing store|Rial de sa Clavella, 7|+34936773364|http://www.laguineushop.com/|4.6|23|41.5799149|2.5502273|17554659004486320058
+Els Encants|Clothing store|Carrer del Bisbe Català, 7|+34646827578||4.5|23|41.5799534|2.5515215|2583573355926751192
+Mobles Missé|Furniture store|Riera del Bisbe Pol, 94|+34937920687|http://www.moblesmisse.com/|4.6|21|41.5813834|2.5498286|3232121444122582417
+Can Matas|Florist|Riera del Bisbe Pol, n°5|+34937920944||4.9|20|41.5790551|2.5511912|9273809017606317270
+Farmàcia Javier Pavía Pardo|Pharmacy|Riera del Pare Fita, 75|+34937921446||4.9|17|41.5855483|2.5457336|10943848577413103036
+SANTANA Arenys de Mar|Clothing store|Riera del Pare Fita, 63|+34937924504|http://vickysantana.es/|4.8|17|41.5841996|2.5465555|7649045141567140802
+Da Sandro|Pizza restaurant|N-2, 6578|+34935651979|http://www.da-sandro.net/|4.5|303|41.5834586|2.5679125|5238377263813304170
+La Copa Negra|Wine store|Riera del Bisbe Pol, 40|+34937922413|http://www.lacopanegra.com/|4.7|202|41.5802412|2.550895|1408868290954819664
+Juanitas|Pastry shop|Plaça de l'Església, 8|+34931573987|http://www.postresjuanitas.com/|4.6|176|41.5804039|2.5499252|13628602756610774332
+Veritas|Supermarket|Camí de Ral de sa Mar, 5|+34937155917|https://veritas.es/|4.3|81|41.5751467|2.5416802|9225246395943255261
+Tesi Fresc - Arenys de Mar|Butcher shop|Platja de J.B. Cassà, 4||http://www.tesifresc.com/|4.4|61|41.5785195|2.5510367|15772617322971572344
+Stock De Carns s.a - Arenys de Mar|Butcher shop|Camí Ral del Camp de sa Mar, 4|+34620009098|https://www.stockdecarns.com/|4.7|49|41.5754729|2.542196|14188364410330834199
+Carnisseria Pons - Arenys de mar|Butcher shop|Carrer Andreu Gurí, 6|+34937921387|https://carnisseriapons.com/|4.9|37|41.5796158|2.5505566|8654243657827550276
+Condis|Supermarket|Rial de Pau Costa, 75-79|+34936618363||4.6|34|41.5847261|2.551903|393583190988476815
+Katacrak|Caterer|Plaça de l'Estalvi, 5|+34665263350|https://www.instagram.com/cateringkatacrak/|4.8|27|41.5861636|2.5465584|13130691546881737996
+Can Quintí Xarcuteria d'Autor, des del 1946|Butcher shop|Al casc antic, Carrer de la Torre, 56|+34937920942||5|27|41.581706|2.547167|14257155668296211423
+Club del Cep - PORT -|Wine store|Moll de Ribera, local 26|+34693724737|http://www.clubdelcep.com/|4.6|27|41.5800304|2.5592058|8998298316047686435
+Carnisseria Chamal|Butcher shop|Carrer de les Doedes, 59|+34664849341||4.8|24|41.5878247|2.5427367|4327660463412436112
+Deshores Alimentació|Supermarket|Platja de J.B. Cassà, nº 6|+34931448614||4.7|22|41.5784927|2.5508321|9009166664474809814
+Supermercat Arenys|Supermarket|Carrer de Josep Anselm Clavé, 31|+34937922218||4.9|18|41.5798046|2.5527947|9806597733891798167
+Easy Look Arenys - EASYLOOK Estilistes|Hair salon|Riera del Pare Fita, 103|+34937958117|http://easylookestilistes.cat/|4.7|190|41.587344|2.5443015|18285635457670131054
+Perruqueria Pèls|Hair salon|Riera del Bisbe Pol, 87|+34937923947|https://www.pelsynera.com/|4.6|176|41.5816552|2.5490669|18258984178553497568
+Sandra Estética I Massatges|Massage therapist|Carrer de Sant Josep|+34658427636||5|108|41.5812432|2.5483541|10668275040378388232
+La Pelu by Adrianna|Hair salon|Platja de J.B. Cassà, 2|+34937920760|https://bit.ly/4nQE5dy|4.7|93|41.578647|2.5511563|18365327192290127816
+Novacure Nail Studio & Academy|Nail salon|Carrer de Malgrat, 1|+34694246247|https://instagram.com/novacure.nails|5|87|41.5864795|2.5456996|1906880361263782263
+Barberia Aziz|Barber shop|Carrer d'en Riera, 20, Loc 3|+34692167872|https://www.instagram.com/barberia_aziz_shop|4.5|84|41.5784668|2.5498765|12935432615343735773
+EstèticArenys|Beauty salon|Riera del Pare Fita, 53|+34693757532|http://www.esteticarenys.com/|4.9|84|41.5833701|2.5473242|6425841967660623200
+Perruqueria Paco|Barber shop|Carrer de Josep Anselm Clavé, 15|+34937923948||4.8|82|41.579654|2.5522198|13598876561999057914
+Origen & Beaute Arenys de Mar|Hair salon|Riera del Bisbe Pol, 91|+34635988549||4.7|71|41.5817271|2.5489206|18041098896284151818
+Rosa Perruqueria|Hair salon|Rial de sa Clavella, 4|+34937958624||4.8|69|41.5800355|2.5502559|10598781945815862432
+Espai Benestar Sa Voga|Beauty salon|Riera del Bisbe Pol, 43|+34681100686|http://www.spaibenestar.cat/|4.9|69|41.5804075|2.5502018|13031948080412440960
+Fashion Nail Arenys De Mar|Nail salon|Riera del Bisbe Pol, 9|+34631995932|https://www.instagram.com/fashion_nails_vietnamita/|4.8|50|41.57946|2.5509538|8742434940052093168
+Blau de Mar|Beauty salon|Platja de J.B. Cassà, 6|+34685071689|https://www.blaudemar.com/|5|44|41.5784541|2.5508459|16263029193652648740
+Mima´t Yuva|Beauty salon|Carrer d'Avall, 12|+34618334306||5|41|41.5790728|2.5502302|1467487221186023144
+Bareu Estètic|Beauty salon|Rial de Pau Costa, 26|+34653756183|https://bareuestetic.com/|4.9|41|41.5817232|2.5534445|15514638767702427451
+Harmonia del Massatge / Masajes Arenys de Mar|Massage therapist|Av. Pau Costa, 56|+34685796900|https://harmoniadelmassatge.online/|4.9|41|41.5859343|2.5517057|8045526022928581638
+Guachil Barbería|Barber shop|Rial de Pau Costa, 10|+34619906288|https://guachil.booksy.com/|4.8|40|41.5803746|2.553915|433415319239020133
+ALMA ARENYS|Beauty salon|Plaça de l'Església, s/n|+34618166230|http://almanails.com/|4.3|39|41.5804397|2.5494866|1107210028353391465
+Minimal nails ByK|Nail salon|Riera del Bisbe Pol, 87|+34667602190|http://kristelsanz.ringana.com/|5|38|41.5816552|2.5490669|4590022238989393304
+TerranovaCNC 45|Pet supply store|Carrer de Josep Anselm Clavé, 7|+34937922804|https://www.terranovacnc.com/tiendas/tienda-productos-mascotas-arenys-de-mar/|4.6|95|41.5795722|2.5519945|13203482682195081014
+Clínica Dental Restrepo|Dentist|Carrer d'Avall, 5, Local Bajos 1ª|+34654825622|http://www.restrepodental.com/|4.6|93|41.5788493|2.5510358|7134216776305054461
+Peluqueria Canina y Felina Espai Gos|Pet groomer|Carrer Rial Llarg, s/n, km 655|+34617158280||4.9|49|41.5743055|2.5393982|18386253266607615740
+Centre Odontològic el Rial|Dentist|Rial de sa Clavella, 36|+34937922101|https://clinicadentalrial.com/|4.8|45|41.5803598|2.549114|3591104235639511636
+URBAN DOGS|Pet groomer|Carrer dels Capellans, s/n, local 2|+34680744043||4.9|37|41.581367|2.5538253|5715502121921942862
+peluqueria canina. KANIA la perruqueria dels animals|Pet groomer|Carrer de Sant Joan, 39|+34930134921|http://kania.cat/|4.9|29|41.5777077|2.5479782|3009187879517170150
+Hotel Dormsy|Hotel|Carrer de l'Església, 65|+34629031224|https://dormsy.cat/|4.9|22|41.5822382|2.5478151|16834401657121823757
+Holidays a Arenys de Mar i Muntanya|Holiday apartment rental|Av. Remei, 8|+34667571234|http://sites.google.com/view/holidaysenarenysdemar|4.9|15|41.5761273|2.5347895|10506825871184950234
+Arenys Holidays – Casa de disseny a Arenys de Mar|Holiday apartment rental|Carrer del Bisbe Català, 48|+34670479856|https://arenysholidays.com/|5|5|41.5802294|2.5528327|4026105419649587432
+La Villa Mariposa|Holiday apartment rental|Carrer de Joan Colom i Agusti, 2|||4.8|5|41.5831292|2.5556309|6767917709523923422
+SYNERA ANNA|Guest house||||5|4|41.581542|2.547225|17570523141192691943
+Xalet al Maresme|Hotel|Carrer Serrat del Portinyol, 4|||4.7|3|41.5844366|2.5598369|13918858095241000921
+Ferreteria L' estri|Hardware store|Riera del Pare Fita, 58|+34937958433||4.5|78|41.583869|2.547705|13343011435868233808
+Autoescola Arenys|Driving school|Carrer de Josep Anselm Clavé, 3|+34937958067|https://autoescolarenys.com/|5|61|41.5796086|2.5517369|3267827561280717388
+Kids&Us - Anglès per a nens|Language school|Riera del Pare Fita, 81 - 85|+34619121695|https://www.kidsandus.es/es/academias-ingles/arenys-demar|4.8|52|41.585813|2.5455196|4197485652364084736
+Autoescola Natura Arenys de Mar|Driving school|Riera del Bisbe Pol, 46|+34640884619|http://www.autoescolanatura.com/|4.3|24|41.5803378|2.5506955|5576612624794789727
+LOTTA Training Arenys Box|Gym|Ctra. Port, 29|+34933977023|https://lottatraining.com/arenys/|4.9|19|41.5800418|2.5593202|7960574452568560904
+Can Majó d'Arenys de Mar|Restaurant|Passeig de Ronda, 5|+34937923154|http://facebook.com/canmajo|4.5|338|41.5893334|2.5425999|8891750086707256023
+La Tapeta del Mercat|Tapas bar|Riera Bisbe Pol 80-85 Parada 1, Riera del Bisbe Pol, 80|+34937920693||4.3|206|41.581235|2.550075|788669331015128413
+Va parir quin menjar!|Restaurant|Passeig de Ronda, 16|+34653677342||4.4|147|41.5893783|2.5422049|14605888343589598492
+Les Teules|Restaurant|Riera del Pare Fita, 119, 121|+34699167358||4.9|75|41.5889565|2.5436386|7806981690399783566
+Bar Teatre Seràfics|Cafe|Carrer de Josep Baralt, s/n|||4.4|61|41.5819662|2.5469044|17280955063689491000
+Ganut gelats eco i +|Ice cream shop|Riera del Bisbe Pol, 38|||4.9|61|41.5800986|2.5508669|4109848138827866031
+Bretones|Bar|Passeig Xifré, 5|+34613135304||4.8|48|41.5791687|2.5522401|5553993073607127712

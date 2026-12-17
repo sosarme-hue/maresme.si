@@ -48,3 +48,19 @@ Sentits Centre d'Estètica|Beauty salon|Av. Panagall, 73|+34931097751||4.8|58|41
 Estudi 23 Solucions immobiliàries|Real estate agency|Rambla Francesc Macià, 4|+34634641538|http://www.estudi23.es/|5.0|33|41.6102366|2.540415|6389038448738849661
 Finques Riera FR|Real estate agency|Carrer Pau Casals, 1|+34931450594|http://www.finquesriera.com/|4.5|10|41.6158019|2.5400387|14992474714783837936
 Finques La Riera - Arenys de Munt|Real estate agency|Rambla Sant Martí, 33|+34602257447|https://www.finqueslariera.com/|4.6|9|41.6096241|2.5404225|6203963880326045816
+Restaurant Tres Turons|Catalonian restaurant|Ctra. de Torrentbó, 23|+34937951446||4.3|2491|41.5962069|2.5111911|12930711419686625694
+Mobles RUM|Furniture store|Rambla Francesc Macià, 22|+34678490305|https://moblesrum.com/|4.6|53|41.6107156|2.5402513|13734598437997483837
+Detalls Rosa|Jewelry store|Rambla Riera i Penya, 39|+34937938268|https://www.detallsrosa.wordpress.com/|4.6|52|41.6066979|2.5404098|9080184237680221196
+HISOP|Toy store|Rambla Francesc Macià, 26|+34937938023|http://www.hisop.cat/|4.7|46|41.610743|2.540145|14384972675897832071
+Floristeria Bouquet de Sonia|Florist|Riera, Rambla Sant Martí, n 3|+34677157484|https://www.elbouquetdesonia.com/|4.8|30|41.6081628|2.5406622|13641971099916640093
+Farmàcia Mias|Pharmacy|Rambla Sant Martí, 48|+34937938201||4.9|24|41.6093903|2.5406844|17659803252638904649
+Espardenyeria Rifà|Shoe store|Rambla Sant Martí, n.41|+34937938490||5|20|41.6098956|2.5403615|3610598744494828485
+Farmàcia Estrella Yolanda Sanchez Boix|Pharmacy|Rambla Riera i Penya, 37|+34932325796||4.7|17|41.6065653|2.540412|5114624258040229675
+Montse Perruqueria|Beauty salon|Carrer Sant Antoni, 16|+34616775764||4.7|49|41.6122875|2.5397124|15689435686346310225
+perruqueria marta|Hair salon|Carrer de les Flors, n 33|+34609748026||4.6|40|41.6112617|2.5387132|9108373527868623527
+Serveis Veterinaris|Veterinarian|Rambla Riera i Penya, 53|+34937951494||4.5|35|41.607108|2.5405622|14285920495556958100
+CLÍNICA DENTAL ARENYS DE MUNT/ Dra.E.Blanco - Dr.E.F. Ledesma|Dentist|Rambla Riera i Penya, 61|+34937951506||4.9|35|41.6073093|2.5406779|7367072473777673905
+Pinsos Torrent|Pet store|Carrer Rial de Can Bellsolell|+34617569400|https://pinsostorrent.es/|5|21|41.6119072|2.5429605|8502568777688371367
+AIKIEN - MUTOKUKAI Honbu Dojo|Gym|||http://www.mutokukai.org/|4.9|15|41.6203976|2.5556714|1054426520781581723
+Guingueta de Can Jalpí|Restaurant|Parc can jal pi|+34611761666|https://elchiringuitodecanjalpi.eatbu.com/|4.6|108|41.5956855|2.5418078|7726312550839133588
+El Forn Del Cafè Scp|Bar||+34627163998||4.3|75|41.6157499|2.5397538|5773460615106430535

@@ -15,3 +15,24 @@ Melmelària|Farm shop|Carrer Sant Isidre, 13b|+34654106465||4.8|62|41.4770854|2.
 La Cuina de Can Vilaró|Takeaway|Carrer del Centre, 8|+34647996755||4.7|60|41.4823017|2.2686487|15112939525766269455
 VIUHI – Adrià París   Immobiliària a Tiana i Maresme|Real estate agency|Carrer del Centre, 14|+34616807789|https://www.viuhi.com/|4.6|52|41.4826221|2.268669|16704672047835873620
 Alberg La Conreria|Hostel|Carretera B-500, Km 6|+34934100100|https://www.peretarres.org/|4.2|452|41.4916216|2.2522903|2213227656833046023
+iGreen eco services|Garden center|Ctra. Conreria, km. 3, 5|+34934976004|http://www.igreenservices.net/|4.5|90|41.4757898|2.2578725|11900690994333295301
+Malenkas|Pastry shop|Carrer Jaume Amat, 18|||4.9|57|41.4801074|2.2676651|12983318893101141849
+Floristeria Verd És Bo|Florist|Carrer Sant Cebrià, 1|+34933955400||4.7|28|41.4834126|2.2684468|13924268871772594596
+Rodó Obrador|Bakery|Carrer d'Anselm Clavé, 4|+34611742602||5|27|41.4810287|2.2682657|15028092270387124377
+Centre d'estètica Lilacs|Beauty salon|Carrer Matas, 95, Loc 1|+34934653619||4.8|25|41.4730938|2.2740141|8310242103209179285
+Zerostress Tiana|Beauty salon|Passatge Francesc Moragas, 10|+34611732934|https://zerostresstiana.my.canva.site/|5|16|41.4826456|2.2683765|15296781313852306056
+Decor Casa|Home goods store|Passeig de la Vilesa, 7|||4.5|39|41.4805239|2.2683934|2875707867580542141
+Els Horts de Ca l'Elias|Farm shop|Carrer Riera de Tiana, 55|+34615918360|https://instagram.com/caleliastiana|4.8|53|41.4750689|2.266526|9725872666057191107
+El9xoco|Cafe|Passatge Francesc Moragas|+34931383736||4.4|51|41.4826882|2.2685121|3233988377777726782
+Tallers Tiana|Auto repair shop|Passeig de la Vilesa, 14|||4.9|49|41.4794537|2.268716|16032331743236439510
+Condis el Teu Super|Supermarket|Av. Ciutadella, 5|+34933981213|http://www.condis.es/|4.3|48|41.4773176|2.2717407|9996179038074039427
+La Centraleta|Bar|Carrer del Centre, 18|+34682137836||4.8|43|41.4827883|2.2686811|9841015779605900182
+Elsa Beltrán Tiana - Masajes y Psicoterapia|Massage therapist|Av. Creu de Terme, 11, ed1, 1, 1|+34659242211|https://www.instagram.com/entucuerpo_aturitmo/|5|36|41.4762024|2.2683197|15585689835801670416
+Can Riera|Cultural center|Carrer de Lola Anglada, 18|+34933955011||4.3|32|41.4823147|2.2691388|7422606655736325010
+La Vermuteria Can Pau|Restaurant|Carrer del Centre, 18|+34931240865||4.5|31|41.4827537|2.2686502|14903808142511624333
+Els Horts de l'Alegria|Greengrocer|Camí de Can Andreu|+34623504736|http://hortsdelalegria.com/|4.8|26|41.4902994|2.2712732|6533112356232172863
+Farmàcia Costa Mena|Pharmacy|Passeig de la Vilesa, 8|+34638182215|https://www.facebook.com/farmacia.costamena|4.8|24|41.4802971|2.2681511|851014337744398221
+Infinit. Espacio de Terapias Evolutivas|Yoga studio|Carrer Pau Casals, 1|+34657861863|http://www.infinitterapiasevolutivas.com/|4.6|22|41.478134|2.271158|3794787918407579906
+Centre de Jardineria Can Nolis|Garden center|C. Edith Llaurador, 27|+34666479914||4.3|21|41.4877471|2.2657229|17023962648348801772
+Quissos|Pet groomer|Passatge Francesc Moragas, 2|+34658602292||4.7|21|41.4827173|2.2683237|1726199459204534345
+Kids&Us Tiana|Language school|Carrer del Centre, 12|+34934657605|https://www.kidsandus.es/es/academias-ingles/tiana|5|20|41.4825342|2.2687739|6776990479829087199

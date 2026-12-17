@@ -22,3 +22,10 @@ Hotel Sorli Emocions|Hotel|Carrer Lluís Jordà Cardona, 2|+34937538240|https://
 Nits de Bosc|Bed & breakfast|Camí de can Lloberas, 14|+34629707915|http://www.nitsdebosc.com/|4.6|143|41.5354449|2.3254414|11505549714037530739
 Finques Furquet|Real estate agency|Finques Furquet, Carrer Manuel Moreno, 31|+34936386175|http://www.finquesfurquet.com/|4.5|74|41.5152861|2.3607305|17295076284303651118
 Finques Tramit|Real estate agency|Carrer Manuel Moreno, 2|+34937530140|https://www.finquestramit.com/|4.2|34|41.5170023|2.3583059|3195698265663694751
+Blaucasa|Baby store|Carrer Salvador Espriu, 16|+34663718009|https://blaucasa.com/|4.8|26|41.51668|2.36591|7246696327760758182
+Carnisseria Maria José|Butcher shop|Mercat de Can Robinat, Riera de Targa, 47, parada, 5|+34937537730|https://instagram.com/carnisseriamj|4.9|73|41.516835|2.3621525|11374920617109444872
+Devnani Pastelería|Pastry shop|Carrer Juan de la Cierva, 15, Nivel 4, Local 16|+34682572087|https://devnanipasteleria.com/|5|21|41.5134343|2.3649349|6395203517108284697
+Barbería Nel|Barber shop|Carrer Pius XII, 11|||4.9|98|41.5140133|2.3595386|16807581842494849606
+Dala Estètic|Beauty salon|Carrer del Pi, 2|+34693009073||5|69|41.5138369|2.3631534|17355322868868878874
+Centre Veterinari LOVET|Veterinarian|Carrer Rafel Riera i Prats, 9|+34938074870||4.9|101|41.5167997|2.3616236|7452651988795740279
+Parc de la Serralada Litoral|Park||+34937540024|https://parcs.diba.cat/web/litoral|4.6|252|41.5256694|2.3404346|9459063890567048516

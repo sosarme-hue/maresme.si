@@ -73,3 +73,53 @@ Horus Real Estate Agency & Decor|Real estate agency|Carrer de Sant Antoni, 48|+3
 Calella Rentals|Holiday apartment rental|Carrer de Jovara, 69, Bajos|+34651908099||4.8|39|41.6124195|2.6575365|6323588464314169404
 Un Lloc Per Viure|Real estate agency|Carrer de Sant Joan, 88|+34930137606|http://www.unllocperviure.cat/|4.9|35|41.6159428|2.6609061|16980634142144258265
 Art Promocions - Finques Calella|Real estate agency|Carrer d'Anselm Clavé, 105, 107 Local|+34937660690||4.3|32|41.613509|2.6625129999999997|4898949034433708998
+bonÀrea|Butcher shop|Carrer de Sant Joan, 94|+34937697538|http://www.bonarea.com/|4.4|157|41.6160654|2.6608169|17778284218193027488
+El Tall|Deli|Carrer de Romaní, 29|+34931745813|http://eltall.es/|4.3|131|41.6134197|2.6581791|4661970011317523984
+Pesca Salada Virtut|Deli|Carrer de Costa I Fornaguera, 83|+34696887397||4.4|81|41.61726|2.66613|15728671381410713961
+Tulsà, fruits secs|Candy store|Carrer de Sant Joan, 65|+34634537836|https://sites.google.com/tulsa.eu/tulsa-fruits-secs|4.7|75|41.6151601|2.6612463|4820992217413004581
+La Sirena|Frozen food store|Carrer de Sant Joan, 73|+34937664348|https://www.lasirena.es/|4.4|53|41.6154154|2.6610481|9019218332472011127
+Carnisseria Montse I Eva|Butcher shop|Carrer de Costa I Fornaguera, 122|+34937664031||4.4|50|41.6182255|2.6655748|11790658754847725017
+Vinalium|Wine store|Carrer de l'Església, 193|+34937049657|https://vinalium.com/|4.3|47|41.6153697|2.6638879|8687611814439868873
+Forn Ca L'alba|Bakery|Passatge Mercé Rodoreda, 6|||4.3|43|41.6199145|2.6659461|15668899198976038063
+Pastisseria Pessic|Pastry shop|Carrer de la Indústria, 89|+34634990173|https://www.instagram.com/pessicpastisseria|5|36|41.61694|2.66509|2894589119289588233
+Rose mary|Pastry shop|Carrer de la Indústria, 135||https://bymary-pasteles.com/|4.9|33|41.6178612|2.6644773|12953059951182598577
+Carnisseria Halal Alimentació|Butcher shop|Carrer de la Bruguera, 251|+34671942524||4.3|32|41.6166544|2.6654919|11659645354077565994
+Can Vives Carnisseria Rostisseria|Butcher shop|Carrer de Sant Joan, 89|+34937690224|http://www.canvives.cat/|4.7|28|41.6157433|2.6608684|5532982729237613889
+Peixos Canal Carbó|Fish store|Carrer de Sant Joan, 103|+34937697656||4.5|25|41.6160724|2.6606668|2958870654809466470
+Peixos Serra|Fish store|Bruguera cantonada amb Amadeu, Carrer de la Bruguera, 217|+34937693904||4.7|21|41.6162452|2.6643727|10663616092268132697
+Carnisseria Al Mobaraka|Butcher shop|Carrer de Monturiol, 161|+34691146412||4.7|18|41.6196394|2.6675314|2164316849790804087
+Idalma Estilista|Hair salon|Rierany dels Frares, 13|+34937664400||4.7|262|41.6166328|2.6703721|3891910818920159003
+Carmen Casilla Nails Academy|Beauty salon|Carrer de Francesc Matas i Rodés, 16|+34676266708|https://carmencasillaacademy.com/|5|242|41.6145384|2.66247|12959887280136894320
+Fashion Nails - Salon De Uñas VIETNAMITA|Beauty salon|Carrer d'Amadeu, 39, Local - 1|+34631995932|https://instagram.com/fashion_nails_vietnamita|4.5|212|41.6154979|2.6646539|17603221665460952441
+Prim Quiromassatge|Massage therapist|Carrer Rierany dels Frares, 11|+34654522740|https://primquiromassatge.com/|5|190|41.6165607|2.670417|17256498210971684620
+Nhoa|Beauty salon|Carrer de Cervantes, 22|+34675955720||4.8|162|41.6161458|2.6682264|11680264398027076602
+Perruqueria i Estètica Puigvert|Hair salon|Carrer d'Amadeu, 78, Amadeu 78|+34937692608|https://puigvertcalella.cat/|4.8|142|41.6164656|2.6643536|16028225887814394491
+Acadèmia Calella|Hair salon|Carrer de Jovara, 324|||4.3|141|41.6152408|2.6662955|9208765978907936292
+Jean Louis David Calella|Beauty salon|Carrer de l'Església, 302|+34937665232|https://www.facebook.com/jeanlouisdavid.calella|4.3|134|41.6165412|2.6675675|2070660387853136218
+BARBERIA PARÍS|Barber shop|Carrer de l'Església, 189|+34931858173|https://instagram.com/barberia_.paris|4.3|134|41.6153408|2.6637956|9548198381128013608
+EL MOHA BARBERSHOP EL ARTISTA|Barber shop|Carrer de l'Església, 292|+34632885509||4.4|128|41.616372|2.6671378|10229137624028524916
+Ali Peluquería|Barber shop|Carrer de Sant Pere, 54|+34642172181||4.7|93|41.6151209|2.6627045|1745623000548030867
+Arlequín Tattoo Calella|Tattoo shop|Carrer de l'Església, 149|+34652584638||4.5|90|41.615003|2.6623261|6929277583589941512
+Rizzos Estilisme|Hair salon|Rierany dels Frares, 75, Loc 1|+34608339354|http://www.instagram.com/peluqueria.rizzos.calella|4.8|84|41.6183951|2.6689902|12962941329937896836
+Perruqueria Salvi|Hair salon|Carrer de Sant Pere, 24|+34937695044||4.8|79|41.614375|2.663148|7258315434318369465
+Origen & Beautè|Nail salon|Carrer de Sant Joan, 60|+34615388737||4.5|71|41.615093|2.6614328|1086354803065316878
+Hello Nails|Nail salon|Carrer de l'Església, 302|+34633368739|https://hellonails.com/|4.4|69|41.6165412|2.6675675|80739674626477113
+Paki Blinders|Barber shop|Carrer d'Amadeu, 2|+34642172181||4.4|64|41.6148222|2.6652432|7455504499521320011
+La397BARBERSHOP CALELLA|Barber shop|Carrer de l'Església, 312|+34936043423|https://www.instagram.com/la397_barbershop|4.8|63|41.6165642|2.6677239|11524299201927336705
+Carles Narcís perruquers|Hair salon|Carrer de Francesc Matas i Rodés, 5|+34937693570|https://www.facebook.com/CarlesNarcisperruquers/|4.6|61|41.6144088|2.6624638|11540180980259374603
+Centre Estética Noelia|Beauty salon|Carrer de Costa I Fornaguera, 52|+34937423677||4.3|61|41.6166821|2.6665845|1186207890740757279
+Lidia López Makeup|Hair salon|Carrer de Sant Antoni|+34613034471|https://lidialopezmakeup.com/|4.7|58|41.6174013|2.6647799|17886995734233399330
+I Capelli|Hair salon|Calle iglesia, n.294|+34931090237||4.9|56|41.6163674|2.6672774|16953108329511153188
+Dina Centre de Bellesa|Beauty salon|Carrer de l'Església, 141|+34624858635||5|56|41.6149005|2.6621192|9537600821305001528
+Josep Estañol Masvidal|Veterinarian|Rierany dels Frares, 25|+34937661196||4.8|198|41.6169958|2.6700801|4347670894851774661
+Clínica Veterinària Tecnos|Veterinarian|Carrer de la Bruguera, 185|+34937664063|http://www.tecnosvet.com/|4.7|188|41.6159312|2.6634345|2725918977383573513
+Instituts Odontològics - Clínica Dental Calella|Dentist|Carrer de l'Església, 309|+34936072030|https://ioa.es/clinicas/clinica-dental-calella/|4.8|174|41.6165866|2.6674941|10935705281281232888
+Bitxos|Pet store|Carrer de la Bruguera, 189|+34937695835||4.6|95|41.6159484|2.6635329|13703180367565376281
+VECTIS. Centre de fisioteràpia, osteopatia, nutrició, pilates i més.|Physical therapist|Carrer de la Bruguera, 127|+34937665615|http://www.vectis.es/|4.9|80|41.615374|2.661772|8391835649478196612
+Peluquería Canina Quatre Potes|Pet groomer|Carrer de Sant Antoni, 17|+34603569228|https://www.instagram.com/quatre_potes_elgauchito.es/|4.9|78|41.6161877|2.6616277|4791334372499209108
+Ortodòncia Bibiloni-Tribó|Dentist|Carrer de Sant Pere, 129|+34937695582|http://www.bibiloni-tribo.com/|4.9|54|41.6169903|2.6612189|16980273363186472188
+Autoescoles CAP FORMACIÓ Calella|Driving school|Carrer d'Anselm Clavé, 181|+34937693882|http://www.capformacio.cat/|4.9|487|41.6150972|2.6668439|2497256828238893882
+Som Fit|Gym|Passatge Mercé Rodoreda, 10, Loc C|+34623181406|http://www.somfit.cat/|5|179|41.6199073|2.6660388|10085599253285873497
+Bosch Car Service - Tallers Reyner|Auto repair shop|Carrer de Sant Jaume, 391|+34937660181||4.9|107|41.6186248|2.6636551|17212773508967135554
+Escola de Dansa Eva Torró|Dance school|Carrer de Jovara, Local dreta 446 Baixos|+34650038446||4.3|52|41.6166982|2.670189|6561267323139197899
+Autoescola Solé Calella|Driving school|Carrer de Sant Jaume, 338|+34937661937|https://www.autoescolasole.com/|4.3|43|41.6178552|2.6629477|11363255370996194642

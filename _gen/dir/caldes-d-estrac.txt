@@ -25,3 +25,12 @@ Vives Homes|Real estate agency|La Riera, 12|+34937913051|https://vives-homes.com
 Harada Sushi|Sushi restaurant|La Riera, 17 (Mercat, parada 2)|+34692958997||4.9|59|41.570487|2.5269039|3335786186952053191
 DYH Dynamic Hotels|Hotel|Carrer de la Santema, 25|+34620423774|https://www.dyhotels.com/|4.0|902|41.5728916|2.527824|2049530649142494550
 Apartaments Voralmar|Holiday apartment rental|Carrer del Remei, 2|+34640711158|http://www.apartamentsvoralmar.cat/|4.8|45|41.570511|2.5261754|13127867859211342234
+CASALOCO|Tapas bar|Camí Ral, 32|+34600784485|https://www.casaloco.es/|4.7|49|41.5702718|2.5277452|8496291092661794252
+La Farmàcia de Caldes d'Estrac|Pharmacy|La Riera, 20|+34937910421|http://www.lafarmaciadecaldes.com/|4.7|22|41.5698334|2.5272674|13218695756577126376
+SUP Caldetes|Clothing store|Passeig dels Anglesos, 6, Passeig del Mar, 4||https://instagram.com/sup_caldetes|5|22|41.5690957|2.529121|6620909511669631557
+Peixateria la Xarxa SL|Fish store|La Riera, 17|+34937913247|https://instagram.com/peixateria_laxarxa|4.5|32|41.5704942|2.5269099|7002507387099698997
+Marta Perruquería Unisex|Hair salon|Camí Ral, 40|+34937912767||4.7|44|41.5704892|2.5283315|11107369030375253914
+M&J Perruqueria|Hair salon|La Riera, 40|+34638070703|https://www.facebook.com/MJ-Perruqueria-833639570016804/|4.8|42|41.5706599|2.52729|13509507540696105294
+DELALUZ Yoga|Yoga studio|Carrer Cami Nou, 1, Baixos|+34620711814|http://www.delaluzyoga.com/|5|38|41.5726038|2.5260896|14714430683062545912
+RELS IOGA|Yoga studio|Camí Ral, 23||https://relsioga.cat/|4.7|37|41.5703938|2.5276271|16297363424344911172
+Perruqueria Caldes d'Estrac, Estrac Styles|Hair salon|Carrer Sant Pere, 4|+34936119076|https://m.facebook.com/Perruqueria-Estrac-Styles-1983132792008356/|4.3|24|41.569794|2.5281561|16715821192533126091

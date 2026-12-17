@@ -21,3 +21,14 @@ Daniel de Celis Fisioteràpia|Physical therapist|Carrer Ignasi Mas Morell, 15|+3
 Trencall|Takeaway|Carrer Nou, 23|+34937603642||4.3|117|41.6017369|2.6234449|7204472143602796545
 Tallers Ribas Castrol Service|Auto repair shop|Carrer Sant Galderic, 8|+34937604643||4.8|143|41.6075285|2.6048572|14863333352284270575
 Premium Houses Sant Pol de Mar|Real estate agency|Carrer Nou, 51|+34937601234|https://www.premiumhouses.es/|4.7|18|41.6021052|2.6243211|2064447576448447332
+Les Garrofes|Restaurant|Carrer Sot de la Coma, 20|+34936797962|https://www.instagram.com/les_garrofes|4.5|70|41.6038187|2.6190735|17827543831530126541
+Brasa Nova Express|Restaurant|Carrer Ferrocarril, 7||https://brasanovaexpress.lovable.app/|4.6|50|41.6019487|2.6249629|7019490232970294680
+Amargant Sant Pol|Hardware store|La Parcela, Carretera Sant Cebria, 1|+34937600112|https://www.amargant.com/showroom/sant-pol/|4.3|406|41.6058815|2.6061416|18346577001759487946
+Tai Chi wushu Sant Pol de Mar|Sports club|Carrer de Santa Clara, 2|+34631597524||5|19|41.6018047|2.6220697|5260076541440599141
+Ferreteria Sant Pau|Hardware store|Pujada de Sant Pau, 5|+34937600035|https://www.cadena88.com/es/store/xaubuch|4.6|15|41.6022946|2.6248369|14953607112985850628
+Farmàcia Lafayette Esther Alegre|Pharmacy|Carrer Pau Simon, 32|+34937601241|https://www.ecoceutics.com/farmacia/farmacia-esther-alegre/|4.3|108|41.6031651|2.6255873|9224035385731012151
+Crazy Hair|Hair salon|Carrer Manzanillo, 45|+34937600613||4.3|106|41.6019999|2.6230501|17855358835390946224
+Ca la Teresa|Butcher shop|Carrer Roger de Flor, 21, Baixos|+34937600391||4.8|96|41.6032444|2.6241119|12636537184322162217
+El Punto 24H|Supermarket|Avinguda Doctor Furest, 21||https://www.instagram.com/elpunto24h_santpol/|4.8|35|41.60181|2.6272167|5764063914578160411
+Apotecaria Farmacia Carrer Nou|Pharmacy|Carrer Nou, 37|+34937600508|https://farmaciaauroracausin.cat/|4.7|20|41.6019311|2.6239366|4824041634103586491
+La Sara outlet|Clothing store|Carrer Nou, 9|+34930425785||4.9|16|41.6016562|2.6230647|2526669882024995592

@@ -196,3 +196,225 @@ Vita Liberté Gimnàs|Gym|Passatge de la Bòbila|+34638414644|https://www.vitali
 Càmping Barcelona|Campground|Avinguda del Maresme, 665|+34937904720|http://www.campingbarcelona.com/|4.2|3797|41.5513733|2.4828059|11177901871567476486
 Càmping Touring Mataró|Campground|Carretera de Valldeix, 15|+34937902257|https://campingtouringmataro.com/|4.3|469|41.5608853|2.4457207|11013463396137130060
 Matarolux Bonaire|Holiday apartment rental|Carrer Bonaire, 4|+34669867004|http://www.matarolux.com/|4.6|15|41.5411928|2.4441594|11883512779840251399
+Bar Casa Pepe Mataró|Restaurant|Avinguda de Puig i Cadafalch, 18|+34626976895|https://www.casapepemataro.com/|4.3|3003|41.5405562|2.434296|8157448278849029478
+Bar La Morera Mataró|Restaurant|Av. del Maresme, 507|+34937960754|http://www.lamoreramataro.com/|4.3|2344|41.5405922|2.4553442|8777607176316000056
+UDON|Asian restaurant|CC Mataró Parc, Carrer Estrasburg, 5, Local 106|+34937994760|https://www.udon.com/ca/restaurant/udon-mataro-parc|4.3|2197|41.5545962|2.4335917|7205084855659427425
+ALSUS BAR RESTAURANT|Restaurant|Ronda dels Països Catalans, 86|+34937574676|https://alsuswebsite.pages.dev/|4.3|2095|41.5546024|2.4418833|1434835287454955824
+KE d KE|Restaurant|Ronda Mossèn Jacint Verdaguer, 55|+34931142665|https://kedke.es/|4.3|1664|41.5444208|2.4365958|3241357103465380992
+La Famiglia se sienta a la mesa|Italian restaurant|Pl. de Santa Anna, 6|+34936227734|https://lafamigliarestaurantes.com/restaurantes/mataro/|4.3|1619|41.5381654|2.4444937|2870213880343704356
+Restaurant Mataró Sèsam Negre|Sushi restaurant|Carrer la Rambla, 40|+34937551801|http://www.restaurantsesamnegre.com/|4.3|1406|41.536818|2.4436527|2361267930789705026
+Bar Acuario Mataró|Tapas bar|Avinguda de Puig i Cadafalch, 205|+34935352915||4.3|1200|41.540546|2.4224903|506750683135893304
+Er Tapeillo (Salva Solís)|Tapas bar|Carrer de Domènec Matheu, 51|+34931456139||4.4|1188|41.5375188|2.4315508|2056935221219573578
+RUSTIK BAR RESTAURANT|Bar|Passeig Marítim, 324, Local 49-50|+34678826244|https://rustikmataro.com/|4.3|1079|41.5325639|2.4469068|15988396942491888925
+Granja Caralt|Ice cream shop|Carrer de la Riera, 91|+34937903225|https://www.granjacaralt.com/|4.3|1015|41.5408057|2.4440807|14849710678762127396
+Restaurant Mendieta Platja|Restaurant|Platja de Sant Simò S/N|+34630500762|https://mendietaplatja.com/|4.3|880|41.5409284|2.4574742|2725339311737691033
+La Granaína Taberna Andalusa|Bar & grill|Riera de Figuera Major, 53|+34931281912||4.4|855|41.5539254|2.4418024|5436014453304376300
+Restaurant Nuus|Catalonian restaurant|Passeig Marítim, 324|+34932226006|https://nuusrestaurant.com/|4.3|823|41.5307327|2.444002|2233511798516539910
+Emilio's Bar|Bar|Ronda de la República, 123|+34938536092||4.3|750|41.5368864|2.4368891|6873046416099685126
+Bonpreu|Supermarket|Carrer Moratín, 38-40|+34937936410|https://www.bonpreuesclat.cat/|4.3|748|41.541189|2.437377|3028803208279921925
+El Casal de la Nova Aliança|Restaurant|Carrer Bonaire, 25|+34937551561||4.3|589|41.541584|2.445379|12460081858904745799
+Bar Of Duty|Bar & grill|Carrer de la Riera, 171|+34934409541||4.4|555|41.5440365|2.4423319|8306592991994345436
+Restaurant El Bocado|Restaurant|Carrer Foneria, 49|+34934407300||4.3|502|41.553741|2.4506569|5310809426465600682
+El rincon de mari|Cafe|Avinguda de la Gatassa, 137|+34693824175|https://www.facebook.com/Elrincondemari2010|4.3|500|41.5397933|2.4257141|5679475929940264401
+L'Altre|Bar|Carrer d'en Xammar, 6 bis|+34667824248|https://www.instagram.com/laltrecafe|4.4|476|41.5394453|2.447562|5097975821369094247
+Nova Rosaleda|Restaurant|Carrer d'Altafulla, 32|+34930089683||4.3|463|41.5392632|2.4391146|17762388637847535535
+Mil848|Tapas bar|Carrer d'en Pujol, 8|+34619981723||4.5|375|41.5391762|2.4453424|5203836498639482424
+La Montse Mataró Concept Store|Breakfast restaurant|Ronda O'donell, 3|+34627394476|https://lamontse.negocio.site/|4.4|940|41.5369147|2.4311624|14202658780049820113
+Pinmat Mataró|Hardware store|Calle General Torrijos, 5 al 25|+34937984008|https://www.pinmat.es/|4.3|396|41.5370186|2.4386961|8187548245750368369
+Juguettos|Toy store|Carrer de Barcelona, 13|+34930191926|https://juguettos.com/tiendas/juguettos-mataro|4.4|395|41.5384956|2.4455724|6275197634931754591
+Rompoda - Uniformes escolars|Children's clothing store|Carrer del Vallès, 42-44|+34937060222|https://rompoda.com/|4.4|294|41.5425716|2.423095|11829187830063659372
+Compro Or Mataró i empenyorament. Mataró Or|Jewelry store|Av. Perú, 74|+34937902726|http://www.ianor.es/|5|271|41.5508793|2.4481055|11415982627636240106
+Botiga de sabates CASAS|Shoe store|Carrer de la Riera, 49|+34937905641|https://www.casasclub.com/es/zapateria-casas-mataro-08302|4.3|197|41.5397|2.4445752|7628635533768154168
+Euromasmobles, SL|Furniture store|Carrer Mossèn Jaume Sala, 20|+34937984322|https://www.euromasmobles.com/|4.4|147|41.5402162|2.431317|11532871462305701952
+FACIL mobel - Mobles a mida|Furniture store|Camí de la Geganta, 85|+34937984474|http://www.facilmobel.es/|4.4|126|41.542141|2.4380879|5694553489823971478
+Botiga OUTLET Massana a Mataró|Clothing store|Carrer del Rosselló, 111, Bajo|+34937570068||4.4|122|41.5366952|2.4270891|18326207013047160198
+Origami Paper|Gift shop|Carrer de Sant Josep, 48|+34937987116|http://www.origamipaper.es/|4.3|113|41.539232|2.442629|1628665363347528569
+Anaïs floristes|Florist|Ronda de Sant Oleguer, 122, 124|+34679069121|https://www.anaisfloristes.es/|4.3|107|41.5520046|2.4479613|4388540171809796645
+KIBUC Ronda O'Donnell|Furniture store|Ronda O'Donnell, 26|+34937993654|https://www.kibuc.com/es/|4.3|88|41.5378718|2.4323636|14780654633345727425
+JACK & JONES|Clothing store|Centro Comercial Mataró Parc|+34617567160|https://www.jackjones.com/es-es|4.5|82|41.5548851|2.4346322|11380733217758063475
+J.Robles|Clothing store|Carrer de Cuba, 70|+34937993102||4.6|78|41.5367173|2.4411282|14856872693343951880
+Calçats Boixet|Shoe store|Plaça de Cuba, 11|+34937986803|https://boixet.cat/|4.4|76|41.5378396|2.4407829|17553687381032519630
+El Jonc Floristeria|Florist|Carrer del Músic Jaume Isern, 9|+34937983901|https://floristeriamataro.net/|4.8|70|41.5405021|2.4398914|10262798276706914542
+Adeté|Clothing store|Camí Ral de la Mercè, 405|+34674172565|https://adete.es/|4.7|64|41.536879|2.4440563|13097420877008556677
+Verde Limón|Clothing store|Avinguda de la Gatassa, 105|+34937995526|http://www.facebook.com/Verde-Limon-221613851704420/|4.3|64|41.5388574|2.4263166|8652964989829365034
+JUGUETES MATARÓ|Toy store|Carrer de Bialet Masé, 7|+34937999644|https://www.juguetesmataro.com/|4.3|62|41.5384996|2.4321416|6746819927686875454
+Trànsit - Mobles i sofàs a mida des de sempre|Furniture store|Carrer de Sant Benet, 40|+34936434858|http://www.transit-interiors.com/|4.6|61|41.538266|2.439888|6470402092413327619
+Hydroponic Mataró|Clothing store|Baixada de Santa Anna, 13|+34937909800|https://www.hyclothing.es/es/|4.8|60|41.5378935|2.4457396|4443946602400678535
+Feeling|Clothing store|Carrer de Barcelona, 38|+34931408600||4.3|58|41.5387971|2.4464767|13001491294398759873
+Calçats Boixet|Shoe store|Carrer de Barcelona, 24|+34935104966|http://boixet.cat/|4.3|56|41.5385627|2.4458139|4448539362845554089
+Llibrería Márquez|Bookstore|Muralla de Sant Llorenç, 2|+34937960281|https://llibreriamarquez.com/|4.6|55|41.5391105|2.4431304|12660372135774779368
+OROCAJA|Jewelry store|Carrer de Sant Josep, 38|+34936227416|https://www.orocaja.es/bc35-compro-oro-mataro|4.7|55|41.5394273|2.4429342|8712995518321639801
+Pastisseria Uñó|Pastry shop|Carrer de la Riera, 84-86|+34937552440|http://www.xn--pastisseriauo-tkb.com/|4.4|542|41.5410779|2.4442319|15581623768312447102
+Casa Graupera|Chocolate shop|Carrer Sant Simó, 5|+34937550222|http://www.graupera.com/|4.5|421|41.5406078|2.4472006|14985177865716477
+bonArea|Supermarket|Ctra. de Mata, 67|+34937909448|http://www.bonarea.com/|4.4|318|41.5481289|2.4517985|16064395365932345881
+bonÀrea|Supermarket|El Torrent, 54|+34937999710|http://www.bonarea.com/|4.3|274|41.5393308|2.4415079|3222297370399190737
+Pastisseria Mar|Bakery|Pg. de Ramon Berenguer III, 20|+34938582208||4.5|136|41.5360059|2.423172|1707948617597786935
+Can Serrat - Carnisseria (antiga Carnes Asturgó)|Butcher shop|Plaça Gran, 2|+34937902363|http://www.canserrat.com/|4.5|130|41.5403246|2.4468746|12555845338729523654
+La Sirena|Frozen food store|Ronda dels Països Catalans, 37|+34937414824|https://www.lasirena.es/|4.3|109|41.554207|2.4397324|12603808415805135608
+bonÀrea|Supermarket|Camí Ral de la Mercè, 552|+34932665024|http://www.bonarea.com/|4.3|89|41.534075|2.4400982|4680769431870966765
+Carnisseria Juanjo|Butcher shop|Carrer Alemanya, 22|+34937991861|https://www.carniceriajuanjo.es/|4.8|88|41.5462595|2.4306144|15082124071646515357
+Namelaka|Pastry shop|Carrer de Cuba, 96|+34930058161|https://www.namelakapasteleria.com/|5|85|41.5362327|2.4417652|6322723389451368174
+Pastisseria La Vienesa|Pastry shop|Carrer de Cuba, 52|+34937980342|https://pastisserialavienesa.com/|4.4|83|41.5371113|2.4406608|3131245582637216660
+la Sirena|Frozen food store|Plaça de Cuba, 12|+34937999166|http://www.lasirena.es/|4.3|79|41.5378682|2.4409287|1752017724595458925
+DISPENSA ITALIANA - Delicatessen y productos italianos|Gourmet grocery store|Carrer d'en Palmerola, 2, bajos 1|+34675065304|https://shop.dispensaitalianamataro.com/|4.4|78|41.5383522|2.4415755|5185968768342042063
+Valookie - Cookies estil Nova York a Mataró|Pastry shop|El Torrent, 1|+34623589294|https://www.valookie.com/|5|76|41.5405146|2.4403466|9921429674025577156
+Peixateria Barbena|Fish store|Avinguda del Maresme, 323, Fransesc Macia, 49|+34937906887||4.3|75|41.5367895|2.4492889|1461438223557171587
+Supermercats Charter|Supermarket|Carrer Major, 11|+34934188462|https://www.consum.es/supermercados/mataro-major/|4.9|71|41.540747|2.426806|8035167516349649441
+Carnisseria Atlas|Butcher shop|Carrer de València, 66|+34935364058||4.7|70|41.5389929|2.4233713|4361197974264413263
+Brujita cakes|Pastry shop|El Torrent, 12|+34667534829|https://www.instagram.com/brujita_cakes/|4.7|70|41.5403452|2.440334|9085546937426159287
+La Granja Mataró|Butcher shop|Carrer Santa Teresa, 37|+34936386240|http://www.lagranja1965.com/|4.3|68|41.5383769|2.4433765|14132154644739365053
+Carnisseria Thami|Butcher shop|Carrer Sant Joan Bosco, 73|+34671113147||4.9|65|41.538237|2.4227384|15946865676011303418
+Xarcuteries Miguel y Begoña|Butcher shop|Camí Ral El Ravalet, 123, B|+34930019065||4.8|64|41.5405165|2.4523748|6059906455875720446
+Flor De Cacau|Chocolate shop|Carrer de Sant Benet, 3|+34932226645|https://www.facebook.com/FlordeCacauBomboneria/|4.5|54|41.5385311|2.4412683|6178769289354974174
+Carnisseria Halal MATARÓ|Butcher shop|Pg. de Ramon Berenguer III, 125|+34672017752||4.6|51|41.538306|2.426285|13115382105972096791
+Pastisseria Bite me Bakery|Pastry shop|Carrer Sant Isidor, 29, Local|+34607420945|https://www.instagram.com/_biteme_bkry/|5|45|41.541895|2.4397085|13549366310460603596
+Xarcuteries Miguel i Begoña|Butcher shop|Ronda President Macià, 54|+34937999003||4.7|45|41.5343174|2.4366662|8622865968455643078
+Carnisseria Marta|Butcher shop|Ronda d'Alfons X el Savi, 143|+34930133948||4.5|41|41.5457481|2.4505462|1480744929780722816
+SUMA Francisco Rojas|Supermarket|Carrer de Francisco de Rojas, 14|+34937902522|https://tiendas.sumasupermercados.es/es/catalunya/barcelona/mataro/suma-supermercats|4.4|39|41.5423929|2.4509957|12172468116274775564
+La carnisseria de Maite|Butcher shop|Carrer Santa Maria, 17|+34930426544||4.7|37|41.539875|2.446793|17353870885902136034
+Carnisseria Paquita e Hijos|Butcher shop|Carrer de la Gatassa, 20|+34937981788||4.9|36|41.5410596|2.4254696|1310197626300832344
+Casa Moreno|Butcher shop|Ronda Francesc Macià, 90|+34937586177|http://www.casamoreno.cat/|4.7|35|41.5355838|2.435144|8505711575841919268
+Peixateria d'Arenys|Fish store|Carrer de Pablo Picasso, 48|+34698244835||4.6|35|41.5490545|2.4503145|8736307042969169516
+Vinalium Mataró|Wine store|Carrer Nou, 18|+34935169242|http://www.vinalium.com/|4.9|32|41.540861|2.4448003|5447753825074040233
+Botiga La Placeta|Caterer|Carrer de la República Dominicana, 30|+34635124096|http://www.botigalaplaceta.com/|4.9|30|41.548991|2.4490338|10560320513047370595
+Carnisseria Simo|Butcher shop|Av. Perú, 40|+34661513858||4.4|30|41.5493643|2.4483253|4257519631588238289
+Supermercats Charter|Supermarket|Av. Perú, 45|+34934635889|https://www.consum.es/supermercados/mataro-peru/|5|29|41.549836|2.448043|17606051870939040757
+Casa Moreno|Butcher shop|Carrer de la Mare de Déu de la Cisa, 46|+34937991151|http://www.casamoreno.cat/|4.7|29|41.5371042|2.4267159|17986358271536830454
+Xarcuteries Miguel I Begoña|Butcher shop|Av. d'Amèrica, 54|+34605456079||4.6|28|41.5473908|2.4472769|1529349619192265876
+ServiTeca Mataró|Gourmet grocery store|Avinguda de Jaume Recoder, 35|+34632561065||4.8|28|41.5345962|2.4429712|531301988454095279
+Depiline Center|Beauty salon|Baixada de les Espenyes, 7|+34937902862|http://depiline.com/centro/depiline-mataro/|4.3|289|41.5398349|2.448237|15781221041118798650
+Escabias Estilistes (fiveller)|Hair salon|Plaça Fiveller, 4|+34931696862|https://escabias-estilistes.com/|4.8|242|41.5429723|2.4496588|12655083985701303450
+Hache Ungles|Nail salon|Carrer de la Riera, 37|+34632805615|https://www.instagram.com/hache_nails_mataro|4.9|219|41.5394451|2.4446683|13734418203613300879
+Vademimus|Massage therapist|Carrer de la Riera, 100, bajos 1|+34937962650|https://www.vademimus.com/|4.7|216|41.5415465|2.444034|17706090143736755391
+ESPAI ÀNIMA MATARÓ|Massage therapist|Carrer Santa Teresa, 8, primer piso|+34615871636|https://www.espaianima.com/|5|215|41.5384128|2.4431216|14625172054774311604
+Cuts With Attitude|Barber shop|Ronda d'Alfons X el Savi, #19|+34687017249|https://bit.ly/CutsWithAttitude|4.8|206|41.5452131|2.443389|9306438869156513120
+Zente (Zen Terapias)|Massage therapist|Camí Ral de la Mercè, 495|+34639376019|https://www.zente.es/|5|191|41.5352515|2.4419315|15814450103066421565
+Perruqueria Pèls|Hair salon|Carrer Milans, 35|+34937573738|https://pels.es/|4.6|189|41.5404628|2.4393719|6063288391737412728
+KILLS TATTOO STUDIO|Tattoo shop|Carrer de Sant Cugat, 53|+34640340465|https://www.killstattoo.com/|4.9|184|41.53564|2.439245|10512420021916427235
+Víctor Morales Tattoing|Tattoo shop|Av. del Maresme, 405|+34650600006|http://www.vmt.cat/|4.9|176|41.5382945|2.4517996|13112807312864902390
+The Eliott's Barber|Barber shop|Carrer de Sant Benet, 13|+34936386344||4.7|164|41.53841|2.4409847|18077859859037009975
+Little Rock Tattoo|Tattoo shop|Ronda d'Alfons X el Savi, 86|+34654202309|https://www.littlerocktattoo.es/|4.9|160|41.5457348|2.447026|12761447743658137
+Paco perruquers|Barber shop|Ronda de Jaume Ferran, 41|+34937983188||4.8|155|41.5479401|2.4363933|13415433648590377756
+aka perruquers|Hair salon|Baixada de les Escaletes, 6|+34937550108||4.7|155|41.538771|2.44729|6927077644209959268
+Hater Tattoo Club|Tattoo shop|Carrer Tetuan, 6|+34632413767|https://www.hatertattooclub.es/|4.9|151|41.5382066|2.4384745|13859548721662967766
+Diamond Ungles|Nail salon|Av. d'Amèrica, 122|+34631038668||4.9|150|41.5470146|2.4509295|10498604297526680849
+Moments per a tu - Centre d'estètica|Beauty salon|Carrer de Sant Benet, 12|+34937571154||4.8|150|41.5385466|2.4408322|389181800635368250
+Centre Ungles & Estètica|Nail salon|Carrer de Sant Josep, 17 bis|+34937981239||4.4|150|41.5393539|2.4430809|9800506852509922797
+PERRUQUERIA IL SALONE MATARÓ|Hair salon|Baixada de Santa Anna, 18|+34931713547||4.8|149|41.5377951|2.4456191|3764305409236883948
+Bar de Cejas Benefit Cosmetics|Beauty salon|C.C. Mataró Park, Carr. de Cirera, S/N, Local 44-45 Planta Baja|+34618680538|https://www.sephora.es/servicios-benefit.html|4.9|148|41.5549227|2.4346777|11343022483095650478
+Barberia Khalid|Barber shop|Carrer de la Mare de Déu de la Cisa, 59|+34673736092|https://www.instagram.com/khalid.barbershop/|4.9|148|41.5366167|2.4260516|7516309829260388804
+La Barberia de Navarro|Barber shop|Via Europa, 34, local|+34930327149|http://www.labarberiadenavarro.com/|4.4|146|41.541682|2.4349949|1460425692211822521
+Perruqueria Bel|Hair salon|Carrer d'En Palau, 6|+34937904075|https://odpeluquerias.com/salones/od-peluquerias-mataro/|4.8|141|41.5397351|2.4451595|13660052316787521478
+ANISON perruqueria by Sonia Guijarro|Hair salon|Ronda Frederic Mistral, nº16|+34937414470|https://www.facebook.com/anisonperruqueria|4.7|141|41.5508258|2.4391274|17644107364994376552
+Terapia y Masaje Jessica Luna|Massage therapist|Muralla de Sant Llorenç, 14, 2º 2ª|+34631773955|https://www.terapiaymasajejessicaluna.com/|5|141|41.5388068|2.4436466|7287496534474149997
+KILENCI · Salón de Belleza y Bienestar|Beauty salon|Carrer d'Iluro, 51|+34638726527|http://www.kilenci.com/|4.5|140|41.536746|2.439882|3998031174153735354
+Alex Perruquer The Barber|Barber shop|Carrer del Rosselló, 16|+34937982041|http://peluqueriabarbero.blogspot.com/|4.8|139|41.5393981|2.4245833|13270148376374193101
+Raffel Pagès|Hair salon|Carrer Sant Joaquim, 57|+34937902849|https://raffelpages.com/es/sant-joaquim-mataro|4.6|131|41.5376715|2.4414499|4524971645900375674
+Gleny Nails|Nail salon|Camí Ral de la Mercè, 433|+34611752373|http://www.glenynails.com/|5|131|41.5362518|2.443407|5460420659717072055
+Aires de Alma. Centre d'estètica, ungles, depilació i solàrium|Beauty salon|10-12 local, Carrer Marathon|+34678533316||4.8|126|41.5367429|2.427385|5356442317969554012
+Torrents|Barber shop|Av. del Maresme, 365|+34937902281||4.8|126|41.5376105|2.4507302|7971536799293905560
+Barberia d'Íluro|Barber shop|Carrer d'Iluro, 96|+34608690253|https://labarberiadiluro.neocities.org/|4.7|119|41.5352572|2.4410538|14367499782605977483
+Perruqueria Vegas|Hair salon|Camí Ral de la Mercè, 417|+34937551436|https://www.centrosvegas.com/|4.3|118|41.5366058|2.4437689|9274133418987002706
+Teràpia Làser|Beauty salon|Camí Ral de la Mercè, 456|+34618044020|https://www.lasertherapy.es/|4.8|117|41.5360205|2.4427402|14319119278423299224
+Cocoon`ink Wellness Studio - Centro de Estética|Beauty salon|Camí de Can Quirze|+34665240334|https://cocoonink.com/|4.9|117|41.5535194|2.459263|4298412138973125348
+Clínica Dental Adeslas|Dentist|Carrer de la Riera, 157-159|+34900229922|https://www.adeslasdental.es/clinicas/clinica-dental-adeslas-Mataro|4.4|923|41.5432898|2.4426970999999997|16722418266955165856
+Hospital Veterinari Mataró 24H|Veterinarian|Carrer Castaños, 44|+34937993652||4.4|685|41.535422|2.439689|11721627982913811762
+Clínica Veterinària Santa Marta|Veterinarian|Avinguda de Jaume Recoder, 41|+34937902603|https://www.cvsantamarta.com/|4.4|450|41.53442|2.4431618999999998|6082209988343401369
+Instituts Odontològics - Clínica Dental Mataró|Dentist|Camí Ral de la Mercè, 530|+34937577181|https://ioa.es/clinicas/clinica-dental-mataro/|4.5|400|41.534782|2.440946|11332342773350052712
+Farmàcia Jordi Corona Colldeforn|Pharmacy|Ronda O'Donnell, 11, 13|+34937579293|http://www.farmaciacolldeforn.com/|4.4|389|41.5373701|2.4314413|14243535022781178740
+General Optica|Optician|Centre Comercial Mataró Parc, Carrer Estrasburg, 5, Local 124|+34937578816|https://www.generaloptica.es/es/tiendas/general-optica-mataro-carrer-barcelona.html|4.6|383|41.5546393|2.4340835|16630165094064444624
+CLÍNICA VETERINÀRIA GATASSA|Veterinarian|Avinguda de la Gatassa, 85|+34937574344||4.5|317|41.5381873|2.4269684|11180255280538998654
+gafas.es Camí de la Geganta|Optician|Camí de la Geganta, 23||https://marketing.net.gafas.es/ts/i4661476/tsc?amc=socialorg.brillende.501607.512285.55163&smc1=smc1=es-lp&rmd=3&trg=https%3A%2F%2Fwww.gafas.es%2Fstorepage%2F%3Fstore%3D23740|4.4|241|41.5438184|2.4401497|14375497814194406424
+Guaupetons Perruqueria Canina|Pet groomer|Ronda President Tarradellas, 74|+34930270545|http://www.guaupetons.com/|4.8|205|41.5384469|2.4212152|15295387557354900478
+Òptica Ximenes|Optician|Pl. de Santa Anna, 15|+34608099718|http://www.opticaximenes.com/|4.9|204|41.537561|2.4447191999999998|11977674899294091475
+Centre Veterinari Mataroní|Veterinarian|Carrer d'Esteve Albert, 38|+34937411801||4.4|192|41.5439909|2.4349068|10645345134410940017
+Perruqueria Canina Oriol Cuevas|Pet groomer|Passeig de Marina, 90|+34937998952||4.8|182|41.5257745|2.4325867|339325413324175806
+Dra. Ester Nogueras|Dentist|Carrer d'Iluro, 47|+34666158054|http://www.esternogueras.cat/|4.9|179|41.536819|2.439823|4438508790487676375
+General Optica - Visión y Audición|Optician|Carrer de Barcelona, 8|+34935464026|https://www.generaloptica.es/es/tiendas/general-optica-mataro-carrer-barcelona.html|4.7|171|41.5382639|2.4452328|3450134450660959341
+Bucalia Mataró|Dentist|Carrer de Sicília, 21|+34937416747|https://bucalia.com/clinica-dental/mataro/|4.4|171|41.540238099999996|2.4238192|7804288947452851291
+Veterinària Animalandia|Veterinarian|Via Europa, 101, local, 4|+34937414424|http://www.cvanimalandia.com/|4.6|167|41.5442325|2.4317645|17920327308161287018
+Clínica Dental Salomó   Tu dentista en Mataró|Dentist|Carrer de la Riera, 181|+34937985652|http://www.clinicasalomo.es/|4.9|151|41.5443493|2.4421067|1206769449866376572
+FISIOTERÀPIA DOSRIUS - ALFREDO BALAGUER|Physical therapist|Ronda dels Països Catalans, 62-64, local 2|+34617690494|https://www.reactivafisio.com/|5|148|41.554226199999995|2.4407400999999997|8482842544213351951
+Peluts de Mataró Perruqueria Canina i Felina|Pet groomer|Carrer d'Iluro, 104|+34645774526|https://pelutsdemataro.com/|4.7|139|41.5350951|2.4412385|14072051636595621972
+Fisio Mataró – Fisioteràpia i Dolor Crònic|Physical therapist|Carrer de Sant Cugat, 44|+34611209758|https://matarofisio.es/|5|139|41.5360106|2.4393968999999998|21710375641795491
+Fisio Clau   Fisioterapia Mataró|Physical therapist|Dentro de Fisioteràpia a Mataró   KINEMAT, Carrer del Músic Jaume Isern, 94|+34686273030|http://fisioclau.com/|5|137|41.540702499999995|2.4368649|5075430240900477733
+Unova Clínica Dental en Mataró – Tu dentista de confianza|Dentist|Ronda Francesc Macià, 9|+34617647903|http://www.unovaclinicadental.com/|4.9|135|41.5329689|2.4383543|4518456240031935493
+Sørensen Dental Clinic Mataro   Dentists Mataro|Dentist|Carrer de Lepant, 28|+34935152614|https://clinicadentalsorensen.es/|4.9|135|41.5355972|2.4443791|7368854066122650169
+Somriure Clinica Dental|Dentist|Carrer d'Esteve Albert, 6|+34937998168|https://somriure.eu/|4.9|133|41.543259|2.4339605|1857488492739859721
+Cv animalvet|Veterinarian|C, Riera de Figuera Major, 33|+34937983077|http://animalvet.es/|4.4|132|41.5530556|2.4411111|615364266910774790
+Multiópticas Mataró|Optician|PZA, Carrer de Sant Josep, 19-21|+34937909349|https://www.multiopticas.com/es/home|4.6|127|41.539314399999995|2.4430251999999997|10196877815514185192
+Clínica Dental Dr.Khoury Mataró|Dentist|Avinguda de Jaume Recoder, 2|+34937578615||5|127|41.535294|2.4420005|3551779886884209042
+PAU MUÑOZ FISIOTERÀPIA|Physical therapist|Camí de la Geganta, 93|+34600073629||5|116|41.541815899999996|2.4375370999999997|2194296739019041219
+La clave|Dance school|BATISTA Y ROCA, 29, 1º2|+34634142621||4.4|725|41.5337487|2.4269436|6709657250053750642
+Cubick Group - Ronda Mossèn Jacint Verdaguer|Escape room center|Ronda Mossèn Jacint Verdaguer, 69|+34636027089|https://cubickroomescape.es/mataro/|4.8|630|41.5448723|2.437115|1578145690301588613
+Cubick Group - Plaça Catalunya|Escape room center|Plaça Catalunya, 33|+34636027089|https://mataro.cubickroomescape.es/|4.8|545|41.5384879|2.4317464|399489727134557649
+Fitness Factory Club Mataró|Gym|Camí Ral El Ravalet, 39|+34937575900|https://www.fitnessfactoryclub.com/|4.4|540|41.541159|2.454999|12165195042392020344
+Habitació 13|Escape room center|Carrer d'Esteve Albert, 73|+34621361181|https://habitacio13.com/|5|507|41.5455594|2.4363266|14430270218411972236
+Cubick Group - Av. América|Escape room center|Av. d'Amèrica, 14|+34636027089|https://mataro.cubickroomescape.es/|4.8|485|41.5473717|2.4458749|11290291429458630675
+Mystik Room Escape|Escape room center|Carrer de Sant Benet, 68|+34640677227|https://mystikroomescape.com/|4.9|463|41.5380666|2.4389187|9220957471403822881
+RACC Autoescola Mataró Camí Ral|Driving school|Camí Ral de la Mercè, 432|+34937997198|https://raccautoescuela.es/racc-mataro-cami-ral-es/|4.8|370|41.5364794|2.4432065|3375601395931996180
+Autoescoles CAP FORMACIÓ Mataró|Driving school|Av. Velòdrom, 34|+34938314191|https://capformacio.com/|4.8|363|41.5468226|2.4402781|7636293272086451197
+Autoescola Gatassa|Driving school|Avinguda de la Gatassa, 141|+34673335897|http://autoescolagatassa.com/|4.9|325|41.5401551|2.4253893|11190256341079073580
+Autoescola OK Mataró|Driving school|Carrer de Sant Agustí, 54|+34930117427|https://autoescolaokmataro.com/|4.7|303|41.5356424|2.4457964|3090046899308185409
+Autoescola Hoy-voy Mataró|Driving school|Via Europa, 61|+34937411355|https://es.hoy-voy.com/autoescuela/mataro/home/|4.3|300|41.5434065|2.4325645|6798290628222513614
+Kadabra Escape - Poison - Escape Room a Mataró|Escape room center|Carrer Castaños, 118|+34670257823|http://www.kadabraescape.com/|5|266|41.5329101|2.4364184|15331589560478219453
+Autoescoles Beltrán|Driving school|Plaça d'Espanya, 10|+34937554088|http://www.autoescolesbeltran.com/|4.8|230|41.5445742|2.4425953|10942193887651146541
+Enredados Room Escape - Mataró|Escape room center|Ronda Roca Blanca, 89|+34633654811||4.9|215|41.5448198|2.4253594|11051827215022010629
+Autoescoles Mataró|Driving school|Carrer de Puig i Cadafalch, 195|+34937984416|http://autoescolamataro.com/|4.9|211|41.5403916|2.4234845|16951698361612566085
+EMOTION! - Escape Room per a Nens Mataró|Escape room center|Carrer de Sant Benet, 57|+34633228649|https://www.emotionescape.com/|5|206|41.5379655|2.4393547|6301951532387895486
+Salsa Republic|Dance school|Via Sèrgia, 88|+34663583387|https://m.facebook.com/Salsa-Republic-609483975823563/|4.3|205|41.5312664|2.4237687|12093253940630751408
+AUTOESCOLA MATARÓ|Driving school|El Torrent, 25, 27|+34937989373|http://www.autoescolamataro.com/|4.7|204|41.539565|2.4414092|12054528655504957305
+Gimnàs Basic Factory|Gym|Camí Ral El Ravalet, 15|+34937575900|https://www.fitnessfactoryclub.com/basic-factory/|4.3|172|41.5412892|2.4556286|14094525796195366313
+Kblanguage|Language school|Carrer d'Iluro, 5, Bajo|+34937980255|http://www.kblanguage.com/|4.8|149|41.5377819|2.4388808|5144699449394080375
+The Cave Mataró|Sports club|Carrer Abat Escarré, 25|+34930153930|http://www.thecavemataro.com/|4.8|143|41.5303639|2.4271037|371343848967182689
+AUTOESCOLA MATARÓ|Driving school|Passeig Desviament, 4|+34937986053|http://www.autoescolamataro.com/|4.7|132|41.5478559|2.4424937|5014680856925053278
+Autoescola Mataró Josep Pla RACC Start|Driving school|Carrer Josep Pla, 1|+34937997198|https://raccautoescuela.es/autoescuelas-mataro/|4.9|121|41.5513477|2.4410247|12266351275036973470
+Escola i teràpies Ekilibra't|Yoga studio|Camí Ral de la Mercè, 495, 3º|+34629479946|http://www.ekilibrat.net/|4.9|117|41.535235|2.4419474|6074958084395008374
+Team Antonio Campoy|Gym|Carrer de les Remences n°14, 1r piso, Nave 4|+34626025312||4.9|114|41.5584794|2.4498307|7194959197955507842
+SS Dansa i Esdeveniments|Dance school|CC Can Soleret Ronda Països Catalans Local 39, INT|+34667619839|https://www.ssdanzayeventos.com/|4.7|96|41.5544834|2.4395941|4417265637971843602
+British American Institute - Mataró|Language school|Carrer de la Riera, 22|+34937904989|https://www.baimataro.com/|4.8|91|41.538982|2.4449881|15890337565570095983
+Autoescola Ambient a Mataró|Driving school|Ronda Roca Blanca, 17|+34937414622|http://www.autoescola-ambient.com/|4.9|91|41.5436477|2.4285792|17971097813954976366
+Autoescola Tecnos Mataró|Driving school|Av. d'Amèrica, 47|+34937551796||5|90|41.5474071|2.4499954|11964882183359658215
+English Connection Mataró - Academia de inglés|Language school|Ronda O'Donnell 73, Carrer de Pompeu Fabra, 57, Local 5|+34673833869|https://englishconnection.es/academia-ingles/mataro-centro/|5|89|41.53962|2.43368|7508288873627475419
+Blue pàdel Mataró|Sports club|Carrer de la Bobinadora, 49|+34662104209|https://www.instagram.com/bluepadelmataro/|4.6|89|41.5286427|2.4262884|7712914189048967465
+Musical Mataró|Music school|Carrer de Sant Josep, 37|+34937905089|http://www.musicalmataro.com/|4.6|88|41.5390002|2.4423564|13940890209893633646
+Autoescola Nova Maresme|Driving school|Carrer del Músic Jaume Isern, 75|+34937572873|http://www.autoescolamaresme.es/|4.8|86|41.5404088|2.4366342|4264631097666888915
+EMOTION! La Nube - Escape Room para Niños Mataró|Escape room center|Carrer Unió, 17|+34633228649|https://www.emotionescape.com/|5|81|41.5369148|2.4397972|13709868274195194185
+Brooklyn Fitboxing Mataró|Gym|Ronda de la República, 97|+34608265097|https://www.brooklynfitboxing.com/public/es/es-es/club/MATARO|5|80|41.53628|2.43759|16761533815846888579
+Hello English Language Academy|Language school|Camí Ral de la Mercè, 318|+34628758017|https://helloenglishmataro.com/|4.9|79|41.5381282|2.4467095|7957024692557323318
+M. Àngels Ramos Escola dansa - Danza a tu Aire|Dance school|Centro Comercial Can Soleret (Pasillo interior local 41, Ronda dels Països Catalans, 21|+34937043477|http://www.mrescoladedansa.com/|5|72|41.5545595|2.4399436|12209600303167957
+Fitness Factory Club Mataró - Països Catalans|Gym|Ronda dels Països Catalans, 25|+34930377227|https://www.fitnessfactoryclub.com/|4.4|72|41.5539171|2.4388462|18050623356108752349
+ENZO, Centre de Massatges i Teràpies|Yoga studio|Riera de Figuera Major, 21|+34661547662|https://www.enzo.mataro.com/|4.8|66|41.5526139|2.440658|12578991625398507878
+Get It - Kids&Us Mataró Sant Joaquim|Language school|Carrer Sant Joaquim, 3|+34937571674|https://www.kidsandus.es/ca/academies-dangles/mataro|4.8|66|41.539231|2.4398|14403086210038604972
+Velòdrom Municipal de Mataró|Sports club|Av. Velòdrom, 35|+34937582100|http://www.ecmataro.com/|4.3|60|41.5465044|2.439964|1595965285540361729
+Naraya Ayurveda|Yoga studio|Plaça Catalunya, 30|+34629774979|http://www.naraya-ayurveda.com/|5|59|41.5383327|2.4316861|12667313342000413521
+Celler d'en Marc|Restaurant|Muralla de Sant Llorenç, 14|+34931251613||4.3|281|41.5388053|2.4436933|14879050944851808605
+La Mandolina|Restaurant|Ronda de Sant Oleguer, 41|+34937562183|https://lamandolinact.com/|4.3|266|41.5513316|2.4430387|3217873852561206489
+Pastelería Rocío|Bakery|Ronda Antoni Comas, 18|+34937994853||4.5|262|41.5393998|2.4325796|5346203870049441485
+Casa Paco|Tapas bar|Carrer Sant Cristòfor, 16|+34699468763|https://app.tableo.com/widget/casa-paco-spain|4.5|250|41.5392864|2.4469818|15037381054013672617
+El Barrilet|Tapas bar|Carrer Irlanda, 24, Local 2|+34930019395|https://www.facebook.com/elbarrilet|4.3|216|41.5466667|2.43|14461806659090211798
+Forn Noé Mataró|Bakery|Plaça de Cuba, 18|+34931674087||4.4|214|41.5371864|2.4412852|9354956111101255522
+Can Bastons|Bakery|Carrer d'en Pujol, 5, 9|+34937550471||4.5|211|41.539254|2.4451956|5693248264727834443
+Milk Cafè|Cafe|Carrer de Cuba, 73|+34937551737||4.5|195|41.535986|2.442215|2708189102934109408
+Beach Pàdel Club|Bar|Avinguda del Maresme, 599|+34640671479|https://beachpadelclub.es/|4.3|194|41.5463914|2.468242|7803337591077121153
+Geganta|Cafe|Camí de la Geganta, 99|+34937999266||4.3|187|41.54167|2.4373579|11320915493173808143
+La Ola|Tapas bar|Carrer Lucius Marcius, 11|+34935362420||4.3|184|41.5394411|2.4331773|1580126168764574580
+Pastisseria Schr Mataró|Bakery|Carrer de Sant Benet, 14|+34937574496|https://www.instagram.com/pastisseriaschr/|4.4|184|41.5385199|2.4408313|2558041942611589078
+Maskafé|Cafe|Carrer d'Esteve Albert, 54|||4.5|183|41.5444175|2.4354187|4826659909722031405
+Elios bar|Tapas bar|Carrer Àvila, 24|+34937412156|https://m.facebook.com/eliosbarmataro/|4.4|180|41.5485404|2.4399583|15242795442689442933
+John Bikers Bar|Tapas bar|Pg. de Ramon Berenguer III, 3||https://facebook.com/bikerbarnonina/|4.5|179|41.5360111|2.4221619|2330135815498463160
+ALSUS 4|Restaurant|Ronda de Sant Oleguer, 102|+34613004331||4.4|171|41.5514294|2.4471986|346022933227838909
+Le Robot|Tapas bar|Carrer d'en Xammar, 2|+34932502065||4.6|169|41.5393317|2.447074|5933561843335803289
+El Mossec Scp|Cafe|Carrer de la Riera, 179|+34937416523||4.6|159|41.544298|2.4422101|8389148921632556701
+TIO BIGOTES|Ice cream shop|Carrer del, Carrer Deu de Gener, 11|+34685771477|https://www.instagram.com/gelateria.dolcelatto?igsh=MXZ6Y20wYXltbDl5dw==|4.6|145|41.537811|2.442018|5031255908422034253
+Aretha, Bar-Cafetería|Bar|Via Europa, 189-193|+34930382559||4.5|132|41.5492346|2.4313664|15260688942099175737
+Forn Degustació Montblanc|Bakery|Carrer d'Esteve Albert, 51, Loc 2|+34937576200||4.7|131|41.544866|2.4355034|1435725317430822548
+Bonblat|Bakery|Carrer de Montserrat, 24|+34931974953|https://cartabonblat.jimdofree.com/|4.8|113|41.5377744|2.4420767|2037432665952258413
+Gelats Karbu|Ice cream shop|Carrer de la Riera, 67|+34606748545||4.7|110|41.5402646|2.4443063|11077962107037919626
+Restaurant Snack Tanger, 303|Restaurant|Plaça del, Plaça Cardenal Vives i Tutó, 36|+34631469288|https://snacktanger303.com/|4.6|107|41.538825|2.422963|7580372639230996669
+1932 Forners|Bakery|Ronda dels Països Catalans, 39|+34931392330|http://www.1932forners.com/|4.7|105|41.5542443|2.4398397|3781562642384034674
+Batec|Bakery|Carrer Don Magí de Vilallonga, 3|+34664556250|https://www.instagram.com/batec.mataro|4.8|103|41.5403741|2.4470575|16566521218854119441
+Shujiadayuan Hot Pot|Restaurant|Carrer Carrasco i Formiguera, 13|+34936676394|http://www.shujiadayuan.es/|4.3|101|41.5334301|2.4293645|2006967721821804512
+EL 7 - GELATS ARTESANS|Ice cream shop|Plaça Gran, 7|+34672908648||4.7|100|41.5400875|2.44697|5163855986079497777
+Rebreg Cafe|Cafe|Plaça de Cuba, 24|+34676499418|https://m.facebook.com/rebregcafe/|4.5|96|41.5370593|2.4409865|2374548193721764218
+Garlic|Restaurant|Carrer d'Esteve Albert, 43, bajos 1a|+34621222925||4.4|95|41.5445134|2.4350596|17715305954347046572

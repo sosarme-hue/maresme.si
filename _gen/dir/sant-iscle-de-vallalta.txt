@@ -7,3 +7,4 @@ Epicurus|Wine bar|Carrer Baixada del Forn, 5|+34613058277||5.0|61|41.6240552|2.5
 El Molí de Can Jordi|Catalonian restaurant|BV-5128, km 22|||4.3|58|41.6216096|2.5762197|16618038489857031367
 Masia Can Bosc|Country house|Camí del Mas Salut, 12|+34655880312||5.0|54|41.635834|2.5618955|1497521108441027703
 Can Casas|Country house|Camí de Can Casas, s/n|+34615335154|http://www.cancasas.cat/|5.0|23|41.623464|2.5756761|6327884373615929564
+CAN GURRI|Country house|Barrio Oradella, 21|+34620175682||4.8|21|41.6348879|2.5557864|747861350319702589
