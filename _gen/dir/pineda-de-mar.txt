@@ -34,3 +34,13 @@ Golden Taurus Aquapark Resort|Hotel|Passeig Marítim, 33|+34937671044|https://ww
 FERGUS Club Pineda Splash|Hotel|Carrer de les Puntaires, 20|+34937670002|https://www.fergushotels.com/en/fergus-club-pineda-splash|4.3|3469|41.6257198|2.6929607|15138757576953656758
 Camping Bellsol|Campground|Passeig Marítim, 46|+34937671778|http://www.campingbellsol.com/|4.3|2099|41.619099|2.6791795|9504803092051779115
 Camping Sènia Caballo de Mar|Campground|Passeig Marítim, 52|+34937671706|https://www.senia.es/campings/camping-senia-caballo-de-mar|4.1|1723|41.6185311|2.6764801|13342650875252917385
+Finques Vilà|Real estate agency|Carrer Doctor Bertomeu, 70|+34937671200|http://finquesvila.cat/|4.5|299|41.6251762|2.6899113999999997|6951501322279902565
+INMOCAT Inmobiliaria en Pineda de Mar   Venta y compra de viviendas en el Maresme|Real estate agency|Carrer Doctor Bertomeu, 70, LOCAL 3|+34633465426|http://www.inmocat.com/|4.9|235|41.6252169|2.6899159999999998|13158124865935230043
+Villas Costa Maresme Barcelona LVB|Real estate agency|Angel Guimera, Paseo Marítimo, 1 esquina|+34937677724|https://luxuryvillasbarcelona.com/|4.3|192|41.6210276|2.6878416|1838492185300327309
+HABITAT MARESME - Inmobiliaria en Pineda de Mar|Real estate agency|Carrer Vila, 6|+34671556005|https://www.habitatmaresme.com/|4.7|106|41.6271057|2.6891943|15840589239770936274
+de Castro & Uviedo Immobiliaris|Real estate agency|Carrer Moragas i Barret, 38, local 1|+34930501848|http://www.decastrouviedo.com/|4.8|93|41.6249524|2.6888962999999997|17329771433418276994
+Inmobiliaria Urbenia en Pineda de Mar|Real estate agency|Av. Puerto Rico, 2, Loc|+34931151411|http://www.urbenia.es/|4.5|73|41.618814199999996|2.6720978|10721821524781392895
+GRUP MARESME|Real estate agency|Av. Ntra. Sra. de Montserrat, 44|+34937690128|http://wwww.grupmaresme.com/|4.8|73|41.6242336|2.6892793|4285508239161280643
+Laura y tu casa|Real estate agency|Avinguda Ntra. Sra. de la Mercè, 20, 3|+34656532147|https://www.lauraytucasa.com/|4.9|39|41.6241349|2.6871951999999997|4222453140399655124
+FLIPME - Inmobiliaria en Pineda de mar|Real estate agency|Carrer Santiago Rusiñol, 20, bajos 2|+34623281827||5|36|41.625387599999996|2.6957139|11898325383558410314
+donpiso|Real estate agency|Av. Ntra. Sra. de Montserrat, 15A|+34674389649|https://www.donpiso.com/|5|31|41.6227397|2.6921577|2190444373915388559

@@ -20,3 +20,4 @@ El Racó Argentí|Takeaway|Carrer Nou, 15|+34685629428||4.8|177|41.6016253|2.623
 Daniel de Celis Fisioteràpia|Physical therapist|Carrer Ignasi Mas Morell, 15|+34633843858||5.0|137|41.6010193|2.6204994|15478411702534747167
 Trencall|Takeaway|Carrer Nou, 23|+34937603642||4.3|117|41.6017369|2.6234449|7204472143602796545
 Tallers Ribas Castrol Service|Auto repair shop|Carrer Sant Galderic, 8|+34937604643||4.8|143|41.6075285|2.6048572|14863333352284270575
+Premium Houses Sant Pol de Mar|Real estate agency|Carrer Nou, 51|+34937601234|https://www.premiumhouses.es/|4.7|18|41.6021052|2.6243211|2064447576448447332

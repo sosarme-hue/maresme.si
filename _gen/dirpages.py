@@ -76,11 +76,11 @@ def ficha(slug, town, x, items):
     ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', 'name': x['name'], 'address': {'@type': 'PostalAddress', 'streetAddress': x['addr'], 'addressLocality': town, 'addressRegion': 'Barcelona', 'addressCountry': 'ES'},
           'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lon']}}
     ld['@type'] = ldtype(x)
+    if x['tel']: ld['telephone'] = x['tel']
+    if x['web']: ld['url'] = x['web']
     ld = [ld, {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': 'https://maresme.si' + u} for i, (n, u) in enumerate(
         [('Maresme', '/'), (town, f'/{slug}/'), ('Directorio', f'/{slug}/directorio/'), (x['name'], f'/{slug}/directorio/{x["slug"]}/')])]}]
-    if x['tel']: ld['telephone'] = x['tel']
-    if x['web']: ld['url'] = x['web']
     body = f'''<section class="wrap fic"><nav class="crumbs"><a href="/">Maresme</a> / <a href="/{slug}/">{E(town)}</a> / <a href="/{slug}/directorio/" data-t="Directorio|Directori|Directory"></a> / <a href="/{slug}/directorio/#{x["sec"]}" data-t="{T3(sec)}"></a></nav>
 <div class="fgrid"><article><div class="tag" data-t="{T3(x["lab"])}"></div><h1 class="fh">{E(x["name"])}</h1>
 <p class="stars">★ {x["rating"]:.1f} <small>· {x["votes"]:,} <span data-t="opiniones en Google|opinions a Google|Google reviews"></span></small></p>

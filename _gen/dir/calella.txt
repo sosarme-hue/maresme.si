@@ -64,3 +64,12 @@ Hotel htop Amaika|Hotel|Carrer de la Diputació, 2|+34937664270|https://www.htop
 Hotel Internacional|Hotel|Carrer Gaudí, 2|+34937690250|http://www.hinternacional.com/|4.2|1785|41.6107406|2.6509685|9730069173741764927
 Hotel Mar Blau|Hotel|Carrer de Valldebanador, 23-29|+34937690350|http://www.hotelmarblau.cat/|4.2|1638|41.6142307|2.6514356|6077538485656002922
 Camping Roca Grossa|Campground|N-2, km 665|+34937691297|http://www.rocagrossa.com/|4.3|1579|41.6064135|2.6391268|10921810750960491213
+Bartrina i Associats Immobiliària|Real estate agency|Carrer de Francesc Bartrina, 20|+34617239801|http://www.bartrinayasociados.com/|4.9|118|41.6127045|2.6581164|3476169325984454655
+Jordan Solsona Calella S.l.|Real estate agency|Carrer de Jovara, 235|+34937662870|http://www.jordanisolsona.com/|4.4|102|41.6143541|2.6633123999999997|11923906175634739764
+INTER Maresme|Real estate agency|Carrer de Sant Pere, 66|+34697490166|http://intermaresme.com/|4.9|83|41.6154356|2.6624659999999998|15386171625887095286
+Ensilon Barcelona|Real estate agency|Carrer de Jovara, 260, Local|+34931388434|http://www.ensilon.es/|4.7|79|41.6144318|2.6643399|14811591924746959116
+Homellar Maresme|Real estate agency|Carrer de la Bruguera, 245|+34626146974|http://www.homellarmaresme.cat/|4.5|64|41.616557799999995|2.6652923|5113214840448262875
+Horus Real Estate Agency & Decor|Real estate agency|Carrer de Sant Antoni, 48|+34653517704|http://horusre.net/|4.6|57|41.6163531|2.6624846|11390020826678308666
+Calella Rentals|Holiday apartment rental|Carrer de Jovara, 69, Bajos|+34651908099||4.8|39|41.6124195|2.6575365|6323588464314169404
+Un Lloc Per Viure|Real estate agency|Carrer de Sant Joan, 88|+34930137606|http://www.unllocperviure.cat/|4.9|35|41.6159428|2.6609061|16980634142144258265
+Art Promocions - Finques Calella|Real estate agency|Carrer d'Anselm Clavé, 105, 107 Local|+34937660690||4.3|32|41.613509|2.6625129999999997|4898949034433708998

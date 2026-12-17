@@ -73,3 +73,5 @@ Club d'Atletisme Serra Marina Alella|Sports club|Camí del Mig, 31|+34616876303|
 Premium Houses Alella|Real estate agency|Plaça Antoni Pujadas i Nirell, 3|||4.5|41|41.4903365|2.2957637|14036886774687755761
 iCOMaCASA|Real estate agency|Carrer Santa Madrona, 8, local 4|+34649981001|http://www.icomacasa.es/|4.8|41|41.4941862|2.2945001|3291939629297396025
 AGuguGaga|Baby store|Carrer del Dr. Faus, 18|+34935558370|http://www.agugugaga.com/|5.0|41|41.4901112|2.2933247|4447734005675735986
+Setclaus   Christie's International Real Estate|Real estate agency|Carrer de la Riera Principal, 46|+34935409090|http://www.setclaus.com/|4.6|141|41.4884286|2.2976145999999997|3038228141425299133
+HJAPÓN - Inmobiliaria de lujo en Alella y El Maresme|Real estate agency|Ctra. d' Alella, 13|+34935408161|https://hjapon.com/|4.2|85|41.4825933|2.3038827|9388269557272828930

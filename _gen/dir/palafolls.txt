@@ -16,3 +16,7 @@ RACC Autoescola Palafolls|Driving school|Carrer Pompeu Fabra, 1|+34937997198|htt
 Sabater Palafolls|Garden center|Carrer Camí de Llevant, 23|+34937657007|http://www.sabater1903.com/|4.3|177|41.6658363|2.7523149|2129698663819745806
 Can Mateu|Mediterranean restaurant|Carrer Major, 6|+34937620083||4.3|173|41.6675232|2.7492668|7185358602273973059
 Hotel Restaurant Solfina|Hotel|Carretera Accés Costa Brava, km 1,7|+34937620096|http://www.solfina.cat/|4.1|1862|41.6645451|2.7497301|631087166837399217
+Finques Palafolls|Real estate agency|Av. Costa Brava, 28|+34629273707|http://www.finquespalafolls.com/|5|155|41.6683017|2.7541436|15410550771685054418
+Immobiliària Salmerón|Real estate agency|Carrer Ramon Turró, 49|+34937620244|http://www.inmobiliariasalmeron.com/|4.8|93|41.6693412|2.7501501999999998|8261285587822790752
+Finques Diaz|Real estate agency|Plaça de les Valls d'Ax, 2|+34670352672|http://www.finquesdiaz.com/|4.8|84|41.668843599999995|2.75236|12146243014636531149
+Immobiliaria Massegú|Real estate agency|Carrer Major, 46|+34669225842|https://www.inmobiliariamassegu.com/|4.2|25|41.669235199999996|2.7492767|5982879922805664422

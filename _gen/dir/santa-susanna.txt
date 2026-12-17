@@ -22,3 +22,5 @@ Hotel Mar Mediterrània|Hotel|Passeig Marítim, s/n|+34937679055|https://alegria
 AQUA Hotel The Breeze|Hotel|Torrentó de Can Gelat, s/n|+34937679128|https://www.aquahotel.com/es/hoteles/santa-susanna/thebreeze/hotel/|4.4|1998|41.6362048|2.7230581|4592115603328397600
 Hotel DWO Sirius|Hotel|Carrer del Pla de la Torre, 18|+34937677800|https://www.dwohotels.com/nuestros-hoteles/dwo-sirius|4.2|1880|41.6352081|2.7227811|2382572656695347262
 Hotel Riviera|Hotel|Avinguda del Mar, 21|+34937678450|http://www.hotelriviera.cat/|4.0|1828|41.6356137|2.7249466|18004278456089146335
+SERRA-S immobiliàries|Real estate agency|Centre Comercial Carrefour, N-2, km 673|+34931028444|https://serra-s.com/|4.9|129|41.637299|2.7173502999999997|13949343281472495080
+Virtua Home Santa Susanna|Real estate agency|al lado de Tratoria Rivolto, N-2, km 672|+34937660266|http://virtuahome.es/|4.9|119|41.6344085|2.7063196|6859041028275254008

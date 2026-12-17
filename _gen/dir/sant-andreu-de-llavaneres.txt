@@ -21,3 +21,9 @@ Ferreteria Porras|Hardware store|Avinguda de Catalunya, 38|+34937926265|http://w
 Area Real Estate Llavaneres|Real estate agency|Passeig de la Mare de Déu de Montserrat, 22|+34937952906|https://areagestio.com/|4.3|156|41.573678|2.4838009|3093900647397466820
 Taqueria Mexicana El Dicho|Mexican restaurant|Camí de la Masia, 1|+34932449256|https://braseriamexicanaeldicho.es/|4.3|150|41.5667153|2.4905101|4831252793363124646
 Kairos Restaurant|Restaurant|Camí de la Masia, 1|+34933637997||4.8|148|41.5667153|2.4905101|14147517588983417689
+La Maison Llavaneres|Real estate agency|Carrer Munt, 33|+34932526795|http://www.lamaisonbcn.com/|4.6|73|41.5735865|2.4819968|10154917975350770435
+Vega León Finques|Real estate agency|Travessia de Sant Pere, 27, Loc. 6|+34930325564|https://www.vegaleonfinques.es/|5.0|73|41.5575613|2.4973578|8529954256975059428
+Immodivor|Real estate agency|Carrer Munt, 56, Bajos|+34937928440|https://www.immodivor.com/|4.9|51|41.572991|2.4811748|3268714892839724848
+Premium Houses Llavaneres|Real estate agency|Avinguda de Catalunya, 2|+34937927777|https://www.premiumhouses.es/|4.7|46|41.5732252|2.4839517|16481344201887356784
+Hostal Santa Gemma|Hotel|N-2, 46, KM-652|+34689536360|http://www.hostalsantagemma.es/|4.4|407|41.5589669|2.5029627|15194040128421477152
+Can Masriera - Educa+|Hostel|Camí Garingol, 1|+34931641806|http://www.canmasriera.cat/|4.5|81|41.5791097|2.4768714|16041486317355844111

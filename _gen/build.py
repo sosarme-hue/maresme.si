@@ -189,3 +189,7 @@ for s in args:
 import agenda as _agenda, runpy as _runpy
 _agenda.build()
 _runpy.run_path(os.path.join(GEN, 'sitemap.py'))
+# Páginas por interés, buscador universal, versiones /ca/ y /en/ y sitemap (en este orden).
+import interes as _interes, buscar as _buscar, i18n as _i18n
+_interes.build(); _buscar.build(); _i18n.build()
+_runpy.run_path(os.path.join(GEN, 'sitemap.py'))

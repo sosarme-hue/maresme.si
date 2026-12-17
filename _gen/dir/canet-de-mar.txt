@@ -39,3 +39,7 @@ Blau Veterinaris Canet de Mar|Veterinarian|Carrer de Tarragona, 11|+34937943329|
 Forn Vell|Bakery|Riera de la Gavarra, 68|+34937941412||4.6|164|41.5893065|2.5760678|310940826457227032
 Finques Tortosa|Real estate agency|Carrer de la Vall, 41|+34937941495|http://fincastortosa.es/|4.3|158|41.5881057|2.585087|7190939008527585321
 Fisioteràpia Oriol Parella|Physical therapist|Riera de la Gavarra, 24|+34613894458|https://oriolparellafisioterapia.com/|5.0|150|41.5886459|2.5800035|15818001944864080436
+Maison Maresme|Real estate agency|Riera Buscarons, 49|+34937956721|http://www.maisonmaresme.com/|4.6|73|41.5895611|2.581225|10726585511129321263
+Finques Canet Serveis Immobiliaris|Real estate agency|Carrer Ample, 1|+34937943168|http://www.finquescanet.com/|4.8|56|41.5883049|2.5815196|9449611453015508530
+Clau15 Properties|Real estate agency|Carrer Clausell, 15, local|+34930323807|https://clau15.properties/|4.7|22|41.5921566|2.5795524|16148357021710412780
+Càmping El Carro|Campground|N-2, 3, km 658,8|+34937940838||4.2|71|41.5845643|2.5711574|4833790343701260710

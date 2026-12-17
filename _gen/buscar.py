@@ -13,6 +13,9 @@ def tx(v):  # (es, ca, en) a partir de dict o tupla
     if isinstance(v, (list, tuple)): return list(v) + [''] * (3 - len(v))
     return [v, v, v]
 
+KW = {'comer': 'restaurantes restaurants bares cafeterias comida', 'dormir': 'hoteles hotels alojamiento allotjament apartamentos campings casas rurales',
+      'playas': 'platges beaches calas', 'naturaleza': 'senderismo excursiones montaña rutas hiking natura', 'patrimonio': 'monumentos iglesias castillos museos historia',
+      'comercios': 'tiendas botigues shops servicios serveis', 'inmobiliarias': 'pisos casas alquiler venta immobiliaries', 'agenda': 'eventos actes conciertos fiestas events'}
 def index():
     I = []  # [tipo, [títulos es/ca/en], municipio, url, palabras extra]
     for s, t in sorted(T.items()):
@@ -38,23 +41,23 @@ def index():
                           ('playas', 'Playas del Maresme', 'Platges del Maresme', 'Beaches'), ('naturaleza', 'Naturaleza y senderismo', 'Natura i senderisme', 'Nature and hiking'),
                           ('patrimonio', 'Patrimonio histórico', 'Patrimoni històric', 'Heritage'), ('comercios', 'Comercios y servicios', 'Comerços i serveis', 'Shops and services'),
                           ('inmobiliarias', 'Inmobiliarias', 'Immobiliàries', 'Estate agents'), ('agenda', 'Agenda cultural', 'Agenda cultural', 'What’s on')]:
-        I.append(['i', [es, ca, en], '', f'/{k}/', 'restaurantes hoteles alojamiento playas'])
+        I.append(['i', [es, ca, en], '', f'/{k}/', KW.get(k, '')])
     return I
 
 JS = r"""<script>
 (function(){
 var TY={m:'Municipios|Municipis|Towns',i:'Por intereses|Per interessos|By interest',n:'Negocios|Negocis|Businesses',l:'Qué ver|Què veure|Sights',e:'Escapadas|Escapades|Day trips',b:'Blog|Blog|Blog',a:'Agenda|Agenda|What’s on'};
-var ORD='miaelbn',q=document.getElementById('sq'),out=document.getElementById('sr'),cnt=document.getElementById('sc'),D=[],T='';
+var ORD='miaelbn',q=document.getElementById('sq'),out=document.getElementById('sr'),cnt=document.getElementById('sc'),D=[],T='';var m0=location.search.match(/[?&]q=([^&]*)/);if(m0)q.value=decodeURIComponent(m0[1].replace(/\+/g,' '));
 function L(){return typeof l==='number'?l:0}function tt(s){return s.split('|')[L()]||s.split('|')[0]}
 function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[·'’]/g,' ')}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function run(){var v=norm(q.value).trim(),w=v.split(/\s+/).filter(Boolean);history.replaceState(0,'',v?'?q='+encodeURIComponent(q.value):location.pathname);
+function run(){if(!D.length)return;var v=norm(q.value).trim(),w=v.split(/\s+/).filter(Boolean);history.replaceState(0,'',v?'?q='+encodeURIComponent(q.value):location.pathname);
  if(!w.length){out.innerHTML='';cnt.textContent='';return}
  var R={};D.forEach(function(x,i){var hay=T[i],ok=w.every(function(k){return hay.indexOf(k)>=0});if(!ok)return;var tit=norm(x[1].join(' ')),s=0;w.forEach(function(k){if(tit.indexOf(k)>=0)s+=2;if(tit.indexOf(k)===0)s+=1});(R[x[0]]=R[x[0]]||[]).push([s,x])});
  var h='',n=0;ORD.split('').forEach(function(k){var a=R[k];if(!a)return;a.sort(function(p,q){return q[0]-p[0]});n+=a.length;
-  h+='<h2>'+tt(TY[k])+' <small>'+a.length+'</small></h2><div class="sgr">'+a.slice(0,k==='n'?60:24).map(function(p){var x=p[1];return '<a class="sres" href="'+x[3]+'"><b>'+esc(x[1][L()]||x[1][0])+'</b>'+(x[2]?'<small>'+esc(x[2])+'</small>':'')+'</a>'}).join('')+'</div>'+(a.length>(k==='n'?60:24)?'<p class="muted">'+tt('Afina la búsqueda para ver más.|Afina la cerca per veure\'n més.|Refine your search to see more.')+'</p>':'')});
+  h+='<h2>'+tt(TY[k])+' <small>'+a.length+'</small></h2><div class="sgr">'+a.slice(0,k==='n'?60:24).map(function(p){var x=p[1];return '<a class="sres" href="'+['','/ca','/en'][L()]+x[3]+'"><b>'+esc(x[1][L()]||x[1][0])+'</b>'+(x[2]?'<small>'+esc(x[2])+'</small>':'')+'</a>'}).join('')+'</div>'+(a.length>(k==='n'?60:24)?'<p class="muted">'+tt('Afina la búsqueda para ver más.|Afina la cerca per veure\'n més.|Refine your search to see more.')+'</p>':'')});
  out.innerHTML=h||'<p>'+tt('Sin resultados. Prueba con otra palabra.|Cap resultat. Prova amb una altra paraula.|No results. Try another word.')+'</p>';cnt.textContent=n?n+' '+tt('resultados|resultats|results'):''}
-fetch('/buscar/indice.json').then(function(r){return r.json()}).then(function(d){D=d;T=d.map(function(x){return norm(x[1].join(' ')+' '+x[2]+' '+x[4])});var m=location.search.match(/[?&]q=([^&]*)/);if(m)q.value=decodeURIComponent(m[1].replace(/\+/g,' '));run()});
+fetch('/buscar/indice.json').then(function(r){return r.json()}).then(function(d){D=d;T=d.map(function(x){return norm(x[1].join(' ')+' '+x[2]+' '+x[4])});run()});
 q.oninput=run;var o=self.onlang;self.onlang=function(){if(o)o();q.placeholder=tt('Restaurantes, hoteles, playas, eventos, municipios…|Restaurants, hotels, platges, actes, municipis…|Restaurants, hotels, beaches, events, towns…');run()};
 })()</script>"""
 CSS = ('.sbox{display:flex;gap:10px;margin:18px 0 6px}.sbox input{flex:1;font:inherit;font-size:19px;border:2px solid #136563;border-radius:999px;padding:13px 20px}'

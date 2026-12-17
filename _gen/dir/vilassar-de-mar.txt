@@ -24,3 +24,13 @@ Hello Time|Real estate agency|Avinguda Montevideo, 95, Loc 1|+34930111954|http:/
 Aparthotel Vilassar|Holiday apartment rental|Carrer de Cristòfor Colom, 20|+34654214461|https://aparthotelvilassar.com/|4.8|51|41.5045181|2.3906933|14378686189964308719
 Vilassarmarlux II|Holiday apartment rental|Carrer Camí Ral, 24|+34669867004|http://www.matarolux.com/|4.4|29|41.5030007|2.3942432|13589385492715625428
 Apartament Can Mateu|Holiday apartment rental|Carrer del Carme, 10||https://apartamentocanmateu.com/|5.0|16|41.5016954|2.3903288|13612617900317730183
+Fimar Gestió Immobiliària - Maresme, Vilassar de Mar|Real estate agency|Carrer Pau Casals, 2|+34937502353|http://www.fimar.info/|4.5|130|41.5066323|2.3867672|8137345321472521430
+Aixhome - Adriana Aixemeno|Real estate agency|Carrer de Santa Elena, 12|+34937502370|http://www.aixhome.es/|4.9|100|41.5062138|2.3967125|8303787426213432422
+Gevin|Real estate agency|Carrer de Sant Jaume, 4|+34937540420|http://www.fincasgevin.com/|4.4|85|41.5011772|2.3904814|157751230998791980
+Tecnocasa agencia inmobiliaria|Real estate agency|Carrer de Narcís Monturiol, 18, local|+34935198808|https://vilassardemar1.tecnocasa.es/|4.5|68|41.505275|2.388551|9610651453411453314
+Vilaprime|Real estate agency|Carrer de Mossèn Joan Rebull, 11|+34931253938|http://www.vilaprime.es/|4.5|53|41.505621999999995|2.3895798999999998|7876879645682895602
+Macalister’s Personal Shopper Inmobiliario|Real estate agency|Carrer de Narcís Monturiol, 42|+34938029852|http://www.macalisters.es/|4.9|47|41.5056176|2.3897222|16368299400030288534
+Integral Home - Inmobiliaria en el Maresme|Real estate agency|Ctra. de Cabrils, 17-24|+34937501996|http://www.integral-home.es/|4.6|43|41.5053184|2.3877677|13606578178035842946
+TOUS IMMOBLES I ADVOCATS|Real estate agency|Carrer de Maria Vidal, 69|+34931061477|http://www.tousimmobles.com/|4.7|36|41.5008706|2.3857168|1026703309775789539
+IMMOLEIVA & INMOBLING|Real estate agency|Avinguda Montevideo, 49|+34937594121|http://immoleiva.com/|4.4|25|41.5056039|2.390195|1735672913055862279
+Bcn Maresme, S.L.|Real estate agency|Av. de Carles III, 3-13, Bajos 11|+34653816575|http://bcn-maresme.com/|4.7|19|41.506116|2.387151|13249908798688295514

@@ -118,3 +118,6 @@ def build():
 
 if __name__ == '__main__':
     build()
+    import buscar, i18n, runpy
+    buscar.build(); i18n.build()
+    runpy.run_path(os.path.join(GEN, 'sitemap.py'))

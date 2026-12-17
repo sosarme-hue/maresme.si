@@ -7,3 +7,9 @@ Cosmética Emocional|Beauty supply store|Carrer Vinyes d'en Mandri, 64|+34691632
 Auto Montalt|Auto repair shop|Carrer de la Costa Brava, 30|+34937910864||4.9|99|41.5661433|2.5179787|17621298597314176143
 Supermercats Sorli|Supermarket|Avinguda Montalnou, 52|+34932554950|https://www.sorliclic.com/|4.5|81|41.578852|2.5140104|18309237641667397104
 SorliSport Montalnou|Gym|Avinguda Montalnou, 54|+34931037882|https://www.sorlisport.es/|4.3|42|41.5792394|2.5136415|9814309642656100547
+NATURAL HOMES Serveis Immobiliaris|Real estate agency|Avinguda Montalnou, 68|+34936775018|http://www.naturalhomes.cat/|4.6|40|41.5780944|2.5144172|15650184076794524788
+VUIT CASES|Real estate agency|Carrer de la Costa Daurada, 8|+34937914884|http://www.vuitcases.com/|4.6|37|41.5665694|2.51748|8939246919362683881
+Montalthouse|Real estate agency|Plaça del Poble, 1|+34937912811|http://www.montalthouse.com/|4.5|25|41.5789443|2.5082153|15976115723017275661
+ACCESS HOME Inversions Immobiliàries|Real estate agency|Carrer Major, 2|+34937915309|http://www.accesshome.es/|4.8|23|41.5790959|2.5081919|11890620922390972197
+Can Mora de Dalt|Hotel|Raval de Font Mitjana, 3|+34937910570|http://www.canmoradedalt.com/|4.6|250|41.5831195|2.5068531|12492179043365550371
+AB Boutique Hotel|Hotel|Passeig del Marquès de Casa Riera, 7|+34930330888|https://www.abboutiquehotel.com/|4.3|198|41.5653654|2.5198641|2067060912421177809

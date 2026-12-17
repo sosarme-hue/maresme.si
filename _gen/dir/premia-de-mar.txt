@@ -26,3 +26,6 @@ Canut|Catalonian restaurant|Carrer de Sant Miquel, 2|+34604926873||4.9|344|41.49
 Centre Òptic Maresme|Optician|Carrer de Mossèn Jacint Verdaguer, 71|+34937522798|https://centreopticmaresme.com/|5.0|341|41.4928838|2.3569692|16244950136739356235
 Clínica Dental Boquera|Dentist|Carrer de la Plaça, 72|+34937523503|https://clinicaboquera.com/|5.0|324|41.4925676|2.3551855|6043903813617415681
 Hotel Vila de Premià|Hotel|Camí Ral, 69|+34937525347|http://www.hotelviladepremia.com/|3.9|462|41.488888|2.35834|8572179670913641678
+Finques Tur|Real estate agency|Carrer de la Plaça, 86|+34937523941|https://www.finquestur.com/|4.7|215|41.4936887|2.3544898|12899418428329038425
+FINCAS FISA|Real estate agency|Ptge. d'En Manent, 6|+34937511978|http://www.fincasfisa.com/|4.8|140|41.4916328|2.3566834|3252151708445819124
+Arrc Serveis Immobiliaris|Real estate agency|Riera de Premià, 26|+34937523329|https://www.arrc.es/|4.7|68|41.490062699999996|2.3542066|17538316452219997406

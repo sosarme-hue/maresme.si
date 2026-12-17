@@ -20,3 +20,9 @@ J. Canals Perruquers|Barber shop|Carrer Alcalde Vendrell, 9|+34937640950||4.8|19
 Agrícola Tordera|Garden center|Carrer Camí Ral, 127|+34937641559|http://www.agricolatordera.com/|4.4|189|41.6959496|2.7203891|5795645917547807770
 Xampeny Estilistes|Hair salon|Carrer Camí Ral, 17|+34937642908||4.8|188|41.700403|2.717928|3783017550591092276
 Restaurant Camí Ral|Restaurant|Carrer Camí Ral, 146|+34643944289|http://restaurantcamiral.com/|4.7|175|41.6958655|2.720197|16606164075334165166
+Finques Iborra|Real estate agency|Carrer de Més, 7|+34937650197|http://www.finquesiborra.com/|4.7|95|41.6991746|2.7176742|10636668826757689883
+Ca La Maria|Hotel|Av. Sant Daniel, 99|+34937640805|https://www.restaurantcalamaria.com/|4.1|1145|41.7044612|2.7606063|17349182767414610166
+Masbell Turisme Rural|Country house|Veïnat Sant Vicenç, 10|+34649461242|https://www.masbellrural.com/|4.8|227|41.721194|2.6953304|14957239722946397301
+Little Bread House|Country house|Veïnat, Pl. Sant Pere, 27||https://www.maspanella.com/|4.3|87|41.711935|2.721508|18091710019581389080
+Luxmar Spa, masia|Country house|Veïnat de Sant Daniel, 3|+34649175412|http://www.luxmarspa.com/|4.9|32|41.7038615|2.7335784|5375993675722502986
+Can Carquetes|Hotel|Carrer Sant Andreu, 31|+34655251911||4.6|24|41.6936742|2.7043347|12420930732220151221

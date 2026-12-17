@@ -13,3 +13,6 @@ Can Casadella|Hotel|Carrer de la Cisa, 53|+34656855299|http://www.cancasadella.c
 Catalonia Ceramic|Hardware store|Carretera de Vilassar de Dalt, 21|+34935611206|http://www.cataloniaceramica.es/|4.4|101|41.4996657|2.359199|8737095360567622216
 Cal Music B&B|Bed & breakfast|Camí Font, 24|+34937548018|https://www.hostalcalmusic.com/|4.8|125|41.5096759|2.349841|15275914195309168944
 B&B Premium|Bed & breakfast|Carrer de la Cisa, 110|+34608245616|http://hotelpremiadedalt.site/|4.9|50|41.5094502|2.3489191|13726595576276241667
+Späce Architecture and Lifestyle|Real estate agency|Ctra. Ramal, 9|+34656446872|https://www.nestseekers.com/agent/cristina-aquino/|4.9|55|41.503358399999996|2.3443109|16088466701914385841
+FINCAS VIAGA|Real estate agency|Carretera de Premià de Dalt, 18, BAJOS|+34937522724|http://www.fincasviaga.com/|4.3|54|41.488046499999996|2.3535774|16761759968486891518
+GRAONS|Real estate agency|Riera de Sant Pere, 153, baixos|+34937523832|http://www.graons.net/|4.3|46|41.507069699999995|2.3422711|18137268724267455393

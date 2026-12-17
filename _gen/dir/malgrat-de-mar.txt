@@ -39,3 +39,8 @@ Tropic Park Hotel|Hotel|Passeig Marítim, 68|+34937654387|http://www.tropic-park
 Hotel Europa Splash & Spa|Hotel|Passeig Marítim, 76-78|+34937619695|http://www.hoteleuropasplash.net/|4.1|2543|41.6374397|2.7294687|18187650372160540399
 Luna Club Hotel Yoga & Spa|Hotel|Avinguda Colom, 12||https://www.lunashotels.com/luna-club-hotel-spa-4/|4.0|2496|41.6386424|2.7252873|18076812468376236750
 ALEGRIA Maripins|Hotel|Passeig Marítim, 20-22|+34937654212|https://alegria-hotels.com/es/hoteles-apartamentos/alegria-maripins/hotel|4.0|1987|41.6399443|2.735137|4699868808907297785
+Habitat Malgrat|Real estate agency|Carrer Desclapers, 2|+34937654551|http://www.habitatmalgrat.com/|4.9|182|41.6465335|2.7411746999999997|3390762202063109861
+CONROMA ASESORES INMOBILIARIOS   MALGRAT DE MAR|Real estate agency|Av. Mediterrània, 16|+34937610353|http://www.conromaasesores.com/|4.7|103|41.650106|2.7441503|18024108401007901977
+House&Go! immobiliària|Real estate agency|Av. Tarragona, 39|+34935664263|http://www.houseandgo.es/|4.8|59|41.644039|2.7341705|17196609063351963966
+Housfy   Castellà Socis · Inmobiliaria · Administración de Fincas|Real estate agency|Av. Tarragona, 33|+34935136098|http://www.clickhabitat.com/|4.8|34|41.6441988|2.7348011999999997|86155019643162499
+Promociones Ibérica|Real estate agency|Avinguda del Bon Pastor, 39, Bajos, local 1|+34937654445|http://www.promocionesiberica.com/|4.2|21|41.641586499999995|2.7384579|6708459137844178499

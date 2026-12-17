@@ -23,3 +23,5 @@ Arenals Platja|Restaurant|Passeig dels Anglesos, 2|+34636191896||4.2|80|41.56743
 Miko's|Takeaway|Parc de Joan Maragall|+34613126267||4.7|79|41.5685441|2.5271775|11514511094572088072
 Vives Homes|Real estate agency|La Riera, 12|+34937913051|https://vives-homes.com/|4.9|64|41.5695566|2.5276621|17457017762020077394
 Harada Sushi|Sushi restaurant|La Riera, 17 (Mercat, parada 2)|+34692958997||4.9|59|41.570487|2.5269039|3335786186952053191
+DYH Dynamic Hotels|Hotel|Carrer de la Santema, 25|+34620423774|https://www.dyhotels.com/|4.0|902|41.5728916|2.527824|2049530649142494550
+Apartaments Voralmar|Holiday apartment rental|Carrer del Remei, 2|+34640711158|http://www.apartamentsvoralmar.cat/|4.8|45|41.570511|2.5261754|13127867859211342234

@@ -70,3 +70,8 @@ La Troca Merceria Creativa|Shop|Riera del Bisbe Pol, 116|+34937925433||4.5|89|41
 LM Infants|Children's clothing store|Riera del Pare Fita, 21|+34626043760||4.9|88|41.5824121|2.548297|3371045094143297001
 BlueCoast Fitness|Gym|Passeig Xifré, 4|+34937959003||4.9|87|41.5790752|2.5521912|16791343341423755331
 Janes Sport Gym|Gym|Carrer d'Avall, 14|+34931757092|http://janessport.cat/|4.8|86|41.5788564|2.5501049|13337832485915910857
+Finques Blaumar|Real estate agency|Riera del Bisbe Pol, 2A|+34937920440|http://www.finquesblaumar.com/|4.7|29|41.5790309|2.5514624|3738947915551698049
+Cubo Inmobiliaria|Real estate agency|Carrer de Montalt, 4|+34931054362|https://cuboinmobiliaria.es/|4.9|27|41.5870415|2.5441402|6528271716693415424
+Hostal Portofino|Hotel|Riera del Bisbe Pol, 4|+34937922703|http://hostalportofinoarenys.com/|4.1|360|41.579199|2.5516265|10236220791556803412
+Hostal la Lluna|Hotel|Carrer d'Avall, 52|+34937959788|http://www.hostallalluna.es/|4.4|198|41.578694|2.5483653|9103420968210443133
+Camping Marcos|Campground|Carretera N-II, Km 658.5|+34937921238|http://www.campingmarcos.com/|4.2|121|41.583834|2.5683362|13934418741669940330

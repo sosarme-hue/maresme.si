@@ -13,3 +13,5 @@ Mi Bella Serendipia|Bookstore|Passatge Francesc Moragas, 6|+34640162037|http://w
 La Bodega del Mascaró|Wine bar|Carrer Dr. Mascaró, 22|+34691077443||5.0|63|41.4826804|2.2678062|10806537047463579077
 Melmelària|Farm shop|Carrer Sant Isidre, 13b|+34654106465||4.8|62|41.4770854|2.2676637|2550105271401351228
 La Cuina de Can Vilaró|Takeaway|Carrer del Centre, 8|+34647996755||4.7|60|41.4823017|2.2686487|15112939525766269455
+VIUHI – Adrià París   Immobiliària a Tiana i Maresme|Real estate agency|Carrer del Centre, 14|+34616807789|https://www.viuhi.com/|4.6|52|41.4826221|2.268669|16704672047835873620
+Alberg La Conreria|Hostel|Carretera B-500, Km 6|+34934100100|https://www.peretarres.org/|4.2|452|41.4916216|2.2522903|2213227656833046023

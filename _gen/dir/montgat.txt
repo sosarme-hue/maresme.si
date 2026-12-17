@@ -23,3 +23,8 @@ Somiapampes|Tapas bar|Rambla Turó, 13, local 21|+34654779567||4.5|154|41.468852
 LA 29 by Noé Puigpey|Hair salon|Carrer Riera de Sant Jordi, 13|+34934691654|http://www.la29.com/|4.8|133|41.463223|2.2712812|14871585370744631056
 Fisio Salut Montgat|Physical therapist|Carrer Riera de Sant Jordi, 33|+34934692917|https://www.fisiosalutmontgat.cat/|4.9|120|41.4637185|2.2708288|2809244429818934397
 GatBar|Vegan restaurant|Plaça Antoni Gaudí, 8|+34633289756||4.8|119|41.47032|2.2781561|2834014675630173333
+niu.cat|Real estate agency|Ronda 8 de Març, 151|+34662030093|https://niu.cat/|4.8|62|41.4749817|2.289516|10945310769777327016
+Fornieles Immobiliaris|Real estate agency|Plaça de la Mare, 7, casa 23|+34607082012|http://fornielesimmobiliaris.com/|4.3|31|41.4721909|2.2834961|3653997835384712692
+FINQUES TOLHER|Real estate agency|Avda. Mediterranea N º1, Av. de la Mediterrània, 3|+34931755820|http://www.finquestolher.com/|4.6|23|41.463639199999996|2.2720377|6190847448387025065
+Medblau|Holiday apartment rental|Carrer l'Avenir, 5|+34651054018|https://medblau.es/|5.0|5|41.4632238|2.2709666|14593111204705235012
+Bonavista Apartament Montgat|Holiday apartment rental|Carrer Pujada Costes, 8B|+34722542307||4.8|5|41.4695342|2.2653364|5697495627817282034
