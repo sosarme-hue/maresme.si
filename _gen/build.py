@@ -193,3 +193,8 @@ _runpy.run_path(os.path.join(GEN, 'sitemap.py'))
 import interes as _interes, buscar as _buscar, i18n as _i18n
 _interes.build(); _buscar.build(); _i18n.build()
 _runpy.run_path(os.path.join(GEN, 'sitemap.py'))
+
+if __name__ == '__main__':
+    # Bloque de enlaces a prevenir.si (seguros y prevención) en las páginas que encajan
+    import sys as _s_pv; _s_pv.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import red_prevenir; red_prevenir.apply('maresme.si', ROOT)
